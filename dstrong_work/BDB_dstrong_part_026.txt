@@ -1,0 +1,281 @@
+Summ@Root=		 xn.al.aa=<H5308=נְפַל=to fall=A:V>= ǁנְפַלǁ  «vb.» “fall”%%
+ %%
+@RelatedLang=	Heb 5307%%
+$======== %%
+£Full@Word=	@Strong= H5308=  	@OS= ǁנְפַלǁ  <נְפַל>   	@Full=  ǁנְפַלǁ  <נְפַל> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H5307 @Entry=	 [H5308=]ǁנְפַלǁ  <Strong=5308> <G>verb</G> <M1> fall</M1> ( see: Biblical Hebrew );— %%
+¬Peal 	 <G> Perfect 3rd masculine singular</G> ǁנ׳ǁ <R> Dan.2:46</R>; ǁנְפַ֑לǁ  <R> 4:28; 3</R> mpl. ǁנְפַ֫לוּǁ <R> 3:23+ 7:20</R> Ketiv ( Qere <G>3rd feminine plural</G> ǁנְפַ֫לָהǁ , K§23, 2);  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיִפֵּלǁ <Bib>Kautzsch: 42 </Bib> <R>Dan.3:6 +</R> ;  %%
+	 <G>2nd masculine plural</G> ǁתִּפְּלוּןǁ <R> 3:5, 15</R>;  %%
+	 <G>Participle plural</G> ǁנָֽפְלִיןǁ <R> 3:7</R>;—  %%
+¬¬1.	 <M>fall</M> , ǁעַל־אַנְפּ֫וֹהִיǁ <R> Dan.2:46</R>;  %%
+	 <M>fall down</M> and do homage <R>3:5, 6, 7, 10, 11, 15</R>;  %%
+	 ǁלǁ <G>of a place</G> <R> 3:2</R> 3; of voice, ǁמִן־שְׁמַיָּאǁ <R>4:28</R> .  %%
+¬¬2.	 <M>fall</M> by violence <R>7:20</R> ( with: ǁקֳדָםǁ  ).  %%
+¬¬3.	 ǁיִפֵּל לָךְǁ <R> Ezr.7:20</R> <M> it shall fall to thee</M> (thou shalt need) to give ( compare <Bib> Chr-Pal. Schulth : Lex. 126 and xxii (1902), 163)</Bib>.  †(incl. all refs) %%
+~
+Summ@Root=		 xn.ar.aa=<H5415=נְתַן=to give=A:V>=[ ǁנְתַןǁ ] «vb.» “give” %%
+£Full@Word=	@Strong= H5415=	@OS= ǁנְתַןǁ  <נְתַן>   	@Full=  ǁנְתַןǁ  <נְתַן> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5415=]ǁנְתַןǁ  <Strong=5415> <G>verb</G> <M1> give</M1> ( see: B H; Targum rare; Old Aramaic <span class="Hebrew16">נתן</span>, <G>Imperfect</G> <span class="Hebrew16">ינתן</span>, so Nab.; Zinj. Palm. ǁיתןǁ ;  %%
+	 Egyptian Aramaic <G>Imperfect</G> ǁאנתןǁ , ǁינתןǁ , etc., S-CPap.A 7 +, <G>plural suffix</G> ǁתנתנונהǁ ib.J 9, <G>Infinitive</G> ǁלמנתןǁ S-CC 6, 9 + ;— %%
+¬Peal 	 <G> Imperfect 3rd masculine singular</G> ǁיִנְתִּן־ǁ <Bib>Kautzsch: 42 </Bib> <R>Dan.2:16</R> , <G>suffix</G> ǁיִתְּנִנַּהּǁ <R> 4:14 +</R> ;  %%
+	 <G>2nd masculine singular</G> ǁתִּנְתֵּןǁ <R> Ezr.7:20; 3</R> <G>masculine plural</G> ǁיִנְתְּנוּןǁ <R> 4:13</R>;  %%
+	 <G> Infinitive</G> ǁלְמִנְתַּ֑ןǁ <R>7:20</R> ;—  %%
+¬¬1.	 <M>give</M> , <G>subject</G> God, with: <G>suffix of things</G> + ǁלǁ pers ., <R>Dan.4:14, 22, 29</R> .  %%
+¬¬2.	 of man, <M>give, allow</M> , <G>accusative</G> time, <R>2:16</R> .  %%
+¬¬3.	 <M>give, pay</M> , <G>accusative of a thing</G> , <R>Ezr.4:13; 7:20</R> ( + ǁמִןǁ  of source), abs. v <R> 20</R>.  †(incl. all refs) %%
+~
+Summ@Word=xp.ad.ag=<H5831=עֶזְרָא=Ezra=N:N-PR-M>= ǁעֶזְרָאǁ      «n.pr.m.» “Ezra” (BH <em>id</em>.) %%
+£Full@Word=	@Strong= H5831=  	@OS= ǁעֶזְרָאǁ  <עֶזְרָא>   	@Full=  ǁעֶזְרָאǁ  <עֶזְרָא> ; @Root= %@Lang= Aram@Equiv=	Heb H5830 @Entry=	 [H5831=]ǁעֶזְרָאǁ  <Strong=5830, 5831> <G>noun pronoun masculine</G> <M1> Ezra</M1> BH<i> id.</i> ;— <R>Ezr.7:12, 21, 25</R> .  †(incl. all refs) %%
+~
+Summ@Word=xs.aa.ab=<H6903=קֳבֵל=before=A:CONJ>= ǁקֳבֵלǁ      «subst.» “front”, as «prep.» “in front of”, “before”, “because of”; as «conj.» “because that” %%
+£Full@Word=	@Strong= H6903=  	@OS= ǁקֳבֵלǁ  <קֳבֵל>   	@Full=  ǁקֳבֵלǁ  <קֳבֵל> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6903=]ǁקֳבֵלǁ  <Strong=6903> <G>substantive</G> <M1> front</M1> , as <G>" preposition</G> <M1> in front of, before, because of</M1>;  %%
+	 followed by ǁדִּיǁ  as <G>conjunction</G><M1> because that</M1> perhaps in form a dimin., Bev <R> Dan.2:8</R>;  %%
+	 Targum ǁקְבֵילǁ , with: ǁלְǁ , ǁלִקְבֵילǁ , <G>suffix</G> ǁלְקִבְלִיǁ , etc., <M>in front of</M> <Bib>(Dalm : § 47:7)</Bib>; Syriac <Arab>˜˜˜˜˜</Arab> , <Arab>˜˜˜˜˜˜˜</Arab> ( <Trlit>qbul, qublo</Trlit> ) <M>aspect</M> , <Arab>˜˜˜ ˜˜˜˜˜</Arab> ( <Trlit>men qbul</Trlit> ) <M>in front</M> , <Arab>˜˜˜˜˜˜˜</Arab> ( <Trlit>luqbal</Trlit> ), <G>suffix</G> <Arab> ˜˜˜˜˜˜˜˜</Arab> ( <Trlit>lqubleh</Trlit> ) <M>in front</M> ( <M>of</M> ), <M>opposite</M> ( <M>to</M> ), compare <R> Gen.15:10</R> Targum S;  %%
+	 Palm. ǁלקבלǁ <M> before</M> <Bib>(Cooke : 321, </Bib> compare 193 ) ;  %%
+	—<G>construct</G> ǁלָקֳבֵלǁ <R> Dan.2:8 +</R>  <G>suffix</G> ǁלְקָבְלָךְǁ <R>2:31</R>;  %%
+¬¬1.	 with: ǁלְǁ <b>a.<\b> <R> Dan.3:3</R> ǁלק׳ צַלְמָאǁ <M>before</M> the image, <R>2:31; 5:1, 5</R>;  %%
+	 <M>in view of, by reason of</M> , <R>5:10</R> ǁלק׳ מִלֵּי מַלְכָּאǁ <M>be reason of</M> the words, etc., <R>Ezr.4:16</R> ǁלָקֳבֵל דְּנָהǁ (cf. EgyptianAramaic ǁלקבל זנה זיǁ , RéS361 B 5). b. followed by ǁדִּיǁ  as <G>conjunction</G><M> because that</M> <R> Ezr.6:13</R> (so Palmyrene <Bib>CIS : ii. 164)</Bib>.  %%
+¬¬2.	 with: ǁבֹּלǁ , ǁכָּל־קֳבֵלǁ <M> in view of, because of</M> (but read probably ǁכְּלָקֳבֵלǁ <M> according to the front of</M> , i.e. <M>having regard to, because of:</M> <Bib> Luzz : Chald. . § 123</Bib> Lambert , 1895, 47 <G>feminine</G> <Bib> Marti : § 95 d Nö : , 1896, 703 Nes : , 1902, 487</Bib> Strack 56 <i>et al.</i>; compare Biblical Hebrew ǁעֻמָּהד_Iǁ  ):  %%
+¬¬¬a.	 as<G>preposition</G> ǁכָּל־קֳבֵל דְּנָהǁ <M> because of this, therefore</M> , <R>Dan.2:12, 24; 3:7, 8; 6:10 Ezr.7:17; Dan.3:22</R> pointing forwards, ǁכָּל־קֳבֵל דִּנָה מִן־דִּי וג׳ǁ <M> on this account</M> , (viz.) because that, etc.  %%
+¬¬¬b.	 followed by ǁדִּיǁ  as <G>conjunction</G>ǁ , <R>Dan.2:8</R> ǁכָּל־קֳבֵל (כְּלָקֳבֵל) דִּי חֲזֵיתוּןǁ <M> because</M> ye see, v <R> 10, 41, 45 +</R> , <R>Ezr.4:14; 7:14; Dan.5:22</R> = <M> although</M> . In <R>Dan.2:40; 6:11</R> taken by G ( <Gk>ὃν τρόπον, καθώς</Gk> ), Ges ( Thes , not Lex), Ew Hi as = <M> according as</M> (as <R>Ecc.5:15</R> Targum ǁכל קבל דאתאǁ <M> according as</M> he came), but not Bev Behrm Mart i. Occas. in Targum usually = <M> before;</M> compare in Targum J<R> Gen.28:17; 31:32</R> , <Bib>D : § 47. 7; 50</Bib> .  †(incl. all refs) %%
+~
+Summ@Word=xs.ab.ab=<H6922=קַדִּישׁ=holy=A:A>= ǁקַדִּישׁǁ      «adj.» “holy”%%
+ %%
+@RelatedLang=	Heb 6918%%
+$======== %%
+£Full@Word=	@Strong= H6922=  	@OS= ǁקַדִּישׁǁ  <קַדִּישׁ>   	@Full=  ǁקַדִּישׁǁ  <קַדִּישׁ> ; @Root= %@Lang= Aram@Equiv=	Heb H6918 @Entry=	 [H6922=]ǁקַדִּישׁǁ  <Strong=6922> <G>adjective</G> <M1> holy</M1> ;— abs. ǁק׳ǁ <R> Dan.4:10, 20</R>;  %%
+	 <G>plural</G> ǁשִׁיןǁ <R> 4:5 +</R> , <G>construct</G> ǁ- שֵׁיǁ <R> 7:18 +</R> ;—gods <R>Dan.4:5, 6, 15; 5:11</R>; as <G>substantive</G> , of angels <R>4:10, 14, 20; of Israel (as holy ones, saints) 7:21, 22</R> , ǁקַדִּישֵׁי עֶלְיוֹנִיןǁ <M> saints of the Most High</M> v <R> 18, 22, 25, 27</R> .  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Word=xs.ac.ab=<H7032=קָל=voice=A:N-M>= ǁקָלǁ      «n.m.» “voice”%%
+ %%
+@RelatedLang=	Heb 6963a%%
+$======== %%
+£Full@Word=	@Strong= H7032=  	@OS= ǁקָלǁ  <קָל>   	@Full=  ǁקָלǁ  <קָל> ; @Root= %@Lang= Aram@Equiv=	Heb H6963a @Entry=	 [H7032=]ǁקָלǁ  <Strong=7032> <G>noun masculine</G> <R> Dan.4:28</R> <M1> voice</M1> Targum Syriac ;— ǁק׳ǁ abs. <R> Dan.4:28; 6:21</R> ,  †(incl. all refs) %%
+~
+Summ@Root=		 xs.ad.aa=<H6966=קוּם=to stand=A:V>=[ ǁקוּםǁ ] «vb.» “arise”, “stand”%%
+	@stem=Pe.%%
+	1) lit. “arise”%%
+	2) fig. = come on the scene of history%%
+	3) “arise” (out of inaction), and build%%
+	4) “stand”%%
+		%%
+	@stem=Pa. “set up”, “establish” an ordinance%%
+	@stem=Haph.%%
+	1) “set up”%%
+	2) “lift up” one side%%
+	3) “establish”%%
+	4) “appoint”%%
+		%%
+	@stem=Hoph. “be made to stand” %%
+£Full@Word=	@Strong= H6966=	@OS= ǁקוּםǁ  <קוּם>   	@Full=  ǁקוּםǁ  <קוּם> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6966=]ǁקוּםǁ  <Strong=6965, 6966> <G>verb</G> <M1> arise, stand</M1> see: Biblical Hebrew ;  %%
+	—Pe<G> Perfect 3rd masculine singular</G> ǁקָםǁ <R> Dan.3:24, 3</R> <G>masculine plural</G> ǁקָ֫מוּǁ <R> Ezr.5:2</R>;  %%
+	 <G>Impf. 3rd masculine singular</G> ǁיְקוּםǁ  <R> Dan.6:20; 7:24, 3</R> <G>feminine singular</G> ǁתְּקוּםǁ <R>2:39, 44; 3</R> mpl. ǁיְקוּמוּןǁ <R> 7:10, 17, 24</R> ( ǁיְקֻ׳ǁ );  %%
+	 <G>Imperative 2nd feminine singular</G> ǁקוּמִיǁ <R> Dan.7:5</R>; Pt. ǁקָאֵםǁ <R> 2:31</R>, pl. ǁראמיןǁ Ketiv, ǁקָֽימִיןǁ Qere, <R>3:3</R> , emph. ǁקָֽאֲמַוָּאǁ <R> 7:16</R>;—  %%
+¬¬1.	 <M>arise</M> <R> Dan.3:24(from throne), 6:20</R> (from bed).  %%
+¬¬2.	 come on scene of history: kingdom <R>2:30, king 7:17, 24</R> (both ǁמִןǁ  of source), v <R> 24</R>.  %%
+¬¬3.	 <M>arise</M> (out of inaction), and build <R>Ezr.5:2</R> , devour <R>Dan.7:5</R>b .  %%
+¬¬4.	 <M>stand</M> , lit., ǁלָקֳבֵלǁ <G>personal</G> <R> 2:31</R>, compare <R> 3:3</R>, ǁקֱדָםǁ <G>personal</G> <R> 7:10</R>;  %%
+	 <G>participle</G> as n., ǁ (there) v <R> 16</R>.  %%
+¬¬5.	 <M>endure</M> , of kingdom <R>2:44</R> .  %%
+¬Pael 	 <M> set up, establish</M> an ordinace ( ǁקְיָםǁ  ):<G> infinitive</G> ǁלְקַיָּמָהǁ <R> 6:8</R>.  %%
+¬Haphel 	 <Bib>(K : 45, 4)</Bib> <G>Perfect 3rd masculine singular</G> ǁהֲקֵיםǁ <R> Dan.3:2 +</R> , ǁוַהֲקִיםǁ <R> 6:2</R>, sf. ǁהֱקִימֵהּǁ <R> 5:11</R>, ǁאֲקִימֵהּǁ <R> 3:1; 3</R> <G>feminine singular</G> ǁהֱקִמַתǁ <R> 7:5; 2</R> <G>masculine singular</G> ǁהֲקֵמְתָּǁ <R> 3:12, 18</R>;  %%
+	 <G>1st singular</G> ǁהֲקֵ֫ימֶת לָאǁ <R> 3:14</R>;  %%
+	 <G>Impf. 3rd masculine singular</G> ǁיְהָקֵיםǁ <Bib>Kautzsch: 45, b )</Bib> 5:21; 6:16, ǁיְקִיםǁ <R> 2:44; 4:14</R>;  %%
+	 <G>Infinitive suffix</G> ǁלַהֲקָמוּתֵהּǁ <R> 6:4</R>; Pt. act. ǁמְהָקֵיםǁ <R> 2:21</R>;—  %%
+¬¬1.	 <M>set up</M> , literally image <R>3:1, 2, 3</R> ( ) , <R>5, 7, 12, 14, 18</R>;  %%
+	 <G>figurative</G> kings <R>2:21, kingdom v 44</R>.  %%
+¬¬2.	 <M>lift up</M> one side <R>7:5</R>a <Bib>( Dr )</Bib>.  %%
+¬¬3.	 <M>establish</M> , with: acc. ǁקְיָםǁ  <R> 6:16</R> ( = <M1> Pa.</M1> ), ǁאֱסָרָאǁ v <R> 9</R>.  %%
+¬¬4.	 <M>appopint</M> <R> Ezr.6:18, 2</R> <G>accusative</G> <R> Dan.5:11</R>;  %%
+	 sf. <G>personal</G> + ǁעַלǁ  <R> 6:4</R>, ǁלǁ <G>accusative person</G> + ǁעַלǁ  <R> 4:14; 5:21; 6:2</R> .  %%
+¬Hophal 	 <G> Perfect 3rd feminine singular</G> ǁהֳקִימַתǁ (variants in <Bib>Str; compare K : § 45, 5 ; not Hebraism Nö : 1867, 1784 ; W : CG 225, 253)</Bib> <R>7:4</R> <M> be made to stand</M> ǁעַל־גְלַיִןǁ .%%
+~
+Summ@Root=		 xs.aj.aa=<H7123=קְרָא=to read=A:V>=[ ǁקְרָאǁ ] «vb.» “call”, “read out”, “aloud”%%
+	@stem=Pe.%%
+	1) “call”, “proclaim”%%
+	2) “read out”, “aloud”%%
+		%%
+	@stem=Pe‛îl “it was read”%%
+	@stem=Hithpe. “be summoned”%%
+ %%
+@RelatedLang=	Heb 7121%%
+$======== %%
+£Full@Word=	@Strong= H7123=	@OS= ǁקְרָאǁ  <קְרָא>   	@Full=  ǁקְרָאǁ  <קְרָא> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H7121 @Entry=	 [H7123=]ǁקְרָאǁ  <Strong=7123> <G>verb</G> <M1> call, read out, aloud</M1> ( see: Biblical Hebrew ǁקרא_Iǁ  );— %%
+¬Peal 	 <G> Imperfect 3rd masculine singular</G> ǁיִקְרֵהǁ <R> Dan.5:7, 1</R> s. ǁאֶקְרֵאǁ v <R> 17; 3</R> mpl. ǁיִקְרוֹןǁ v <R> 15</R>;  %%
+	 <G> Infinitive</G> ǁלְמִקְרֵאǁ v <R> 8, 16</R>;  %%
+	 <G>Participle</G> act. ǁקָרֵאǁ <R> 3:4 +</R> ;—  %%
+¬¬1.	 <M>call, proclaim</M> , ǁבְּהַיִלǁ : <R>Dan.3:4; 4:11; 5:7</R>.  %%
+¬¬2.	 ǁ , acc. ǁכְּתָבָאǁ <R> 5:7, 8, 15, 16</R> , v <R> 17</R> ( ǁלǁ pers .). <G>Peal l</G> <Bib>(W : 225)</Bib> <G>Perfect 3rd masculine singular</G> ǁקֱרִיǁ <R> Ezr 4:18, 23</R> <M> it was read</M> , ǁקֳדָםǁ  <G>personal Hithpe.</G> <M> be summoned, </M> <G>Imperfect 3rd masculine singular</G> ǁיִתְקְרֵיǁ <R> Dan.5:12</R> . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xu.ac.aa=<H7761=שׂוּם=to issue=A:V>=[ ǁשׂוּםǁ ],  ǁשִׂיםǁ  «vb.» “set”, “make”%%
+	@stem=Pe.%%
+	1) “make”%%
+	2) “make”, “appoint”%%
+	3) “set”, “fix”%%
+	@stem=Pe‛îl “from me a decree is made”%%
+	@stem=Hithpe. “be made” %%
+£Full@Word=	@Strong= H7761=	@OS= ǁשׂוּםǁ  <שׂוּם>   	@Full=  ǁשׂוּםǁ  <שׂוּם> ; ǁשִׂיםǁ <שִׂים> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H7761=]ǁשׂוּםǁ  <Strong=7760> , ǁשִׂיםǁ <Strong=7760, 7761, 7787> <G>verb</G> <M1> set, make</M1> see: B H; for Persian infl. on usage compare <Bib> Scheft : 65</Bib> ;  %%
+	— <G>Peal Perfect 3rd masculine singular</G> ǁשָׂםǁ <R> Ezr 5:3 +</R> , <G>suffix</G> ǁשָׂמֵהּǁ <R> 5:14; 2</R> ms. ǁשַׂ֫מְתָּǁ <R> Dan.3:10; 1</R> s. ǁשָׂ֫מֶת טְעֵםǁ <R> Ezr.6:12; 3</R> <G>masculine plural</G> ǁשָׂמוּǁ <R> Dan.3:12</R>;  %%
+	 <G>Imperative masculine plural</G> ǁשִׂ֫ימוּǁ <R> Ezr.4:21</R>;—  %%
+¬¬1.	 <M>make</M> , acc. ǁטעֵםǁ = <M> make decree</M> <R> Dan.3:10 Ezr.6:1, 12</R> , + finite verb v <R> 3</R>, +<G> infinitive</G> <R> 4:21; 5:13</R> and ( with: ǁלǁ pers .) v <R> 3, 9</R> .  %%
+¬¬2.	 ǁ , one’s name <R>Dan.5:12(2</R> <G>accusative</G> ), one to office <R>Ezr.5:14(2</R> <G>accusative</G> ).  %%
+¬¬3.	 <M>set, fix</M> , acc. ǁבָּלǁ  <M> mind</M> , <R>Dan.6:15</R> ( with: inf .); acc. ǁטְעֵםǁ  <R> 3:12; 6:14</R> <M> pay</M> due regard ( ǁטְעֵםǁ  ) to ( ǁעַלǁ  <G>personal</G> ).  %%
+¬Peal 	 <G> l 3rd masculine singular</G> ǁמִנִּי שִׂים טְעֵםǁ <R> Ezr.4:19</R> <M> from me a decree is made</M> , so <R>5:17; 6:8, 11; 7:13, 21 Dan.3:29; 4:3; 6:27</R>;  %%
+	 literally <G>3rd feminine singular</G> ǁשֻׂמַתǁ (read prob. ǁשִׂימַתǁ <Bib> K : 45, Beisp. 1. d)</Bib> ) <R>6:18</R> (of stone, ǁעַלǁ  loc .).  %%
+¬Hithpeil 	 <M> be made: </M> <G>Imperfect 3rd masculine singular</G> ǁיִתְּשָׂםǁ <R> Ezr.4:21</R> (of decree, ǁטְשׁעֵםǁ with: ǁמִןǁ  agent);  %%
+	 <G>3rd masculine plural</G> ǁיִתְּשָׂמוּןǁ <R> Dan.2:5</R> <G>subject of things</G> + n. pred. <M>be made into; </M> <G>Pt.</G> ǁמִתְּשָׂםǁ <R> Ezr.5:8</R> literally <M>be set, laid</M> , of wood, ǁבǁ of wall. %%
+~
+Summ@Root=		 xv.am.aa=<H3319=שֵׁיצִי=to finish=A:V>= ǁשׁיציאǁ  Kt,  ǁשֵׁיצִיǁ  Qr «vb.» “bring out” (to an end), “finish”;—%%
+ %%
+@RelatedLang=	Heb 3318%%
+$======== %%
+£Full@Word=	@Strong= H3319=  	@OS= ǁשׁיציאǁ  <שׁיציא>   	@Full=  ǁשׁיציאǁ  <שׁיציא> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H3318 @Entry=	 [H3319=]ǁשׁיציאǁ  Ketiv, ǁשֵׁיצִיǁ Qere <G>verb</G> <M1> bring out</M1> (to an end), <M1>finish</M1> (probably <G>Shaphel</G> as loan-word from Assyrian <Trlit>šû-ṣû, û-še-ṣû</Trlit> , <M>bring out</M> , √ <Trlit> aṣû</Trlit> ( ǁוצאǁ , Biblical Hebrew ǁיצאǁ , = Aramaic ǁיְעָאǁ , compare<Bib> Nö : 1884, 1019) , Dl Hpt K</Bib>;  %%
+	 Targum ǁשֵׁיצִיǁ <M> complete, put an end to</M> , also <M>come to an end</M> , <G>passive</G> <M> be finished</M> , Chr-Palmyrene <Arab> ˜˜˜˜</Arab> ( <Trlit>šyṣy</Trlit> ) <Bib>Schulth : Lex. 205</Bib> ;  %%
+	— <M>finish</M> temple: <G>Perfect 3rd masculine singular</G> ǁשׁ׳ǁ <R> Ezr.6:1</R> 5, but read probably <G>3rd masculine plural</G> ǁשֵׁיצִיוǁ <Bib> K : 43, 1 ad Berthol Gu (so G B</Bib>);  %%
+	 less likely: <G>Perfect passive</G> BeRy  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xv.ar.aa=<H7972=שְׁלַח=to send=A:V>= ǁשְׁלַחǁ  «vb.» “send”%%
+ %%
+@RelatedLang=	Heb 7971%%
+$======== %%
+£Full@Word=	@Strong= H7972=  	@OS= ǁשְׁלַחǁ  <שְׁלַח>   	@Full=  ǁשְׁלַחǁ  <שְׁלַח> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H7971 @Entry=	 [H7972=]ǁשְׁלַחǁ  <Strong=7972> <G>verb</G> <M1> send</M1> Biblical Hebrew ǁשָׁלַח_Iǁ   ;— %%
+¬Peal 	 <G> Perfect 3rd masculine singular</G> ǁשׁ׳ǁ <R> Ezr.4:17+; 3</R> mpl. ǁשְׁלַ֫חוּǁ <R> 4:11 +</R> ;  %%
+	 <G>2nd masculine plural</G> ǁשְׁלַחְתּוּןǁ <R> 4:18; 1</R> pl. ǁשְׁלַחְנָאǁ <R> 4:14</R>;  %%
+	 <G>Impf. 3rd masculine singular</G> ǁיִשְׁלַחǁ <R> 5:17; 6:12</R>;  %%
+	 <G>Participle passive</G> ǁשְׁלִיחַǁ <R> 7:14 Dan.5:24</R>;  %%
+	— <M>send</M> , acc. of letter, etc., with: ǁעַלǁ  <G>personal</G> <R> Ezr.4:11, 17, 18; 5:6, 7, 17</R>; abs. <R> 6:13</R>, followed by finite verb <R> 4:14</R>, + <G>accusative person</G> <R>Dan.3:28; 6:23</R>;  %%
+	 followed by <G>Infinitive</G> <R> Dan.3:2</R>;  %%
+	 <M>put out</M> hand ( <G>accusative</G> ) to harm ( <G>Infinitive</G> ) <R>Ezr.6:12</R>;  %%
+	 <G>passive</G> , <M>be sent</M> , with: ǁמִן־קֳדָםǁ pers .: <G>subjective person</G> <R> Ezr.7:1</R> 4;  %%
+	 <G>subject</G> ǁכַּפָּאǁ <R> Dan.5:24</R>.  †(incl. all refs)%%
+$=================== %%
+~
+Summ@Root=		 xv.av.aa=<H8075=שְׁמַם=to be appalled=A:V>=[ ǁשְׁמַםǁ ] «vb.» <stem>Ethpō‛l</stem>. “be appalled”;—.%%
+ %%
+@RelatedLang=	Heb 8074%%
+$======== %%
+£Full@Word=	@Strong= H8075=	@OS= ǁשְׁמַםǁ  <שְׁמַם>   	@Full=  ǁשְׁמַםǁ  <שְׁמַם> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H8074 @Entry=	 [H8075=]ǁשְׁמַםǁ  <Strong=8075> <G>verb Ithpoal</G> <M1> be appalled</M1> (Targum (rare); see: Biblical Hebrew Chr-Palmyrene <Arab>˜˜</Arab> ( <Trlit>šm</Trlit> ), <Bib>Schulth : 209</Bib> ;  %%
+	— <G>Perfect 3rd masculine singular</G> ǁאֶשְׁתּוֹמַםǁ <Bib>Kautzsch: 36 </Bib> <R>Dan.4:16</R>. †(incl. all refs)%%
+~
+Summ@Root=		 xw.ab.aa=<H8421=תּוּב=to return=A:V>=[ ǁתּוּבǁ ] «vb.» “return”%%
+	@stem=Pe. of brightness%%
+	@stem=Haph.%%
+	1) “restore”%%
+	2) “return”%%
+		%%
+ %%
+@RelatedLang=	Heb 7725%%
+$======== %%
+£Full@Word=	@Strong= H8421=	@OS= ǁתּוּבǁ  <תּוּב>   	@Full=  ǁתּוּבǁ  <תּוּב> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H7725 @Entry=	 [H8421=]ǁתּוּבǁ  <Strong=8421> <G>verb</G> <M1> return</M1> (Targum Syriac; Biblical Hebrew ǁשׁוּבǁ  );  %%
+¬Peal 	 <G> Imperfect 3rd masculine singular</G> ǁיְתוּבǁ , with: ǁעַלǁ  pers ., of brightness ( ǁזִיוǁ  ) of face <R>Dan.4:33b, of knowledge v 31, 33</R>a <G>Haphel</G>/span> <G>masculine plural suffix</G> ǁהֲתִיבוּנָאǁ <R> Ezr.5:11</R>;  %%
+	 <span class="Gram">Impf. <G>3rd masculine plural</G> </span> ǁיַהֲתִיבוּןǁ <R> 6:5</R>, ǁיְתִיבוּןǁ <Bib>Kautzsch: 33, 2 </Bib> 5:5;  %%
+	 <G>Infinitive suffix</G> ǁלַהֲתָבוּתָךְǁ <R> Dan.3:16</R>;—  %%
+¬¬1.	 <M>restore</M> , <G>accusative of a thing</G> <R> Ezr.6:5</R>.  %%
+¬¬2.	 <M>return</M> ( <G>accusative</G> of answer, etc.) <R>5:5, 11 Dan.3:16</R> ( <G>suffix</G> pers .), ǁהֲת׳ עֵטָא וּטְעֵםǁ <R> 2:14</R>.  †(incl. all refs) %%
+~
+%%
+%%
+FullNotes: Check which Strong nos are missing%%
+ %%
+%%
+@Word=%%
+@StrongNo=%%
+ǁ ; @Root=%%
+@Related=%%
+@Equiv=	 about 100 words. Hints taken from Strongs 'derivation' field' and checked by DIB @Entry=%%
+@Meanings%%
+ %%
+%%
+$=================== %%
+SummNotes#Sources:%%
+# from http://openscriptures.github.com/morphhb/BrownDriverBriggs.xml%%
+# removed <status> & <page - ie BDB page nos in two diff forms%%
+# removed <ref...> - cos only some included. %%
+# removed - cos not sure how useful or whether accurate, eg: %%
+#     <entry id="a.br.ab"  ǁאִי_Iǁ  «n.m».  († «f». )....%%
+# removed <foreign...> cos only a few present (only 156 in total of actual lanuages of Aram or Greek or Heb, or trans into Akk)%%
+# removed cos this is synonymous with the ...aa form %%
+# removed cos more accurate to depend on "[...]"  %%
+#  (though actually this was missing when a new line wrongly started after id, eg: <entry id="a.ci.aj"> %%
+# changed id=n.nn.nn mod=II  ǁhhhǁ  and <w mod="II" src=n.nn.nn>hhh</w> etc to n.nn.nn= ǁhhh_IIǁ %%
+# about 150 did not have the Hebrew, so they became n.nn.nn= ǁn.nn.nnǁ %%
+# changed structure to simple Stem, 1, a -1 etc. A few corrections needed. %%
+# a.nn.nn = Hebrew, xa.nn.nn = Aramaic appendix%%
+# <def> replaced by “”, and <pos> replaced by «»%%
+# add StrongsNo from http://openscriptures.github.com/morphhb/LexicalIndex.xml %%
+# pointed  deprecated Strongs to proper Strongs by placing them in square brackets, eg "H5968" changed to " [H5968=>H5969]"%%
+ %%
+Strong forms missing from below: %%
+H0062	Lex: אָבֵל בֵּית־מֲעַכָה%%
+H0128	Lex: אֲדָמָה%%
+H2007	Lex: הֵנָּה%%
+H4142	Lex: מוּסַבָּה%%
+H4593	Lex: מָעֹט%%
+H5240	Lex: נְמִבְזֶה%%
+H5626	Lex: סִּרָה%%
+ %%
+%%
+Changes not yet reported to OpenScriptures%%
+===================================%%
+ Summ@NotRoot=		 p.dc.aa=[<H5968→H5969=עָלַף=to faint=H:V>=>H5969]=<H5969=עֻלְפֶּה=fainting=H:N-M>=[ ǁעָלַףǁ ] «vb.» “cover”%%
+=>%%
+ Summ@NotRoot=		 p.dc.aa=<H5969=עֻלְפֶּה=fainting=H:N-M>=[ ǁעָלַףǁ ] «vb.» “cover”%%
+ Summ@Word=p.dc.ab=[<H5968→H5969=עָלַף=to faint=H:V>=>H5969]= ǁעֻלְפֶּהǁ  <עֻלְפֶּה>    v. p.dc.aa= ǁעָלַףǁ %%
+ %%
+ Summ@Word=xj.al.ab=<H8139=שְׁנָה=sleep=A:N-F>=[ ǁשְׁנָה_IIǁ  <שְׁנָה_II>   ] «n.f.» “sheep”;—sf. %%
+=> Summ@Word=xj.al.ab=<H8139=שְׁנָה=sleep=A:N-F>=[ ǁשְׁנָה_IIǁ  <שְׁנָה_II>   ] «n.f.» “sleep”;—sf. %%
+ %%
+%%
+ Summ@NotRoot=		 o.ad.aa=<H5437=סָבַב=to turn=H:V>=<H4142→H5437=מוּסַבָּה=surrounded=H:A-F>= ǁסָבַבǁ  «vb.» “turn about”, “go around”, “surround”%%
+=> %%
+ Summ@NotRoot=		 xo.ad.aa=<H5487=סוּף=to be fulfilled=A:V>=[ ǁסוּףǁ ] «vb.» “be fulfilled” (prop. “ended”)%%
+	@stem=Hoph.=<H4142→H5437=מוּסַבָּה=surrounded=H:A-F>= ǁ ‎[מֻסַבָּה]‎ ǁ %%
+H0062 = a.aj.ab => b.bp.be%%
+[H4067=>H4060a] = m.al.ab => m.am.ag%%
+j.dj.ab=<H3389=יְרוּשָׁלִַ֫ם=Jerusalem=N:N-PR-L>= ǁיְרוּשָׁלִַ֫͏םǁ ,  ǁיְרוּשָׁלַ֫יִםǁ  «n.pr.loc.» “Jerusalem” =>  ǁיְרוּשָׁלִַ֫םǁ ,  ǁיְרוּשָׁלַ֫יִםǁ   [removed char.X034F]%%
+ %%
+%%
+Created H8323b from  v.ge.aa= ǁשׁררǁ   hence H8323 => H8323a%%
+	%%
+Added %%
+@RelatedLang=	 about 100 words. Hints taken from Strongs 'derivation' field' and checked by DIB%%
+ %%
+0697a => 0697%%
+0705a => 0705%%
+ %%
+Added at e.bs.aa	2-8) [H2007=>H1992]= ǁהֵנָּהǁ  resuming the subject with emphasis%%
+ %%
+t.dj.aa [ ǁרָעַד_Iǁ ] «vb.» “tremble”, “quake”	=> [ ǁרָעַדǁ ] [Follows printed BDB. There is only one form like this]%%
+s.ai.aa [ ǁקָדַדǁ ] «vb.» “bow down”	=>[ ǁקָדַד_Iǁ ] [Follows printed BDB. There is only one form like this]%%
+p.gi.aa [ ǁעָתֹדǁ ] «vb.» “be ready”	=>  [ ǁעָתֹד_Iǁ ] [Follows printed BDB. There is only one form like this]%%
+k.as.ac [ ǁכָּהַן_IIǁ ] «vb.» only <stem>Pi</stem>. «denom.» “act as priest”	=>  [ ǁכָּהַןǁ ] [Follows printed BDB. There is only one form like this]%%
+h.ed.ad  ǁחֲסִידָה_Iǁ  «n.f.» “stork” (so called as kind and affectionate to its young)	=> ǁחֲסִידָהǁ [Follows printed BDB. There is only one form like this]%%
+c.bf.ag [<ǁמָגוֹרǁ>] «n.[m.]» “sojourning-place”, “dwelling-place”, “sojourning”	=>  ǁמָגוֹר_Iǁ [ Printed BDB does not have “I” but has two identical forms]%%
+c.bh.ab  ǁמָגוֹרǁ  «n.m.» “fear”, “terror”	=>  ǁמָגוֹר_IIǁ [ Printed BDB does not have “II” but has two identical forms]%%
+a.da.ac ǁאִישׁ־בֹ֫שֶׁתǁ  «n.pr.m.» “Ishbosheth”	=>  ǁאִישׁ־בֹּ֫שֶׁתǁ [Follows printed BDB]%%
+a.bs.ab [ ǁאֵוǁ ] «n.m.»  ǁאוֹǁ , Kt  “desire”, so Thes MV;	=> [ ǁאַוǁ ] [Follows printed BDB]%%
+a.aq.af=<H0047=אַבִּיר=mighty=H:A-M>= ǁאָבִּירǁ  «adj.» “mighty”, “valiant” 	=>  ǁאַבִּירǁ  [Follows printed BDB]%%
+a.dy.ag  ǁאָמְנָהǁ  «n.f.» “bringing up”, “nourishment”, .	=>  ǁאָמְנָה_Iǁ [Follows printed BDB]%%
+a.dy.ah  ǁאָמְנָהǁ  «adv.» “verily”, “truly”, “indeed” 	=>  ǁאָמְנָה_IIǁ [Follows printed BDB]%%
+a.ew.ad  ǁאַסִּירǁ  «n.[m.]» mostly coll. “prisoners”	=>  ǁאַסִּיר_Iǁ [ Printed BDB does not have “I” but has two identical forms]%%
+a.ew.ae  ǁאַסִּירǁ  «n.pr.m.» son of Korah; called son of Ebiasaph	=> ǁאַסִּיר_IIǁ  [ Printed BDB does not have “II” but has two identical forms]%%
+s.bk.ai [ ǁקִינֵןǁ ] «vb. denom.» <stem>Pō‛l</stem>	=> [ ǁקוֹנֵןǁ ] [BDB has vav. OS is correct by some lexicons but Piel doesn’t occur in Leningrad]%%
+d.al.aa [ ǁדָּגַלǁ ] «vb.» “look”, “behold” 	=> [ ǁדָּגַל_Iǁ ] [Follows printed BDB]%%
+d.al.ac [ ǁדָּגַלǁ ] «vb. denom.» “carry”, or “set up standard”, “banner”	=>[ ǁדָּגַל_IIǁ ] [Follows printed BDB]%%
+ H2630 is not h.ei.aa but is ADDED ǁחָסַןǁ%%
+ 04673	Summ@Word=k.da.ac=<H3743=כְּרוּב=Cherub=N:N-PR-L>=<H3742=כְּרוּב=cherub=H:N-M>= ǁכְּרוּבǁ      «n.m.» “cherub”  	=> k.da.ac=<H3742=כְּרוּב=cherub=H:N-M>= ǁכְּרוּבǁ   [H3743 = ADDED ǁכְּרוּב_Iǁ ]%%
+m.az.ah= ǁמוּסָדǁ   ǁמוּסָדָהǁ   ǁמוֹסָדǁ  v. j.bx.ag= ǁמוֹסָדǁ    &   m.az.ai= ǁמוֹסָרǁ  v. j.ca.aa= ǁיסרǁ %%
+	=>m.az.ah= ǁמוּסָדǁ   ǁמוּסָדָהǁ   ǁמוֹסָדǁ   j.bx.ag= ǁמוֹסָדǁ   m.az.ai= ǁמוֹסָרǁ  v. j.ca.aa= ǁיסרǁ %%
+p.fg.ac=<H6159=עֹרֵב=Oreb=N:N-PR-M + N:N-PR-L>= ǁעֹרֵבǁ  “raven”	=> «n.pr.m»."Oreb"%%
+ u.bc.ab=<H7880=שִׂיחַ=bush=H:N-M>= ǁשִׂיחַǁ  	=> ǁשִׂיחַ_IIǁ %%
+v.bv.ac=<H7771b=שׁוֹעַ=cry=H:N-M>= ǁשׁוֹעַǁ  	=>  ǁשׁוֹעַ_IIǁ%%
+r.bf.ac=<H6733=צִיצָה=flower=H:N-M>=ǁצִיץ_Iǁ 	=>ǁצִיצָהǁ v. ǁצִיץ_Iǁ%%
+s.ap.ak=<H6957a=קַו=cord=H:N-M>= ǁקַו_Iǁ      mimicry of Isaiah's words, perh. senseless	=>... senseless; v. r.az.ad= ǁצַוǁ%%
+t.cw.af= ǁתׇּרְמִיתǁ      «n.f.» “deceitfulness”	=>ǁתַּרְמִיתǁ%%
+%%%
+%
+===========================================================================================================================================	%%
+ %%
+$======== %%

@@ -1,0 +1,475 @@
+Summ@Word=j.au.af=<H3048=יְדַעְיָה=Jedaiah=N:N-PR-M>= ǁיְדַעְיָהǁ      «n.pr.m.» priestly name %%
+£Full@Word=	@Strong= H3048=  	@OS= ǁיְדַעְיָהǁ  <יְדַעְיָה>   	@Full=  ǁיְדַעְיָהǁ  <יְדַעְיָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3048=]ǁיְדַעְיָהǁ  <G>proper name masculine</G> ((Sabean <G>proper noun</G> ǁידעאלǁ <Bib>DHM : 1875, 605)</Bib>) priestly name;—  %%
+¬¬1.	 <R>1Ch.9:10</R> LXX <Gk>Ιωαδε</Gk>, 24:7 LXX <Gk>(Ανε)ιδεια</Gk>.  %%
+¬¬2.	 <R>Ezr.2:36; Neh.7:39</R> LXX <Gk>Ιεουδα, (Ι)εδδουα, Ιωαδε</Gk>.  %%
+¬¬3.	 <R>Neh.11:10; 12:6, 19</R> LXX <Gk>Δαδεια, Ιαδιας, Ιδειας</Gk>, etc.  %%
+¬¬4.	 <R>Neh.12:7, 21</R> LXX L <Gk>Ωδουιας</Gk>.  %%
+¬¬5.	 <R>Zec.6:10, 14</R> LXX <Gk>(παρὰ) τῶν ἐπεγνωκότων αὐτήν</Gk>. †(incl. all refs) %%
+~
+Summ@Word=j.au.ag=<H3037=יַדּוּעַ=Jaddua=N:N-PR-M>= ǁיַדּוּעַǁ      «n.pr.m.»%%
+	1) a chief of the people, one of those sealed%%
+	2) a priest, prob. the high priest in time of Alexander the Great %%
+£Full@Word=	@Strong= H3037=  	@OS= ǁיַדּוּעַǁ  <יַדּוּעַ>   	@Full=  ǁיַדּוּעַǁ  <יַדּוּעַ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3037=]ǁיַדּוּעַǁ  <G>proper name masculine</G>  %%
+¬¬1.	 a chief of the people, one of those sealed <R>Neh.10:22</R> LXX L <Gk>Ιεδδουα</Gk>.  %%
+¬¬2.	 a priest, probably the high priest in time of Alexander the Great <R>Neh.12:11, 22</R> LXX <Gk>Ιαδου</Gk>, LXX L <Gk>Ιεδδου</Gk> (whence <Bib>Lag : 113</Bib> reads ǁיִדּוּעַǁ ). †(incl. all refs) %%
+~
+Summ@Word=j.au.ah=<H3043=יְדִיעֲאֵל=Jediael=N:N-PR-M>= ǁיְדִיעֲאֵלǁ      «n.pr.m.»%%
+	1) a Benjamite%%
+	2) one of David’s heroes%%
+	3) a Korahite porter %%
+£Full@Word=	@Strong= H3043=  	@OS= ǁיְדִיעֲאֵלǁ  <יְדִיעֲאֵל>   	@Full=  ǁיְדִיעֲאֵלǁ  <יְדִיעֲאֵל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3043=]ǁיְדִיעֲאֵלǁ  <G>proper name masculine</G> ((Palmyrene ǁידיבעלǁ DHM in <Bib>MV : 10, 983</Bib> compare Sabean <G>proper noun</G> with ǁידעǁ <Bib>DHM : 1875,612)</Bib>)—  %%
+¬¬1.	 a Benjamite <R>1Ch.7:6, 10, 11</R>, LXX <Gk>Αδειηλ, Ιεδιηλ</Gk>, etc.  %%
+¬¬2.	 one of David’s heroes according to <R>1Ch.11:45</R> apparently = the Manassite captain of 12:21 (Baer; van d. H. v 20), LXX <Gk>Ελθειηλ, Ιεδιηλ</Gk>.  %%
+¬¬3.	 a Korahite porter <R>1Ch.26:2</R> LXX <Gk>Ιδερηλ, Ιεδιηλ</Gk>. †(incl. all refs) %%
+~
+Summ@Word=j.av.ai=<H3063=יְהוּדָה=Judah=N:N-PR-M+N-PR-G + N:NM-PR-L>= ǁיְהוּדָהǁ      «n.pr.m.» et «terr.» “Judah”%%
+	I) «n.pr.m.»%%
+	1) “son of Jacob and Leah”%%
+	2) “tribe” descended from Judah%%
+	3) “nation”, of southern kingdom under dynasty of David, as distinguished from northern kingdom of Ephraim or Israel%%
+	4) Levite, Ezra’s time%%
+	5) an overseer of Jerus.%%
+	6) Levite musician%%
+	7) priest%%
+		%%
+	II) «n.pr.terr.» “land of Judah” %%
+£Full@Word=	@Strong= H3063=  	@OS= ǁיְהוּדָהǁ  <יְהוּדָה>   	@Full=  ǁיְהוּדָהǁ  <יְהוּדָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3063=]ǁיְהוּדָהǁ (_) <G>proper name masculine</G> <LAbr>et</LAbr> <G>of a country</G><M1> Judah </M1>((treated <R>Gen.29:35; 49:8</R> (<LAbr>q.v.</LAbr> below) as if der. from <G>Hophal</G> of ǁידהǁ = <M>praised, object of praise</M> (on ǁהǁ compare <G>Hiphil</G> ǁאֲהוֹדֶ֑נּוּǁ <R>Psa.28:7</R>, ǁיְהוֹדֶהǁ <R>Neh.11:17</R>), but this dubious; relation to ǁיְהֻדǁ  , ǁיְהוּדִית_IIǁ   unexplanation; see: further <Bib>Jastr : xii, 1893, 61 ff.</Bib>; Assyrian <i><Trlit>Ia-u-du</Trlit></i>, of land;  %%
+	 <i><Trlit>Ia-u-da-ai</Trlit></i>, <M>Judaen</M> COT))— %%
+¬I.	 <G>proper name masculine</G>  %%
+¬¬1.	 <M>son of Jacob and Leah</M>, explanation by Leah’s words <M>I will praise</M> GOD <R>Gen.29:35 (J) </R>;  %%
+	 compare Jacob’s prediction, <M>thy brethren shall praise thee</M> <R>Gen.49:8</R> (poem in JE), see also v 9, 10; elsewhere <R>Gen.37:26; 38:1 + 14 times</R>Gen. 38, 43:3, 8; 44:14, 16, 18; 46:28 (all J), 35:23 (P), <R>1Ch.2:1, 3; Rut.4:12</R>;  %%
+	 ǁבְּנֵי יְהוּדָהǁ <M>sons of Judah</M> <R>Gen.46:12; Num.26:19 (P) , 1Ch.2:3, 4; 4:1</R> .  %%
+¬¬2.	 <M>tribe</M> descended from Judah <R>Deu.33:7 (poem), Num.1:7 (P) , Deu.27:12 +</R> ; ǁבְּנֵי יהודהǁ <R>Num.1:26 (P) , Jos.14:6 (D) , Jdg.1:8 +</R> ; ǁשֵׁבֶט יהודהǁ <R>Jos.7:16 (J) , 1Ki.12:20; 2Ki.17:18; Psa.78:68</R>; ǁמַטֵּה בְנֵי יהודהǁ <R>Jos.15:1, 20, 21; 21:9</R> (all P), <R>1Ch.6:50</R>; elsewhere ǁמַטֵּה יהודהǁ <R>Exo.31:2; 35:30; 38:22; Num.1:27; 7:12; 13:6; 34:19; Jos.7:1, 18; 21:4</R> (all P); ǁאישׁ יהודהǁ <R>Jdg.15:10 +</R> ; ǁאנשׁי יהודהǁ <R>2Sa.2:4 +</R> , (compare <i>amelûti [ṣabê] Ia-u-du</i> Tel el-Amarna : 39 <Bib>Jastr : xii, 1893, 64)</Bib>.  %%
+¬¬3.	 <M>nation</M>, of southern kingdom under dynasty of David, as distinguished from northern kingdom of Ephraim or Israel: <R>Hos.4:15; Jer.2:28; 2Ch.12:12 +</R> ; of the returned exiles <R>Neh.4:4</R>; ǁעַם יהודהǁ <R>2Ki.14:21 = 2Ch.26:1, Jer.25:1, 2; Ezr.4:4</R>; ǁבְּנֵי יהודהǁ <R>Hos.2:2; Jer.7:30; 2Ch.13:18; 25:12; 28:10</R>; ǁבֵּית יהודהǁ <R>Hos.1:7; Jer.3:18; Eze.4:6 +</R> ; ǁמַלְכוּת יהודהǁ <R>2Ch.11:17</R>; personified, ǁבַּת י׳ǁ <R>Lam.1:15; 2:2, 5</R>.  %%
+¬¬4.	 Levite, Ezra’s time, <R>Ezr.10:23</R>.  %%
+¬¬5.	 an overseer of Jerusalem <R>Neh.11:9</R>.  %%
+¬¬6.	 Levite musician <R>Neh.12:8</R>.  %%
+¬¬7.	 priest <R>Neh.12:36</R>.  %%
+¬II.	 <G>proper name of a country</G> <M>land of Judah</M>, <G>feminine</G> <R>Isa.7:6; Jer.23:6 = 33:16, Joe.4:20; Psa.114:2 +</R> ; ǁארץ יְהוּדֶהǁ <R>1Sa.22:5; 2Ki.23:24 +</R> ; ǁאדמת יהודהǁ <R>Isa.19:17</R>; ǁעָרֵי יהודהǁ <R>2Sa.2:1; 1Ki.12:17; 2Ki.18:13; 23:5, 8; Isa.40:9; 44:26; Zec.1:12; Psa.69:36; Lam.5:11</R>; also 15 times Chr., 23 times Jer.; ǁבִּיהודהǁ <R>Jos.19:34; Jdg.15:9 +</R> ; ǁמיהודהǁ <R>1Ki.13:1 +</R> ; ǁהר יהודהǁ 2 <R>Jos.11:21 (D) , 20:7; 21:11 (P), 2Ch.27:4</R>;  %%
+	 ǁנֶגֶב יהודהǁ <M>the south</M> (<M>country</M>) <M>of Judah</M> <R>1Sa.27:11; 2Sa.24:7</R>; ǁמדבר יהודהǁ <R>Jdg.1:16; Psa.63:1</R> (title).  %%
+~
+Summ@Word=j.av.aj=<H3064=יְהוּדִי=Jewish=N:N-PR-G>=<H3057=יְהֻדִיָּה=Jewish=N:N-PR-G-F>= ǁיְהוּדִי_Iǁ      «adj.gent.» “Jewish”, as subst. “a Jew” %%
+£Full@Word=	@Strong= : H3064, H3057=  	@OS= ǁיְהוּדִי_Iǁ  <יְהוּדִי_I>   	@Full=  ǁיְהוּדִי_Iǁ  <יְהוּדִי_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3064=]ǁיְהוּדִי_Iǁ   <G>adjective of a people</G><M1> Jewish</M1>, as <G>substantive</G> <M1>a Jew</M1>;  %%
+	—<G>adjective masculine</G> ǁאִישׁ יְהוּדִיǁ <R>Zec.8:23</R>;  %%
+	 <G>plural</G> ǁאֲנָשִׂים יְהוּדִיםǁ <M>Jewish men</M> <R>Jer.43:9</R> Estr 2:5; as <G>substantive</G> <R>Jer.34:9; Est.3:4</R>;  %%
+	 ǁהַיְהוּדִיǁ <M>the Jew</M> <R>Est.5:13; 6:10; 8:7; 9:23, 31; 10:3</R>;  %%
+¬[H3057=]	 <G>feminine</G> ǁהַיְּהֻדִיָּהǁ <M>the Jewess</M> <R>1Ch.4:18</R>;  %%
+	 <G>plural</G> <M>Jews</M> ǁיְהוּדִיםǁ <R>Jer.52:28, 30</R>;  %%
+	 ǁהַיְּהוּדִיםǁ <M>the Jews</M> <R>2Ki.16:6; 25:25; Jer.32:12; 38:19; 40:11, 12; 41:3; 44:1; Neh.1:2; 2:16; 3:33, 34; 4:6; 5:1, 8, 17; 6:6; 13:23; Est.3:6, 10, 13; 4:3 , 13, 14, 16; 6:13; 8:3, 5, 8, 9 , 11, 16, 17; 9:1 , 2, 3, 5, 6, 10, 12, 13, 16, 19, 20, 22, 23, 24 , 25, 27, 28, 30; 10:3</R>; ǁהַיְּהוּדִיי֯םǁ <R>Est.4:7; 8:1, 7, 13; 9:15 , 18</R>. †(incl. all refs) %%
+~
+Summ@Word=j.av.ak=<H3066=יְהוּדִית=Jewish=H:A-F>= ǁיְהוּדִית_Iǁ      «adj.gent.», but only as «adv.» “in Jewish” = “in the Jewish language” %%
+£Full@Word=	@Strong= H3066=  	@OS= ǁיְהוּדִית_Iǁ  <יְהוּדִית_I>   	@Full=  ǁיְהוּדִית_Iǁ  <יְהוּדִית_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3066=]ǁיְהוּדִית_Iǁ   <G>adjective of a people</G>, <G>feminine</G> of foregoing, but only as <G>adverb</G><M1> in Jewish</M1> = <M>in the Jewish language</M> <R>2Ki.18:26, 28 = Isa.36:11, 13 = 2Ch.32:18; Neh.13:24</R>. †(incl. all refs) %%
+~
+Summ@Word=j.ax.ag=<H3109=יוֹחָא=Joha=N:N-PR-M>= ǁיוֹחָאǁ      «n.pr.m.»%%
+	1) a Benjamite%%
+	2) one of David’s heroes %%
+£Full@Word=	@Strong= H3109=  	@OS= ǁיוֹחָאǁ  <יוֹחָא>   	@Full=  ǁיוֹחָאǁ  <יוֹחָא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3109=]ǁיוֹחָאǁ  <G>proper name masculine</G> ((√ &amp; meaning doubtful;? = ǁיוֹאָחǁ  ))—  %%
+¬¬1.	 a Benjamite <R>1Ch.8:16</R>.  %%
+¬¬2.	 one of David’s heroes <R>1Ch.11:45</R>. †(incl. all refs) %%
+~
+Summ@Root=		 j.ay.aa=<H3117=יוֹם=day=H:N-M>= ǁיוֹםǁ  «n.m.» “day”%%
+	1) “day”, opp. night%%
+	2) “Day” as division of time%%
+	3)  ǁיוֹם י׳ǁ  “day of Yahweh”, chiefly as time of his coming in judgment, involving often blessedness for righteous%%
+	4) Pl. “days” of anyone%%
+	5) “Days”%%
+	6)  ǁיוֹםǁ  = “time”%%
+	7) Phrases %%
+£Full@Word=	@Strong= H3117=  	@OS= ǁיוֹםǁ  <יוֹם>   	@Full=  ǁיוֹםǁ  <יוֹם> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3117=]ǁיוֹםǁ (_) <G>noun masculine</G> <R>Gen.1:5</R> <M1>day </M1>((Late Hebrew <i><LAbr>id.</LAbr>;</i> Aramaic <Aram>יומָא</Aram>, <Syriac>ܝܰܘܡܳܐ</Syriac> (<i><Trlit>yawmo</Trlit></i>); Phenician ǁיםǁ ; <Bib>MI : 5</Bib> ǁימןǁ , suffix ǁימיǁ <Bib>l. : 6.9.33</Bib>, <G>plural construct</G> ǁימיǁ <Bib>l. : 8</Bib>, suffix <G>3rd masculine singular</G> ǁימהǁ <Bib>l. : 8; SI : 3</Bib> ǁיםǁ l Zinj. ǁיוםǁ <Bib>DHM : Gloss</Bib>; Palmyrene ǁיוםǁ <Bib>Vog : 123 a, Oxon. iii,</Bib>; Arabic <Arab>يَوْمٌ</Arab> (<i><Trlit>yawmun</Trlit></i>); Ethiopic <AbyssinicaSIL>ዮም</AbyssinicaSIL> (<i><Trlit>yom</Trlit></i>) Sabean ǁיוםǁ , ǁיםǁ <Bib>Mordt : 1876, 29</Bib>, ǁיומהǁ <Bib>DHM : 1883, 328 SabDenkm : 61</Bib>; Assyrian <i><Trlit>ummu, ûmu</Trlit></i> <Bib>COT : Gloss</Bib>; derivation unknown: on √ and relation of ǁיוםǁ to Phenician ǁימםǁ , Aramaic <Aram>ימם</Aram>, <Syriac>ܐܻܝܡܳܡܳܐ</Syriac> (<i><Trlit>˒imomo</Trlit></i>), see: <Bib>Nö : 1886, 721 Ba : 1887, 632 f.)</Bib>)— ǁיוֹםǁ  <G>absolute</G> <R>Gen.1:5 +</R> ; %%
+	 <G>construct</G> <R>Gen.2:4 +</R> ; suffix ǁיוֹמְךָǁ <R>Jer.50:31</R>; ǁיוֹמוֹǁ <R>Exo.5:13 + 22 times</R>; ǁיוֹמָםǁ  <R>Jer.50:27; Eze.21:34</R>; %%
+	 <G>dual</G> † ǁיוֹמַ֫יִםǁ <R>Exo.21:21</R>; ǁיוֹמָ֑יִםǁ <R>Exo.16:29; Num.11:19</R>; ǁיֹמַ֫יִםǁ 9:22; ǁיֹמָ֑יִםǁ <R>Hos.6:2</R>; %%
+	 <G>plural</G> ǁיָמִיםǁ <R>Gen.4:3 +</R> ; ǁיָמִםǁ <R>Num.6:5</R>; ǁיָמִיןǁ (Aramaic form; <Bib>Ges : 87. 1 a)</Bib> <R>Dan.12:13</R>; ǁמִיָּמִים יָמִ֫ימָהǁ <R>Exo.13:10 + 4 times</R>; %%
+	 <G>construct</G> ǁיְמֵיǁ <R>Gen.3:14 +</R> ; † ǁיְמוֹתǁ <R>Deu.32:7; Psa.90:15</R>; suffix ǁיָמַיǁ <R>Job.7:6 + 9 times</R>; ǁיָמָ֑יǁ <R>Gen.29:21 + 8 times</R>; ǁיָמֵינוּǁ <R>Jer.35:8 + 7 times, etc.; </R>—  %%
+¬¬1.	 <M>day</M>, opposite to night, <R>Gen.7:4, 12; 8:22</R> (all J), 31:39, 40 (E), <R>Exo.24:18; 34:28; Num.11:32; Jos.10:13</R> (all JE), <R>Deu.9:9, 11, 18, 25; 10:10 (D) , Gen.1:5, 14, 16, 18 (P) , 1Sa.30:12; Jdg.19:8, 9 , 11; Amo.5:8; 1Ki.8:29; 19:8; Neh.4:16; Ecc.8:16</R>; || ǁלִפְנֵי בוֹא־הַשֶּׁמֶשׁǁ <R>2Sa.3:35</R>; ǁחֹם הַיּ׳ǁ <R>Gen.18:1 (J) </R> <M>the heat of the day</M> <R>1Sa.11:11; 2Sa.4:5</R>; ǁעוֹד הַיּ׳ גָּדוֹלǁ <R>Gen.29:7 (J) </R> <M>the day is still high</M>, not near its end; %%
+	 ǁרוּחַ הַיּ׳ǁ 3:8 <M>cool of the day;</M> ǁמִן־הָאוֹר עַד־מַחֲצִית הַיּ׳ǁ <R>Neh.8:3</R> 3 so also probably of mid-day ǁהוֹלך ואור עַד־נְכוֹן הַיּוֹםǁ <R>Pro.4:18</R> <M>growing lighter and lighter until the full day;</M> note phrase in Jud. 19, ǁעַד־נְטוֹת הַיּ׳ǁ <R>Jdg.19:8</R> <M>until the declining of the day;</M> ǁרָפָה הַיּ׳ לַעֲרוֹבǁ v 9 <M>the day hath sunk down to become evening;</M> ǁחֲנוֹת הַיּ׳ǁ v 9 <M>the declining of the day;</M> ǁהַיּ׳ רַד מְאֹדǁ v 11 <M>the day has gone down exceedingly</M> (is far spent). \  %%
+¬¬2.	 <M>Day</M> as division of time:  %%
+¬¬¬a.	 2 <R>Exo.20:9, 10 (E) = Deu.5:13, Exo.16:26, 30 (J) , 23:12 (JE), 31:15 (P), Lev.23:3 (H) </R>; ǁיְמֵי הַמַּעֲשֶׂהǁ <R>Eze.46:1</R>.  %%
+¬¬¬b.	 ǁדֶּרֶךְ יוֹםǁ <M>a day’s journey</M> <R>Num.11:31 (JE) , 1Ki.19:4</R>; ǁמַהֲלַךְ יוֹם אֶחָדǁ <R>Jon.3:4</R>; %%
+	 ǁדֶּרֶךְ שְׁלשֶׁת יָמִיםǁ <M>a three days’ journey</M> <R>Gen.30:36; Exo.3:18; 5:3; 8:23</R> (all J), <R>Num.10:33 (JE) </R>, 33:8 (P); ǁמַהֲלַךְ שְׁלשֶׁת יָמִיםǁ <R>Jon.3:3</R>; %%
+	 so <M>seven days’ journey</M> <R>Gen.31:23 (E) , 2Ki.3:9</R>; without ǁדֶּרֶךְǁ  etc., ǁשְׁלשֶׁת יָמִיםǁ <R>Exo.15:22 (E) </R> they went <M>three days</M>, etc.  %%
+¬¬¬c.	 to denote duration of various other acts or states: <M>seven days</M> <R>Gen.7:4, 10; 8:10 , 12</R>; %%
+	 <M>forty days</M> 7:17; 8:6 (all J); 150 <M>days</M> 7:24; 8:3 (both P) <R>1Sa.25:38; 1Ki.8:65; Jer.42:7; Eze.4:5, 6; 1Ch.9:25; Ezr.6:22; Est.1:4 etc. In Est.4:16</R> <b>1</b> &amp; <b>2</b> are combined: ǁוְאַל־תִּשְׁתּוּ שְׁלשֶׁת יָמִים לַיְלָה וָיוֹםǁ <M>do not eat and do not drink for three days, night or day</M> ( see: <R>Zec.14:7</R> sub <b>3</b> below)  %%
+¬¬¬d.	 day as defined by <M>evening and morning</M> <R>Gen.1:5, 8, 13, 19, 23, 31</R> (all P; compare further ǁבֹּקֶרǁ  , ǁעֶרֶבǁ  ); see: also 2:2 , 3 (P), <R>Exo.20:11 (E) </R>, 32:17 (P).  %%
+¬¬¬e.	 <M>day</M> of month ( with num. ordin.), chiefly P and late: <R>Gen.7:11; 8:4, 14; Exo.12:6, 18 +, 1Ki.12:32, 33; Eze.45:21, 25; Zec.1:7; Hag.1:1, 15; 2:18; 2Ch.29:17; Ezr.3:6; Neh.8:2; 9:1; Dan.10:4; Est.3:12; 9:1 +</R> ; ( ǁיוֹםǁ  often om. e.g. <R>Gen.8:5, 13; Exo.12:10; 2Ki.25:1, 3; Eze.1:1, 2; Hag.2:1, 20; Zec.7:1; 2Ch.3:2; Ezr.6:19; Est.3:13 , etc.) </R> %%
+¬¬¬f.	 ǁיוֹםǁ  defined by <G>substantive</G> ,<G> infinitive</G>, or other clause: <G>construct</G> ǁיוֹם הַשֶּׁלֶגǁ = <M>the snowy day</M> <R>2Sa.23:20 = 1Ch.11:22</R>; ǁיוֹם סַגְרִירǁ <R>Pro.27:15</R> = <M>rainy d.;</M> ǁיוֹם קָרָהǁ 25:20 = <M>cold d.;</M> (so, = <M>time</M> ǁיוֹם צָרָתִיǁ <R>Gen.35:3 (E) </R> <M>d. of my distress;</M> <R>Jer.18:17; Lam.1:7; Pro.24:10; 25:19; 27:10</R>); ǁיוֹם מוֹתוֹǁ etc. <R>Jdg.13:7; 2Sa.6:23; 2Ki.15:5 +</R>  often; compare ǁיוֹם הֻלֶּדֶת אֶת־פַּרְעֹהǁ <R>Gen.40:20 (E) </R> = <M>Pharaoh’s birthday;</M> ǁכְּיוֹם הִוָלְֽדָהּǁ <R>Hos.2:5 compare Ecc.7:1</R> ( see: also <b>7 d</b> below; compare ǁיוֹמוֹǁ <R>Job.3:1</R>), ǁיום חֲתֻנָּהǁ <R>Son.3:11;</R> of day emphatic characterized by proph. and others ǁיוֹם מְהוּמָה וּמְבוּסָה וּמְבוּכָהǁ <R>Isa.22:5</R> (see ǁמְהוּמָהǁ  sub ǁהוםǁ ); ǁיוֹם צָרָה וְתוֹכֵחָה וּנְאָצָהǁ 37:3 = <R>2Ki.19:3</R>; on the other hand ǁיוֹם רָצוֹן לי׳ǁ <R>Isa.58:5</R> <M>a day of acceptableness to</M> GOD ; %%
+	 <G>plural</G> followed by <G>substantive</G> ǁיְמֵי שָׂכִירǁ <R>Lev.25:50 (H) </R> <M>the days of an hireling;</M> ( ǁמִלֻּאֵיכֶםǁ ) ǁיְמֵיǁ <R>Lev.8:33; Num.6:13</R>; followed by rel. clause ǁאָרוּר הַיּוֹם אֲשֶׁר יֻלַּדְתִּי בּ֑וֹ יוֹם אֲשֶׂר־יְלָדַתְנִי אִמִּי וגו׳ǁ <R>Jer.20:14 compare Job.3:3 also Psa.118:24</R> ( see: <b>i</b>).  %%
+¬¬¬g.	 particular days defined by n.pr<G>of a place</G>: ǁיוֹם יִזְרְעֶאלǁ <R>Hos.2:2</R> i.e. of judgment, with implied restoration; see: also <R>Isa.9:3; Eze.30:9</R>; ǁיְמֵי הַגִּבְעָהǁ <R>Hos.9:9; 10:9</R>, i.e. of the outrage at Gibeah (<R>Jdg.19:22</R> ff.); ǁיוֹם ירושׁלםǁ <R>Psa.137:7</R> i.e. of Jerusalem’s calamity,<R> compare Jer.50:27, 31</R>.  %%
+¬¬¬h.	 with suffix, <M>thy, his</M>, or <M>their day</M>, in sense of <b>(1)</b> day of disaster or death: † ǁבָּא יוֹמְךָǁ <R>Jer.50:31</R> <M>thy day has come;</M> ǁאוֹ יומו יָבֹא וָמֵתǁ <R>1Sa.26:10</R>; ǁיומוǁ in this sense also <R>Eze.21:30; Psa.37:13; Job.18:20</R>; † ǁבָּא יוֹמָםǁ <R>Jer.50:27; Eze.21:34</R>.  %%
+¬¬¬i.	 specif. a holy day: ǁיוֹם הַשַּׁבָּתǁ <M>the sabbath day</M> ( see: also ǁשַׁבָּתǁ  ), <R>Exo.20:8, 11 (E) = Deu.5:12, 15, Exo.31:15; 35:3 +</R> ; = ǁיוֹם קָדְשִׁיǁ <R>Isa.58:13</R>; repetition ǁבְּיוֹם הַשַּׁבָּת בְּיוֹם הַשַּׁבָּתǁ <R>Lev.24:8</R> <M>every sabbath day;</M> also † ǁיוֹם הַכִּפֻּריםǁ <R>Lev.23:27; 25:9</R>; ǁיוֹם כִּפֻּרִיםǁ 23:28; ǁיוֹם הַבּכּוּרִיםǁ <R>Num.28:26</R>; ǁיוֹם חַגֵּנוּǁ <R>Psa.81:4</R>; ǁיוֹם מַלְכֵּנוּǁ <R>Hos.7:5</R>; also of false gods, ǁיִמֵי הַבְּעָלִיםǁ 2:11.  %%
+¬¬3.	 ǁיוֹם י׳ǁ <M>day of Yahweh</M>, chiefly as time of his coming in judgment, involving often blessedness for righteous ( see: <Bib>RS : 396 f. Dr Isa.28)</Bib>; <R>Amo.5:18 , 20; Isa.2:12; 13:6, 9; Zep.1:7 (compare v 8), v 14 (compare v 15, 16), Jer.46:10; Eze.13:5; 30:3 (compare 36:33; 39:8, 11, 13), Obad.15; Zec.14:1; Mal.3:23 (compare Zec.14:7; Mal.3:2, 17, 19 , 21), Joe.1:15; 2:1, 11</R> (compare v 2 ), 3:4; 4:14; ǁיוֹם עֶבְרַת י׳ǁ <R>Zep.1:18</R>; ǁיוֹם עֶבְרָהǁ <R>Pro.11:4</R>; ǁיוֹם חֲרוֹן אַפּוֹǁ <R>Isa.13:13; Lam.1:12</R>; ǁיוֹם נָקָםǁ <R>Isa.34:8; 61:2; 63:4</R>; ǁיוֹם נְקָמָהǁ <R>Jer.46:10</R>; ǁיוֹם אף י׳ǁ <R>Zep.2:2, 3; Lam.2:22</R>; ǁיוֹם אַפּוֹǁ <R>Lam.2:1; compare also Zec.14:7</R> (where sense of <b>1</b> and <b>2</b> are combined,<R> compare Est.4:16</R> <b>2 c</b> above); %%
+	 ǁוְהָיָה יוֹם־אֶחָד הוּא יִּוָּדַע לי׳ לֹא יוֹם וְלֹא לָ֑יְלָהǁ <M>but there shall be one day, known shall it be of</M> GOD , <M>not day and not night;</M> compare also ǁביום ההואǁ <b>7 g</b> below  %%
+¬¬4.	 Pl. <M>days</M> of any one:  %%
+¬¬¬a.	 = his life, his age <R>Gen.6:3 (J) , Deu.22:19, 29; 23:7; Jos.24:31 (D) , Jdg.2:7 , 18; 1Sa.25:28 , etc.; Gen.5:4, 8, 11; 9:29; 11:32</R> (all P), <R>Job.7:1 , 6, 16; 8:9; Psa.39:5, 6; 90:9 , 10, 12, 14; 103:15</R>; ǁכָּל־יְמֵי חַיֶּיךָǁ <R>Gen.3:14, 17 (J) , Psa.23:6, so Pro.31:12</R>; ǁיְמֵי שְׁנֵי חַיִּיםǁ <R>2Sa.19:35; Gen.25:7; 47:8, 9</R> (all P); ǁיְמֵי חַיָּיוǁ <R>Ecc.5:17, 19</R>; ǁיְמֵי שָׁנָיוǁ 6:3; ǁיְמֵי שְׁנוֹתֵינוּǁ <R>Psa.90:10</R>; ǁמִסְפַּר יְמֵי חַיֵּיהֶםǁ <R>Ecc.2:3</R>; ǁמִסְפַּר יְמֵי חַיֵּי הֶבְלוֹǁ 6:12 <M>the number of the days of his vain life</M>, i.e. his empty, fleeting years; ǁכָּל־הַיָּמִים אֲשֶׁר־הֵם חַיִּים עַל־פְּנֵי הָאֲדָמָהǁ <R>1Ki.8:40</R>; %%
+	 ǁיָמִים רַבִּיםǁ <M>long life</M> <R>1Ki.3:11 = 2Ch.1:11</R>; %%
+	 ǁבָּא בַּיָּמִיםǁ <M>advanced in days</M> = of advanced age <R>Gen.18:11; 24:1</R> (both J), <R>Jos.13:1 (JE) , 23:1, 2 (D), 1Ki.1:1</R>; ǁמִיָּמָיוǁ <R>1Ki.1:6</R> <M>from his</M> (earliest) <M>days</M>, so ǁמִיָּמֶיךָǁ <R>1Sa.25:28</R> <Bib>( see: Dr)</Bib>, <R>Job.38:12</R>; ǁשְׂבַע יָמִיםǁ <R>Job.24:17; 1Ki.8:40</R>; ǁיַאֲרִכוּן יָמֶיךָǁ <R>Exo.20:12 (JE) </R> <M>that thy days may be long</M> = <R>Deu.5:16</R>, see: further ǁארךǁ ; ǁיָמִים עַל־יְמֵי־מֶלֶךְ תּוֹסִיףǁ <R>Psa.61:7</R> i.e. prolong the king’s life; %%
+	 <M>outlive</M> is ǁהֶאֱרִיךְ יָמִים אַחֲרֵיǁ <R>Jos.24:31 (D) , Jdg.2:7</R>; ǁאֹרֶךְ יָמִים וּשְׁנוֹת חַיִּיםǁ <R>Pro.3:2</R> <M>length of days and years of life;</M> ǁאֹרֶךְ יָמִיםǁ v 16, ǁכְּיָמֶיךָ דבאךǁ <R>Deu.33:25</R> <M>according to</M> (the length of) <M>thy life shall be</M> [<M>thy strength</M>? read ǁרבאךǁ ?] see: Di VB; %%
+	 rarely <G>singular</G> e.g. ǁקְשֵׁה־יוֹםǁ <R>Job.30:25</R> <M>one hard of day</M>, i.e. whose day ( = <M>life</M>) was hard; %%
+	 of life as approaching its end, ǁוַיִּקְרְבוּ יְמֵי ישׂראל לָמוּתǁ <R>Gen.47:29 (J) </R> <M>and the days of Israel drew near for dying</M>, so <R>Deu.31:14; 1Ki.2:1 (compare Job.7:6, 16; 8:9; Ecc.2:3</R> above)  %%
+¬¬¬b.	 (<M>in</M>) <M>the days of</M> (i.e. life-time, reign, or activity of) <R>Gen.10:25 (J) 14:1 Jdg.5:6; 8:28; 2Sa.21:1; 1Ki.16:34; 21:29; 22:47; 2Ki.20:19; 2Ch.13:20; 35:18 +</R>  often (so <Bib>MI : 6.8.8.9.33)</Bib>.  %%
+¬¬¬c.	 hence in phrase ǁסֵפֶר דִּבְרֵי הַיָּמִים לְǁ <R>1Ki.14:19, 29 + 31 timesK, Neh.12:23; Est.2:23; 10:2</R>; ǁמִסְפַּר דִּבְרֵי הַיָּמִיםǁ <R>1Ch.27:24</R>; ǁסֵפֶר הַזִּכְרֹנוֹת דִּבְרֵי הַיָּמִיםǁ <R>Est.6:1</R>.  %%
+¬¬5.	 <M>Days:</M>  %%
+¬¬¬a.	 <G>indefinite</G>: ǁיָמִים אֲחָדִיםǁ <M>some days, a few days</M> <R>Gen.27:44 (J) , 29:20 (E), Dan.11:20</R>; %%
+	 ǁיָמִיםǁ alone 40:4 (E) they were <M>days</M> (a certain time) in the prison <R>1Ki.17:15; Neh.1:4</R>; ǁעוּל יָמִיםǁ <R>Isa.65:20</R> <M>a suckling of</M> (a few) <M>days;</M> ǁמִיָּמִיםǁ <R>Jdg.11:4</R> <M>after a time</M>, 15:1; so ǁמִקֵּץ יָמִיםǁ <R>Gen.4:3 (J) </R> <M>after the end of days</M>, <R>1Ki.17:7</R>; ǁיוֹם אוֹ יוֹמַיִםǁ <R>Exo.21:21 (JE) </R> <M>a day or two</M>. ǁיָמִים אוֹ עָשׂוֹרǁ <R>Gen.24:55 (J) </R> <M>some day, or ten</M> (days or a dekad; on question of text see: Di).  %%
+¬¬¬b.	 of long time, ǁזֶה יָמִים אוֹ זֶה שָׁנִיםǁ <R>1Sa.29:3</R> <M>these days or these years;</M> ǁאוֹ יֹמַיִם אוֹ חֹדֶשׁ אוֹ יָמִיםǁ <R>Num.9:22 (P) </R> <M>whether two days or a month or days</M> (an indefinitely long period); %%
+	 ǁיָמִים רַבִּיםǁ <M>many days</M> <R>Gen.21:34 (JE) 37:34 (J)  +</R> ; ǁוַיִּרְבּוּ הַיָּמִים וגו׳ǁ <R>Gen.38:12 (J) </R> <M>and the days were multiplied</M> ( = time passed) and Judah’s wife died, <R>1Sa.7:2</R>; ǁאָֽרְכוּ לוֹ שָׁם הַיָּמִיםǁ <R>Gen.26:8 (J) </R> <M>the days were long to him there</M> = <M>he had been there a long time;</M> ǁבְּהַאֲרִיךְ הֶעָנָן … יָמִים רַבִּיםǁ <R>Num.9:19 (P) </R> <M>when the cloud prolonged many days</M> (remained a long time) upon the tabern.— see: also 6 below with <M>days of old, former</M> or <M>ancient times</M> (especially of early period of Israel hist.): ǁיְמוֹת עוֹלָםǁ <R>Deu.32:7</R> (poem); ǁיְמֵי עוֹלםǁ <R>Mic.5:1; 7:14; Isa.63:9, 11</R>; ǁיְמֵי קֶדֶםǁ <R>Mic.7:20</R>; ǁיָמִים מִקֶּדֶםǁ <R>Psa.77:6; 143:5</R>; compare ǁהַיָּמִים הָרִאשֹׁנִיםǁ <R>Ecc.7:10</R>; %%
+	 <M>coming days</M> ǁהַיָּמִים הַבָּאִיםǁ <R>Ecc.2:16</R>; %%
+	 <M>coming time</M> ǁיוֹם אַחֲרוֹןǁ <R>Pro.31:25</R>; especially ǁ״(ב)אַחֲרִית הַיָּמִים״ǁ above; ǁלְקֵץ הַיָּמִיןǁ <R>Dan.12:13</R>.  %%
+¬¬6.	 ǁיוֹםǁ  = <M>time;</M>  %%
+¬¬¬a.	 vividly in gen. sense ( see: also <b>5</b> above): <M>time</M> of harvest <R>Pro.25:13</R>; usually ǁיְמֵיǁ <R>Gen.30:14 (J) , Jos.3:15; Num.13:20</R> (all JE), <R>Jdg.15:1; 2Sa.21:9</R>; %%
+	 <M>proper time</M> for paying wages <R>Deu.24:15 compare Job.14:6</R>; time of parturition ǁוַיִּמְלְאוּ יָמֶיהָ לָלֶדֶתǁ <R>Gen.25:24</R>.  %%
+¬¬¬b.	 appos. to other expr. of time <Bib>(Dr : 192(1) Da : § 29.d)</Bib>: ǁחֹדֶשׁ יָמִיםǁ <M>a month of time</M> <R>Gen.29:14</R> (J; literally <M>a month, time</M>), <R>Num.11:20, 21 (JE) </R>; = ǁיֶרַח יָמִיםǁ <R>Deu.21:13; 2Ki.15:13</R>; ǁיָמִים ארבעה חדשׁיםǁ <R>Jdg.19:2</R> <M>time, four months</M> (if the reading is correct, see: <R>1Sa.27:7</R>); † ǁשְׁנָתַיִם יָמִיםǁ ( ǁמִקֵּץǁ ) <R>Gen.41:1 (E) </R> <M>two years</M> (<M>of</M>) <M>time</M>, <R>2Sa.13:23; 14:28; Jer.28:3, 11</R>; ǁשְׁלשָׁה שָׁבֻעִים יָמִיםǁ <R>Dan.10:2, 3</R> <M>three weeks</M> (<M>of</M>) <M>time</M>.  %%
+¬¬¬c.	 <G>plural</G> in specific sense, apparently = <M>year</M>, literally ǁיָמִיםǁ <R>1Sa.27:7; Lev.25:29 (H) </R>; ǁלַיָּמִיםǁ <R>Jdg.17:10</R>; ǁזֶבַח הַיָּמִיםǁ <R>1Sa.1:21; 2:19; 20:6</R>; %%
+	 ǁיָמִים וארבעה חדשׁיםǁ 27:7 = <M>a year and four months</M><R> (compare Jdg.19:2</R> above <b>b</b>); %%
+	 ǁמִיָּמִים יָמִ֫ימָהǁ = <M>from year to year, yearly</M> <R>Exo.13:10 (JE) , Jdg.11:40 (compare see: b), 21:19 1Sa.1:3; 2:19</R>; ǁמִקֵּץ יָמִים לַיָּמִיםǁ <R>2Sa.14:26</R>; ǁיֹמַיִם אוֹ חֹדֶשׁ אוֹ־יָמִיםǁ <R>Num.9:22 (P) </R> distrib. <R>Num.14:34 (P) , Eze.4:6</R>; ǁוַיְהִי לְיָמִים מִיָּמִים וּכְעֵת צֵאת הַקֵּץ לְיָמִים שְׁנַיִםǁ <R>2Ch.21:19</R> <M>and it came to pass at days from days</M> ( = after some days) <M>even about the time of the outgoing of the end of two</M> (series of) <M>days</M> (i.e. probably <M>years</M>, see: Be).  %%
+¬¬7.	 Phrases, without <G>preposition</G> and with, are:  %%
+¬¬¬a.	 ǁהַיוֹםǁ 5 <R>Gen.4:14; 31:43, 48; Exo.13:4 (JE)  +</R>  often; opposite to ǁתְּמוֹלǁ  <M>yesterday</M> <R>Exo.5:14; 1Sa.20:27</R>; opposite to ǁמָחָרǁ  <R>Exo.19:10</R>;  %%
+¬¬¬¬(2)	 † ǁ״(בְּ)יוֹם מָחָר״ǁ = 2 <R>Gen.30:33; Isa.56:12; Pro.27:1</R>;  %%
+¬¬¬¬(3)	 ǁיוֹם אֶתְמוֹלǁ <R>Psa.90:4</R>;  %%
+¬¬¬¬(4)	 ǁהַיּוֹם שְׁלשֶׁת הַיָּמִיםǁ <R>1Sa.9:20</R> <M>three days ago</M> <Bib>( see: Dr)</Bib>; = ǁהַיּוֹם שְׁלשָׁהǁ <R>1Sa.30:13</R>;  %%
+¬¬¬¬(5)	 ǁבַּיּוֹםǁ <R>Jdg.13:10</R> apparently = <M>the other day</M> <Bib>( see: Be)</Bib>;  %%
+¬¬¬¬(6)	 ǁיוֹם אֶחָדǁ no <G>preposition</G>, emphatic = <M>in one day</M>, <R>Gen.27:45; Isa.9:13</R>; with ǁבְּǁ 10:17; 47:9;  %%
+	 <M>for, during, one day</M> <R>Gen.33:13; Num.11:19</R>;  %%
+	 unemphat., <M>one day</M> ( = <M>some day</M>) <R>1Sa.27:1</R>;  %%
+	 ǁיוֹם אֶחָד לִפְנֵיǁ 9:15 <M>one day, before</M> Saul came.  %%
+¬¬¬b.	 ǁוַיְהִי הַיּוֹם וַ-ֹǁ <M>and the day came, that</M> (or <M>when</M>) <R>1Sa.1:4</R> <Bib>( see: Dr)</Bib> <R>2Ki.4:8, 11, 18; Job.1:6, 13; 2:1</R> .  %%
+¬¬¬c.	 ǁהִנֵּה יָמִים בָּאִיםǁ <M>lo! days are coming</M>, when, etc.; especially in Amos Je: <R>1Sa.2:31; Amo.4:2; 8:11; 9:13; Isa.39:6 = 2Ki.20:17, Jer.7:32 + 13 times</R>Je.  %%
+¬¬¬d.	 ǁיוֹםǁ  in <G>construct</G> before verbs, both literally, <M>the day of</M>, and (often) in gen. sense = <M>the time of</M> (forcible and pregn., representing the act vividly as that of a single day):  %%
+¬¬¬¬(1)	 bef.<G> infinitive</G>,  %%
+¬¬¬¬¬¬(α.)	 <G>singular</G> without <G>preposition</G> ǁאֶת־יוֹם צֵאתְךָǁ <R>Deu.16:3</R> and thou shalt remember <M>the day of the going out</M> from the land of Egypt, <R>Isa.58:5; Eze.39:13; Mal.3:2 compare Ecc.7:1</R> ( ǁמִןǁ  compar.);  %%
+¬¬¬¬¬¬(β.)	 ǁעַד־יוֹםǁ <R>Jos.6:10; Jdg.18:30 + 5 times</R>;  %%
+¬¬¬¬¬¬(γ.)	 ǁבְּיוֹםǁ <R>Gen.2:4, 17; 3:5 + 53 times</R>;  %%
+¬¬¬¬¬¬(δ.)	 ǁכְּיוֹםǁ <R>Hos.2:5, 17; Zec.14:3</R>;  %%
+¬¬¬¬¬¬(ε.)	 ǁמִיּוֹםǁ <R>1Sa.7:2; 8:8; 29:6, 2Sa.13:32; 2Ki.8:6; Deu.9:24; Lev.23:15; Eze.28:15</R>;  %%
+¬¬¬¬¬¬(ζ.)	 ǁלְמִיּוֹםǁ <R>Jdg.19:30; 2Sa.7:6; Isa.7:17</R>;  %%
+¬¬¬¬(2)	 <G>plural construct</G> bef.<G> infinitive</G>:  %%
+¬¬¬¬¬¬(α.)	 ǁכָּל־יְמֵיǁ <R>Jdg.18:31; 1Sa.22:4; 25:7, 16; Lev.26:34, 35; Num.6:6; 2Ch.36:21</R>;  %%
+¬¬¬¬¬¬(β.)	 ǁבִּימֵיǁ <R>Rut.1:1; 2Ch.26:5</R>;  %%
+¬¬¬¬¬¬(γ.)	 ǁכִּימֵיǁ <R>Mic.7:15</R>;  %%
+¬¬¬¬(3)	 <G>singular construct</G> with perp. before finite verb in perfect:  %%
+¬¬¬¬¬¬(α.)	 compare ǁבְּǁ , ǁבְּיוֹם דִּבֶּר י׳ǁ <R>Exo.6:28</R> <M>in the day</M> (<M>when</M>) GOD <M>spoke</M>, so <R>Num.3:1; Deu.4:15</R>; also <R>Lev.7:35; 2Sa.22:1 = Psa.18:1, Psa.138:3; Zec.8:9</R>;  %%
+¬¬¬¬¬¬(β.)	 ǁמִיּוֹםǁ <R>Jer.36:2</R>;  %%
+¬¬¬¬(4)	 <G>singular construct</G> before <G>imperfect</G>: ǁבְּיוֹם אֶקְרָאǁ <R>Psa.56:10</R> <M>in the day</M> (<M>when</M>) <M>I cry</M>, 102:3 <R>Lam.3:57</R>; also without ǁבְּǁ , ǁיוֹם אִירָאǁ <R>Psa.56:4</R> (<M>at the</M>) <M>time</M> (<M>when</M>) <M>I am afraid;</M>  %%
+¬¬¬¬(5)	 <G>plural construct</G> before perfect: ǁכָּל־יְמֵי הִתְהַלַּכְנוּ אִתָּםǁ <R>1Sa.25:15, so Lev.14:46</R> (probably, see ǁכִּימוֹת_iǁ <R>Psa.90:15</R>;  %%
+¬¬¬¬(6)	 <G>plural construct</G> before <G>imperfect</G>: ǁכִּימֵי אֱלוֹהַּ יִשְׁמְרֵנִיǁ <R>Job.29:2</R>;  %%
+¬¬¬¬(7)	 ǁמִיּוֹםǁ <G>construct</G> before rel. clause: ǁמִיּוֹם אֲשֶׁר הָיִיתִי לְפָנֶיךָǁ <R>1Sa.29:8</R> <M>since the day when</M> ( = <M>as long as</M>) <M>I have been before thee</M>, <R>Neh.5:14</R>;  %%
+¬¬¬¬(8)	 <G>plural construct</G> before rel. clause ǁכָּל־יְמֵי אֲשֶׁר יִשְׁכֹּןǁ <R>Num.9:18</R> <M>as long as the cloud remained</M>, etc.  %%
+¬¬¬e.	  %%
+¬¬¬¬(1)	 ǁיוֹם יוֹםǁ <M>day by day</M> <R>Gen.39:10 (J) , Exo.16:5 (P) , Pro.8:30, 34; Psa.61:9; 68:20 ( + Jer.7:25; Psa.13:3</R> Lag, see ǁיוֹמָםǁ  ); so (late) † ǁלְיוֹם בְּיוֹםǁ <R>2Ch.24:11</R>; † ǁיוֹם בְּיוֹםǁ 30:21 <R>Neh.8:18</R>; † ǁלְעֶת־יוֹם בְּיוֹםǁ <R>1Ch.12:22</R>; ǁעֹלֹת יוֹם בְּיוֹםǁ <R>Ezr.3:4</R>; ǁבִּדְבַר יוֹם בְּיוֹםǁ <R>2Ch.8:13</R>;  %%
+	 ǁמִיּוֹם אֶל־יוֹםǁ <M>from day to day</M> <R>1Ch.16:23</R> = ǁמִיּוֹם לְיוֹםǁ <R>Psa.96:2 (Est.3:7</R> see: below); † ǁיוֹם וָיוֹםǁ <R>Est.3:4</R> (very late, see ǁוְǁ <b>1 i</b> <span class="SSect5">(b)</span>, above and <Bib>Dr : 505)</Bib>; ǁבְּכָל־יוֹם וָיוֹםǁ 2:11; † ǁכְּיוֹם בִּיוֹםǁ <R>1Sa.18:10</R> <M>as daily</M> = <M>according to daily habit;</M>  %%
+¬¬¬¬(2)	 ǁמִיּוֹם לְיוֹםǁ <R>Est.3:7</R>, is in phrase of casting lots for <M>one day after another;</M> ( ǁמִיָּמִים יָמִ֫ימָהǁ see: <b>6 c</b>);  %%
+¬¬¬¬(3)	 of daily duties, observances, etc.: † ǁדְּבַר יוֹם בְּיוֹמוֹǁ <M>each day’s affair in its day</M> <R>Exo.5:13, 19; 16:4</R> (all J), <R>Lev.23:37 (H) , 1Ki.8:59; 2Ki.25:30 = Jer.52:34, Ezr.3:4; Neh.11:23; 12:47; Dan.1:5</R>; ǁלִדְבַר יוֹם בְּיוֹמוֹǁ <R>1Ch.16:37; 2Ch.8:14; 31:16</R>.  %%
+¬¬¬f.	 † ǁכָּל־הַיָּמִיםǁ = <M>always, continually</M>, <R>Gen.43:9; 44:32</R> (both J), <R>Deu.4:40; 5:26; 6:24; 11:1 14:23; 18:5; 19:9; 28:29, 33; Jos.4:24 (D) , Jdg.16:16; 1Sa.2:32, 35 18:29; 23:14; 28:2; 2Sa.13:37; 19:14; Jer.31:36; 32:39; 33:18; 35:19; 1Ki.5:15; 9:3; 11:36, 39; 12:7; 14:30; 2Ki.8:19; 13:3; 17:37; 2Ch.7:16; 10:7; 12:15; 21:7; Job.1:5</R>; also (only in proph. writers and in poetry) † ǁכָּל־הַיּוֹםǁ <R>Gen.6:5 (J) , Hos.12:2; Deu.28:32; 33:12; Jer.20:7, 8; Isa.28:24, 51:13; 52:5</R> (both ǁתָּמִיד כל־היוםǁ ), 65:2, 5 <R>Lam.1:13; 3:3, 14, 62; Psa.25:5; 32:3; 35:28; 37:26; 38:7, 13; 42:4 , 11; 44:9, 16, 23; 52:3; 56:2, 3, 6; 71:8, 15, 24; 72:15; 73:14; 74:22; 86:3; 88:18; 89:17; 102:9; 119:97; Pro.21:26; 23:17</R>.  %%
+¬¬¬g.	 additional phrase with ǁבְּǁ = <M>on</M> a particular day: ǁבַּיּוֹם הַחֲמִישִׁיǁ <R>Jdg.19:18, so Gen.2:2 +</R>  often;  %%
+	 ǁבְּכָל־יוֹםǁ <M>every day</M> <R>Psa.7:12; 88:10; 145:2</R>; ǁבַּיּוֹם הַהוּאǁ of definite time in past <R>Gen.15:18; 33:16 +</R>  ( see: also <b>3</b> above);  %%
+	 compare ǁהַיּוֹם הַזֶּהǁ (no <G>preposition</G>) <R>1Sa.24:11 (JE) </R>; ǁבַּיּוֹם הַהוּאǁ of time defined in subsequent context, <R>1Sa.3:2</R> <M>at that time</M> when Eli was laid down, i.e. at the particular time of the following incident ( = <M>at a certain time, on one particular day;</M><R> compare Gen.39:11</R> sub <b>h</b>; see <Bib>Da : § 21.e.R. 1, 2 and especially Dr</Bib> <R>1Sa.1:4; 19:3</R>); ǁבַּיּוֹם הַזֶּהǁ <R>Gen.7:11 +</R> ;  %%
+	 ǁבְּעֶצֶם הַיּוֹם הַזֶּהǁ <M>on this selfsame day</M> <R>Gen.7:13 +</R>  (see ǁעֶצֶםǁ ); ǁבַּיּוֹם הַהוּאǁ also of future <R>1Sa.3:12; Deu.31:17 , 18</R>; and very often in proph., as formula in describing what is to come at time of future blessing, retribution, etc., <R>Amo.8:3, 9; Hos.2:18, 20, 23 etc., </R>especially <R>Isa.2:11, 17, 20; 3:7 , 18; 4:1, 2 +</R>  often;  %%
+	 <G>plural</G> ǁבַּיָּמִים הָהֵםǁ of past <R>Gen.6:4 (J) , Jdg.18:1 19:1; 21:25; 1Sa.3:1 +</R>  often; of future <R>Deu.17:9; 19:17; 26:3</R>.  %%
+¬¬¬h.	 with ǁךְּǁ : ǁכַּיּוֹםǁ <M>as</M> or <M>like the day</M> <R>Psa.139:12</R>; ǁכַּיּוֹם הַהוּאǁ <R>Jos.10:14</R>; ǁכְּיוֹםǁ <R>Hos.2:5</R> <M>as</M> at <M>the day of;</M> ǁכְּיוֹם תָּמִיםǁ <R>Jos.10:13</R> <M>about a whole day;</M> † ǁכַּיּוֹםǁ literally <M>at</M> (<M>about</M>) 7 = <M>now</M> (see ǁךְּǁ <R>1Sa.9:27; 1Ki.22:5 = 2Ch.18:4; Isa.58:4</R>; so † ǁכְּהַיּוֹםǁ <R>1Sa.9:13 +</R>  v 12 We Dr (for MT ǁכי היוםǁ ), <R>Neh.5:11</R>;  %%
+	 † ǁכַּיּוֹםǁ = <M>at once, first of all</M> <R>Gen.25:31, 33; 1Sa.2:16; 1Ki.1:51</R>;  %%
+	 often with <G>adjective pronoun</G> to point out agreement of result with promise or prediction, † ǁכַּיּוֹם הַזֶּהǁ <M>as</M> it is <M>at this day</M> <R>Gen.50:20 (E) , 1Sa.22:8, 13</R>, and especially Deu. Jer.and subseq. writings: <R>Deu.2:30; 4:20, 38; 8:18; 10:15; 29:27; Jer.11:5; 25:18</R> (gloss, om. LXX , compare especially <Bib>Kue : Einl. § 56. 1)</Bib>, 32:20; 44:6, 23 <R>1Ki.3:6; 8:24, 61; 1Ch.28:7; 2Ch.6:15; Dan.9:7, 15</R>; so † ǁכְּהַיּוֹם הַזֶּהǁ <R>Deu.6:24; Jer.44:22; Ezr.9:7, 15; Neh.9:10</R>; in <R>Gen.39:11 (J) </R> this phrase = <M>on this particular day</M> (when the incident to be narrated occurred; compare ǁביום ההואǁ <b>g</b> above)  %%
+¬¬¬i.	 with ǁלְǁ : ǁלְיוֹםǁ <M>on, at</M> (literally <M>with reference to</M>) <R>Hos.9:5</R> <M>what will ye do on the day of assembly</M>, etc., <R>Isa.10:3</R>; ǁלְיוֹם אֶחָדǁ <R>1Ki.5:2</R> bread <M>for one day;</M> ǁהַמְּלָאכָה לֹא לְיוֹם אֶחַד וְלֹא לִשְׁנַיִםǁ <R>Ezr.10:13</R>; distrib. phrase ǁנָשִׂיא אֶחָד לַיּוֹם נָשִׂיא אֶחָד לַיּוֹםǁ <R>Num.7:11 (P) , Job.21:30</R>; compare ǁלַיּוֹםǁ <R>Mal.3:17</R>;  %%
+	 ǁלַיּוםǁ <M>against</M>, i.e. in expectation of <R>Exo.19:11</R>, so ǁלְיוֹם קְרָבǁ <R>Job.38:23; Pro.21:31</R>;  %%
+	 ǁלְיוֹם קוּמִיǁ alm. = <M>until</M> <R>Zep.3:8</R>; ǁלִפְנֵי יוֹםǁ <R>Isa.48:7</R> 3 late phrase are † ǁלְיָמִים מִיָּמִיםǁ <R>2Ch.21:19</R> = <M>in the course of time;</M> ǁלְיָמִים רַבִּיםǁ <R>Dan.8:26</R> <M>at</M> (the end of) <M>many days;</M> ǁלַיּוֹםǁ = <M>for every day, daily</M>, <R>Exo.29:36, 38; Num.7:11; 28:3, 24; 1Ch.26:17; Jer.37:21; Eze.4:10; 43:25; 45:23; 46:13</R>; ǁלַיּוֹםǁ in exclamation ǁהָהּ לַיּ׳ǁ <R>Eze.30:2</R> <M>alas for the day!</M> ǁאֲהָהּ לַיּ׳ǁ <R>Joe.1:15</R>.  %%
+¬¬¬j.	 with ǁמִןǁ  : ǁמִיּוֹםǁ <M>since the day</M> (<M>time</M>) <M>of</M> (or <M>when</M>), <R>Exo.10:6; Lev.23:15; Deu.9:24; 1Sa.7:2 etc.; </R> ǁמִיּוֹם הראשׁןǁ <R>Exo.12:15</R> <M>from the first day</M> (on om. of <G>article</G> see: <Bib>Dr : 209 (1))</Bib>; ǁמִימֵי השׁפטיםǁ <R>2Ki.23:22 , etc.; </R> ǁמִיּוֹםǁ = 3 <R>Isa.43:13; Eze.48:35</R>; ǁמֵהַיּוֹם הַהוּא וָמָ֑עְלָהǁ <R>1Sa.16:13; 30:25</R> <M>from that day forward;</M> so ǁמֵהַיּ׳ הַה׳ וָהָ֑לְאָהǁ <R>1Sa.18:9</R>; ǁמִן־הַיּוֹם הַזֶּה וָמָ֑עְלָהǁ <R>Hag.2:15, 18</R> <M>from this day onward</M> ; ǁעַד־הַיּוֹם הַזֶּהǁ <R>Gen.47:26</R> <M>until now;</M> ǁמִיָּמִים רַבִּיםǁ <M>after many days</M> <R>Jos.23:1; Eze.38:8</R>;  %%
+	 ǁמִיָּמִיםǁ <M>after a time</M> <R>Jdg.11:4; 14:8; 15:1</R>; but usually ǁמִקֵּץ י׳ǁ , see ǁקֵץǁ  ; ǁמִיֹּמָ֑יִםǁ <R>Hos.6:2</R> <M>after two days;</M>— ǁמִיָּמִים יָמִ֫ימָהǁ see: <b>e.(4)<\b> above  %%
+¬¬¬k.	 with ǁלְמִןǁ (see ǁלְǁ near the end): ǁלְמִן הַיּוֹם אֲשֶׁרǁ <R>Deu.4:32; 9:7; 2Sa.7:11; Jer.7:25; 32:31; Hag.2:18</R>;  %%
+	 twice followed by <G> infinitive</G> appos. <R>Exo.9:18; 2Sa.19:25 (compare also 2Ch.8:16</R>; see: <Bib>Dr : &amp; 190, Obs.)</Bib>; ǁלְמִימֵיǁ : ǁלמ׳ קֶדֶםǁ <R>2Ki.19:25</R> <M>since days of old</M> = <M>long ago</M>,<R> compare Mal.3:7</R> <M>since the days of your fathers.</M>  %%
+¬¬1.	 ǁעַד (ה)יוםǁ : ǁעַד יוֹם הָאֶחָד וגו׳ǁ <R>Exo.12:18</R> <M>until the</M> 21<M>st day</M>, <R>Lev.19:6 +</R> ; ǁעַד־יוֹם מוֹתוֹǁ <R>Jdg.13:7; 1Sa.15:35; 2Sa.6:23 +, etc., </R>see: also (followed by <G> infinitive</G>) with above; ǁעַד־הַיּוֹםǁ 2, denoting especially permanence of a name or situation, or of result of an event, <R>Gen.19:37, 38 (J) , 35:20 (E), 2Ki.10:27; Eze.20:31</R>; more often ǁעַד־הַיּוֹם הַזֶּהǁ <M>until this day</M> <R>Gen.26:33 (J) , 31:33 (P or R), 47:26 (J), 48:15 (E), Exo.10:6; Num.22:30</R> (both J), <R>Deu.2:22; 3:14; 10:8; 11:4; 29:3 34:6; Jos.4:9; 5:9; 6:25; 7:26; 8:28, 29; 9:27; 13:13; 14:14; 15:63; 16:10</R> (all JE), 22:3 (D), v 17 (P), 23:8, 9 (D), <R>Jdg.1:21, 26; 6:24; 10:4; 15:19; 18:12; 19:30; 1Sa.5:5; 6:18; 8:8; 12:2; 27:6; 29:3, 6, 8; 30:25; 2Sa.4:3; 6:8 = 1Ch.13:11, 2Sa.7:6 = 1Ch.17:5, 2Sa.18:18 +</R>  often; ǁעַד־עֶצֶם הַיּוֹם הַזֶּהǁ <R>Jos.10:27 (JE) , Eze.2:3 (compare Lev.23:14</R> H); ǁעַד־הַיּוֹם הַהוּאǁ <R>Jdg.18:1; Neh.8:17</R>. <G>masculine</G> once ǁעַל־יוֹם טוֹבǁ <R>1Sa.25:8</R> <M>upon a good day</M>, i.e. a day of social cheerfulness, feasting, rejoicing ( with rare ǁעַלǁ  temp. compare Dr; ǁיוֹם טוֹבǁ ) also <R>Est.8:17; 9:19, 22</R>, see ǁטוֹבǁ <b>adj.</b>) %%
+~
+Summ@Word=j.ba.ae=<H3120=יָוָן=Greece=N:N-PR-M+N-PR-G + N:N-PR-L>= ǁיָוָןǁ      «n.pr.gent.» “Ionia”(“ns”), “Greece” %%
+£Full@Word=	@Strong= H3120=  	@OS= ǁיָוָןǁ  <יָוָן>   	@Full=  ǁיָוָןǁ  <יָוָן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3120=]ǁיָוָןǁ  <G>proper name of a people</G><M1> Ionia(ns), Greece </M1>((Greek <Gk>Ἰάονες</Gk> (i.e. <G>originally</G> <Gk>Ἰά</Gk><Trlit>ϝ</Trlit><Gk>ονες</Gk>), see: also LXX below;  %%
+	 OPers. <M>Yauna</M> <Bib>Spieg : 237</Bib>; Assyrian <i><Trlit>Iamanu (Iavanu)</Trlit></i> <Bib>Dl : 248 ff. COT</Bib> Egyptian <i>Yă-vĕn-(n)a</i>, see: <Bib>WMM : 369 f. also 24 ff.</Bib>; see: especially on this word <Bib>Sta : De Populo Javan 1880)</Bib>)—<M>Ionians</M>, as traders <R>Eze.27:13</R>, LXX <Gk>Ἐλλάς</Gk> (named with ǁתּוּבַלǁ  , ǁמֶשֶׁךְǁ ; in v 12 ǁתַּרְשִׁישׁǁ , in v 14 ǁתּוֹגַרְמָהǁ );  %%
+	 compare ǁיְוָנִיǁ  (<G>adjective of a people</G>) below; as distant, <R>Isa.66:19</R>, LXX <Gk>Ἑλλάς</Gk> (with ǁתַּרְשִׁישׁǁ , ǁפּוּלǁ  , ǁלוּדǁ  , ǁתּוּבַלǁ  , and ǁהָאִיִּים הָֽרְחֹקִיםǁ ; list to be emended from LXX <Bib>Sta : ib. 5 ff.)</Bib>; called ‘son’ of Japhet <R>Gen.10:2 (P) = 1Ch.1:5</R>, and ‘father’ of ǁאֱלִישָׁאǁ , ǁתַּרְשִׁישׁǁ , ǁכִּתִּיםǁ and ǁרֹדָנִיםǁ (so read for ǁדֹדָנִיםǁ ) <R>Gen.10:4 (P) = 1Ch.1:7</R> (in these LXX <Gk>Ιωυναν</Gk>, see: <Bib>Lag : 84 Anm. )</Bib>; addressed (personification) ǁבָּנַיִךְ יָוָןǁ <R>Zec.9:13</R> (opposite to ǁבניך צִיּוֹןǁ ) LXX <Gk>Ἕλληνες</Gk>, and so in following; ǁמֶלֶךְ יָוָןǁ <R>Dan.8:21</R> (see ǁמַלְכֵי מָדַי וּפָרָ֑סǁ v 20) = <M>king of Greece</M> i.e. kingdom over which Alexander ruled, whose dominion was afterward divided (see v 22 ff.); ǁשַׂר־יָוָןǁ 10:20 of the guardian-angel of Greece (see ǁשַׂר פָּרָסǁ see: a); ǁמַלְכוּת יָוָןǁ 11:2 (see: b ǁפָּרָסǁ ).—<R>Eze.27:19</R> ǁוְיָוָןǁ is text error, see ǁוְדָןǁ  †(incl. all refs) %%
+~
+Summ@Root=		 j.bf.aa=<H3176=יָחַל=to wait=H:V>=[ ǁיָחַלǁ ] «vb.» <stem>Niph</stem>. “wait”; <stem>Pi</stem>. “await”%%
+	@stem=Niph. “wait”%%
+	@stem=Pi.%%
+	1) “wait”, “tarry” for%%
+	2) “wait for” = “hope for”%%
+		%%
+	@stem=Hiph. “wait”, “tarry” %%
+£Full@Word=	@Strong= H3176=	@OS= ǁיָחַלǁ  <יָחַל>   	@Full=  ǁיָחַלǁ  <יָחַל> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3176=]ǁיָחַלǁ  <G>verb Niphal</G><M1> wait</M1>;  %%
+¬Piel 	<G></G> <M1> await </M1>((compare Late Hebrew ǁיִחוּלǁ <M>expectation</M>));— %%
+¬Niphal 	 <G> Perfect 3rd feminine singular</G> ǁנוֹחֲלָהǁ <R>Eze.19:5</R> (yet see: below);  %%
+	 <G>Imperfect</G> ǁוַיִּיָּ֫חֶלǁ <R>Gen.8:12 + 1Sa.13:18</R> Ketiv ( see: Dr; Qere <G>Hiphil</G> ǁוַיּוֹחֶלǁ ); —<M>wait:</M> <R>Gen.8:12</R> <M>and he waited</M> yet seven days; so <R>1Sa.13:8</R> [<G>Piel</G>?] Ketiv;  %%
+	 of Israel under <G>figurative</G> of lioness, ǁתִּקְוָתָהּ וַתֵּרֶא כִּי נוֹחֲלָה אָֽבְדָהǁ <R>Eze.19:5</R> <M>when she saw that her hope tarried, was lost</M> (but doubtful; Sm compare Aramaic <Syriac>ܐܘܚܠ</Syriac> (<i><Trlit>˒wḥl</Trlit></i>) <M>be weak</M>, whence perhaps <M>sink down;</M> Hi (perhaps after LXX ) ǁכִּי נִדַּח לָהּǁ <M>that he was thrust away from her;</M> Co plausibly ǁנוֹאֲלָהǁ that <M>she had acted foolishly</M>).  %%
+¬Piel 	 <G> Perfect 2nd masculine singular</G> suffix ǁיִחַלִתָּ֑נִיǁ <R>Psa.119:49</R>;  %%
+	 <G>1st singular</G> ǁיִחָ֑לְתִּיǁ v 43 + 4 times <R>Psa.119</R>;  %%
+	 <G>3rd masculine plural</G> ǁיִחֲלוּǁ <R>Job.29:23; Eze.13:6</R>; ǁיִחֵ֑לּוּǁ <R>Job.29:21</R>;  %%
+	 <G>1st p. plural</G> ǁיִחַלְנוּǁ <R>Psa.33:22</R>;  %%
+	 <G>Imperfect</G> ǁיְיַחֵלǁ <R>Mic.5:6</R>; ǁאֲיַחֵלǁ <R>Job.6:11; 13:15 + 2 times</R>; ǁאֲיַחֲלָהǁ 30:26; ǁיְיַחֵ֑לוּǁ <R>Isa.42:4</R>; ǁיְיַחֵלֽוּןǁ 51:5;  %%
+	 <G>Imperative</G> ǁיַחֵלǁ <R>Psa.130:7; 131:3</R>;  %%
+	 <G>Participle</G> ǁמְיחֵלǁ 69:4; ǁמְיַחֲלִיםǁ 31:24 + 2 times;—  %%
+¬¬1.	 <M>wait, tarry</M> for, followed by ǁלְǁ <R>Mic.5:6</R> (of rain, || ǁיְקֵוֶּהǁ );  %%
+	 so 1:12 according to We, who reads ǁיִחֲלָהǁ (<G>Perfect</G>) for ǁחָלָהǁ ;  %%
+	 <G>absolute</G> <M>wait</M> <R>Job.6:11; 14:14</R>.  %%
+¬¬2.	 <M>wait for</M> = <M>hope for</M>, followed by ǁלִǁ <R>Isa.42:4; Job.29:21, 23; 30:26</R> (|| ǁקִוֵּיתִיǁ ), <R>Psa.31:25; 33:18, 22; 69:4; 119:43, 74, 81, 114, 147</R>;  %%
+	 followed by ǁלǁ <G> infinitive</G> ǁויח׳ לְקַיֵּם דָּבָרǁ <R>Eze.13:6</R>; followed by ǁאֶלǁ  <R>Isa.51:5; Psa.130:7; 131:3</R>;  %%
+	 <G>absolute</G> <M>hope</M>, <R>Psa.71:14</R>.  %%
+¬¬3.	 caus. <M>make to hope</M> <R>Psa.147:11</R> (suffix <G>personal</G>), <G>Hiphil Perfect</G> ǁהוֹחַ֫לְתִּיǁ <R>Job.32:11 , etc.; </R> %%
+	 ǁוְהוֹחַ֫לְתִּיǁ (<G>consecutive</G>, see: <Bib>Hi De : 2 Dr : § 106, 119 γ)</Bib> <R>Job.32:16</R>;  %%
+	 <G>Imperfect</G> ǁוַיּ֫וֹחֶלǁ <R>1Sa.13:8</R> Qere;  %%
+	 <G>2nd masculine singular</G> ǁתּוֹחֵלǁ 10:8; ǁאוֹחִילǁ <R>2Ki.6:33; Lam.3:21, 24</R>; ǁאוֹחִ֫ילָהǁ <R>Jer.4:19</R> Qere (Ketiv ǁאָחוּלָהǁ ), <R>Mic.7:7</R>; ǁאֹחִילָהǁ <R>2Sa.18:14</R>; —<M>wait, tarry</M>, <G>absolute</G> (proposes <M>shew a waiting</M> attitude): <R>1Sa.10:8</R> (followed by ǁעַד בּוֹאִיǁ ), 13:8 (Qere; compare <G>Niphal</G>); <R>2Sa.18:14; Job.32:16; Jer.4:19</R> (see <a href="HebLink-חול_I. <u"><span class="HebrewLink"> ǁחול_Iǁ  <u</span></a> 3);  %%
+	 <M>wait for, hope for</M> (as <G>Piel</G>), followed by ǁלְǁ <R>2Ki.6:33; Mic.7:7; Lam.3:24; Job.32:11; Psa.38:16; 42:6, 12; 43:5; 130:5</R> (|| ǁקִוִּיתִיǁ );  %%
+	 <G>absolute</G> <M>hope</M>, <R>Lam.3:21</R>. †(incl. all refs)%%
+~
+Summ@Word=j.bj.ad=<H4105=מְהֵיטַבְאֵל=Mehetabel=N:N-PR-M + N:N-PR-F>= ǁמְהֵיטַבְאֵלǁ      «n.pr.pers.» (“God benefits”)%%
+	1) «f.» an Edomite princess%%
+	2) «m.» ancestor of the false prophet Shemaiah %%
+%Full@Word=	@Strong= H4105=  	@OS= ǁמְהֵיטַבְאֵלǁ  <מְהֵיטַבְאֵל>       	@Full=  ǁמְהֵיטַבְאלǁ <מְהֵיטַבְאל>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4105=]ǁמְהֵיטַבְאלǁ <G>proper name of a person</G> (( = ǁמֵיטִיב אֵלǁ <M>God benefits</M>))—<b>  %%
+¬¬1.	 <G>feminine</G></b> an Edomite princess <R>Gen.36:39 (P) , 1Ch.1:50</R>.<b>  %%
+¬¬2.	 <G>masculine</G></b> ancestor of the false prophet Shemaiah <R>Neh.6:10</R>. †(incl. all refs) %%
+~
+Summ@Word=j.bk.ac=[<H3197→H3027-יך=side=H:N-M>=>H3027]= ǁיךǁ       Kt; err. for j.aq.aa= ǁידǁ  Qr.%%
+$======== %%
+£Full@Word=	@Strong= H3197 	@OS= ǁיךǁ  <יך>   	@Full=  ǁיךǁ  <יך> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 [H3027=]ǁיךǁ  <R>1Sa.4:13</R> Ketiv; error for ǁידǁ Qere.  %%
+$=================== %%
+~
+Summ@Word=j.br.ab=<H3220=יָם=sea=H:N-M>= ǁיָםǁ      «n.m.» “sea” %%
+£Full@Word=	@Strong= H3220=  	@OS= ǁיָםǁ  <יָם>   	@Full=  ǁיָםǁ  <יָם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3220=]ǁיָםǁ (_) <G>noun masculine</G> <R>Exo.14:27</R> <M1>sea </M1>((Phenician ǁיםǁ ; Arabic <Arab>يَمٌّ</Arab> (<i><Trlit>yammun</Trlit></i>);  %%
+	 Palmyrene ǁבימאǁ <M>on the sea</M>, <Bib>Vog : 79</Bib>; on Assyrian <i><Trlit>iâmu</Trlit></i>, (<i><Trlit>āmu</Trlit></i>), <M>sea</M>, see: <Bib>Dl : 307 M-A : 52 Hpt : i.171 n.)</Bib>)—<G>absolute</G> ǁיָםǁ  <R>1Sa.13:5 +</R> ; ǁיָ֫מָּהǁ <R>Gen.28:14 +</R> ;  %%
+	 <G>construct</G> ǁיָםǁ  <R>Gen.14:3 + 23 times,</R>also ǁיָ֫מָּה סוּףǁ <R>Exo.10:19</R>, but always ǁיַם־סוּףǁ <R>Exo.13:18 + 22 times</R>; suffix ǁיַמָּהּǁ <R>Jer.51:36</R>;  %%
+	 <G>plural</G> ǁיַמִּיםǁ <R>Jdg.5:17 + 29 times</R>; —<M>sea:</M> <b>especially  %%
+¬¬1.	 </b><M>Mediterranean S.</M> <R>Num.13:29 (E) , 34:5 <b>(P), Deu.1:7</R></b> <R>Jos.5:1; 1Ki.5:23; Jon.1:4 +</R>  often; the Mediterr. is called also ǁהַיָּם הַגָּדוֹלǁ <R>Num.34:6, 7; Jos.15:12, 47; Eze.47:10, 15, 19, 20; 48:28 +</R> , compare ǁהַיּ׳ גּ׳ וּרְחַב יָדַיִםǁ <R>Psa.104:25</R>; ǁהַיָּם הַגּ׳ מְבוֹא הַשָּׁ֑מֶשׁǁ <R>Jos.1:4; 23:4</R> ( see: its Assyrian name <i><Trlit>tiamtu rabîtu šâ šulmi šamši</Trlit></i> etc., <Bib>Schr : Namen der Meere. 171ff.)</Bib>; ǁהַיּ׳ הַגּ׳ אֶל־מוּל הַלְּבָנוֹןǁ <R>Jos.9:1</R>;  %%
+	 ǁהַיּ׳ הָאַחֲרוֹןǁ <M>the hinder sea</M> <R>Deu.11:24; 34:2; Zec.14:8; Joe.2:20</R> (in the last two opposite to ǁהַיּ׳ הַקַּדְמֹנִיǁ , see: below); of Mediterr. in particular part ǁיָם פְּלִשְׁתִּיםǁ <R>Exo.23:31 (JE) </R>; ǁיָם יָפוֹǁ <R>2Ch.2:15</R> = ǁיָם יָפוֹאǁ <R>Ezr.3:7</R>;  %%
+	 of Mediterr. in <G>plural</G> <R>Dan.11:45</R> [compare <b>8 d</b>] Hi Ke Meinh Bev Dr (world-encircling seas Behrm).  %%
+¬¬2.	 ǁיַם־סוּףǁ ‘<M>Red Sea</M>’ (see ǁסוּףǁ  <R>Exo.13:18 (compare 10:19), 15:4 Num.14:25; Deu.1:40; Jos.2:10; Jdg.11:16 +</R>  often; also ǁהַיָּםǁ <R>Exo.14:2 , 9 (?) Isa.51:10; 63:11 +</R> ; probably also ǁיָם־מִצְרַיִםǁ 11:15; ‘Red Sea’ named or referred to about 66 times; ǁיַם־סוּףǁ clearly of Ælanitic Gulf <R>1Ki.9:26 (compare 2Ch.8:17</R>).  %%
+¬¬3.	 <M>Dead Sea</M>, ǁיָם מֶלַחǁ <M>sea of salt</M> <R>Gen.14:3; Num.34:3, 12; Deu.3:17; Jos.3:16; 12:3; 15:2, 5; 18:19</R>; ǁיָם הָעֲרָבָהǁ <R>Deu.3:17; 4:49; Jos.3:16; 12:3; 2Ki.14:25</R>; ǁהַיּ׳ הַקַּדְמֹנִיǁ <R>Eze.47:18; Zec.14:8; Joe.2:20</R> ( see: above) simple ǁיָםǁ  <R>Isa.16:8; Jer.48:32</R>;—in ǁיָם יַעְזֵרǁ <R>Jer.48:32</R> ǁיָםǁ  is text. error, del. with Gf Gr Che Gie  %%
+¬¬4.	 <M>Sea of Galilee</M> ǁיָם כִּנֶּרֶתǁ <R>Num.34:11; Jos.13:27</R>; ǁיָם כִּנְּרוֹתǁ 12:3; simple ǁיָםǁ  <R>Deu.33:23</R>.  %%
+¬¬5.	 more gen. <M>sea</M>, opposite to earth and (or) sky <R>Gen.1:26, 28; 9:2 (P) , Exo.20:11 (E) , Hag.2:6 +</R>  often Job Psa. Isa.2 etc.; <R>Amo.6:12</R> read ǁבַּבָּקָר יָםǁ for ǁבקריםǁ (see ǁבָּקָרǁ );  %%
+	 <M>sea</M> as under earth <R>Psa.24:2 (compare Gen.1:10; 6:11; Exo.20:5 = Deu.5:3</R>);  %%
+	 <G>figurative</G> of <M>flood</M> of invaders, ǁעָלָה עַל־בָּבֶל הַיָּםǁ <R>Jer.51:42</R>.  %%
+¬¬6.	 of a <M>mighty river</M>, the Nile <R>Nah.3:8; Isa.19:5</R> (|| ǁנָהָרǁ  ); compare ǁהַתַּנִּין אֲשֶׁר בַּיָּםǁ 27:1 and ǁכַּתַּנִּים בַּיַּמִּיםǁ <R>Eze.32:2</R> (<G>simile</G> of Pharaoh); of Euphrates <R>Isa.21:1; Jer.51:36</R> (according to Che Gf et al.; <R>Isa.21:1</R> perhaps better of Persian Gulf, see: Di).  %%
+¬¬7.	 the great basin in temple-court, called <M>the sea:</M> ǁוַיַּעַשׂ אֶת־הַיָּם מוּצָקǁ <R>1Ki.7:23 = 2Ch.4:2</R>; ǁיָם הַנְּחשֶׁתǁ <R>2Ki.25:13; 1Ch.18:8; Jer.52:17</R>; ǁהַיָּםǁ alone <R>1Ki.7:24, 25 + 10 times</R>K Ch + <R>Jer.52:20</R>.  %%
+¬¬8.	 combinations are:  %%
+¬¬¬a.	 10 ǁשְׂפַת הַיָּםǁ <R>Jos.11:4; 1Ki.5:9</R>, and in <G>simile</G> <R>Gen.22:17; Jdg.7:12; 1Sa.13:5</R>; ǁחוֹף הַיּ׳ǁ <R>Jos.9:1; Eze.25:16</R>; ǁחוֹף יַמִּיםǁ <R>Gen.49:13; Jdg.5:17</R>; compare ǁחֶבֶל הַיָּםǁ <R>Zep.2:5</R> <M>region by the sea;</M> so v 6 but doubtful, see: ǁחֶבֶל_Iǁ   <b>3 <\b>  %%
+¬¬¬b.	 <M>sand of the sea</M> (<M>shore</M>) ǁחוֹל הַיָּםǁ (in <G>simile</G>) <R>Gen.32:13; 41:49; Hos.2:1; Isa.10:22 +</R>  often (see ǁחוֹלǁ  ); ǁחוֹל גְּבוּל לַיָּםǁ <R>Jer.5:22</R>.  %%
+¬¬¬c.	 ǁלְשׁוֹן הַיָּםǁ <M>tongue</M> (<M>arm</M> or <M>gulf</M>) <M>of sea</M> <R>Jos.15:5; 18:19; Isa.11:15</R>.  %%
+¬¬¬d.	 ǁמִיָּם עַד־יָםǁ <R>Amo.8:12; Zec.9:10; Psa.72:8, compare Mic.7:12; Zec.14:8; Joe.2:20; Dan.11:45</R>.  %%
+¬¬9.	 = 3 (<G>originally</G> 3, from position of Mediterr. with ref. to Palestine, and this sense still often perceptible): with other three points of compass <R>Gen.13:14; 28:14 (J) , Num.2:18; 35:5 (P) , Deu.3:27; 1Ki.7:25; 1Ch.9:24; 2Ch.4:4; Eze.42:19 + 6 times,Ez, Zec.14:4; Dan.8:4; Psa.107:3</R> ( ǁמִמִּזְרָח וּמִמַּעֲרָב מִצָּפוֹן וּמִיָּםǁ ; but read perhaps ǁוּמִיָּמִןǁ <M>from the south</M>, Hu Pe Bi Che); opposite to east <R>Jos.11:2; 16:6 + 16 times</R>Eze.48;  %%
+	 <M>west</M> alone <R>Gen.12:8 (J) </R>; ǁרוּחַ יָםǁ <R>Exo.10:19 (J) </R> <M>west wind;</M> ǁמִיָּם לְǁ <M>westward</M> <R>Jos.8:9, 12, 13 +</R> ;  %%
+	 ǁיָ֫מָּהǁ <M>westward</M>, often of tabernacle <R>Exo.26:22, 27; Num.3:23 +</R>  (all P), and of land <R>Jos.5:1; 15:8, 10 etc., + </R>often Ez;  %%
+	 ǁדֶּרֶךְ הַיָּםǁ = <M>westward</M> <R>Eze.41:12</R>;  %%
+	 ǁגְּבוּל יָםǁ <M>western border</M> <R>Num.34:6; Jos.15:12</R>;  %%
+	 ǁפְּאַת־יָםǁ <M>west side</M> <R>Exo.27:12; 38:12; Num.35:5; Jos.18:14</R>; ǁפְּאַת דרך היםǁ <R>Eze.41:12</R> ( see: further ǁפאהǁ ).  %%
+~
+Summ@Word=j.bs.ab=<H3225=יָמִין=right=H:N-F>= ǁיָמִין_Iǁ      «n.f.» “right hand”%%
+	1) “right hand”%%
+	2) of situation on, or direction toward “the right”%%
+	3) of other parts of the body%%
+	4) = “south”, because when facing east the right hand is toward the south %%
+£Full@Word=	@Strong= H3225=  	@OS= ǁיָמִין_Iǁ  <יָמִין_I>   	@Full=  ǁיָמִין_Iǁ  <יָמִין_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3225=]ǁיָמִין_Iǁ (_) <G>noun feminine</G> <R>Exo.15:6 (Pro.27:16</R> no except, see: Now Str) <M1>right hand </M1>((Late Hebrew <LAbr>id.</LAbr>; <Bib>SI : 3</Bib> ǁמימןǁ <M>on the right;</M> Aramaic <Aram>יַמִּינָא</Aram>, <Syriac>ܝܰܡܺܝܢܳܐ</Syriac> (<i><Trlit>yamino</Trlit></i>); Arabic <Arab>يَمِينٌ</Arab> (<i><Trlit>yamīnun</Trlit></i>) <M>right, right side, right hand, south;</M> Ethiopic <AbyssinicaSIL>የማን</AbyssinicaSIL> (<i><Trlit>yamān</Trlit></i>) <M>right hand</M>, <AbyssinicaSIL>ይምን</AbyssinicaSIL> (<i><Trlit>yəmn</Trlit></i>) <M>right side;</M> Sabean ǁימןǁ <M>right hand</M>, ǁימנתǁ <M>south</M>, are also quoted; Assyrian <i><Trlit>imnu</Trlit></i>, <M>right, right side, on the right</M>, <Bib>Dl : 307)</Bib>)—<G>absolute</G> ǁיָמִיןǁ <R>Gen.13:9 + 40 times</R>;  %%
+	 <G>construct</G> ǁיְמִיןǁ <R>1Sa.23:24 + 19 times</R>; suffix ǁיְמִינִיǁ <R>Jer.22:24 + 6 times, etc.; </R> %%
+	 always <G>singular</G>:—  %%
+¬¬1.	 <M>right hand:</M>  %%
+¬¬¬a.	 literally of man, often opposite to ǁשֹׂמֹאולǁ <R>Gen.48:13, 14 (compare v 18), Dan.12:7</R>; ǁיָדַע בֵּין־יְמִינוֹ לִשְׂמֹאלוֹǁ <R>Jon.4:11</R> <M>distinguish between one’s right hand and one’s left;</M> ǁשׁלח ימיןǁ <R>Jdg.5:26</R> (|| ǁידǁ ); as holding the lot <R>Eze.21:27</R>; also of right hand as skilful <R>Psa.137:5</R>; as receiving bribes 26:10 (|| ǁיָדַיִםǁ ); used in false swearing ǁיְמִינָם יְמִין שֶׁקֶרǁ 144:8, 11 <M>their right hand is a right hand of falsehood;</M> often also with ǁיַדǁ  , ǁיַד־יִמִינוֹǁ <R>Gen.48:17 (E) </R> <M>hand of his right</M> = <M>his right hand</M> <R>Jdg.7:20; 2Sa.20:9</R>; ǁאִטֵּר יַד־יְמִינוֹǁ <R>Jdg.3:15; 20:16</R> <M>bound as to one’s right hand</M>, i.e. left-handed.  %%
+¬¬¬b.	 <G>figurative</G>, of right hand as held by GOD <R>Isa.41:10, 13; 45:1</R>; so ǁיַד־ימיניǁ <R>Psa.73:23</R>.  %%
+¬¬¬c.	 <M>right hand of</M> GOD , as instr. of delivering Israel <R>Exo.15:6 , 12 +</R> , compare ǁבִּגְבוּרוֹת יֵשַׁע יְמִינוֹǁ <R>Psa.20:7</R>; ǁשְׁנוֹת יְמִין עֶלְיוֹןǁ 77:11, || ǁזְרוֹעַǁ  98:1; as acquiring the temple-site 78:54; as holding his servant 18:36 (line om. in || <R>2Sa.22:36</R>), compare 63:9 &amp; ǁבִּימִין צִדְקִיǁ <R>Isa.41:10</R>; as finding, lighting upon ( ǁמצאǁ ) his enemies <R>Psa.21:9</R> (|| ǁידǁ ); as full of ǁצֶדֶקǁ  48:11; as dispensing blessings 16:11 ǁנעמות בימינךǁ <R> (compare Pro.3:16</R> of wisdom, personified); used in divine oath <R>Isa.62:8</R> (|| ǁזְרוֹעַǁ  ).  %%
+¬¬2.	 of situation on, or direction toward, <M>the right:</M>  %%
+¬¬¬a.	 of situation, with ǁמִןǁ  , ǁמִימִינָם וּמִשְּׂמֹאלָםǁ <R>Exo.14:22, 29</R> a wall <M>on their right hand and on their left hand;</M> similarly <R>2Sa.16:6; 1Ki.7:39, 49 = 2Ch.3:17; 4:6, 1Ki.22:19 ( = 2Ch.18:18</R> with ǁעלǁ ), <R>2Ch.4:7, 8; Psa.91:7</R> (|| ǁמִצִּדְּךָǁ ); for protection 16:8; ǁמימין לǁ <R>2Ki.23:13; Eze.10:3</R>; with ǁלְǁ , ǁוַתֵּשֶׁב לִימִינוֹǁ <R>1Ki.2:19, so Psa.110:1; 45:10; 109:31</R>; with ǁעַל־ǁ <R>Zec.3:1; 1Ch.6:24; 2Ch.18:18 (= 1Ki.22:19</R> with ǁמןǁ ), <R>Neh.8:4; Job.30:12; Psa.109:6</R> compare 110:5;  %%
+	 without <G>preposition</G> ǁיְמִין הָעִירǁ <R>2Sa.24:5; Job.23:9</R>.  %%
+¬¬¬b.	 of <M1>direction toward</M1>, literally ǁנָטָה ימיןǁ <R>Num.20:17; 22:26</R> (both JE); ǁסוּר ימיןǁ <R>Deu.2:27; 1Sa.6:12</R>; ǁפָּרַץ ימין ושׂ׳ǁ <R>Isa.54:3</R>; also (verb ǁהִפָּרֶדǁ in prev. clause) <R>Gen.13:9</R>; ǁהַבֵּיט ימיןǁ <R>Psa.142:5</R>, and <M>looking</M> is implied also in <R>Eze.1:10</R> ( with ǁאֶל־ǁ ; opposite to ǁמֵהַשְּׂמֹאולǁ ); with ǁעַלǁ  , ǁנטה (לָלֶכֶת) על הַיָּמִיןǁ <R>2Sa.2:19, 21</R>; ǁפנה על־ימיןǁ <R>Gen.24:49</R>; followed by ǁאֶלǁ  , of course ( ǁהלךǁ ) of boundary <R>Jos.17:1</R>; with ǁלְǁ , ǁלַיָּמִין מֵעַל לַחוֹמָהǁ <R>Neh.12:31</R> (verb om., <M>went</M>) <M>to the right above the wall;</M> <G>figurative</G> of moral deviation, ǁסוּר מִן־הַדָּבָר … יָמִין וּשְׂמֹאולǁ <R>Deu.17:11</R>, so 5:29; 17:20; 28:14 <R>Jos.1:7; 23:6; 2Ki.22:2 = 2Ch.34:2</R>; ǁנטה ימין ושׂ׳ǁ <R>Pro.4:27</R>;  %%
+	 also (very late) of <M>the right</M> as morally good, ǁלֵב חָכָם לִימִינוֹǁ (opposite to ǁשׂמאלǁ ) <R>Ecc.10:2</R> De Reuss Now.  %%
+¬¬3.	 of other parts of the body, besides hand (see ǁיַד־ימינוǁ etc. above): <M>right</M> thigh ǁיֶרֶךְ יְמִינוֹǁ <R>Jdg.3:16, 24</R>; eye ǁעֵין יָמִיןǁ <R>1Sa.11:2</R>; ǁעין ימינוǁ <R>Zec.11:17</R> especially ǁשׂוֹק הַיָּמִיןǁ i.e. <M>the right</M> (upper) <M>leg</M> of sacrificial animal <R>Exo.29:22; Lev.7:32, 33; 8:25 , 26; 9:21; Num.18:18</R>.  %%
+¬¬4.	 = <M>south</M>, because when facing east the right hand is toward the south: ǁמִימִין הַיְשִׁימוֹןǁ <R>1Sa.23:19</R>; ǁאֶל־יְמִיןǁ v 24; ǁישׁב מִימִינֵךְǁ <R>Eze.16:46</R> (|| ǁעל־שׂמאולךǁ ); ǁצָפוֹן וְיָמִיןǁ <R>Psa.89:13</R>; also perhaps <R>2Sa.24:5; 2Ki.23:13; Psa.107:3</R>, see ǁיָםǁ  <b>9.</b>  %%
+~
+Summ@Word=j.bs.af=<H3233=יְמָנִי=right=H:A>= ǁיְמָנִיǁ      «adj.» “right hand”, “right” %%
+£Full@Word=	@Strong= H3233=  	@OS= ǁיְמָנִיǁ  <יְמָנִי>   	@Full=  ǁיְמָנִיǁ  <יְמָנִי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3233=]ǁיְמָנִיǁ  <G>adjective</G><M1> right hand, right</M1>—<G>masculine</G> of pillar ǁהָעַמּוּד הַיְמָנִיǁ <R>1Ki.7:21</R> = ǁהַיְמָנִיǁ in || <R>2Ch.3:17</R> Qere (Ketiv ǁהימיניǁ );  %%
+	 <G>feminine</G> of side of house (temple): ǁכֶּתֶף הַבַּיִת הַיְמָנִיתǁ <R>1Ki.6:8; 7:39</R> (|| ǁכֶּתֶף הבית מִיָּמִיןǁ ), <R>2Ki.11:11</R> (opposite to ǁהַשְּׁמָאלִיתǁ ), <R>Eze.47:1, compare v 2 2Ch.4:10; 23:10</R> (opposite to ǁהַשְּׁמָאלִיתǁ );  %%
+	 <M1>elsewhere</M1> of parts of body (P): <M>right ear, hand and foot</M> ǁ[ה]אזן הַימָנִיתǁ + ǁיד(ם) הַי׳ǁ + ǁרגל(ם) הַי׳ǁ <R>Exo.29:20; Lev.8:23, 24; 14:14 , 17, 25, 28</R>;  %%
+	 <M>right finger</M> ǁאֶצְבָּעוֹ הַי׳ǁ 14:16, 27;  %%
+	 compare also <M>right side</M>, <G>masculine</G> ǁצִדְּךָ הַיְמָנִיǁ <R>Eze.4:6</R> Qere (Ketiv ǁהימיניǁ ). †(incl. all refs)%%
+~
+Summ@Word=j.bs.ag=<H3226=יָמִין=Jamin=N:N-PR-M>= ǁיָמִין_IIǁ      «n.pr.m.»%%
+	1) son of Simeon%%
+	2) man of Judah%%
+	3) Levite (?) name, time of Ezra %%
+£Full@Word=	@Strong= H3226=  	@OS= ǁיָמִין_IIǁ  <יָמִין_II>   	@Full=  ǁיָמִין_IIǁ  <יָמִין_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3226=]ǁיָמִין_IIǁ   <G>proper name masculine</G>  %%
+¬¬1.	 son of Simeon <R>Gen.46:10; Exo.6:15; Num.26:12; 1Ch.4:24</R>.  %%
+¬¬2.	 man of Judah <R>1Ch.2:27</R>.  %%
+¬¬3.	 <M1>Levite</M1> (?) name, time of Ezra <R>Neh.8:7</R>. †(incl. all refs) %%
+~
+Summ@Word=j.bs.ah=<H3228=יָֽמִינִי=Jaminite=N:N-PR-G>= ǁיָֽמִינִיǁ      «adj.gent.» of II. j.bs.ag= ǁימןǁ  1; only c. art. as subst. coll. . %%
+£Full@Word=	@Strong= H3228=  	@OS= ǁיָֽמִינִיǁ  <יָמִינִי>   	@Full=  ǁיָֽמִינִיǁ  <יָמִינִי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3228=]ǁיָֽמִינִיǁ  <G>adjective of a people</G> of ǁימין_IIǁ  <b>1</b>;  %%
+	 only with <G>article</G> as subst.<G>collective</G><R>Num.26:12</R>. †(incl. all refs)%%
+~
+Summ@Word=j.bs.ai=<H3232=יִמְנָה=Imnah=N:N-PR-M>= ǁיִמְנָהǁ      «n.pr.m.»%%
+	1) a son of Asher, also (for adj.gent.) = the family of “the Yimnites”%%
+	2) a Levite %%
+£Full@Word=	@Strong= H3232=  	@OS= ǁיִמְנָהǁ  <יִמְנָה>   	@Full=  ǁיִמְנָהǁ  <יִמְנָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3232=]ǁיִמְנָהǁ  <G>proper name masculine</G> ((compare perhaps Arabic <Arab>يُمْنٌ</Arab> (<i><Trlit>yumnun</Trlit></i>) <M>good fortune</M> <Arab>يَمْنَةٌ</Arab> (<i><Trlit>yamnatun</Trlit></i>) <M>right side</M>))—  %%
+¬¬1.	 a son of Asher <R>Gen.46:17; Num.26:44</R>, also (for <G>adjective of a people</G>) ǁהַיִּמְנָהǁ v 44 = the family of <M>the Yimnites</M> <R>1Ch.7:30</R>.  %%
+¬¬2.	 a Levite <R>2Ch.31:14</R>. †(incl. all refs) %%
+~
+Summ@Word=j.bs.ak=<H8487=תֵּימָן=Teman=N:N-PR-M+N-PR-G + N:N-PR-L>= ǁתֵּימָן_IIǁ      «n.pr.» («m.» et) «loc.» a N. district of Edom, poet. often = Edom; as name of an Edomite chief %%
+£Full@Word=	@Strong= H8487=  	@OS= ǁתֵּימָן_IIǁ  <תֵּימָן_II>   	@Full=  ǁתֵּימָן_IIǁ  <תֵּימָן_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H8487=]ǁתֵּימָן_IIǁ   <G>proper name</G> (<G>masculine</G> et) <G> of a place</G> a N. district of Edom, poetical often = Edom <R>Amo.1:12</R> (|| ǁאֱדוֹםǁ  v 11, and ǁבָּצְרָהǁ ), <R>Obad.9</R> (|| ǁהַר־עֵשָׂוǁ ), <R>Jer.49:7, 20; Eze.25:13</R> (all || ǁאֱדוֹםǁ  <R>Hab.3:3</R> (|| ǁהַר־פָּארָןǁ ; probably also <R>Jos.12:3; 13:4</R> (both D); in Gen. 36 (P) as name of an Edomite chief, son of ǁאֱלִיפַזǁ  and grandson of Esau v 11 = <R>1Ch.1:36; v 42 = 1Ch.1:53</R>; so ǁתֵּומָ֯ןǁ <R>Gen.36:15</R>— see: further <Bib>Buhl : Edomiter 30</Bib>; compare ǁתֵּימָאǁ  . †(incl. all refs) %%
+~
+Summ@Word=j.bx.ac=<H3247=יְסוֹד=foundation=H:N-F>= ǁיְסוֹדǁ      «n.f.»  («m.» ) “foundation”, “base” %%
+£Full@Word=	@Strong= H3247=  	@OS= ǁיְסוֹדǁ  <יְסוֹד>   	@Full=  ǁיְסוֹדǁ  <יְסוֹד> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3247=]ǁיְסוֹדǁ  <G>noun feminine</G> <R>Eze.13:17</R> (<G>masculine</G> <R>Job.22:16</R>) <M1>foundation, base</M1> <G>absolute</G> ǁיְסוֹדǁ  <R>Hab.3:13 + 2 times</R>;  %%
+	 <G>construct</G> <LAbr>id.</LAbr> <R>Exo.29:12 + 9 times</R>; suffix ǁיְסֹדוֹǁ <R>Eze.13:14</R>; ǁיְסוֹדָםǁ <R>Job.4:19; 22:16</R>; ǁוִיסֹדֶיהָǁ <R>Mic.1:6</R>; ǁיְסֹדֹתֶיהָǁ <R>Lam.4:11</R>; ǁיְסוֹדוֹתֶיהָǁ <R>Eze.30:4</R>;—  %%
+¬¬1.	 <M>foundation</M> of city (wall) <R>Mic.1:6; Psa.137:7, compare Lam.4:11</R>;  %%
+	 <G>figurative</G> of Egypt <R>Eze.30:4</R>; ǁשַׁעַר הַיְסוֹדǁ <R>2Ch.23:5</R> one of gates of temple (but read ǁשׁ׳ סוּרǁ <R>2Ki.11:6</R> or ǁשׁ׳ סוּםǁ [rather ǁשׁ׳ הַסּוּסִיםǁ ] Th Klo);  %%
+	 <G>figurative</G> of men ǁיס׳ בֶּעָפָרǁ ; || ǁשֹׁכְנֵי בָֽתֵּי חֹמֶרǁ <R>Job.4:19</R>, compare 22:16; of righteous <R>Pro.10:25</R>; of hostile prince under <G>figurative</G> of house <R>Hab.3:13</R> (details obscure, see: b probably corrupt, see: We); of false prophecies under <G>figurative</G> of wall of defence <R>Eze.13:14</R>  %%
+¬¬2.	 <M>base, bottom</M>, of altar <R>Exo.29:12; Lev.4:7, 18, 25, 30, 34; 5:9; 8:15; 9:9</R> (all P). †(incl. all refs) %%
+~
+Summ@Root=		 j.bz.aa=<H3254=יָסַף=to add=H:V>= ǁיָסַףǁ  «vb.» “add”%%
+	@stem=Qal “add”%%
+	@stem=Niph.%%
+	1) “join” (intr.), “join oneself to”%%
+	2) “be joined”, “added to”%%
+		%%
+	@stem=Hiph.%%
+	1) “add”%%
+	2) %%
+	a) sq. inf. “add to do” = “do again” or “more”%%
+	b) sq. Impf.%%
+	c) sq. Impf. asynd.%%
+			%%
+		 %%
+£Full@Word=	@Strong= H3254=  	@OS= ǁיָסַףǁ  <יָסַף>   	@Full=  ǁיָסַףǁ  <יָסַף> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3254=]ǁיָסַףǁ (_) <G>verb</G><M1> add </M1>((Late Hebrew <LAbr>id.</LAbr>, <G>Hiphil</G>; Aramaic Aph. ǁאוֹסִיףǁ , <Syriac>ܐܰܘܣܶܦ</Syriac> (<i><Trlit>˒awsep</Trlit></i>); Phenician ǁיסףǁ ; <Bib>MI : 29</Bib> ǁיספתיǁ , 1:21 ǁלספתǁ ; Sabean ǁוסףǁ <Bib>Hom : 1892, 530</Bib>; Assyrian <i><Trlit>esêpu</Trlit></i> dubious (<i><Trlit>eṣêpu</Trlit></i> Dl))— %%
+¬Qal 	 <G> Perfect</G> ǁיָסַףǁ  <R>Gen.38:26 +</R> ; ǁיָֽסְפָהǁ <R>Gen.8:12</R>; ǁוְיָֽסְפָהǁ <G>consecutive</G> <R>2Ki.19:30 = Isa.37:31</R>; ǁיָסַ֫פְתָּǁ <R>Isa.26:15; 2Ch.9:6</R>; ǁוְיָסַפְתָּ֫ǁ <R>Deu.19:9 , etc.; </R> %%
+	 <G>Imperative</G> ǁסְפוּǁ <R>Isa.29:1; Jer.7:21</R>;  %%
+	 + <G>Infinitive construct</G> ǁלָסֶ֫פֶתǁ for MT ǁלִסְפּוֹתǁ <R>Num.32:14; Isa.30:1</R> <Bib>(Ges : 69. 2. R)</Bib>;  %%
+	 <G>Participle</G> ǁיוֹסִףǁ (read ǁיוֹסֵףǁ  ) <R>Isa.29:14; 38:5</R> <Bib>(Kö : 403</Bib> adds <R>Ecc.1:18</R> ǁיוֹסִיףǁ , from form and connexion less likely);  %%
+	 <G>plural</G> ǁיֹסְפִיםǁ <R>Deu.5:22</R>; —<M>add</M> followed by <G>accusative</G> + ǁעלǁ <R>1Sa.12:19; Jer.7:21; 45:3; Isa.29:1; 30:1; 38:5; Deu.19:9</R> ( + ǁעודǁ ), <R>Lev.22:14; 26:21; 27:13, 15, 19, 27</R>;  %%
+	 followed by <G>accusative</G> <R>2Ki.19:30 = Isa.37:31, Num.32:14; 2Ch.9:6</R> followed by ǁעלǁ (no acc. ǁיָסַפְתָּ עַל־הַשְּׁמוּעָה אֲשֶׁר שָׁמָ֑עְתִּיǁ );  %%
+	 followed by ǁלְǁ (no <G>accusative</G>) = <M>increase</M> <R>Isa.26:15</R> ( ǁיָסַפְתָּ לַגּוֹיǁ );  %%
+	 followed by <G>accusative</G> <M>increase, have more</M> 29:19 ( ǁוְיָסְֽפוּ עֲנָוִים ביהוה שִׂמְחָהǁ ); 14 times followed by <G> infinitive</G> <R>Gen.8:12</R> ( ǁלֹא יָסְֽפָה שׁוּב אליו עוֹדǁ , i.e. it <M>did not again return unto him</M>), 38:26 ( + ǁעודǁ ), <R>Lev.26:18; Num.32:15</R> ( + ǁעודǁ ), <R>Deu.5:22</R> ( + ǁעוֹדǁ  ), 20:8 <R>Jdg.8:28; 13:21</R> ( + ǁעודǁ ), <R>1Sa.7:13</R> ( + ǁעודǁ ), 15:35; 27:4 ( ǁוְלאֹ יָו֯סַף עוֹדǁ ), <R>2Sa.2:28</R> ( + ǁעודǁ ), <R>2Ki.6:23</R> ( + ǁעוֹדǁ  ), <R>Isa.29:14</R>; <R> compare Num.11:25; Deu.5:19</R>, where <G>infinitive</G> not expressed, but implied from context; both with ǁלֹאǁ  <M>and did not do it again</M>.  %%
+¬Niphal 	 <G> Perfect</G> ǁנוֹסַףǁ <R>Jer.36:32</R> ǁוְנ׳ǁ <G>consecutive</G> <R>Exo.1:10; Num.36:3</R>;  %%
+	 <G>3rd feminine singular</G> ǁוְנוֹסְפָהǁ <G>consecutive</G> <R>Num.36:4</R>;  %%
+	 <G>Participle</G> ǁוְנוֹסָףǁ <R>Pro.11:24</R>; ǁנוֹסָפוֹתǁ <R>Isa.15:9</R>;—  %%
+¬¬1.	 <M>join</M> (<G>intransitive</G>), <M>join oneself to</M> ( ǁעַלǁ  ) <R>Exo.1:10</R>.  %%
+¬¬2.	 <M>be joined, added to</M> ( ǁעַלǁ  ) <R>Num.36:3, 4; Jer.36:32</R>;  %%
+	 <G>participle absolute</G> <M>is increased</M> <R>Pro.11:24</R>;  %%
+	 <G>participle</G> feminine <G>plural</G> = <M>thing added, additions</M> (i.e additional calamities) <R>Isa.15:9</R>.  %%
+¬Hiphil 	 below <G>Perfect</G> ǁהֹסִיףǁ <R>2Ki.24:7</R>; ǁהוֹסַ֫פְתָּǁ <R>1Ki.10:7 etc.; </R>Impf. below ǁיוֹסִיףǁ <R>Jos.23:13 +</R> ;  %%
+	 <G>jussive</G> ǁיוֹסֵףǁ  <R>Gen.30:24 +</R> ; ǁי֫וֹסֶףǁ (before tone) <R>Pro.1:5; 9:9</R>; ǁוַיּ֫וֹסֶףǁ <R>Isa.7:10 +</R> ; ǁוַיֹּ֫אסֶףǁ <R>1Sa.18:29</R>;  %%
+	 <G>2nd masculine singular</G> ǁתּוֹסִיףǁ <R>Amo.7:13 +</R> ;  %%
+	 <G>jussive</G> ǁתֹּסֵףǁ <R>Deu.13:1</R>; ǁתּוֹסַ֑ףǁ <R>Job.40:32</R>; ǁתּוֹסְףִǁ <R>Pro.30:6</R>; ǁאוֹסִיףǁ <R>Hos.1:6 +</R> ; volunt. ǁאוֹסֵףǁ 9:15; ǁאֹסֵףǁ  <R>Deu.18:16 + Eze.5:16</R> <Bib>(del. Co)</Bib>; ǁאֹסִ֫פָהǁ <R>2Sa.12:8 +</R>  probably <R>Deu.32:23</R> (for MT ǁאַסְפֶּהǁ );  %%
+	 <G>3rd masculine plural</G> ǁיוֹסִפ֫וּןǁ <R>1Ki.19:2</R>;  %%
+	 <G>2nd masculine plural</G> ǁתּוֹסִ֫יפוּǁ <R>Isa.1:5 +</R> ; ǁתֹּסִפ֫וּןǁ <R>Gen.44:23 + 2 times</R>; ǁתֹּאסִפ֫וּןǁ <R>Exo.5:7</R> (per contracted <R>2Sa.6:1; Psa.104:29</R>, compare sub ǁאסףǁ ), etc.;  %%
+	 <G>Participle plural</G> ǁמוֹסִיפִיםǁ <R>Neh.13:18</R>;  %%
+	 <G>Infinitive construct</G> ǁהוֹסִיףǁ <R>Lev.19:25 + 3 times</R>;—  %%
+¬¬1.	 <M>add</M> ( = <b><G>Qal</G></b>) followed by <G>accusative</G> + ǁעַלǁ  <R>2Ki.20:6; Lev.5:16, 24; 27:31; Num.5:7; Job.34:37</R> (Elihu), <R>Psa.61:7; Pro.16:23; Eze.5:16</R> ( see: above), <R>Neh.13:18 + Deu.32:23</R>;  %%
+	 followed by <G>accusative</G> + ǁלְǁ <R>Gen.30:24; Pro.3:2; 9:11</R>;  %%
+	 followed by <G>accusative</G> + ǁאֶלǁ  <R>1Ki.10:7</R> (i.e. thou hast more wisdom and prosperity than is reported);  %%
+	 followed by <G>accusative</G> + ǁעִםǁ  <R>Pro.10:22</R>; compare ǁוְהוֹסַפְתִּ֫י עַל־כָּל־תְּהִלָּֽתְךָǁ <R>Psa.71:14</R> (i.e. increase); ǁוְהוֹסַ֫פְתִּי חכמה על כל־אשׁר־היה לְפָנַיǁ <R>Ecc.1:16</R> (|| ǁהִגְדַּ֫לְתִּיǁ ) (i.e. gain more); compare 2:9 (|| ǁוְגָדַ֫לְתִּיǁ ); ǁה׳ לכם תבואתוǁ <R>Lev.19:25</R> (i.e. yield more); ǁוַיּ֫וֹסֶף אַחְאָב לַעֲשׂוֹת לְהַכְעִים אֶת־יהוה … מִכֹּל וגו׳ǁ <R>1Ki.16:33</R> (<M>did more to provoke</M>);  %%
+	 <M>add to, increase</M> (followed by ǁעלǁ ) no <G>object</G> expr. ǁה׳ על־חטאתנוǁ <R>2Ch.28:13</R>; ǁה׳ על־אשׁמת ישׂראלǁ <R>Ezr.10:10</R>; ǁעליו אֵין להוס֔יףǁ <R>Ecc.3:14</R> (opposite to ǁלִגְרֹעַǁ ),<R> compare Deu.4:2; 13:1; 1Ki.12:11, 14; 1Ch.22:14; 2Ch.10:11, 14; Pro.30:6; Psa.115:14</R>;  %%
+	 followed by ǁאֶלǁ  (no other <G>object</G> expr.) <R>Eze.23:14</R>;  %%
+	 = <M>give in addition</M> ǁוְאֹסִפָה לךǁ <R>2Sa.12:8</R>; ǁמַה־יֹּסִיף לָךְǁ <R>Psa.120:4</R> (|| ǁמַה־יִּתֵּן לְךָǁ ); especially in phrase ǁכה יעשׂה אלהים (י׳) לך (לי) וכה יוסיףǁ <R>1Sa.3:17</R> <M>so may God do to thee and more also</M>, 14:44; 20:13; 25:22 <R>2Sa.3:9</R> ( ǁוכה יוסיף לוǁ ), v 35; 19:14 <R>1Ki.2:23; 2Ki.6:31; Rut.1:17</R>;  %%
+	 <G>subject</G> heathen gods <R>1Ki.19:2; 20:10</R>;  %%
+	 with <G>accusative</G> ǁה׳ אֹמֶץǁ <M>add strength</M> = grow stronger <R>Job.17:9, compare Pro.1:5; 9:9; Ecc.1:18</R> , also <R>Isa.1:5; Pro.16:21</R>;  %%
+	 also, where <G>subject</G> different from indirect <G>object</G> <R>Pro.10:27</R> ( ǁיראת י׳ יוסיף ימיםǁ ), 19:4; 23:28;  %%
+	 = <M>multiply</M> ǁה׳ עליכם כָּכֶם אלף פעמיםǁ <R>Deu.1:11 compare 1Ch.21:3</R>; ǁוְיוֹסֵף י׳ אלהיךָ אל־העם כָּהֵם וְכָהֵם מֵאָה פְעָמִיםǁ <R>2Sa.24:3</R>; compare ǁוַיֹּסֶף י׳ את־כל־אשׁר לְאִיּוֹב לְמִשְׁנֶהǁ <R>Job.42:10</R>.  %%
+¬¬2.	  %%
+¬¬¬a.	 followed by <G> infinitive</G> (with or without ǁלְǁ ) <M>add to do</M> = <M>do again</M> or <M>more</M> (in Hex only JE &amp; D); + ǁעוֹדǁ  <R>Gen.8:21; 18:29; 37:5, 8; Exo.10:29; 14:13; Num.25:13; Deu.3:26; 17:16; 19:20; 28:68; Jdg.9:37; 20:28; 1Sa.3:6; 18:29</R> (increase), 23:4; 27:4 (Ketiv), <R>2Sa.2:22; 5:22; 7:20</R> (<G>infinitive</G> om. in || <R>1Ch.17:18), 14:10; 18:22; 2Ki.24:7; Amo.7:8, 13; 8:2; Isa.8:5; 10:20; 23:12; 51:22; Nah.2:1; Zep.3:11; Jer.31:12; Eze.36:12; Psa.10:18; 77:8; 78:17</R>;<G> infinitive</G> om. <R>Pro.19:19; 1Ch.17:18</R>; ǁעוֹדǁ  om. <R>Gen.4:2, 12; 8:10; 44:23; Exo.5:7; 8:25; 9:28, 34; 10:28; Num.22:19, 25; Deu.13:12; 18:16; 25:3; Jos.7:12; 23:13; Jdg.2:21; 3:12; 4:1; 10:6, 13; 13:1; 20:22, 23; 1Sa.3:8, 21; 9:8; 19:8; 20:17; 2Sa.3:34; 7:10; 24:1; 2Ki.21:8; Isa.1:13; 7:10; 24:20; Hos.9:15; 13:2; Amo.5:2; 1Ch.17:9; 2Ch.28:22; 33:8; Job.27:1; 29:1; Psa.41:9; Lam.4:15, 16, 22; Jon.2:5</R>;<G> infinitive</G> om. <R>Exo.11:6; Deu.25:3; Job.20:9; 34:32</R> (Elihu), 38:11; 40:5, 32 <R>Joe.2:2</R>; compare also ǁה׳ עֲבוֹדǁ <R>Num.22:26</R> i.e. <M>went on further</M>.  %%
+¬¬¬b.	 followed by <G>Imperfect</G> with ǁוַ·ǁ (of past time) <R>Gen.25:1; 1Sa.19:21; Est.8:3; Job.36:1</R> (Elihu), <R>Dan.10:18</R>; + ǁעוֹדǁ  <R>Gen.38:5; Jdg.11:14; 1Ch.14:13</R>.  %%
+¬¬¬c.	 followed by <G>Imperfect</G> asynd. <Bib>(Ges : 120, 1 b, 2b)</Bib> ǁלא תוסיפי יקראו־לָךְǁ <R>Isa.47:1, 5</R>; ǁאוסיף אֲבַקְשֶׁנּוּ עוֹדǁ <R>Pro.23:35</R>; ǁלא אוסיף עוֹד אֲרַחֵם אֶת־בֵּית ישׂראלǁ <R>Hos.1:6</R>; ǁלא יוסיף יָבֹא־בך עודǁ <R>Isa.52:1</R>.  %%
+~
+Summ@Word=j.bz.ab=<H3130-יוֹסֵף=Joseph=N:N-PR-M>=<H3084-יְהוֹסֵף=Joseph=N:N-PR-M>= ǁיוֹסֵףǁ      212 and  ǁיְהוֹסֵףǁ  «n.pr.m.» (“he adds”, “increases”)%%
+	1) elder son of Jacob and Rachael%%
+	2) a man of Issachar%%
+	3) a son of Asaph%%
+	4) one of those who took strange wives%%
+	5) a priest %%
+£Full@Word=	@Strong= : H3130, H3084=  	@OS= ǁיוֹסֵףǁ  <יוֹסֵף>   	@Full=  ǁיוֹסֵףǁ  <יוֹסֵף> ; ǁיְהוֹסֵףǁ <יְהוֹסֵף> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3130=]ǁיוֹסֵףǁ (_) and [H3084=]ǁיְהוֹסֵףǁ (<R>Psa.81:6</R> see: <Bib>Ges : 53, 3, R. 7)</Bib>. <G>proper name masculine</G> ((<M>he adds, increases</M>, see ǁיוספיהǁ (_);  %%
+	—on n.pr<G>of a place</G> in Palmyrene <i><Trlit>Yšap’arḁ</Trlit></i> (Egyptian form, = ǁיוסף אלǁ ) see: <Bib>Mey : vi, 8 WMM : 162)</Bib>)—  %%
+¬¬1.	 elder son of Jacob and Rachel;  %%
+¬¬¬a.	 as an inividual <R>Gen.30:24</R> ((name explanation v 23 (E) from ǁאָסַףǁ  = <M>take away</M>, but v 24 (J) from ǁיָסַףǁ  <M>add</M>)) + 155 times Gen, chiefly in narrative of JE, also poem 49:22, 26 and, depenent on this, <R>1Ch.5:1, 2</R>; P only 35:24; 37:2a; 41:46; 46:19, 20, 27; 47:5, 7, 11; 48:3; also <R>Exo.1:5, 6 (P) , v 8 13:19 Jos.24:32</R> (all E), <R>1Ch.2:2; Psa.105:17</R>.  %%
+¬¬¬b.	 as founder of a tribal division ǁמַטֵּה יו׳ǁ ( = Manasseh) <R>Num.13:11</R>; usually ǁבְּנֵי־יו׳ǁ 1:32 ( = Ephraim), commonly = Ephraim and Manasseh 1:10; 26:28, 37; 34:23 <R>Jos.14:4; 16:1, 4; 17:14 , 16; 18:11, compare 24:32 1Ch.7:29</R>, but also of E. Jordan Israel (where half Manasseh settled) <R>Num.36:1</R> = ǁמַטֵּה בני יו׳ǁ v 5; compare ǁחֲצִי שֵׁבֶט מנשׂה בֶּן־יוֹסֵףǁ 32:33 compare 36:12, and <R>Jos.17:1, 2</R>; ǁבֵּית יו׳ǁ (Manasseh and Ephraim) 17:17 (so <G>originally</G> v 14 according to Di), 18:5 <R>Jdg.1:22, 23, 35</R>, occupying the great central region of Palestine; <R>2Sa.19:21; 1Ki.11:28</R>; ultimately =  %%
+¬¬¬c.	 the northern kingdom <R>Amo.5:6; Zec.10:6</R> (|| ǁבֵּית יְהוּדָהǁ ) <R>Obad.18</R> (|| ǁבית יעקבǁ ); so ǁיוֹסֵףǁ  alone <R>Amo.5:15; 6:6; Deu.27:12; 33:13, 16; Eze.37:16, 19; 47:13; 48:32</R>; ǁבְּנֵי יַעֲקֹב ויוסףǁ <R>Psa.77:16</R>; ǁאֹהֶל יוֹסֵףǁ 78:67 (|| ǁשֵׁבֶט אֶפְרַיִםǁ ).  %%
+¬¬¬d.	 = entire nation <R>Psa.80:2</R> (|| ǁישׂראלǁ ); so ǁיְהוֹסֵףǁ 81:6 (|| <LAbr>id.</LAbr>)  %%
+¬¬2.	 a man of Issachar <R>Num.13:7</R>.  %%
+¬¬3.	 a son of Asaph <R>1Ch.25:2, 9</R>.  %%
+¬¬4.	 one of those who took strange wives <R>Ezr.10:42</R>.  %%
+¬¬5.	 a priest <R>Neh.12:14</R>.  %%
+~
+Summ@Word=j.ca.ac=<H4148-מוּסָר=discipline=H:N-M>=<H4561=מֹסָר=instruction=H:N-M>= ǁמוּסָרǁ      «n.m.» “discipline” (of the moral nature), “chastening”, “correction” %%
+£Full@Word=	@Strong= : H4148, H4561=  	@OS= ǁמוּסָרǁ  <מוּסָר>   	@Full=  ǁמוּסָרǁ  <מוּסָר> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4148=]ǁמוּסָרǁ  <G>noun masculine</G> <R>Pro.15:10</R> <M1>discipline</M1> (of the moral nature), <M1>chastening, correction</M1>;— ǁמ׳ǁ <R>Jer.2:30 + 31 times(Eze.5:15</R> del. Co);  %%
+	 <G>construct</G> ǁמוּסַרǁ <R>Deu.11:2 + 14 times(for Job.12:18</R> see ǁאסרǁ ); suffix ǁמוּסָרִיǁ <R>Pro.8:10</R>; ǁמוּסָֽרְךָǁ <R>Isa.26:16</R>; ǁמֹסָרָםǁ <R>Job.33:16</R> (for [H4561=]ǁמֻסָרָםǁ Di);—  %%
+¬¬1.	  %%
+¬¬¬a.	 <M>discipline, correction</M>, of God, <R>Deu.11:2</R> ǁמוּסַר י׳ǁ the <M>discipline</M> of GOD (of Y.’s wonders, as exercising a disciplinary, educating influence upon Israel, compare Dr); ǁלקח מ׳ǁ <R>Jer.17:23; 32:33; 35:13; Zep.3:2, 7; Psa.50:17; Job.33:16; 36:10</R>;  %%
+	 ǁמ׳ בְּלִמָּתִיǁ the <M>correction</M> of (i.e. which leadeth to) my shame <R>Job.20:3</R>.  %%
+¬¬¬b.	 ǁמ׳ הבלים עֵץ הוּאǁ the <M>discipline</M> of unreal gods is wood (is like themselves, destitute of true moral force) <R>Jer.10:8</R>; <R>Eze.5:15</R> = <M>warning example</M> (?) Ew Sm (|| ǁשְׁמָמָהǁ  ; del. LXX Co).  %%
+¬¬¬c.	 in Proverbs, <M>discipline</M> in the school of wisdom: ǁחכמה ומ׳ǁ 1:2, 7; 23:23;  %%
+	 ǁמ׳ חכמהǁ <M>discipline of wisdom</M> 15:33; ǁמ׳ הַשְׂכֵּלǁ 1:3; ǁתוכחות מ׳ǁ 6:23;  %%
+	 ǁהָבִיאָה לַמּ׳ לִבֶּ֑ךָǁ 23:12 <M>applicable thy mind to discipline;</M> ǁקבּל מ׳ǁ 19:20; ǁלקח מ׳ǁ 1:3; 8:10; 24:32 (compare Jer.above); ǁקנה מ׳ǁ 23:23; ǁשׁמע מ׳ǁ 8:33; 19:27; ǁשׁמר מ׳ǁ 10:17; ǁאהב מ׳ǁ 12:1; ǁהחזק במ׳ǁ 4:13; the revrese ǁשׂנא מ׳ǁ 5:12; ǁפרע מ׳ǁ 13:18; 15:32; ǁבזה מ׳ǁ 1:7;  %%
+	 ǁבאין מ׳ǁ <M>for lack of discipline</M> 5:23 (|| ǁבְּרֹב אִיַּלְתּוֹǁ );  %%
+	 ǁמ׳ אֱוִלִים אִוֶּלֶתǁ 16:22 <M>the discipline of fools is folly;</M> of paternal discipline, correction, Pr. 1:8; 4:1; 13:1.  %%
+¬¬2.	 more severely, <M>chastening, chastisement:</M>  %%
+¬¬¬a.	 of God, ǁמ׳ יהוהǁ <R>Pro.3:11</R> <M>chastening of Yahweh;</M> ǁמ׳ שַׁדַּיǁ <R>Job.5:17</R>; ǁמוּסָֽרְךָǁ <R>Isa.26:16</R> ǁמ׳ שְׁלוֹמֵנוּ עָלָיוǁ <R>Isa.53:5</R> <M>chastisement of</M> (i.e. leading to) <M>our peace was upon him;</M> ǁלקח מ׳ǁ <R>Jer.2:30; 5:3; 7:28</R>; ǁמ׳ אַכְזָרִיǁ <R>Jer.30:14</R> <M>chastisement of a cruel one</M>, MT, but read ǁמוּסָר א׳ǁ <M>cruel chastisement</M>, Gf and especially Gie; ǁאני מ׳ לְכֻלָּםǁ <R>Hos.5:2</R> <M>I am a chastisement for them all</M>.  %%
+¬¬¬b.	 of man, <R>Pro.15:5; 23:13</R>; ǁשִׁחֲרוֹ מ׳ǁ 13:24; ǁשֵׁבֶט מ׳ǁ 22:15; ǁמ׳ אוילǁ 7:22 <M>chastisement of a fool;</M> ǁמוּסָר רָעǁ 15:10 <M>grievous chastisement</M>. †(incl. all refs)%%
+~
+Summ@Word=j.cb.ac=<H4150=מוֹעֵד=meeting=H:N-M>= ǁמוֹעֵדǁ      «n.m.» “appointed time”, “place”, “meeting”%%
+	1) “appointed time”%%
+	2) “appointed meeting”%%
+	3) “appointed place”%%
+	4) “appointed sign”, “signal”%%
+	5) “tent of meeting” %%
+£Full@Word=	@Strong= H4150=  	@OS= ǁמוֹעֵדǁ  <מוֹעֵד>   	@Full=  ǁמוֹעֵדǁ  <מוֹעֵד> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4150=]ǁמוֹעֵדǁ (_) <G>noun masculine</G> <R>Psa.102:14</R> <M1>appointed time, place, meeting</M1>; ǁמ׳ǁ <R>Exo.9:5 + 183 times</R>; ǁמֹעֵדǁ <R>Deu.31:10</R>; ǁמוֹעֲדוֹǁ <R>Num.9:2 + 2 times</R>; ǁמֹעֲדוֹǁ <R>Lam.2:6 + 3 times + 5 times sfs. </R>;  %%
+	 <G>plural</G> ǁמוֹעְדִיםǁ <R>Dan.12:7 + 6 times</R>; ǁמֹעְדִיםǁ <R>Zec.8:19; 1Ch.23:31</R>; ǁמוֹעֲדוֹתǁ <R>2Ch.8:13</R>;  %%
+	 <G>construct</G> ǁמוֹעֲדֵיǁ <R>Lev.23:2 + 6 times</R>; ǁמֹעֲדֵיǁ <R>Lev.23:44 ; sfs. </R> ǁמוֹעֲדַיǁ <R>Eze.44:24</R>; ǁמֹעֲדֵיכֶםǁ <R>Num.15:3 + 6 times sfs </R>;—  %%
+¬¬1.	 <M>appointed time:</M>  %%
+¬¬¬a.	 in general with prefix ǁלְǁ , <M>at an</M> or <M>the appointed time</M> <R>Gen.18:14; Exo.13:10 (J) , Exo.23:15; 34:18; Jos.8:14</R> (all JE), <R>Gen.17:21; 21:2 (P) , 1Sa.9:24; 13:8</R> (after ǁאשׁרǁ insert either ǁאָמַרǁ  LXX Targum or ǁשָׂםǁ Dr), v 11 <R>2Ki.4:16, 17; Hab.2:3; Dan.8:19; 11:27, 29, 35</R>;  %%
+	 ǁלמ׳ דודǁ <M>at the time appointed</M> with David <R>1Sa.20:35</R> (Thes SS <M>place appointed</M>); with prefix ǁבְּǁ <R>Hos.2:11; Lev.23:4; Num.9:2, 3, 7, 13; 28:2 (P) </R>; with ǁמִןǁ  <R>2Sa.20:5</R>;  %%
+	 ǁעֵד עֵת מ׳ǁ 24:15 <M>unto the time appointed</M> (but doubtful, see: Dr); with verbs ǁבא מ׳ǁ <R>Psa.102:14</R>; ǁלקח מ׳ǁ 75:3; ǁשׂים מ׳ǁ <R>Exo.9:5 (J) </R>; ǁהעביר המ251ǁ <R>Jer.46:17</R>; the stork ǁידעה מ׳ǁ <R>Jer.8:7</R> <M>knows her appointed time;</M> ǁמ׳ צאתךǁ <R>Deu.16:6</R> <M>time of thy going forth</M> (from Egypt).  %%
+¬¬¬b.	 in particular<R> (compare Exo.13:10; 23:15; 34:18</R>), <M>sacred season</M>, RV usually <M>set feast</M> or <M>appointed season</M> (wider than ǁחַגǁ  , which was only a feast celebrated by <M>a pilgrimage</M>), ǁמ׳ǁ ( ǁימיǁ ) ǁיוֹםǁ  ǁ (i.e. <M>festivals</M>) <R>Hos.9:5; 12:10; Lam.2:7, 22</R>;  %%
+	 <G>singular indefinite</G> 1:4; of the feast of booths <R>Deu.31:10</R>; || ǁחג חדשׁ שׁבתǁ <R>Hos.2:13</R>; || ǁשׁבתǁ <R>Lam.2:6</R>;  %%
+	 usually <G>plural</G> ǁמ׳ יהוהǁ <R>Lev.23:2, 4, 37, 44 (P) , 2Ch.2:3; Ezr.3:5</R>; with sfs. referring to GOD <R>Lev.23:2 (P) </R>; ǁבּמ׳ǁ <R>Num.15:3; 29:39 (P) , Eze.36:38; 46:9</R>; ǁקרית מ׳ǁ <M>city of our solemnities</M> (sacred seasons) <R>Isa.33:20</R>; ǁלמ׳ טוביםǁ <R>Zec.8:19</R>; || ǁשׁבתותǁ <R>Eze.44:24</R>; || ǁחדשׁיםǁ <R>Isa.1:14; 1Ch.23:31; 2Ch.8:13; 31:3; Neh.10:34</R>; || ǁחגיםǁ <R>Eze.46:11</R>; ǁחגים חדשׁיםǁ <R>Eze.45:17</R>; || ǁראשׁי חָדְשֵׁכֶםǁ <R>Num.10:10 (P) </R>.—<M>Notes</M>. It is most probable that in <R>Gen.1:14 (P) </R>, where ǁמ׳ǁ || ǁאֹתֹתǁ , the reference is to the sacred seasons as fixed by the moon’s appearance; and so also ǁעשׂה ירח למ׳ǁ <M>he made the moon for sacred seasons</M> <R>Psa.104:19</R>, although many Lexx. &amp; Comm. refer these to the <M>seasons</M> of the year.— ǁלמועד מועדים וחציǁ <R>Dan.12:7</R> <M>for a set time, times, and a half</M> = 3 1/2 appointed times = half the prophetic week of years, compare <Bib>Br : 453 f.</Bib>— ǁויאכלו את המ׳ǁ they ate throughout the <M>sacred season</M> (of <Trlit>Maṣṣoth</Trlit>) <R>2Ch.30:22</R> AV RV, but Thes SS Be Ke Öt they ate <M>the offerings of the sacred season;</M> LXX ǁוַיְכַלּוּǁ .  %%
+¬¬2.	 <M>appointed meeting:</M> ǁבֵּית מ׳ לְכָל־חַיǁ <R>Job.30:23</R> <M>house of meeting for every living</M> (of She’ol); ǁקְרִאֵי מ׳ǁ <R>Num.16:2 (P) </R> <M>called to the assembly</M> = ǁקְרִאֵי הָעֵדָהǁ ; ǁקרא עלי מ׳ǁ <R>Lam.1:15</R> <M>called a festal meeting against me;</M> ǁבקרב מ׳ǁ <R>Psa.74:4</R> <M>in the midst of thine assembly;</M> ǁהַר מוֹעֵדǁ <R>Isa.14:13</R> <M>mount of meeting</M> or <M>assembly</M> (of the gods; the mountain of the gods in the extreme north, the oriental Olympus, Persian <i><Trlit>Alborg</Trlit></i>, Hindu <i><Trlit>Meru</Trlit></i>, Babylon. <i><Trlit>Arallû</Trlit></i>, compare <Bib>Len : ii, ch. ix)</Bib>.  %%
+¬¬3.	 <M>appointed place:</M>  %%
+¬¬¬a.	 the temple, || ǁשֻׂכּוֹǁ <R>Lam.2:6</R>, ǁנוּגֵי ממ׳ǁ <M>afflicted</M> (and driven) <M>from the place of assembly</M> <R>Zep.3:18</R> (compare <Bib>Br : 225)</Bib>.  %%
+¬¬¬b.	 synagogues, ǁכָּל־מוֹעֲדֵי־אֵל בָּאָרֶץǁ <M>all the appointed places of</M> <i><Trlit>Ēl</Trlit></i> <M>in the land</M> <R>Psa.74:8</R> = ǁבֵּית וַעַדǁ <LAbr>Sota</LAbr> 9:15.  %%
+¬¬4.	 <M>appointed sign, signal</M>, <R>Jdg.20:38</R>.  %%
+¬¬5.	 ǁאֹהֶל מוֹעֵדǁ <M>tent of meeting</M> (of God with his people: see ǁיָעַדǁ  <G>Niphal</G> <b>1</b>); the sacred tent of the Exodus (see ǁאֹהֶלǁ  <b>3</b>) <R>Exo.33:7; Num.12:4; Deu.31:14 (E) , Num.11:16 (J) </R>; often in P, as <R>Exo.27:21; 29:4; Lev.1:1, 3; Jos.18:1; 19:51 , etc. (131 times) </R>; elsewhere only <R>1Sa.2:22</R>b (om. LXX ), <R>1Ki.8:4 = 2Ch.5:5, 1Ch.6:17; 9:21; 23:32; 2Ch.1:3, 6, 13</R>.  %%
+~
+Summ@Word=j.cb.af=<H5129=נוֹעַדְיָה=Noadiah=N:N-PR-M + N:N-PR-F>= ǁנוֹעַדְיָהǁ      «n.pr.» (“meeting with Yah”)%%
+	1) «m.» Levite, cotemp. Ezra%%
+	2) «f.» a prophetess hostile to Nehemiah %%
+£Full@Word=	@Strong= H5129=  	@OS= ǁנוֹעַדְיָהǁ  <נוֹעַדְיָה>   	@Full=  ǁנוֹעַדְיָהǁ  <נוֹעַדְיָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5129=]ǁנוֹעַדְיָהǁ  <G>proper name</G> ((<M>meeting with Yah</M>))—<b>  %%
+¬¬1.	 <G>masculine</G></b> Levite, cotemp. Ezra <R>Ezr.8:33</R>.<b>  %%
+¬¬2.	 <G>feminine</G></b> a prophetess hostile to Nehemiah <R>Neh.6:14</R>. †(incl. all refs) %%
+~
+Summ@Word=j.cc.ac=<H3262-יְעוּאֵל=Jeuel=N:N-PR-M>=<H3273-יְעִיאֵל=Jeiel=N:N-PR-M>= ǁיְעוּאֵלǁ     ,  ǁיְעִיאֵלǁ ,  ǁיְעִו֯אֵלǁ  «n.pr.m.»%%
+	1) son of Zerah%%
+	2) %%
+	a) a companion of Ezra%%
+	b) a chief of the Reubenites%%
+	c) Levites%%
+	d) one of those who took strange wives%%
+		%%
+	3) %%
+	a) man of Gibeon, ancestor of Saul%%
+	b) one of David’s heroes%%
+	c) the  ǁסוֹפֵרǁ  (q.v.) of King Uzziah%%
+	d) a Levite%%
+		 %%
+£Full@Word=	@Strong= : H3262, H3273=  	@OS= ǁיְעוּאֵלǁ  <יְעוּאֵל>   	@Full=  ǁיְעוּאֵלǁ  <יְעוּאֵל> ; ǁיְעִו֯אֵלǁ <יְעִואֵל> ; ǁיְעִיאֵלǁ <יְעִיאֵל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3262=]ǁיְעוּאֵלǁ  , [H3273=]ǁיְעִיאֵלǁ , ǁיְעִו֯אֵלǁ <G>proper name masculine</G>  %%
+¬¬1.	 ǁיְעוּאֵלǁ  son of Zerah <R>1Ch.9:6</R>, LXX <Gk>Επειηλ</Gk> A LXX L <Gk>Ιεηλ</Gk>.  %%
+¬¬2.	 ǁיְעִיאֵלǁ :  %%
+¬¬¬a.	 a companion of Ezra <R>Ezr.8:13</R>, LXX L <Gk>Ιειηλ</Gk>.  %%
+¬¬¬b.	 a chief of the Reubenites <R>1Ch.5:7</R>, LXX <Gk>Ιωηλ</Gk>.  %%
+¬¬¬c.	 Levites, LXX <Gk>Ιωηλ, Ιειηλ</Gk>, etc.:  %%
+¬¬¬¬(1)	 <R>1Ch.15:18, 21; 16:5; 2Ch.20:14</R>;  %%
+¬¬¬¬(2)	 <R>2Ch.35:9</R>.  %%
+¬¬¬d.	 one of those who took strange wives <R>Ezr.10:43</R>, LXX <Gk>Ιαηλ, Ιειηλ</Gk>, etc.  %%
+¬¬3.	 ǁיעואלǁ Ketiv, ǁיְעִיאֵלǁ Qere:  %%
+¬¬¬a.	 man of Gibeon, ancestor of Saul <R>1Ch.9:35</R>, LXX <Gk>Ιηλ, Ιε(ι)ηλ</Gk>.  %%
+¬¬¬b.	 one of David’s heroes 11:44, LXX <Gk>(Ι)εια</Gk>, A LXX L <Gk>Ιειηλ</Gk>.  %%
+¬¬¬c.	 the ǁסוֹפֵרǁ (<LAbr>q.v.</LAbr>) of King Uzziah <R>2Ch.26:11</R>, LXX <Gk>Ιειηλ</Gk>.  %%
+¬¬¬d.	 a Levite 29:13 A LXX L <Gk>Ιειηλ</Gk>. †(incl. all refs) %%
+~
+Summ@Word=j.cg.ab=<H3277=יָעֵל=goat=H:N-M>=[ ǁיָעֵל_Iǁ     ] «n.[m.]» “mountain-goat” %%
+£Full@Word=	@Strong= H3277=	@OS= ǁיָעֵל_Iǁ  <יָעֵל_I>   	@Full=  ǁיָעֵל_Iǁ  <יָעֵל_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3277=]ǁיָעֵל_Iǁ   <G>noun masculine</G> <M1>mountain-goat </M1>((Late Hebrew <LAbr>id.</LAbr>; Targum ǁיְעֵילָאǁ , Syriac <Syriac>ܝܰܥܠܴܐ</Syriac> (<i><Trlit>ya˓lo</Trlit></i>); Arabic <Arab>وَعَلٌ</Arab>, <Arab>وَعْلٌ</Arab> (<i><Trlit>wa˓alun, wa˓lun</Trlit></i>); Assyrian <i><Trlit>ya’ilu</Trlit></i> <Bib>Dl : 53 (but Hpt : i. 170, Jäger : ib. 465)</Bib>; Ethiopic <AbyssinicaSIL>ውዕላ</AbyssinicaSIL> (<i><Trlit>wə˓əlā</Trlit></i>) see: <Bib>Hom : 280)</Bib>)—<G>plural</G> ǁיְעֵלִיםǁ <R>Psa.104:18</R> (|| ǁשְׁפַנִּיםǁ ); ǁצוּרֵי תַיּ׳ǁ <R>1Sa.24:3</R>; ǁיַעֲלֵי־סָ֑לַעǁ <R>Job.39:1</R> (|| ǁאַיָּלוֹתǁ ; compare ǁיַעֲלָה_Iǁ   ). †(incl. all refs) %%
+~
+Summ@Word=j.cp.ac=<H3309=יָפִיעַ=Japhia=N:N-PR-L + N:N-PR-M>= ǁיָפִיעַǁ      «n.pr.pers.» et «loc.»%%
+	1) «n.pr.m.»%%
+	a) a king of Lachish%%
+	b) a son of David%%
+		%%
+	2) «n.pr.loc.» on border of Zebulun %%
+£Full@Word=	@Strong= H3309=  	@OS= ǁיָפִיעַǁ  <יָפִיעַ>   	@Full=  ǁיָפִיעַǁ  <יָפִיעַ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3309=]ǁיָפִיעַǁ  <G>proper name of a person</G> et <G> of a place</G><b>  %%
+¬¬1.	 <G>proper name masculine</G> </b>((compare Sabean ǁיפעאלǁ <Bib>Hal : 150)</Bib>)—  %%
+¬¬¬a.	 a king of Lachish <R>Jos.10:3</R>, LXX <Gk>Ιεφθα</Gk>, A LXX L <Gk>Ιαφ(α)ιε</Gk>.  %%
+¬¬¬b.	 a son of David <R>2Sa.5:15</R> ( LXX <Gk>Ιεφιες</Gk>, LXX L <Gk>Ναφεθ</Gk>) = <R>1Ch.3:7</R> ( LXX <Gk>Ιανουε</Gk>, A <Gk>Ιαφιε</Gk>, LXX L <Gk>Αχικαμ</Gk>) = 14:6 ( LXX <Gk>Ιανουου</Gk>, A <Gk>Ιαφιε</Gk>, LXX L <Gk>Ιαβεγ</Gk>).<b>  %%
+¬¬2.	 <G>proper name of a place</G></b> on border of Zebulun <R>Jos.19:12</R>, perhaps = modern <i><Trlit>Yâfa</Trlit></i>, 1/2 hour from Nazareth, <Bib>Rob : ii. 343 f</Bib>, but LXX <Gk>φαγγαι</Gk>, A <Gk>Ιαφαγαι</Gk>; LXX L <Gk>Ιαφφιε</Gk>. †(incl. all refs) %%
+~

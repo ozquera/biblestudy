@@ -1,0 +1,533 @@
+Summ@Root=		 n.gg.aa=<H5414=נָתַן=to give=H:V>= ǁנָתַןǁ  «vb.» “give”, “put”, “set”%%
+	@stem=Qal 1917%%
+	1) “give”%%
+	2) “Put”, “set”%%
+	3) “Make”, “constitute”%%
+		%%
+	@stem=Niph.%%
+	1) “be given”%%
+	2) “Be put”, “set”%%
+		%%
+	@stem=Hoph.%%
+	1) %%
+	a) “be given”, “bestowed”%%
+	b) = “be given” to one for wife%%
+			%%
+	2) “be put” upon%%
+		 %%
+£Full@Word=	@Strong= H5414=  	@OS= ǁנָתַןǁ  <נָתַן>   	@Full=  ǁנָתַןǁ  <נָתַן> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H5414=]ǁנָתַןǁ (_) <G>verb</G><M1> give, put, set </M1>((Ecclus ǁנתןǁ 44:19 + often; %%
+	 OHeb ǁנתן־יהוǁ <G>proper name masculine</G> <Bib>Lzb : 327</Bib>; Late Hebrew = BH; %%
+	 Phenician ǁיתןǁ , ǁנתןǁ in <G>proper noun</G> ǁמתנתǁ , etc., <Bib>Lzb : 292, 327</Bib>; Assyrian <i><Trlit>nadânu</Trlit></i> <Bib>Dl : 450</Bib> (rarely <i><Trlit>ittan</Trlit></i> <Bib> ib. 488 : )</Bib>; %%
+	 Zinj. ǁנתןǁ , also in <G>proper noun</G>, <Bib>Lzb : 327 Cook : 84</Bib>; %%
+	 Nabataean <G>Imperfect</G> ǁינתןǁ , and <G>proper noun</G>; %%
+	 Palmyrene, also <G>proper noun</G> <Bib>Lzb : Cook : </Bib>; %%
+	 Targum <G>Imperfect</G> ǁיִתֵּןǁ , <G>Infinitive</G> ǁמִתַּןǁ ; Sabean ǁנתןǁ <Bib>Hal : 154</Bib>, <i><Trlit>Liḥ</Trlit></i> <G>proper noun</G> ǁנתנבעלǁ [North-&amp;Sem. form] <Bib>DHM : 80, 35</Bib>; Chr Palmyrene Aramaic <Syriac>ܢܬܢ</Syriac> (<i><Trlit>ntn</Trlit></i>) (rare) <Bib>Schwally : 58</Bib>; %%
+	 Syriac <G>Imperfect</G> <Syriac>ܢܶܬܶܠ</Syriac> (<i><Trlit>netel</Trlit></i>), <G>Infinitive</G> <Syriac>ܡܶܬܰܠ</Syriac> (<i><Trlit>metal</Trlit></i>) <Bib>Lindberg : 93 f.</Bib>, but Mandean ǁנתןǁ <Bib>Nö : 52)</Bib>);— %%
+¬Qal 	 <G> </G> below <G>Perfect</G> ǁנ׳ǁ <R>Gen.24:53 +</R> ; %%
+	 <G>2nd masculine singular</G> ǁנָתַ֫תָּǁ <R>Jdg.15:18 +</R> , ǁנָתַ֫תָּהǁ <R>Gen.3:12 +</R> , ǁתַּתָּהǁ <R>2Sa.22:41</R> (defended as vulg. form with aphaer. of ǁנ׳ǁ by <Bib>Th Ges : Lgb. 139 Ew : 195 b Kö : . 300 De</Bib> <R>Psa.18:41</R> et al.; more likely: textual error for ǁנָתַתָּהǁ (so || <R>Psa.18:41</R>) <Bib>Ol : 89 Sta : 127 b Ges : 19 i (hesitantly), Klo Bu Löhr HPS</Bib>, compare Hup-Now <R>Psa.18:41</R>); %%
+	 <G>2nd feminine singular</G> ǁנָתַתְּǁ <R>Eze.16:33, 36</R>, ǁנָתַתְּיǁ v 18, suffix ǁנְתַתִּיהוּǁ v 19; %%
+	 <G>1st singular</G> ǁנָתַ֫תִּיǁ <R>Jdg.1:2 +, etc.; </R>%%
+	 <G>Imperfect</G> ǁיִתֵּןǁ <R>Gen.43:14 +</R> , ǁוַיִּתֵּןǁ 15:10 +; %%
+	 suffix <G>3rd masculine singular</G> ǁיִתְּנֶ֫נּוּǁ <R>Lev.5:24; Ecc.2:21</R>; %%
+	 <G>1st singular</G> ǁאֶתֵּןǁ <R>Gen.12:7 +</R> ; %%
+	 <G>1st p. plural</G> ǁנִתֵּןǁ 34:21 +, ǁנִתַּן־ǁ <R>Jdg.16:5 , etc.; </R>%%
+	 <G>Imperative masculine singular</G> ǁתֵּןǁ <R>2Ki.4:42 +</R> , ǁתֶּן־ǁ <R>Gen.14:21</R>, ǁתְּנָהǁ <R>1Sa.2:15 +</R> , suffix ǁתְּנֵ֫הוּǁ <R>Neh.1:11; 1Ch.21:22</R>, ǁתְּנֶנָּהǁ <R>1Sa.21:10</R>; %%
+	 <G>feminine singular</G> ǁתְּנִיǁ <R>Gen.30:14 +</R> , ǁתֵּ֑נִיǁ <R>Isa.43:6</R>; %%
+	 <G>masculine plural</G> ǁתְּנוּǁ <R>Gen.34:8 +</R> ; %%
+	 <G>Infinitive absolute</G> ǁנָתוֹןǁ <R>Deu.15:10 +</R> , ǁנָתֹןǁ <R>Num.21:2 +</R> ; %%
+	 <G>construct</G> ǁנְתֹןǁ 20:21, ǁנְתָן־ǁ <R>Gen.38:9</R>, ǁלְתִתֵּןǁ <R>1Ki.6:19</R> (but read ǁלָתֵתǁ so <Bib>Ol : 224 d Ges : 66 i</Bib> Benz), ǁתתןǁ also 17:14 Ketiv (Qere ǁתֵּתǁ )—less likely: these forms retained by <Bib>Ew : 238 c Kö : . 305</Bib>;— ǁתֵּתǁ <R>Gen.4:12 +</R> , especially ǁלָתֵתǁ 15:7 +, ǁלָתֵת־ǁ <R>Jdg.21:18</R>, ǁלָתֶת־ǁ <R>Exo.5:21</R> (so Ginsb, van d. H. ǁלָתֵת־ǁ , compare also Kings in <Bib>Kö : . 304 f.)</Bib> +; suffix ǁתִּתִּיǁ <R>Gen.29:19 +</R> , ǁתִּתְּךָǁ <R>Deu.15:10 +, etc.; </R>%%
+	 <G>Participle</G> ǁנֹתֵןǁ <R>Jdg.21:18 +, etc.; </R>—  %%
+¬¬1.	 <M>give:</M>  %%
+¬¬¬a.	 = give personally, deliver or hand to, with <G>accusative of thing</G>+ ǁלǁ <G>personal</G> <R>1Sa.10:4; 22:10; 2Ki.22:10; Lev.5:16 (P) 22:14 (H) Rut.4:7 +</R>  often; in trade <R>Pro.31:24</R>; ǁאֶל־ǁ <G>personal</G> <R>Gen.21:14 (E) , Jer.3:8; Lev.15:14 +</R>  often; explicitly ǁנ׳ בְּיַדǁ <R>Deu.24:1, 3</R> (bill of divorce); %%
+	 with <G>accusative of a thing</G> alone <R>Jdg.5:25</R>.  %%
+¬¬¬b.	 = <M>bestow</M> upon, with <G>accusative of thing</G>+ ǁלǁ <G>personal</G> <R>Gen.24:53 (J) 20:16 (E) </R>1:29 (P) + often; an understanding heart <R>1Ki.3:9, 12</R>, blessing <R>Deu.12:15</R>, mercy 13:18,<R> compare Jer.16:13; 42:12</R>; strength <R>Deu.8:18; Psa.68:36</R>; the sabbath <R>Exo.16:29 (J) Eze.20:12</R>; = procure for ( ǁלְǁ ) one <R>1Sa.17:10; 1Ki.21:7</R>; ǁיִתֵּן לָכֶם רַחֲמִים לִפְנֵיǁ <R>Gen.43:14 (J) </R> <M>he will give you compassion in the eyes of</M> the man (compare also <b>2 b</b>, <b>3 b</b>); give persons 46:18, 25 (P); of Levites given to ( ǁלְǁ ) Aaron and his sons <R>Num.3:9</R> compare 8:19, to GOD 8:16 compare 18:6 (all P); especially of GOD ’s giving land to Abr. and his descendants <R>Gen.15:18; 26:4 (J) 17:8 (P) Exo.6:8</R> (P; + ǁמוֹרָשָׁהǁ  ) + often (<G>participle</G> in this sense 37 times Deu.), + ǁלִרִשְׁתָּהּǁ <R>Deu.3:18 +</R> ; ǁאַל־תִּתֵּן לַנָּשִׁים תֵילֶ֑ךָǁ <R>Pro.31:3</R>; + ǁמִןǁ  of source ǁנָתַתִּי מִמֶּנָּה לְךָ בֵּןǁ <R>Gen.17:16 (P) </R>;  %%
+¬¬¬c.	 <G>accusative</G> alone <R>Psa.61:6; Ecc.12:7</R> ( ǁרוּחַǁ  ); give something to ( ǁלǁ ) one for ( ǁלǁ ) sthg., in some capacity, ǁאֶת־כָּל־אֶחָיו נ׳ לוֹ לַעֲבָדִיםǁ <R>Gen.27:37 +</R> ; probably also ǁנ׳ בְּבָרוּתִי רֹאשׁǁ <R>Psa.69:22</R> <M>they gave, as my food, gall</M> ( ǁבְּǁ essentiae), compare above ǁבְּǁ <b>7 c</b>, <Bib>Hup-Now : ad loc.</Bib>; %%
+	 <G>accusative</G> +<G> infinitive</G> ǁנ׳־לִי לֶחֶם לֶאֱכֹל וּבֶגֶד לִלְבּשׁǁ <R>Gen.28:20 (J) , compare Exo.16:15 (P) , Neh.9:15, 20</R>; ǁלֹא נ׳ לָכֶם לֵב לָדַעַת וְעֵינַיִם לִרְאוֹת וְאָזְנַיִם לִשְׁמֹעַǁ <R>Deu.29:3</R>. Especially with <M>give</M> woman to ( ǁלǁ ) man as ( ǁלǁ ) wife, <R>Gen.29:28 (E) , 34:8, 12 (J), Jos.15:16, 17 (JE) , = Jdg.1:12, 13 +</R> ; without 2nd ǁלǁ <R>Gen.29:19 (E) , Gen.38:26; Exo.2:21 (J) , Gen.34:9, 14, 16 (P) , Jdg.15:2, 6 +</R> ; %%
+	 with <G>accusative</G> alone, <R>Gen.29:26 (E) , 1Sa.25:44</R>.  %%
+¬¬¬d.	 of (gracious) bestowals of various kinds: <M>give</M> = grant, send rain, ǁגִּשְׁמֵיכֶםǁ <R>Lev.26:4 (H) </R>, ǁמְטַר־אַרְצְכֶםǁ <R>Deu.11:14</R>, ǁמָטָר עַל־אַרְצְךָǁ <R>1Ki.8:36 , etc.; </R>also of sending plague of hail <R>Exo.9:23 (E) </R>; send herbage ( ǁעֵשֶׂבǁ  ) in ( ǁבְּǁ ) your field for ( ǁלְǁ ) your cattle <R>Deu.11:15</R>; grant a remnant to ( ǁלְǁ ) Judah <R>Jer.40:11</R>; %%
+	 ǁוְנָתַתִּי לְךָ אֶת־נַפְשְׁךָ לְשָׁלָלǁ 45:5 <M>and I will grant thee thy life as spoil;</M> grant revenge (<G>accusative</G>) to ( ǁלְǁ ) the king on ( ǁמִןǁ  ) Saul, etc. <R>2Sa.4:8</R>, compare ǁהָאֵל הַגֹּתֵן נְקָמוֹת לִיǁ <R>2Sa.22:48 = Psa.18:48</R>; other gifts <R>Jdg.15:18</R> ( ǁבְּיַדǁ ), <R>1Sa.1:11</R> ( ǁלְǁ ), <R>Rut.4:13</R>.  %%
+¬¬¬e.	 <M>grant</M> a request, ǁשְׁאֵלָהǁ  <R>1Sa.1:17, 27; Est.5:3; Psa.106:15</R> (+ ǁלǁ <G>personal</G>), ǁבַּקָּשָׁהǁ  <R>Ezr.7:6</R>, ǁתַּאֲוָהǁ  <R>Pro.10:24</R>, ( ǁרָשָׁעǁ  ) ǁמַאֲוַיֵּיǁ <R>Psa.140:9</R>, ǁתִּקְוָהǁ <R>Job.6:8</R>, ǁמִשְׁאֲלֹת לִבֶּ֑ךָǁ <R>Psa.37:4</R>, compare ǁיִתֵּן י׳ לָכֶם וּמְצֶאןָ מְנוּחָהǁ <R>Rut.1:9</R>. Especially  %%
+¬¬¬f.	 ǁמִי יִתֵּןǁ <M>who will give</M> or <M>grant</M>, in expressions of wish = O that (I had! etc.; = Assyrian <i><Trlit>mannu inamdin</Trlit></i> <Bib>Jäger : ii. 279)</Bib>, especially (9 times) Jb.: with <G>accusative</G> ǁמִי־יִתֵּן עֶרֶבǁ <R>Deu.28:67 compare v 67, Job.14:4; Psa.14:7 = 53:7, 55:7; Jer.9:1</R>; %%
+	 with 2 <G>accusative</G> ǁכָּל־עַם י׳ נְבִיאִיםǁ <R>Num.11:29 (JE) </R>, literally <M>who will make all GOD ’s people prophets?</M><R> compare Jer.8:23</R>; %%
+	 with <G>accusative</G> + ǁךְּǁ , ǁמִי יִתֶּנְךָ כְאָח לִיǁ <R>Son.8:1, compare Job.29:2</R>; %%
+	 with <G>accusative</G> + ǁבְּǁ , ǁאֶת־הָעָם הַזֶּה בְּיָדִיǁ <R>Jdg.9:29</R> <M>O that this people were in my charge!</M> with <G>accusative</G> + ǁלְǁ <R>Job.31:35</R>, literally <M>who will give to me</M> ( ǁלִיǁ ) one hearing me? also ǁמִי יִתְּנֵנִיǁ <R>Isa.27:4</R> where suffix apparently = ǁלִיǁ ; %%
+	 with <G> infinitive</G> ǁמִי יִתֵּן מוּתֵנוּǁ <R>Exo.16:3 (P) , so 2Sa.19:1</R>, ǁמִי יִתֵּן אֱלוֹהַּ דַּבֵּרǁ <R>Job.11:5</R>; %%
+	 with <G>imperfect</G> ǁתָּבוֹא שֶׁאֱלָתִיǁ <R>Job.6:8</R> <M>O that my request might come to pass!</M> 14:13; 31:31; %%
+	 <G>imperfect</G> + ǁוְǁ 19:23; with perfect ǁיָדַעְתִּיǁ 23:3 <M>O that I knew!</M> ( + ǁוְאֶמְצָאֵהוּǁ ); %%
+	 with perfect <G>consecutive</G> <R>Deu.5:26</R>.  %%
+¬¬¬g.	 <M>permit</M>, with <G>accusative</G> +<G> infinitive</G>, ǁלֹא־נְתַתִּיךָ לִנְגֹּעַ אֵלֶיהָǁ <R>Gen.20:6 (E) , compare 31:7 (E) Exo.3:19 (J) Num.20:21; 21:23 (JE)  +</R>  often; om. ǁלְǁ <R>Job.9:18</R>; %%
+	 with ǁלǁ <G>personal</G> +<G> infinitive</G> <R>2Ch.20:10</R>, also ǁלֹא כֵן נ׳ לְךָ י׳ǁ <R>Deu.18:14</R> <M>not thus hath</M> GOD <M>permitted to thee;</M> ǁאִם־אֶתֵּן שְׁנָת לְעֵינָ֑י וגו׳ǁ <R>Psa.132:4; Pro.6:4</R>; %%
+	 <M>give thyself</M> ( ǁלְǁ ) <M>no rest</M> <R>Lam.2:18</R>, <M>give him</M> ( ǁלְǁ ) <M>no rest</M> <R>Isa.62:6</R>.  %%
+¬¬¬h.	 = ascribe glory, etc. (<G>accusative</G>) to ( ǁלְǁ ) God <R>1Sa.6:5; Job.36:3</R>, especially <G>imperative</G> <R>Jer.13:16; Ezr.10:11; Psa.68:35</R> compare 115:1 (so ǁהָבוּǁ , see ǁיהבǁ <b>4</b>); to man <R>1Sa.18:8</R>; unseemliness ( ǁתִּפְלָהǁ  ) to God <R>Job.1:22</R>.  %%
+¬¬¬i.	 = applicable, devote heart to seek out, <G>accusative</G> +<G> infinitive</G> <R>Ecc.1:13, 17; 8:9 , 16; Dan.10:12</R>, ǁנ׳ לֵב לְǁ <R>Ecc.7:21</R> = attend to; conversely ǁאֶת־כָּל־זֶה נָתַתִּי אֶל־לִבִּיǁ <R>Ecc.9:1</R> = <M>all this I set before my mind</M>, 7:2; %%
+	 also (with <G>subject</G> diff. from <G>indirect object</G>) ǁמָה אֱלֹהַי נֹתֵן אֶל־לִבִּי לַעֲשׂוֹתǁ <R>Neh.2:12</R> compare 7:5.  %%
+¬¬¬j.	 = employ, devote money (<G>accusative</G>) ǁעַל־עֲבֹדַת אֹהֶל מוֹעֵדǁ <R>Exo.30:16 (P) </R>.  %%
+¬¬¬k.	 <M>give</M> offerings, ǁלְי׳ǁ <R>Num.18:12 (P) </R>, ǁתְּרוּמַת י׳ǁ <R>Exo.30:15 (P) </R>, compare give spoil to ( ǁלְǁ ) GOD <R>Deu.20:14</R> ( GOD <G>subject</G>); ǁמִיָּֽדְךָ נָתַנּוּ לָ֑ךְǁ <R>1Ch.29:14</R>; offering to ( ǁלְǁ ) idols <R>Eze.6:13</R>; especially to Moloch <R>Lev.20:2, 4</R>, to pass through fire to ( ǁלǁ ) M 18:21, etc.  %%
+¬¬¬l.	 = consecrate, dedicate to ( ǁלְǁ ) GOD <R>1Sa.1:11; Exo.22:29 (E) </R>.  %%
+¬¬¬m.	 <M>give</M> a sign or wonder, <G>accusative</G> <R>1Ki.13:3, 5</R>, + ǁלְǁ <G>personal</G> <R>Jos.2:12 (JE) </R>, with <G>reflexive</G> ǁלְǁ <R>Exo.7:9 (P) </R>, alm. = display, exhibit; compare ǁנָֽתְנוּ הֲדָרֵךְǁ <R>Eze.27:10</R> <M>they set forth, exhibit</M> thy splendour; ǁכִּי יִתֵּן בַּכּוֹס עֵינוֹǁ <R>Pro.23:31</R> <M>when it sheweth its sparkle in the cup</M>.  %%
+¬¬¬n.	 = pay, wages (<G>accusative</G>, + suffix), ǁנ׳ שְׂכָרִיǁ <R>Gen.30:18 (E) </R> <M>he hath paid my hire</M>, <R>Exo.2:9 (E) Deu.24:15, compare Isa.61:8</R>; %%
+	 + ǁלǁ <G>personal</G> <R>Jer.22:13</R>; a price, ǁנ׳ מִכְרָםǁ <R>Num.20:19 (JE) </R>, ǁוַיִּתֵּן שְׂכָרָהּǁ <R>Jon.1:3</R>, i.e. paid his fare, passage-money; money (as) price ( ǁמחירǁ ) <R>1Ki.21:2</R>, compare ǁנ׳ כֶּסֶף הַשָּׂדֶהǁ <R>Gen.23:13 (P) </R>; pay money for ( ǁבǁ ) something <R>Deu.14:26</R>; wealth for ( ǁבǁ ) love <R>Son.8:7;</R> tax or rent, with <G>accusative of thing</G>+ ǁלǁ <G>personal</G> <R>Gen.47:24 (J) </R>; fine ( with <LAbr>id.</LAbr>) <R>Exo.21:32 (E) Deu.22:29</R>, <G>accusative</G> om. v 19, compare ǁוְנָתַן בִּפְלִלִיםǁ <R>Exo.21:22</R> (see: ǁפָּלִילǁ  ), ǁנ׳ שִׁבְתּוֹǁ v 19 (i.e. pay for his lost time), ǁנ׳פִּדְיוֹן נַפְשׁוֹǁ v 30 (pay redemption-money; all E), compare ǁוְנ׳ אִישׁ כֹּפֶר נַפְשׁוֹ לְי׳ǁ 30:12 (P); %%
+	 pay votive offering ( with <G>accusative</G> + ǁלǁ ) <R>Lev.27:23 (P) </R>; %%
+	 a wager ( with <G>accusative</G> + ǁלǁ ) <R>Jdg.14:12, 13</R>.  %%
+¬¬¬o.	 with ǁבְּǁ , <M>give</M> for ( ǁבǁ ) money = sell, ǁתְּנָה־לִּי אֶת־כַּרְמְךָ בְּכֶסֶףǁ <R>1Ki.21:6, compare Deu.2:28; 14:25; 1Ch.21:22</R>; %%
+	— ǁנ׳ǁ Eze.27 is trading term, but sometimes connexion obscure and text doubtful: <M>give</M> wares for ( ǁבְǁ ) 27:12 (but read probably ǁךǁ for ǁבǁ LXX Peshitta Co Berthol), v 13, 16 (del. 2nd ǁבǁ ), v 17, 19, 22 <Bib>(compare, further, Co Berthol and especially Sm)</Bib>; ǁנ׳ הַיֶּלֶד בַּוּוֹנָהǁ <R>Joe.4:3</R> (|| ǁמָכַרǁ  ); %%
+	 ǁבǁ instr., give ǁבַּגּוֹרָלǁ <M>by lot</M> <R>Jos.21:8</R>.  %%
+¬¬¬p.	 <M>give</M> instead of, exchange for, with ǁתַּחַתǁ  <R>Exo.21:23 (E) 1Ki.21:2, 6; Isa.43:4; 61:3</R>, ǁבְּעַדǁ <R>Job.2:4</R>.  %%
+¬¬¬q.	 give, i.e. lend, at interest, ǁכַּסְפּוֹ לֹא נ׳ בְּנֶשֶׁךְǁ <R>Lev.25:37; Psa.15:5</R>, so (<G>accusative</G> om.) <R>Eze.18:8, 13</R>.  %%
+¬¬¬r.	 = commit, entrust to, with <G>accusative</G> + ǁאֶל־ǁ <G>personal</G> <R>Exo.22:6, 9 (E) </R>, with ǁלǁ <G>personal</G> <R>Son.8:11, </R> with ǁבְּיַדǁ <R>Gen.30:35; 39:4, 8, 22</R> (all J), <R>2Sa.10:10</R>.  %%
+¬¬¬s.	 <M>give over</M>, deliver up, with <G>accusative</G> <R>Num.21:3 (JE) Jdg.20:13; 1Sa.11:12; 2Sa.14:7; 20:21; 1Ki.14:16; Hos.11:8</R> (|| ǁמִגֵּןǁ ), <R>Mic.5:2</R>; ǁנ׳ בָּנָיו פְּלֵיטִים וּבְנֹתָיו בַּשְּׁבִית לְמֶלֶךְ אֱמֹרִיǁ <R>Num.21:29 (JE) </R>; + ǁלǁ , ǁנ׳ פ׳ לַמָּוֶתǁ <R>Psa.118:18</R>; + ǁלִפְנֵיǁ <R>Deu.7:2, 23; 31:5 +</R>  (see <Bib>Dr : Deu. lxxxiii, 52</Bib>, and see: further <b>2 b</b> near the end); %%
+	 especially ǁנ׳ בְּיַדǁ , with <G>accusative</G>, <R>Num.21:34 (JE) Jos.2:24 (JE) Deu.2:24 +</R>  often  %%
+¬¬¬t.	 <M>yield</M> produce, fruit, etc., especially of land, ground, <R>Gen.4:12 (J) , Lev.25:19; 26:4, 20</R> (all H), <R>Deu.11:17; Isa.55:10</R> ( + ǁלǁ <G>personal</G>) <R>Zec.8:12; Psa.67:7; 85:13 compare Eze.36:8</R>; of tree <R>Eze.34:27; Lev.26:4, 20 (H) Psa.1:3</R>, + vine <R>Joe.2:22</R>, vine <R>Zec.8:12</R>; %%
+	 <G>absolute</G> root of righteous <M>yields</M>, ǁיִתֵּןǁ <R>Pro.12:12</R> according to De Str (doubtful; proposes to insert ǁפְּרִיǁ  ); Dy Kau Wild proposes ǁאֵיתָןǁ (as <R>Psa.74:15 , etc.), </R>compare as to sense Ew; other conjectures see: Now<R>; compare Num.20:8 (P) Zec.8:12; Son.1:12; 2:13; 7:14</R>.  %%
+¬¬¬u.	 = occasion, produce, ǁשֵׂכֶל טוֹב יִתֶּן־חֵ֑ןǁ <R>Pro.13:15</R> compare 29:15, ǁחֶרְדַּת אָדָם יִתֵּן מוֹקֵשׁǁ v 25 <M>trembling before man occasioneth a snare</M>. <b> see: </b> <M>requite</M> to ( ǁלְǁ ) a man, according to ( ǁךְּǁ ) character <R>1Ki.8:39 = 2Ch.6:30; Jer.17:10; 32:19; Psa.28:4</R> with ǁעַל־ǁ + ǁךְּǁ <R>Eze.7:9</R>; %%
+	 with ǁעַל־ǁ <G>personal</G> + <G>accusative</G> of sin 7:3, 4, 8; 23:49 (compare <b>2 b</b>).  %%
+¬¬¬w.	 = report, mention, ǁוַיִּתֵּן אֶת־מִסְפַּר … אֶל־הַמֶּלֶךְǁ <R>2Sa.24:9</R> <M>he reported the number unto the king;</M> ǁוָאֶתְּנָה לוֹ זְמָ֑ןǁ <R>Neh.2:6</R> <M>and I mentioned to him a time</M>.  %%
+¬¬¬x.	 = utter, usually with <G>accusative</G> ǁקוֹלǁ  , utter a sound, lift up the voice: <R>Jer.4:16</R> ( + ǁעַלǁ  <M>against</M>), 22:20; 48:34 <R>Lam.2:7</R>; in weeping, ǁוַיִּתֵּן אֶת־קֹלוֹ בִּבְבִיǁ <R>Gen.45:2 (E) </R>, ǁוַיִּבְכּוּǁ <R>Num.14:1 (P) </R>; %%
+	 + ǁלǁ <G>personal</G> <R>Pro.2:3</R> (|| ǁלַבִּינָה תִּקְרָאǁ ); of wisdom <R>Pro.1:20; 8:1</R> (|| ǁקראǁ ); of GOD , especially in thunder of theoph <R>Amo.1:2; 2Sa.22:14</R> (|| ǁיַרְעֵםǁ ), = <R>Psa.18:14, Jer.25:30; Joe.2:11</R>; of clouds <R>Psa.77:18</R>, the deep <R>Hab.3:10</R>; of young lion’s roaring <R>Amo.3:4; Jer.2:15</R>; of birds <R>Psa.104:12</R>; ǁקוֹלǁ  om., ǁנ׳ דָּוִד … לְהֹדֹת לְי׳ǁ <R>1Ch.16:7</R>; so of GOD ’s voice in thunder, ǁלְקוֹל תִּתּוֹǁ <R>Jer.10:13</R> (sc. ǁקוֹלוֹǁ ) <M>at the sound of his uttering</M> (his voice) = 51:16; ǁנ׳ בְּקוֹלǁ <R>Jer.12:8</R> ( + ǁעַל־ǁ <M>against</M>), of GOD <R>Psa.46:7</R>, ǁהֵן־יִתֵּן בְּקוֹלוֹ קוֹל עֹזǁ 68:34; ǁנ׳ǁ with other words, ǁאֹמֶרǁ  v 12 (of GOD ); %%
+	 of confession, (<G>accusative</G> + ǁלǁ <G>personal</G>) <R>Jos.7:19 (JE) Ezr.10:11</R>.  %%
+¬¬¬y.	 <M>give</M> = stretch out, extend, ǁוַיִּתֶּן־יָדǁ <R>Gen.38:28 (J) </R> <M>it put out a hand;</M> ǁוַיִּתֵּן צַמַּרְתּוֹ אֶל־בֵּין עֲבוֹתִיםǁ (read ǁעָבוֹתǁ  ) <R>Eze.31:10, 14</R> <M>and it stretched its top amid the clouds</M>.  %%
+¬¬¬z.	 combinations are: ǁיִתֵּן לְמַכֵּהוּ לֶחִ֑יǁ <R>Lam.3:30</R> (humiliation),<R> compare Isa.50:6</R>; ǁוַיִּתְּנוּ כָתֵף סֹרָ֑רֶתǁ <R>Zec.7:11</R> (of stubbornness), so <R>Neh.9:29</R> (|| ǁעָרְפָּם הִקְשׁוּǁ ); also ǁוַיִּתְּנוּ עֹרֶףǁ <R>2Ch.29:6</R> <M>gave</M>, i.e. <M>turned</M> (their) <M>back</M> (on GOD ; || ǁוַיַּסֵּבּוּ פְנֵיהֶם מִמִּשְׁכַּן י׳ǁ ); of compact, ǁתְּנָה אֶת־יָדֶ֑ךָǁ <R>2Ki.10:15</R> compare v 15, so ǁמִצְרַיִם נָתַנּוּ יָדǁ <R>Lam.5:6</R>; %%
+	 of submission, ǁנָֽתְנָה יָדָהּǁ <R>Jer.50:15</R> = <M>she</M> (Babyl.) <M>hath surrendered;</M> ǁתְּנוּ יָד לְי׳ǁ <R>2Ch.30:8</R> = <M>submit to</M> GOD ; more explicitly, ǁנ׳ יָד תַּחַת שְׁלֹמֹהǁ <R>1Ch.29:24</R>; ǁנ׳ מָקוֹם לְǁ <R>Jdg.20:36</R> <M>give place to</M> (retire before); %%
+	 of sexual relation, ǁאֶל־אֵשֶׁת … לֹא־תִתֵּן שְׁכָבְתְּךָ לְזָ֑רַעǁ <R>Lev.18:20 (H) </R>, ǁוַיִּתֵּן אִישׁ בָּךְ אֶת־שְׁכָבְתּוֹǁ <R>Num.5:20 (P) </R>, so ( ǁבְּכָל־בְּהֵמָהǁ ) <R>Lev.18:23 (H) </R>, compare 20:15 (H).— ǁיִתֵּןǁ is taken impers. = ‘es giebt,’ <M>there is, there are</M>, in <R>Job.37:10; Pro.10:24; 13:10</R> by <Bib>De, citing Ew : 295 d , Now</Bib> <R>Pro.13:10</R> Str Frankenb (in translated, dubious in note), <Bib>Bae : Jb in ; but improbable Kau Pro.Di Jb , so Hi Bu Du</Bib> (on <R>Job.37:10</R>), reading ǁיֻתַּןǁ ; compare <Bib>Kö : § 324 d β</Bib>.  %%
+¬¬2.	 <M>Put, set</M>, nearly = ǁשִׂיםǁ , and sometimes || with it:  %%
+¬¬¬a.	 literally, (especially often in Eze.P); %%
+	 with <G>accusative</G> + ǁעַל־ǁ <M>on</M>, ring on hand <R>Gen.41:42 (E) , compare Eze.16:11</R>, helmet on head <R>1Sa.17:38</R>, also <R>Jer.27:2; 28:14</R> (in <G>figurative</G>), <R>1Ki.12:4, 9</R> (in <G>figurative</G>), 18:23 (|| ǁשִׂיםǁ ), <R>Exo.12:7</R> (<G>accusative</G> om.), compare 25:12, 26, 30 + often P; %%
+	 with ǁעַל־ǁ = <M>above</M> <R>Exo.25:21; 26:34 (P) </R>, = <M>for</M>, ǁנ׳ גֹּרָלֹת עַל־ǁ <R>Lev.16:8 (P) </R>, <M>cast lots for;</M> = <M>against</M> <R>Eze.26:8</R>; %%
+	 with ǁאֶל־ǁ <M>into:</M> ark into cart <R>1Sa.6:8</R>, <M>put</M> one in the stocks <R>Jer.29:26</R> (also with ǁעַל־ǁ 20:2), in prison 37:18; 38:11,<R> compare Exo.25:16; 28:30 (P) </R>; %%
+	 <M>put</M> water upon ( ǁעַל־ǁ ) sthg. <M>into</M> ( ǁאֶל־ǁ ) vessel <R>Num.19:17</R>; %%
+	 = <M>toward</M> ǁוַיִּתֵּן פְּנֵי הַצֹּאן אֶל־עָקֹדǁ <R>Gen.30:40</R> (J del. Ol Di et al. ); with ǁבְּǁ , cup into hand <R>Gen.40:13 (E) , compare Jdg.7:16</R>, also <R>Gen.41:48 (E) , compare 1Ki.7:51, Gen.1:17 (P) , 9:13 (P), 2Ki.19:18, Jer.27:8</R>, ǁנ׳ בֶּעָפָר פֶּהǁ <R>Lam.3:29</R> (in <G>figurative</G>), ǁנָתַתִּי שִׁפְחָתִי בְּחֵיקֶ֑ךָǁ <R>Gen.16:5 (J) </R>, ǁוְנָתַתָּה בְאָזְנוֹ וּבַדֶּלֶתǁ <R>Deu.15:17</R> <M>and thou shalt put</M> (the awl) <M>into his ear and into the door</M> (pin his ear to the door); put disease into one <R>Deu.7:15</R> (|| ǁשִׂיםǁ ); inflict blemish ( ǁמוּםǁ  ) on ( ǁבְּǁ ), <R>Lev.24:19, 20</R>; ǁוּכְתֹבֶת קַעֲקַע לֹא תִתְּנוּ בָּכֶםǁ 19:28; with ǁבְּǁ + ǁלְǁ , ǁשֶׂרֶט לָנֶפֶשׁ לֹא תִתְּנוּ בִּבְשַׂרְכֶםǁ v 28 (all H); %%
+	 with ǁלִפְנֵיǁ <M>before, in front of, set food before</M> one, <R>2Ki.4:43, 44; compare Zec.3:9; Eze.3:20; Exo.30:6; 40:5, 6</R> (all P); with ǁבֵּיןǁ  <M>between</M>, <R>Exo.30:18; 40:17 (P) </R>; with ǁלְǁ , ǁמִגְרָעוֹת נ׳ לַבַּיִת סָבִיבǁ <R>1Ki.6:6</R> <M>he put ledges to the house;</M> with other preps. ǁהָאִשָּׁה אֲשֶׁר נָתַתָּ עִמָּדִיǁ <R>Gen.3:16 (J) </R>, <M>the woman whom thou hast set at my side</M>,<R> compare Exo.31:6</R> ( ǁנ׳ אִתּוֹǁ ; <G>figurative</G> of association, assistance); with ǁלִקְרַאתǁ <R>Gen.15:10 (J) </R>, <M>lay</M> each piece <M>to meet</M> its fellow; he set the sea ǁמִכֶּתֶף הַבַּיִתǁ <R>1Ki.7:39</R>; %%
+	 with ǁהǁ <G>of a place</G> put money ǁשָׁמָּהǁ <M>into it</M> <R>2Ki.12:10</R>, so of water <R>Exo.30:18 (P) </R>, compare 40:7 ( ǁשָׁםǁ  ); %%
+	 with 2 <G>accusative</G> ǁנ׳ אוֹתוֹ בֵּית הַכְּלוּאǁ <R>Jer.37:4</R> compare v 15; %%
+	 <M>put, place</M>, <G>absolute</G> <R>Exo.40:8</R> (P; || ǁשִׂיםǁ , compare 26:32); %%
+	 <M>set up</M>, ǁאֶבֶן מַשְׂכִּית בְּǁ <R>Lev.26:1</R> (H; || ǁהֵקִיםǁ ); %%
+	 + ǁלְǁ <G>personal</G>, <M>lay snare for me</M> <R>Psa.119:110</R> (in <G>figurative</G>).  %%
+¬¬¬b.	 <G>figurative</G>, in many phrase: with ǁעַלǁ  , <M>put my spirit upon him</M> <R>Isa.42:1</R>, reproach <M>upon</M> one <R>Jer.23:40</R>, blessing on Mt. Gerizim, etc., <R>Deu.11:29</R>, curses on enemies 30:7; impose tax upon <R>Neh.10:33 compare 2Ki.23:33</R>;  %%
+	 ǁנָתַן הוֹד עַלǁ <M>put majesty upon</M> one <R>1Ch.29:25; Dan.11:21; Num.27:20</R> (P; ǁמֵהוֹדǁ <R>; compare Psa.21:6</R>); so also perhaps <R>Psa.8:2</R> <M>hast set thy majesty upon</M> (over) <M>the heavens</M>, compare Peshitta Vulgate Targum (read ǁנָתַתָּהǁ for ǁתְּנָהǁ , Hup De Pe Bae et al.; other views see: in Thes Ew Ol Now Che We Du);  %%
+	 = <M>above</M>, ǁוּנְתָֽנְךָ עֶלְיוֹן עַל־כָּל־גּוֹיֵי הָאָרֶץǁ <R>Deu.28:1</R> compare 26:19;  %%
+	 put (sthg.) <M>over</M> mouth <R>Mic.3:5</R> (i.e. stop one’s mouth, by a gift);  %%
+	 = <M>against</M> ǁנ׳ מָצוֹר עַל־ǁ <R>Eze.4:2</R> (siege), compare v 2b; with ǁאֶל־ǁ , ǁוָאֶתְּנָה אֶת־פָּנַי אֶל־אֲדֹנָי … לְבַקֵּשׁǁ <R>Dan.9:3</R>; with ǁבְּǁ , words into mouth <R>Deu.18:18; Jer.1:9, compare 1Ki.22:23</R>; wisdom into heart, or person, <R>1Ki.10:24; Exo.31:6; 36:1, 2</R> (all P),<R> compare Psa.4:8</R>; set peace in earth <R>Lev.26:6 (H) </R>; (the idea of) perpetuity ( ǁעוֹלָםǁ  ) in heart <R>Ecc.3:11</R>; a purpose, ǁוּלהוֹרֹת נ׳ בְּלִבּוֹǁ <R>Exo.35:34 (P) </R>; ǁוְנָתַתִּי אֶת־יָדִי בְּמִצְרַיִםǁ <R>Exo.7:4 (P) </R>; ǁאַל־תִּתֵּן דָּם נָקִי בְּקֶרֶב עַמְּךָǁ <R>Deu.21:8</R>; ǁוַיִּתֵּן חִנּוֹ בְּעֵינֵיǁ <R>Gen.39:21 (J) </R>, <M>and he put his favour in the eyes of the prison-keeper</M> (made the keeper favourable to him),<R> compare Exo.3:21; 11:3; 12:36</R> (all E; compare also <b>1 b</b>, <b>3 b</b>);  %%
+	 with ǁבְּǁ <G>personal</G> = <M>against</M>, in phrase <M>set my face against</M>, oppose <R>Eze.14:8; 15:7; Lev.17:10; 20:6</R> (both H); with ǁבֵּיןǁ  , = <M>put</M>, i.e. <M>make</M> a covenant <M>between</M> <R>Gen.17:2 (P) , compare Lev.26:46 (H) </R>; ǁנ׳ אֶרֶץ לִפְנֵיכֶםǁ i.e. place at your disposal <R>Deu.1:8, 21</R> compare 2:36;  %%
+	 <M>set</M> ordinances, etc., before, ǁלִפְנֵיǁ (for observance), <R>1Ki.9:6; Jer.26:4; 44:10; Dan.9:10</R>; blessings and cursings (for choice) <R>Deu.30:1, 15, 19</R>;  %%
+	 ǁנ׳ דֶּרֶךְ בְּרֹאשׁ פ׳ǁ <M>set</M> or <M>place</M> one’s <M>way upon his head</M>, i.e. requite him, <R>Eze.9:10; 11:21; 16:43; 22:31</R> compare 17:19, also <R>1Ki.8:32 = 2Ch.6:23 +</R>  (compare <b>1 v</b>); ǁלָתֵת נִקְמַת י׳ בְּמִדְיָןǁ <R>Num.31:3</R> <M>to set the vengeance</M> of GOD <M>upon Midian;</M> ǁנ׳ ב׳ǁ <R>Psa.50:20</R> = <M>set in</M>, i.e. <M>impute to</M> (usually ǁשִׂים ב׳ǁ ).  %%
+¬¬¬c.	 <M>set, appoint</M>, with <G>accusative</G> + ǁעַל־ǁ <M>over</M>, GOD <M>hath set a king over you</M> <R>1Sa.12:13 compare Gen.41:41 (E) </R>;  %%
+	 with ǁעַל־ǁ <M>on</M>, ǁנ׳ ישֵׁב עַל־כִּסְאִיǁ <R>1Ki.1:48</R>;  %%
+	 with ǁבְּǁ <M>in</M> = over, <R>1Ch.12:9; Neh.13:4</R>; with ǁלְǁ , <i><Trlit>Nethînîm</Trlit></i> ǁלַעֲבֹדָהǁ <R>Ezr.8:20</R>;  %%
+	 with <G>accusative</G> alone, idol-priests <R>2Ki.23:5</R>, prophet <R>Jer.1:5</R> (2 <G>accusative</G>), leader <R>Num.14:4</R>; one instead of ( ǁתַּחַתǁ  ) another <R>1Ki.2:35</R>.  %%
+¬¬¬d.	 = assign, designate, with ǁלְǁ : God <M>hath assigned</M> victim-flesh to ( ǁלǁ ) you, in order to bear sins of people <R>Lev.10:17, compare Num.18:8</R> (both P); cities for ( ǁלǁ ) flight of man-slayer <R>Num.35:6 (P) </R>; ǁנָתַתִּי לָכֶם עַל־הַמִּזְבֵּחַ לְכַפֵּרǁ <R>Lev.17:11 (H) </R>.  %%
+¬¬3.	 <M>Make, constitute</M>,  %%
+¬¬¬a.	 with 2 <G>accusative</G>, ǁוְנָתַתִּי נְעָרִים שָׂרֵיהֶםǁ <R>Isa.3:4</R> <M>and I will make boys their princes</M>,<R> compare Gen.17:5; Exo.7:1</R> (both P), <R>Psa.18:33</R> (less likely: ǁוַיַּתֵּרǁ in || <R>2Sa.22:33), 39:6; 69:12; 135:12 , etc.; + </R> ǁבֵּיןǁ  <R>Jos.22:25 (P) </R>;  %%
+	 + ǁאֶל־ǁ <G>personal</G> ǁוְנָתַתִּי אֶת־כָּל־אֹיְבֶיךָ אֵלֶיךָ עֹרֶףǁ <R>Exo.23:27 (E) </R>, <M>and I will make all thine enemies unto thee a back</M>, i.e. make them shew thee their back, flee from thee, so with ǁלְǁ <R>Psa.18:41 = 2Sa.22:41</R>.  %%
+¬¬¬b.	 with <G>accusative</G> + ǁלְǁ , ǁוְנָתַתִּי אֶת־יְרוּשָׁלַיִם לְגַלִּיםǁ <R>Jer.9:10</R> <M>and I will make Jerusalem into ruin-heaps</M>,<R> compare Deu.28:13; Isa.42:24; Gen.17:6, 20; 48:4; Num.5:21; Jos.17:3</R> (all P) +; ǁנ׳ פ׳ לְרַחֲמִים לִפְנֵיǁ <R>1Ki.8:50</R> <M>make</M> persons an object of <M>compassion before</M> (in the eyes of), so <R>Neh.1:11; Psa.106:46; Dan.1:9</R> (compare also <b>1 b</b>, <b>2 b</b>);  %%
+	 + ǁלְǁ <G>personal</G> <M>for</M> (especially Je.), ǁוּנְתַתִּים לִזְוָעָה לְכֹל מַמְלְכוֹת הָאָרֶץǁ <R>Jer.15:4</R> <M>and I will make them a terror for all kingdoms of the earth</M>, compare 24:9; 29:18; 34:17.  %%
+¬¬¬c.	 with <G>accusative</G> + ǁךְּǁ , ǁוְאֵת הָאֲדָזִים נ׳ כַּשִּׁקְמִיםǁ <R>1Ki.10:27</R> <M>and the cedars he made like the sycomores</M>, i.e. as common, = <R>2Ch.1:15, compare 1Ki.16:3; Eze.28:6; Lev.26:19 (H) , Rut.4:11</R>; ǁוַיִּתֵּן אֹתָנוּ כִּמְרַגְּלִיםǁ <R>Gen.42:30 (E) </R>, i.e. regarded, treated us as spies, but ins. ǁבַּמִּשְׁמָרǁ LXX Ol Di Ball Holz,— ǁאַל־תִּתֵּן אֶת־אֲמָֽתְךָ לִפְנֵי בַת בְּלִיַּעַלǁ <R>1Sa.1:16</R> difficult, (notwithstanding <R>Job.3:24; 4:19</R>), read probably ǁךְּǁ (HPS), or ǁלְǁ , for ǁלִפְנֵיǁ .  %%
+¬¬¬d.	 rarely with <G>accusative</G> alone: ǁוּמִבְּנֵי יִשׂ׳ לֹא נ׳ שְׁלֹמֹה עֶבֶדǁ <R>1Ki.9:22</R> <i>and of the sons of Israel Sol. made no slave</i>, but read probably ǁלְמַם עֹבֵדǁ (as v 21; LXX A <Gk>εἰς πράγμα</Gk> om. B LXX L; compare Klo Benz), ǁוָאֶתֵּן עֲלֵיהֶם קְהִלָּהǁ <R>Neh.5:7</R> <M>and I made</M> (held) <M>over their case a</M> great <M>assembly; make a decree</M>, ǁחֹקǁ  , <R>Psa.148:6</R>; perhaps also ǁוַתִּתֵּן אֹתֹת בְּפַרְעֹהǁ <R>Neh.9:10</R> <M>and thou didst perform signs</M> and wonders <M>against Pharaoh</M>, etc. (compare ǁשִׂים אוֹתֹת בְּǁ <R>Exo.10:2; Psa.78:43</R>).  %%
+¬Niphal 	 below <G>Perfect</G> ǁנִתַּןǁ <R>Isa.9:5 +</R> ;  %%
+	 <G>3rd feminine singular</G> ǁנִתְּנָהǁ <R>Gen.38:14 +</R> ;  %%
+	 <G>2nd masculine plural</G> ǁוְנִתַּתֶּםǁ <G>consecutive</G> <R>Lev.26:25</R>;  %%
+	 <G>1st p. plural</G> ǁנִתַּ֫נּוּǁ <R>Ezr.9:7</R>;  %%
+	 <G>Imperfect</G> ǁיִנָּתֵןǁ <R>Exo.5:18 +</R> , ǁיִנָּ֫תֶן לוֹǁ <R>2Ch.2:13</R> (Gi see: d. H. ǁיִנָּ֫תֶן־לוֹǁ ); Ptcp. ǁנִתָּןǁ <R>2Ki.22:7</R>;  %%
+	 <G>Infinitive absolute</G> ǁהִנָּתֹןǁ <R>Jer.32:4; 38:3</R>;  %%
+	 <G>construct</G> ǁלְהִנָּתֵןǁ <R>Est.3:14; 8:13</R>;—  %%
+¬¬1.	 <M>be given</M> to (usually with ǁלǁ <G>personal</G>):  %%
+¬¬¬a.	 = bestowed upon <R>Jos.24:33 (E) , Eze.11:15</R> ( + ǁלְמוֹרָשָׁהǁ ), 33:24 ( + <LAbr>id.</LAbr>), <R>Job.15:19; Eze.16:34; Num.26:62 (P) , Isa.9:5</R>, portion from sacrifice <R>Lev.10:14 (P) </R>, glory <R>Isa.35:2</R>, birthright <R>1Ch.5:1</R>, freedom <R>Lev.19:20 (H) </R>.  %%
+¬¬¬b.	 <M>given</M> to one ( ǁלǁ ) for wife ( ǁלǁ ) <R>Gen.38:14 (J) , 1Sa.18:19</R>.  %%
+¬¬¬c.	 <M>provided</M>, usually with ǁלǁ <R>Exo.5:16, 18 (J) ; 1Sa.25:27; 2Ki.25:30 = Jer.52:34, Isa.33:16; Neh.13:10</R>; ǁנ׳ מֵרֹעֶה אֶחָדǁ <R>Ecc.12:11</R> <M>they are given from one shepherd</M> (i.e. words of wise) according to Ew De Hi-Now Rüetschi;  %%
+	 Wild underst. <G>subject</G> of <M>compilers</M>.  %%
+¬¬¬d.	 = entrusted to <R>Jer.13:20 compare 2Ch.2:13</R>; with ǁעַל־יָדָםǁ <R>2Ki.22:7</R>, ǁבְּיַדǁ <R>2Ch.34:16</R>.  %%
+¬¬¬e.	 = be given into the power of (usually with ǁבְּיַדǁ ), especially of city (kg., people) given into the hand of foe <R>2Ki.18:30</R> ( + ǁאֶת־ǁ <G>accusative</G>), 19:10 = <R>Isa.36:15; 37:10, Jer.21:10 + 18 times Jer. Lev.</R>; Chr Dn; earth into hand of wicked <R>Job.9:24</R>; in good sense <R>Gen.9:2 (P) </R>; delivered to death ( ǁלǁ ), unto lower world ( ǁאֶל־ǁ ), <R>Eze.31:14</R>;  %%
+	 <M>given to us</M> ( ǁלǁ ) <M>for devouring</M> ( ǁלǁ ) 35:12; ǁחֶרֶב נ׳ǁ <R>Eze.32:20</R> <M>delivered to the sword</M> (del. LXX Peshitta Co Sgfr Toy);  %%
+	 <G>absolute</G>, of ǁצָבָאǁ  , <R>Dan.8:12</R> ( et al. <M>was appointed</M>, see: especially Dr), 11:6.  %%
+¬¬¬f.	 of request, <M>be granted</M> to ( ǁלǁ ), <R>Est.2:13; 5:3</R> ( ǁבַּקָּשָׁהǁ  ), v 6; 7:2; 9:12 (all ǁשְׁאֵלָהǁ  ), compare 7:3 ( ǁבִּשְׁאֵלָהǁ , ǁבְּבַקָּשָׁהǁ ).  %%
+¬¬¬g.	 = be permitted <R>Est.9:13</R> ( +<G> infinitive</G>).  %%
+¬¬¬h.	 = be issued, published (of royal decree), <G>absolute</G> <R>Est.3:5, 14; 4:8; 8:13, 14; 9:14</R>; of law given ǁבְּיַד מֹשֶׁהǁ <R>Neh.10:30</R>.  %%
+¬¬¬i.	 = be uttered, ǁנ׳ שְׁאוֹן קוֹלָםǁ <R>Jer.51:55</R> (of stormers of Babylon).  %%
+¬¬¬j.	 <M>be assigned</M> for ( ǁלǁ ), <R>Eze.47:11</R>.  %%
+¬¬2.	 <M>Be put, set:</M>  %%
+¬¬¬a.	 literally, crown ǁבְּרֹאשׁǁ <R>Est.6:8</R>; of personification folly ǁנ׳ הַסֶּכֶל בַּמְּרוֹמִיםǁ <R>Ecc.10:6</R>.  %%
+¬¬¬b.	 in imagery of Ezek. ǁנ׳ … בְּיַרְכְּתֵי־בוֹרǁ <R>Eze.32:23</R>, with ǁאֵתǁ (with) v 29, with ǁבְּתוֹךְǁ v 25, vine put (cast) ǁלָאֵשׁ לְאָכְלָהǁ <R>Eze.15:4</R> <M>into the fire for consuming;</M> <G>figurative</G> of terror ǁנ׳ בארץǁ 32:25.  %%
+¬¬¬c.	 = be made, ǁבֶּן־אָדָם חָצִיר יִנָּתֵןǁ <R>Isa.51:12</R>.  %%
+¬¬¬d.	 = be inflicted, of blemish ( ǁמוּםǁ  ) <R>Lev.24:20</R> ( with ǁבְּǁ <G>personal</G>).  %%
+¬Hophal 	 (of <G>Qal passive</G> <Bib>Ges : 53 u)</Bib> <G>Imperfect</G> ǁיֻתַּןǁ <R>1Ki.2:21 + 5 times +2Sa.21:6</R> Qere (Ketiv ǁינתןǁ ); ǁוַיֻּתַּןǁ <R>2Sa.18:9</R>;—  %%
+¬¬1.	  %%
+¬¬¬a.	 <M>be given, bestowed</M>, <G>absolute</G> <R>Num.26:54</R>;  %%
+	 with ǁלְǁ <G>personal</G> <R>2Ki.5:17, Num.32:5</R> ( ǁאֶת־ǁ with <G>accusative</G>; both P); in exchange for ( ǁתַּחַתǁ  ) <R>Job.28:15</R>.  %%
+¬¬¬b.	 = <M>be given</M> to one ( ǁלǁ ) for wife ( ǁלǁ ) <R>1Ki.2:21</R> (Abishag, ǁאֶת־ǁ with <G>accusative</G>).  %%
+¬¬¬c.	 = <M>be given, delivered, up</M> to ( ǁלǁ ) <R>2Sa.21:6</R>.  %%
+¬¬2.	 <M>be put</M> upon ( ǁעַלִ־ǁ ) <R>Lev.11:38 (P) </R>; of Absalom ǁוַיֻּתַּן בֵּין הַשָּׁמַיִם וגו׳ǁ <R>2Sa.18:9</R>, more likely: ǁוַיִּתָּלǁ ( √ ǁתלהǁ ) LXX Peshitta We Dr (?), Klo Kit Bu HPS.  %%
+~
+Summ@Word=n.gg.ab=<H5416=נָתָן=Nathan=N:N-PR-M>= ǁנָתָןǁ      «n.pr.m.»%%
+	1) a son of David%%
+	2) the prophet of David’s time%%
+	3) father of one of David’s heroes%%
+	4) father of officers of Solomon%%
+	5) name in Judah%%
+	6) companion of Ezra from Babylon%%
+	7) one of those who took strange wives%%
+	8) head of a family %%
+£Full@Word=	@Strong= H5416=  	@OS= ǁנָתָןǁ  <נָתָן>   	@Full=  ǁנָתָןǁ  <נָתָן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5416=]ǁנָתָןǁ (_) <G>proper name masculine</G> LXX <Gk>Ναθαν</Gk>;—  %%
+¬¬1.	 a son of David <R>2Sa.5:14 = 1Ch.3:15, 1Ch.14:4</R>.  %%
+¬¬2.	 the prophet of David’s time <R>2Sa.7:2, 3, 4, 17 = 1Ch.17:1, 2, 3, 15, 2Sa.12:1 + 6 times2Sa.12, 1Ki.1:8 + 10 times1Ki.1, 2Ch.29:25; Psa.51:2</R> (title); ǁדִּבְרֵי נָתָן הַנָּבִיאǁ as name of a book <R>1Ch.29:29; 2Ch.9:29</R>.  %%
+¬¬3.	 father of one of David’s heroes <R>2Sa.23:36</R>.  %%
+¬¬4.	 father of officers of Solomon, <R>1Ki.4:5</R> ( = <b>2</b>?).  %%
+¬¬5.	 name in Judah:  %%
+¬¬¬a.	 <R>1Ch.2:36</R> .  %%
+¬¬¬b.	 11:38.  %%
+¬¬6.	 companion of Ezra from Babylon <R>Ezr.8:16</R>.  %%
+¬¬7.	 one of those who took strange wives 10:39.  %%
+¬¬8.	 head of a family <R>Zec.12:12</R>.  %%
+~
+Summ@Word=n.gg.ae=<H5417=נְתַנְאֵל=Nethanel=N:N-PR-M>= ǁנְתַנְאֵלǁ      «n.pr.m.»%%
+	1) a chief of Issachar%%
+	2) 4th son of Jesse%%
+	3) name of priests%%
+	4) priest’s son (who had strange wife)%%
+	5) Levite name%%
+	6) a prince of Jehoshaphat %%
+£Full@Word=	@Strong= H5417=  	@OS= ǁנְתַנְאֵלǁ  <נְתַנְאֵל>   	@Full=  ǁנְתַנְאֵלǁ  <נְתַנְאֵל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5417=]ǁנְתַנְאֵלǁ  <G>proper name masculine</G> (( see: <Bib>Gray : 181, 192, 205</Bib>; on <G>proper noun</G> of this kind compare <Bib>RS : i. 100 n., 2nd ed. 108, Gray : 264)</Bib>);— LXX <Gk>Ναθαναηλ</Gk>;—  %%
+¬¬1.	 a chief of Issachar <R>Num.1:8; 2:5; 7:18, 23; 10:15</R> .  %%
+¬¬2.	 4th son of Jesse <R>1Ch.2:14</R>.  %%
+¬¬3.	 name of priests:  %%
+¬¬¬a.	 <R>1Ch.15:24</R>.  %%
+¬¬¬b.	 <R>Neh.12:21</R>.  %%
+¬¬4.	 priest’s son (who had strange wife) <R>Ezr.10:22</R>, perhaps = <R>Neh.12:36</R>.  %%
+¬¬5.	 Levite name:  %%
+¬¬¬a.	 <R>1Ch.24:6</R>.  %%
+¬¬¬b.	 26:4.  %%
+¬¬¬c.	 <R>2Ch.35:9</R>.  %%
+¬¬6.	 a prince of Jehoshaphat <R>2Ch.17:7</R>. †(incl. all refs) %%
+~
+Summ@Word=n.gg.af=<H5418=נְתַנְיָ֫הוּ=Nethaniah=N:N-PR-M>= ǁנְתַנְיָ֫הוּǁ     ,  ǁנְתַנְיָהǁ  «n.pr.m.»%%
+	1) father of Jehudi%%
+	2) father of Ishmael Gedaliah’s murderer%%
+	3) Levite name %%
+£Full@Word=	@Strong= H5418=  	@OS= ǁנְתַנְיָ֫הוּǁ  <נְתַנְיָהוּ>   	@Full=  ǁנְתַנְיָ֫הוּǁ  <נְתַנְיָהוּ> ; ǁנְתַנְיָהǁ <נְתַנְיָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5418=]ǁנְתַנְיָ֫הוּǁ  , ǁנְתַנְיָהǁ <G>proper name masculine</G> ((compare <Bib>Gray : 294)</Bib>), LXX <Gk>Ναθανιας</Gk>;—  %%
+¬¬1.	 ǁנְתַנְיָ֫הוּǁ  father of Jehudi <R>Jer.36:14</R>.  %%
+¬¬2.	 ǁנ׳ǁ father of Ishmael Gedaliah’s murderer <R>Jer.40:8; 41:9</R> = ǁנְתַנְיָהǁ <R>2Ki.25:23, 25; Jer.40:14, 15; 41:1 + 9 times</R>Jer.41.  %%
+¬¬3.	 ǁנְתַנְיָ֫הוּǁ  Levite name:  %%
+¬¬¬a.	 <R>2Ch.17:8</R>.  %%
+¬¬¬b.	 <R>1Ch.25:12</R> = ǁנְתַנְיָהǁ v 2. †(incl. all refs) %%
+~
+Summ@Word=n.gg.ah=<H4977=מַתָּן=Mattan=N:N-PR-M>= ǁמַתָּן_IIǁ      «n.pr.m.»%%
+	1) priest of Baal at Jerusalem%%
+	2) father of Shephatiah, in Judah %%
+£Full@Word=	@Strong= H4977=  	@OS= ǁמַתָּן_IIǁ  <מַתָּן_II>   	@Full=  ǁמַתָּן_IIǁ  <מַתָּן_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4977=]ǁמַתָּן_IIǁ   <G>proper name masculine</G>  %%
+¬¬1.	 priest of Baal at Jerusalem <R>2Ki.11:18 = 2Ch.23:17</R>; LXX <Gk>Μαγθαν, Ματθαν</Gk>, LXX L <Gk>Ματθαν</Gk>.  %%
+¬¬2.	 father of Shephatiah, in Judah <R>Jer.38:1</R>; LXX <Gk>Ναθαν, Μαθθᾱ</Gk>. †(incl. all refs) %%
+~
+Summ@Word=n.gg.am=<H4983=מַתַּנְיָ֫הוּ=Mattaniah=N:N-PR-M>= ǁמַתַּנְיָ֫הוּǁ     ,  ǁמַתַּנְיָהǁ  «n.pr.m.»%%
+	1) last king of Judah, name changed to Zedekiah%%
+	2) Levite name%%
+	3) Levite name%%
+	4) name of several who took strange wives %%
+£Full@Word=	@Strong= H4983=  	@OS= ǁמַתַּנְיָ֫הוּǁ  <מַתַּנְיָהוּ>   	@Full=  ǁמַתַּנְיָ֫הוּǁ  <מַתַּנְיָהוּ> ; ǁמַתַּנְיָהǁ <מַתַּנְיָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4983=]ǁמַתַּנְיָ֫הוּǁ  , ǁמַתַּנְיָהǁ <G>proper name masculine</G> ((compare <Bib>Gray : 294, 82)</Bib>);— LXX <Gk>Μαθθας, Μανθανιας, Ματθανιας</Gk>, etc.;—  %%
+¬¬1.	 ǁמַתַּנְיָהǁ , last king of Judah, name changed to Zedekiah <R>2Ki.24:17</R>.  %%
+¬¬2.	 ǁמַתַּנְיָ֫הוּǁ  , Levite name:  %%
+¬¬¬a.	 son of Heman <R>1Ch.25:4</R>.  %%
+¬¬¬b.	 Asaphite <R>1Ch.25:16</R>.  %%
+¬¬¬c.	 <LAbr>id.</LAbr>, <R>2Ch.29:13</R> (Hezekiah’s time).  %%
+¬¬3.	 ǁמַתַּנְיָהǁ , Levite name:  %%
+¬¬¬a.	 Asaphite <R>1Ch.9:15; Neh.11:17, 22; 12:8 , 35</R>, perhaps = <b>2 b, c</b> (but much confusion and uncertainty; e.g. ǁמ׳ǁ is of Hezekiah’s time <R>2Ch.29:13</R>, and 4th generation before Neh., <R>Neh.11:22; 12:35</R>; while contemp. of Zerub. 12:8 and of Neh. 11:17).  %%
+¬¬¬b.	 other Levites:  %%
+¬¬¬¬(1)	 <R>2Ch.20:14</R>,  %%
+¬¬¬¬(2)	 <R>Neh.12:25</R>,  %%
+¬¬¬¬(3)	 13:13.  %%
+¬¬4.	 ǁמַתַּנְיָהǁ , name of several who took strange wives:  %%
+¬¬¬a.	 <R>Ezr.10:26</R>.  %%
+¬¬¬b.	 v 27.  %%
+¬¬¬c.	 v 30.  %%
+¬¬¬d.	 v 37. †(incl. all refs) %%
+~
+Summ@Word=n.gg.an=<H4982=מַתְּנַי=Mattenai=N:N-PR-M>= ǁמַתְּנַיǁ      «n.pr.m.» (abbrev. fr. foregoing n.gg.am=[ ǁn.gg.amǁ ]%%
+	1) a priest%%
+	2) name of two who took strange wives %%
+£Full@Word=	@Strong= H4982=  	@OS= ǁמַתְּנַיǁ  <מַתְּנַי>   	@Full=  ǁמַתְּנַיǁ  <מַתְּנַי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4982=]ǁמַתְּנַיǁ  <G>proper name masculine</G> ((abbreviation from foregoing));— LXX <Gk>Μαθ(θ)ανια, Μαθθαναι</Gk>;—  %%
+¬¬1.	 a priest <R>Neh.12:19</R>.  %%
+¬¬2.	 name of two who took strange wives:  %%
+¬¬¬a.	 <R>Ezr.10:33</R>.  %%
+¬¬¬b.	 v 37. †(incl. all refs) %%
+~
+Summ@Word=n.gg.ao=<H4993=מַתִּתְיָ֫הוּ=Mattithiah=N:N-PR-M>= ǁמַתִּתְיָ֫הוּǁ     ,  ǁמַתִּתְיָהǁ  «n.pr.m.»%%
+	1) a Levitical musician%%
+	2) Levitical name%%
+	3) attendant of Ezra%%
+	4) one of those who took strange wives %%
+£Full@Word=	@Strong= H4993=  	@OS= ǁמַתִּתְיָ֫הוּǁ  <מַתִּתְיָהוּ>   	@Full=  ǁמַתִּתְיָ֫הוּǁ  <מַתִּתְיָהוּ> ; ǁמַתִּתְיָהǁ <מַתִּתְיָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4993=]ǁמַתִּתְיָ֫הוּǁ  , ǁמַתִּתְיָהǁ <G>proper name masculine</G> ((compare <Bib>Gray : 294, 81)</Bib>);— LXX <Gk>Ματταθιας</Gk>, etc.;—  %%
+¬¬1.	 a Levitical musician, ǁמַתִּתְיָ֫הוּǁ  <R>1Ch.15:18, 21; 25:3 , 21</R> = ǁמַתִּתְיָהǁ 16:5.  %%
+¬¬2.	 ǁמַתִּתְיָהǁ , Levitical name <R>1Ch.9:31</R>.  %%
+¬¬3.	 ǁמ׳ǁ , attendant of Ezra (also Levite?) <R>Neh.8:4</R>.  %%
+¬¬4.	 one of those who took strange wives <R>Ezr.10:43</R>. †(incl. all refs) %%
+~
+Summ@Word=o.ac.ad=<H5434=סְבָא=Seba=N:N-PR-M + N:N-PR-L>= ǁסְבָאǁ      «n.pr.m.» 1st son of Cush, poet. and late %%
+£Full@Word=	@Strong= H5434=  	@OS= ǁסְבָאǁ  <סְבָא>   	@Full=  ǁסְבָאǁ  <סְבָא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5434=]ǁסְבָאǁ  <G>proper name masculine</G> 1st son of Cush, poetical and late;—<R>Gen.10:7 (P) </R> ( LXX <Gk>Σαβα</Gk>, as ǁשְׁבָאǁ  ) = <R>1Ch.1:9</R> ( LXX <LAbr>id.</LAbr>, but B <Gk>Σαβατ</Gk>); = nation (or territory) <R>Psa.72:10</R> ( LXX <Gk>Σαβα</Gk>; + ǁשְׁבָאǁ  , LXX <Gk>Αραβων</Gk>), so ( + ǁכּוּשׁǁ , || ǁמִצְרַיִםǁ  ) <R>Isa.43:3</R> ( LXX <Gk>Σοηνη</Gk>); clearly situated in south; most probably = <Gk>λιμὴν Σαβά</Gk>, and <Gk>Σαβαὶ πόλις εὐμεγέθης</Gk>, in Adulic gulf on W. coast of Red Sea; see: <Bib>Strabo : xvi. 4.8.10 Ptol : iv. 7, 7 f. Di : Gen Bae Psa. Du : Is</Bib>; less likely: <i>Meroë</i> Jos. et al. †(incl. all refs) %%
+~
+Summ@Root=		 o.ad.aa=<H5437=סָבַב=to turn=H:V>= ǁסָבַבǁ  «vb.» “turn about”, “go around”, “surround”%%
+	@stem=Qal%%
+	1) “turn”, intrans.%%
+	2) %%
+	a) “march”, or “walk”, “around”%%
+	b) “go partly round”, “circle”, “skirt”%%
+	c) “make a round”, or “circuit”, “go about to”%%
+	d) “surround”, “encompass”%%
+			%%
+		%%
+	@stem=Niph.%%
+	1) %%
+	a) “turn oneself” against, “close round” upon%%
+	b) “turn round” (from a direct course)%%
+	c) esp. of boundary: “turn round” from, toward%%
+			%%
+	2) pass. “be turned over” to, into the power of%%
+		%%
+	@stem=Pi. “to change”, “transform”, “the aspect of the matter”%%
+	@stem=Po‛.%%
+	1) “encompass” (with protection)%%
+	2) “come about”, “assemble round”%%
+	3) “march” or “go about”%%
+	4) “enclose”, “envelop”%%
+		%%
+	@stem=Hiph.%%
+	1) %%
+	a) “turn” (trans.), “cause to turn”%%
+	b) “bring over” (i.e. to allegiance)%%
+	c) “turn into”, of changing name%%
+	d) = “bring round”, of changing name%%
+			%%
+	2) %%
+	a) “cause to go around”%%
+	b) “surround” with (acc.) wall%%
+	c) perh. also “encompass” (as foe)%%
+			%%
+		%%
+	@stem=Hoph.=<H4142→H5437=מוּסַבָּה=surrounded=H:A-F>= ǁמֻסַבָּהǁ %%
+	1) “be turned”, of cart wheel%%
+	2) “surrounded”, i.e. “set”, of jewels%%
+		 %%
+£Full@Word=	@Strong= H5437= [H4142=>H5437] 	@OS= ǁסָבַבǁ  <סָבַב>   	@Full=  ǁסָבַבǁ  <סָבַב> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H5437=]ǁסָבַבǁ  <G>verb</G><M1> turn about, go around, surround </M1>((Late Hebrew <LAbr>id.</LAbr>, <G>Piel Hiphil</G>, and derivation; Aramaic <Aram>סוֹבְבָא</Aram> <M>rim, border;</M> Arabic <Arab>سَبَبٌ</Arab> (<i><Trlit>sababun</Trlit></i>) <M>rope</M>, <Arab>سَبِيبٌ</Arab> (<i><Trlit>sabībun</Trlit></i>) <M>lock of hair;</M> possible also <Arab>سَبٌّ</Arab> (<i><Trlit>sabbun</Trlit></i>) <num>II.</num> <M>prepare a means of attaining</M> sthg. <Bib>Lane : 1284)</Bib>);— %%
+¬Qal 	 <G> Perfect 3rd masculine singular</G> ǁס׳ǁ Eze.42;19 +; %%
+	 <G>1st singular</G> ǁסַבֹּ֫תִיǁ <R>1Sa.22:22</R> (but see: below), ǁסַבּ֫וֹתִיǁ <R>Ecc.2:20; 7:25</R>; %%
+	 <G>3rd p. plural</G> ǁסָֽבְבוּǁ <R>Jos.6:15 + 1Sa.14:21; 2Sa.24:6</R> ( see: below), suffix ǁסְבָבוּנִיǁ <R>Psa.18:6 +</R> , ǁסַבּוּנִיǁ 88:18 + 2 times, ǁסַבֻּנִיǁ <R>2Sa.22:6</R>; %%
+	 <G>2nd masculine plural</G> ǁוְסַבֹּתֶםǁ <G>consecutive</G> <R>Jos.6:3 , etc.; </R>%%
+	 <G>Imperfect</G> ǁיָסֹבǁ <R>1Ki.7:15 +</R> , suffix ǁיְסֻבֵּנִיǁ <R>Psa.49:6</R>; oftener ǁיִסֹּבǁ <R>1Sa.5:8 +</R> , ǁוַיִּסֹּבǁ <R>Gen.42:24 +</R> ; %%
+	 <G>3rd masculine plural</G> ǁיָסֹ֫בּוּǁ <R>Job.16:13</R>, ǁוַיָּסֹ֫בּוּǁ <R>Jos.6:14 +</R> , <G>3rd feminine plural</G> ǁתְּסֻבֶּינָהǁ <R>Gen.37:7 , etc.; </R>%%
+	 <G>Imperative masculine singular</G> ǁסֹבǁ <R>1Sa.22:18</R>, <G>feminine singular</G> ǁסֹ֫בִּיǁ <R>Isa.23:16 , etc.; </R>%%
+	 <G>Infinitive construct</G> ǁלִסְבֹּבǁ <R>Num.21:4</R>, ǁסֹבǁ <R>Deu.2:3</R>; %%
+	 <G>Participle</G> ǁסוֹבֵבǁ <R>2Ki.6:15 +</R> , ǁהַסֹּבֵיבǁ 8:21 (Ginsb ǁהִסְבִּיבǁ Ketiv, ǁהַסֹּבֵבǁ Qere), etc.;—  %%
+¬¬1.	 <M>turn</M>, <G>intransitive</G> (<G>Imperfect</G> of form ǁיִסֹּבǁ in this sense only): . %%
+¬¬¬a.	 <M>turn about</M>, often as preliminary to something else <R>1Sa.15:12, 27</R> (followed by <G> infinitive</G>), <R>1Ch.16:43</R> (<i><LAbr>id.</LAbr>;</i> ǁוַיָּ֫שָׁבǁ in || <R>2Sa.6:20) + 1Sa.14:21</R> (read ǁסָֽבְבוּ גַםǁ for MT ǁסָבִיב וְגַםǁ , LXX Peshitta Vulgate Th We, etc.), <R>Jer.41:14</R>a ( + ǁשׁובǁ see: b, but LXX om. see: a compare Gie), <R>Ecc.1:6</R>; %%
+	 of door, <R>Pro.26:14</R> <M>turn on</M> ( ǁעַלǁ  ) <M>its hinge</M> (compare <G>Niphal</G> <R>Eze.26:2</R>); %%
+	 <M>turn</M> (toward one) <R>1Sa.22:17, 18; 2Sa.18:30x2; Son.2:17 </R><Bib>( see: Bu)</Bib>; also with ǁאֶל־ǁ <R>2Sa.14:24 +</R>  24:6 (read ǁסָֽבְבוּǁ for ǁסָבִיבǁ  We Dr Bu Kit HPS; Klo ǁיָסֹבּוּǁ , compare Löhr), <R>Eze.42:19; Ecc.1:6</R>, ǁאֶל־אַחֲרָ֑יǁ <R>2Ki.9:18, 19</R>; %%
+	 of cup of GOD , <M>it shall come round unto</M> ( ǁעַל־ǁ , with hostile implic.; ǁעָבַר עַלǁ <R>Lam.4:22) Hab.2:16</R>; of Jordan, turn ǁלְאָחוֹרǁ <R>Psa.114:3, 5</R>; %%
+	 <M>turn about</M> from ( ǁמֵעַלǁ ) <R>Gen.42:24</R>, ( ǁמִןǁ  ) <R>1Sa.18:11</R>, + ǁאֶל־ǁ 17:30; so of inheritance <R>Num.36:7</R> it <M>shall not go about from</M> ( ǁמִןǁ  ) <M>tribe to</M> ( ǁאֶל־ǁ ) <M>tribe</M>, also v 9 ( ǁלְǁ for ǁאֶל־ǁ ); %%
+	 compare (<G>absolute</G>) ǁוַתִּסֹּב הַמְּלוּכָה וַתְּהִי לְאָחִיǁ <R>1Ki.2:15</R> (compare <b><G>Hiphil</G> 1 b</b>); %%
+	 = <M>be brought round</M>, with <G>accusative of a place</G> <R>1Sa.5:8</R> (of ark).  %%
+¬¬¬b.	 <M>turn</M> = <M>change</M>, only <R>Zec.14:10</R> (of land, changed like [ ǁךְּǁ , i.e. <M>into</M>] a plain), compare <b><G>Hiphil</G> 1 c. c.</b> <G>figurative</G> <M>turn</M> (in a new direction) to do something (<G>infinitive</G>) <R>Ecc.2:20; 7:25.—Psa.71:21</R> is doubtful; Bae reads ǁוְתָשֻׁבǁ for ǁוְתִסֹּבǁ after LXX Peshitta Vulgate; Hup-Now Che et al. sub  %%
+¬¬¬a.	 above: <M>turn, comfort me</M>.—<R>Job.10:8</R> read ǁאַחַר תִּסֹּבǁ for MT ǁיחד סביבǁ De et al.  %%
+¬¬2.	  %%
+¬¬¬a.	 <M>march</M>, or <M>walk</M>, <M>around</M>, with <G>accusative</G> (city) <R>Jos.6:3, 4, 7, 14, 15</R> (all JE), <R>Psa.48:13</R>; possible also ǁנָסֹבǁ <R>1Sa.16:11</R> (of marching about altar? so HPS; <M>turn</M> to do something else Th), but compare ǁתסובǁ Ecclus 32:1 <M>sit about</M> a table ( see: <Bib>Schechter : BS p. 56</Bib>, and compare ǁמֵסַבǁ  ), or read ǁנֵשֵׁבǁ Weir in Dr Kit Bu Löhr (perhaps).  %%
+¬¬¬b.	 <M>go partly round, circle about, skirt</M>, with <G>accusative</G> (land) <R>Num.21:4 (JE) Jdg.11:18</R>, also <R>Deu.2:1, 3</R>; of rivers <R>Gen.2:11, 13</R>.  %%
+¬¬¬c.	 <M>make a round</M>, or <M>circuit, go about to</M>, with <G>accusative of a place</G> <R>1Sa.7:16</R>; %%
+	 <M>go about in</M> ( ǁבְּǁ ) <R>2Ch.17:9</R>, compare also ( with ǁבְּǁ ) 23:2; <R>Son.3:5; 5:7 ; Ecc.12:5</R>, so with <G>accusative</G> <R>Isa.23:16</R>; %%
+	 = <M>make a circuitous march</M> <R>2Ki.3:9</R> ( with <G>accusative</G> ǁדֶּרֶךְǁ  ).— see: also <R>2Sa.5:23; 1Ch.14:14</R> <b><G>Hiphil</G> 2 a. d.</b> <M>surround, encompass</M>, <G>absolute</G> <R>Gen.37:7 (E) </R>; %%
+	 with <G>accusative</G> <R>Job.40:22</R>; with hostile purpose, <R>2Ki.6:15; Ecc.9:14</R> (both of siege),<R> compare 2Ki.3:25</R>; %%
+	 <G>accusative</G> om. <R>Jdg.16:2, compare 2Sa.18:15</R>; %%
+	 with <G>accusative of thing</G>+ ǁעַל־ǁ <G>personal</G> <R>Jdg.20:5</R>; %%
+	 with ǁעַל־ǁ <G>personal</G> alone <R>Job.16:13; 2Ch.18:31</R>; %%
+	 with ǁאֶל־ǁ <G>personal</G> <R>2Ki.8:21 = 2Ch.21:9</R>; %%
+	 often <G>figurative</G> in poetry, with <G>accusative</G> <R>Hos.7:2; 2Sa.22:6 = Psa.18:6, Psa.22:13, 17; 49:6; 88:18; 118:10, 11 , 12</R>; so also <R>Psa.17:11</R> (Ketiv ǁסְבָבוּנִיǁ , Qere ǁסְבָבוּנוּǁ ; on text see: especially Hup-Now); %%
+	 literally of cord <M>surrounding</M> (measuring circumf. of), with <G>accusative</G> <R>1Ki.7:15 = Jer.52:21, 1Ki.7:23 = 2Ch.4:2</R>; %%
+	 of ornaments, etc., <M>surrounding</M> something (<G>accusative</G>) <R>1Ki.7:24; 2Ch.4:3</R>; %%
+	 <M>surround</M> one <M>with</M> something (2 <G>accusative</G>) <R>1Ki.5:17; Psa.109:3</R>; %%
+	 <G>accusative</G> + ǁבְּǁ instr. <R>Hos.12:1</R>; ǁס׳ לָעֹפֶלǁ <R>2Ch.33:14</R> (i.e. build a wall around it).—<R>1Sa.22:22</R> read ǁחַבְתִּיǁ (√ ǁחוּבǁ  ), LXX Peshitta Th We Dr Kit Bu Löhr HPS.  %%
+¬Niphal 	 <G> Perfect 3rd masculine singular</G> ǁנָסַבǁ <R>Jos.15:3 +</R> ;  %%
+	 <G>3rd feminine singular</G> ǁנָסֵ֫בָּהǁ <R>Eze.26:2</R> <Bib>(Ges : 67 t St : § 410 b Kö : . 342)</Bib>; ǁוְנָֽסְבָהǁ 41:7 (but read ǁוְנוֹסְפָהǁ Ew Sm Co Toy, compare Berthol);  %%
+	 <G>3rd p. plural</G> ǁנָסַ֫בּוּǁ <R>Gen.19:4 +</R> ;  %%
+	 <G>Imperfect 3rd masculine plural</G> ǁיִסַּ֫בּוּǁ <R>Eze.1:9 + 5 times</R>;—  %%
+¬¬1.	  %%
+¬¬¬a.	 <M>turn oneself</M> against ( ǁעַל־ǁ ), <M>close round</M> upon ( ǁעַלǁ  ) <R>Gen.19:4 (J) Jos.7:9 (JE) </R>;  %%
+	 with <G>accusative</G> <R>Jdg.19:22</R>.  %%
+¬¬¬b.	 <M>turn round</M> (from a direct course), of wheels <R>Eze.1:9, 12, 17; 10:11</R> , also v 16 (but doubtful, Co ǁישׁבוǁ , Toy <M>leave</M>, Symm <Gk>ἀπελείποντο</Gk>); ǁנָסַ֫בָּה אֵלַיǁ <R>Eze.26:2</R> of Jerusalem under <G>figurative</G> of door (Sm Co Berthol Toy).  %%
+¬¬¬c.	 especially of boundary (Hex only P): <M>turn round</M> from ( ǁמִןǁ  ), toward ( ǁלְǁ ) <R>Num.34:4</R>, + ǁהǁ <G>of a place</G> <R>Jos.18:14</R>;  %%
+	 with ǁמִןǁ  + ǁהǁ <G>of a place</G> + ǁאֶל־ǁ 15:10; with ǁמִןǁ  alone <R>Num.34:5</R>;  %%
+	 with ǁהǁ <G>of a place</G> alone <R>Jer.31:39; Jos.15:3; 16:6</R>;  %%
+	 <M>circle about, skirt</M>, with <G>accusative</G> <R>Jos.19:14</R>.  %%
+¬¬2.	 <G>passive</G> <M>be turned over</M> to ( ǁלְ֯ǁ , into the power of, <R>Jer.6:12</R>.  %%
+¬Piel 	 <G> Infinitive construct</G> ǁסַבֵּב אֶת־פְּנֵי הַדָּבָרǁ <R>2Sa.14:20</R> <M>to change, transform, the aspect of the matter</M>.  %%
+¬Poel 	 <G> Imperfect 3rd masculine singular</G> suffix ǁיְסֹבְבֵנִיǁ <R>Jon.2:4, 6</R>, ǁיְסֹבְבֶנְהוּǁ <R>Deu.32:10</R>, ǁיְסוֹבְבֶנּוּǁ <R>Psa.32:10</R>;  %%
+	 <G>3rd feminine singular</G> ǁתְּסוֹבֵבǁ <R>Jer.31:22 , etc.; </R> —<M>encompass, surround</M> (poetical and chiefly late):—  %%
+¬¬1.	 <M>encompass</M> (with protection), with <G>accusative</G> <R>Deu.32:10</R> ( GOD <G>subject</G>), with 2 <G>accusative</G> ǁחֶסֶד יְסוֹבְבֶנּוּǁ <R>Psa.32:10</R>, compare v 7 (but 2nd <G>object</G> here doubtful); similarly ǁנְקֵבָה תְּסוֹבֵב נָּ֑בֶרǁ <R>Jer.31:22</R> i.e. <M>either shall protect</M> (so most) or (Che, compare Gf) the woman (<G>figurative</G> of Israel), instead of holding aloof ( ǁהַבַּת הַשּׁוֹבֵבָהǁ v 22), will, in the new future which GOD creates, with affection <M>press round</M> her divine husband.  %%
+¬¬2.	 <M>come about, assemble round</M> (<G>accusative of person</G> GOD ) <R>Psa.7:8</R>.  %%
+¬¬3.	 <M>march</M> or <M>go about</M>, city (<G>accusative</G>) <R>Psa.55:11; 59:7, 15</R>; altar (in solemn procession) 26:6;  %%
+	 <M>go about</M> in ( ǁבְּǁ ) city <R>Son.3:2</R>.  %%
+¬¬4.	 <M>enclose, envelop</M>, with <G>accusative of person</G> <R>Jon.2:4, 6</R> (of waters).  %%
+¬Hiphil 	 <G> Perfect 3rd masculine singular</G> ǁהֵסֵבǁ <R>2Ki.16:18 +</R> ;  %%
+	 <G>2nd masculine singular</G> ǁהֲסִבֹּ֫תָǁ <R>1Ki.18:37</R>;  %%
+	 <G>3rd p. plural</G> ǁהֵסַ֫בּוּǁ <R>1Sa.5:9, 10 , etc.; </R> %%
+	 <G>Imperfect 3rd masculine singular</G> ǁוַיַּסֵּבǁ <R>Exo.13:18 +</R> , suffix ǁוַיְסִבֵּ֫נִיǁ <R>Eze.47:2</R>;  %%
+	 <G>3rd masculine plural</G> ǁוַיַּסֵּ֫בּוּǁ <R>Jdg.18:23 + 2 times</R>;  %%
+	 <G>1st p. plural</G> ǁנָסֵבǁ <R>2Ch.14:6</R>, cohort. ǁנָסֵ֫בָּהǁ <R>1Ch.13:3</R>;  %%
+	 <G>Imperative masculine singular</G> ǁהָסֵבǁ <R>2Sa.5:23; 1Ch.14:14</R> (but see: below);  %%
+	 <G>feminine singular</G> ǁהָסֵ֫בִּיǁ <R>Son.6:5; </R><G>Infinitive construct</G> ǁהָסֵבǁ <R>2Sa.3:12; 1Ch.12:23</R>;  %%
+	 <G>Participle</G> ǁמֵסֵבǁ <R>Jer.21:4</R>;  %%
+	 perhaps also <G>plural</G> suffix ǁמְסִבָּ֑יǁ <R>Psa.140:10</R> (Ginsb);—  %%
+¬¬1.	  %%
+¬¬¬a.	 <M>turn</M> (<G>transitive</G>), <M>cause to turn: turn</M> face (<G>accusative</G>) <R>Jdg.18:23; 1Ki.8:14 = 2Ch.6:3</R> (all = <M>turn toward</M>);  %%
+	 = <M>turn round</M> face <R>1Ki.21:4</R>, + ǁאֶל־הַקִּירǁ <R>2Ki.20:2 = Isa.38:2</R>; + ǁמִןǁ  <R>Eze.7:22</R> (<G>subject</G> GOD ), <R>2Ch.29:6</R> (of neglect), 35:22 (of avoiding battle);  %%
+	 <M>turn away</M> eyes from ( ǁמִןǁ  ), <R>Son.6:5; </R><M>turn</M> (back), <M>change</M> heart <R>1Ki.18:37</R> (recall from apostasy; + ǁאֲחֹרַנִּיתǁ ), <R>Ezr.6:22</R> ( + ǁעַל־ǁ );  %%
+	 <M>turn back, reverse</M> (weapons) <R>Jer.21:4</R>.  %%
+¬¬¬b.	 <M>bring over</M> (i.e. to allegiance), with <G>accusative</G> + ǁאֶל־ǁ <G>personal</G>, <R>2Sa.3:12; 1Ch.12:24</R> (van d. H. v 23);  %%
+	 of GOD , <M>turn over</M> kingdom to ( ǁלְǁ ) <R>1Ch.10:14</R> (compare <b><G>Qal</G> 1 a</b>, <R>1Ki.2:15</R>).  %%
+¬¬¬c.	 <M>turn into</M>, of changing name, 2 <G>accusative</G> <R>2Ki.23:34 = 2Ch.36:4, 2Ki.24:17</R>.  %%
+¬¬¬d.	 = <M>bring round</M>, with <G>accusative</G> <R>1Sa.5:8, 9</R>; + ǁמִןǁ  <R>2Sa.20:12</R>; + ǁאֶל־ǁ <R>1Sa.5:10; 1Ch.13:3</R>;  %%
+	 + <G>accusative of a place</G> <R>2Ki.16:18</R> (sense obscure).  %%
+¬¬2.	  %%
+¬¬¬a.	 <M>cause to go around:</M> of carrying ark around city (2 <G>accusative</G>) <R>Jos.6:11</R> (JE; but <b><G>Qal</G></b> LXX Peshitta Vulgate );  %%
+	 <M>lead round</M>, i.e. by a round-about way, <G>accusative of person</G> + <G>accusative</G> ǁדֶּרֶךְǁ  <R>Exo.13:18 (E) Eze.47:2</R>;  %%
+	 with <G>accusative</G> +<G> infinitive</G> of purpose <R>2Ch.13:13</R>;  %%
+	 <G>accusative</G> om., <M>lead round</M> toward ( ǁאֶל־ǁ ) <R>2Sa.5:23</R>, away from ( ǁמֵעַל־ǁ ) || <R>1Ch.14:14</R> (where, however, perhaps read as S, so Be Öt, and, in both, ǁסֹבǁ for ǁהָסֵבǁ <Bib>Dr Kit : Bu HPS</Bib> Löhr).  %%
+¬¬¬b.	 <M>surround</M> with (<G>accusative</G>) wall, <R>2Ch.14:6</R> (<G>accusative</G> of city om.).  %%
+¬¬¬c.	 perhaps also <M>encompass</M> (as foe), ǁמְסִבָּ֑יǁ <R>Psa.140:10</R> <M>those encompassing me</M> (others sub ǁמֵסַבǁ (_)).  %%
+¬Hophal 	 <G> Imperfect 3rd masculine singular</G> ǁיוּסָּ֑בǁ <R>Isa.28:27</R>;  %%
+	 { [H4142=]ǁמֻסַבָּהǁ }<G>Participle feminine plural construct</G> ǁמֻסַבֹּתǁ <R>Exo.28:11; 39:6</R>; ǁמוּסַבֹּתǁ v 13 <R>Num.32:38</R> ( see: below); ǁמוּסַבּוֹתǁ <R>Eze.41:24</R>;—  %%
+¬¬1.	 <M>be turned</M>, of cart wheel, with ǁעַל־ǁ <M>upon, over;</M> ǁמוּסַבּוֹת דְּלָתוֹתǁ <R>Eze.41:24</R> <G>participle</G> apparently as gerundive, <M>that can be turned, movable</M> <Bib>(Ges : 116 e ; Co</Bib> reads ǁצלעות מ׳ǁ , compare Toy); ǁמוּס׳ שֵׁםǁ <R>Num.32:38</R> <M>turned</M> (i.e. changed) <M>as to name</M>, but gloss, see: Di.  %%
+¬¬2.	 <M>surrounded</M>, i.e. <M>set</M>, of jewels (<G>participle construct</G>) <R>Exo.28:11; 39:6, 13</R> (all P). †(incl. all refs) %%
+~
+Summ@Word=o.ad.ac=<H5439-סָבִיב=around=H:ADV>=<H4036=מָגוֹר מִסָּבִיב=Magor-missabib=N:N-PR-M>= ǁסָבִיבǁ      «subst.», used mostly as «adv.» and «prep.», “circuit”, “round about” %%
+£Full@Word=	@Strong= : H5439, H4036=  	@OS= ǁסָבִיבǁ  <סָבִיב>   	@Full=  ǁסָבִיבǁ  <סָבִיב> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5439=]ǁסָבִיבǁ (_) <G>substrantive</G>, used mostly as <G>adverb</G> and <G>preposition</G>, <M1>circuit, round about</M1>:—<G>construct</G> ǁסְבִיבǁ <R>Amo.3:11</R>;  %%
+	 <G>plural construct</G> ǁסְבִיבֵיǁ <R>Jer.32:44; 33:13</R>, suffix ǁסְבִיבֶיךָǁ etc. (10 times), much oftener ǁסְבִיבוֹתǁ <R>Exo.7:24 + 22 times,</R> ǁסְבִיבוֹתַיǁ , ǁתֶיךָǁ -, etc., <R>Deu.17:14 , etc. (48 times): </R>—  %%
+¬¬1.	 in <G>singular</G>:—  %%
+¬¬¬a.	 as <G>substrantive</G> <R>1Ch.11:8</R> ǁמן־המלוא וְעַד־הַסָּבִיבǁ and to <M>the parts round about</M>.  %%
+¬¬¬b.	 as <G>adverb accusative</G> ǁסָבִיבǁ  (in) <M>a circuit</M>, i.e. <M>round about</M>, <R>Gen.23:17</R> ǁבְּכָל־גְּבֻלוֹ סָבִיבǁ <R>Exo.19:12; 25:11, 24, 25, Lev.1:5, 11</R> ǁעַל הַמִּזְבֵּחַ סָבִיבǁ , <R>Jdg.20:29; 1Ki.3:1; 5:11; Psa.3:7</R> ǁאֲשֶׁר ס׳ שָׁתוּ עָלָ֑יǁ , 12:9 34:8 + often; sometimes doubled, for the sake of emphasis, <R>2Ch.4:3, Eze.8:10</R> ǁעַל הַקִּיר ס׳ ס׳ǁ , 37:2; 40:5 and often in Eze.40-43.  %%
+¬¬¬c.	 as <G>preposition</G><b>:</b>  %%
+¬¬¬¬¬(a)	 <R>Amo.3:11</R> ǁצַר וּסְבִיב הָאָרֶץǁ <M>distress</M>, and that <M>in the circuit of</M> ( = <M>round about</M>) the land (but read probably with Peshitta ǁיְסֹבֵבǁ <M>will encircle</M>).  %%
+¬¬¬¬¬(b)	 ǁסָבִיב לְ׳ǁ <R>Exo.16:13; 40:33; Num.1:50, 53; 2:2; Jdg.7:21; 1Ki.6:5; 18:32, 35; Eze.41:10, 16; Job.19:12; Psa.34:8; 78:28; 125:2</R> ǁי׳ סָבִיב לְעַמּוֹǁ , 128:3; <R>Son.3:7 ; Nah.3:8</R>.  %%
+¬¬¬¬¬(c)	 strangely, ǁסָבִיב אֵתǁ <R>1Ki.6:5</R> (om. LXX ), <R>Eze.43:17</R>.  %%
+¬¬¬d. 	 ǁמִסָּבִיבǁ (_) , <M>from round about, from every side</M>, <R>Eze.16:33, 37; 23:22</R>; 37:21, but usually ( ǁמִןǁ  <b>1 c</b>) = <M>on every side</M>, <R>Jer.4:17</R> ǁהָיוּ עָלֶיהָ מִסָּבִיבǁ , <R>Isa.42:25</R> ǁוַתְּלַהֲטֵהוּ מ׳ǁ , <R>Joe.4:11, 12</R>; † [H4036=]ǁמָגוֹר מִסָּבִיבǁ terror <M>on every side!</M> <R>Jer.6:25; 20:3, 10; 46:5; 49:29; Psa.31:14, compare Lam.2:22</R>; especially in the Deut. phrases ǁאוֹיְבִים מ׳ǁ , or ǁהֵנִיחַ מ׳ǁ (sometimes in combin.), as <R>Deu.12:10</R> ǁוהניח לכם מכל־אויביכם מ׳ǁ , 25:19 <R>Jos.21:42</R> ǁוַיָּנַח י׳ לָהֶם מ׳ǁ , 23:1 <R>Jdg.2:14; 8:34; 1Sa.12:11 +</R> ;  %%
+	 ǁמִסָּבִיב לְǁ <M>from round about</M>, <R>Num.16:24, 27.—On 1Sa.14:21; 2Sa.24:6; Job.10:8</R> see ǁסָבַבǁ  .  %%
+¬¬2.	 In plur.<M>:</M>—  %%
+¬¬¬a.	 † ǁסְבִיבִיםǁ :  %%
+¬¬¬¬¬(a)	 in <G>masculine</G> sense, <M>those round about</M>, <R>Psa.76:12</R> ǁכָּל־סְבִיבָיו יֹבִילוּשַׁיǁ , 89:8 <R>Jer.48:17, 39</R>.  %%
+¬¬¬¬¬(b)	 in neuter sense, <M>the parts round about</M>, <R>Jer.49:5</R> ǁמִכָּל־סְבִיבָ֑יִךְǁ , ǁבִּסְבִיבֵי ירושׁלםǁ 32:44; 33:13; 21:14 ǁוְאָֽכְלָה כָּל־סְבִיבֶיהָǁ , 46:14;  %%
+	 with the force of a <G>preposition</G>, <R>Psa.50:3</R> ǁוסביביו נשׂערה מאדǁ , 97:2 <R>Lam.1:17</R>.  %%
+¬¬¬b.	 ǁסְבִיבוֹתǁ :  %%
+¬¬¬¬¬(a)	 as <G>substrantive</G>  %%
+¬¬¬¬¬¬(α.)	 <M>circuits</M>, <R>Ecc.1:6</R> ǁועל סביבותיו שָׁב הָרוּחַǁ ;  %%
+¬¬¬¬¬¬(β.)	 <M>the parts round about</M>, <R>Num.22:4</R> ǁילחכו הקהל את־כל־סְבִיבֹתֵינוּǁ , <R>Jer.17:26; 50:32</R> (compare 21:14 above); with ref. to their inhabitants, <R>Psa.44:19 = 79:4</R> ǁלעג וקלם לסב׳ǁ , <R>Eze.16:57; 28:24; Dan.9:16</R>.  %%
+¬¬¬¬¬(b)	 with the force of a <G>preposition</G> <R>Exo.7:24</R> ǁסְבִיבֹת הַיְאֹרǁ literally (in) <M>the circuits of</M> the Nile = <M>round about</M> the Nile, <R>Num.11:24, 31, 32; 35:2</R> ǁסְבִיבֹתֵיהֶםǁ , <R>Jdg.7:18; 1Sa.26:5, 7; 2Ki.6:17</R> ǁסביבֹת אלישׁעǁ , <R>Psa.18:12; 27:6</R> ǁעל אֹיְבַי סביבותיǁ , etc.; often idiom. preceded by ǁאשׁרǁ , as <R>Gen.35:5</R> ǁהערים אשׁר סביבותיהםǁ 41:48 <R>Lev.25:44; Num.16:34; Deu.6:14; 13:8; 17:14; 21:2 +</R> . In the same sense ǁמִסְּבִיבוֹתָםǁ + <R>Eze.28:26</R>.  %%
+~
+Summ@Word=o.at.ad=<H5488=סוּף=reed=H:N-M + N:N-PR-L>= ǁסוּף_Iǁ      «n.m.» “reeds”, “rushes”%%
+	1) “rushes”, in Nile%%
+	2) “Red Sea” %%
+£Full@Word=	@Strong= H5488=  	@OS= ǁסוּף_Iǁ  <סוּף_I>   	@Full=  ǁסוּף_Iǁ  <סוּף_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5488=]ǁסוּף_Iǁ   <G>noun masculine</G> <R>Jon.2:6</R> <M1>reeds, rushes</M1> (<G>collective</G>) ((probably loan-word from Egyptian <i><Trlit>ṭwfi</Trlit></i>, <M>reeds</M>, <Bib>Steindorff : i. 603 Erman : xivi (1892), 122 ; Semitic according to WMM : 101)</Bib>);—  %%
+¬¬1.	 <M>rushes</M>, in Nile <R>Exo.2:3, 5 (E) </R>; ǁקָנֶהוָסוּףǁ <R>Isa.19:6</R> (of Egypt); <R>Jon.2:6</R>.  %%
+¬¬2.	 usually in combin. ǁיַם־סוּףǁ probably = <M>sea of rushes</M> or <M>reeds</M> (less likely: <M>sea of</M> (city) <M>Suph</M>), which Greek incl. in wider name <Gk>θάλασσα ἐρυθρά</Gk>, <M1>Red Sea </M1>((compare Di <R>Exo.13:18</R> and especially <Bib>WMM : 42 f.</Bib>, who explanation as name <G>originally</G> given to upper end of Gulf of Suez, extending into Bitter Lakes, shallow and marshy, whence <M>reeds</M> (probably also reddish colour)));—name applied only to arms of Red Sea; most often  %%
+¬¬¬a.	 to <M>Gulf of Suez</M> <R>Exo.10:19; Jos.2:10</R> (both J), <R>Exo.13:18; 15:4, 22; 23:31</R> (all E), <R>Deu.11:4; Jos.4:23; 24:6 (D) , Num.33:10, 11 (P) </R>, elsewhere late <R>Neh.9:9; Psa.106:7, 9, 22; 136:13 , 15</R>.  %%
+¬¬¬b.	 sometimes to <M>Gulf of Akaba</M> <R>1Ki.9:26</R>, and ǁדֶּרֶךְ יַם־סוּףǁ <R>Num.21:4 (E) </R>, probably also 14:25 (E), <R>Deu.1:40; 2:1</R>; perhaps <R>Jdg.11:16; Jer.49:21</R>; possible read ǁמִיַּם־סוּףǁ for ǁמוֹל ס׳ǁ <R>Deu.1:1</R> ( see: below). †(incl. all refs) %%
+~
+Summ@Root=		 o.au.aa=<H5493-סוּר=to turn aside=H:V>=<H5494-סוּר=degenerate=H:N-M>= ǁסוּרǁ  and [ ǁשׂוּרǁ ] 300 «vb.» “turn aside”%%
+	@stem=Qal%%
+	1) “turn aside”, out of one's course%%
+	2) “depart”%%
+	3) of lifeless things = “be removed”%%
+	4) = “come to an end”%%
+		%%
+	@stem=Pô‛lēl “he turned aside my ways” (my steps)%%
+	@stem=Hiph.%%
+	1) “cause to” (turn aside,) “depart”, common word for “remove”, “take away”%%
+	2) rarer uses%%
+		%%
+	@stem=Pô‛lēl “be taken away”, “removed” %%
+£Full@Word=	@Strong= : H5493, H5494=  	@OS= ǁסוּרǁ  <סוּר>   	@Full=  ǁסוּרǁ  <סוּר> ; ǁשׂוּרǁ  <שׂוּר> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H5493=]ǁסוּרǁ  and (<R>Hos.9:12</R>) ǁשׂוּרǁ (_) <G>verb</G><M1> turn aside </M1>((Late Hebrew <G>Hiphil</G> <M>cause to turn aside</M>, or <M>apostatize;</M> TelAm. <i><Trlit>sûru</Trlit></i>, n. <M>rebel</M> Wkl));— %%
+¬Qal 	 <G> </G> below <G>Perfect 3rd masculine singular</G> ǁסָרǁ <R>Exo.3:4 +</R> ; %%
+	 <G>3rd feminine singular</G> ǁסָ֫רָהǁ  <R>1Sa.16:14 +</R> ; %%
+	 <G>1st singular</G> ǁסָ֑רְתִּיǁ <R>Psa.119:102</R>; %%
+	 <G>3rd p. plural</G> ǁסָרוּǁ <R>Deu.9:12 +</R> ; %%
+	 <G>2nd masculine plural</G> ǁסַרְתֶּםǁ v 16 +, etc.; %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיָסוּרǁ <R>Gen.49:10 +</R> , ǁוַיָּ֫סַרǁ <R>Jdg.4:18 +</R> ; %%
+	 <G>3rd feminine singular</G> ǁתָּסוּרǁ <R>1Sa.6:3 +</R> ; %%
+	 <G>1st singular</G> cohort. ǁאָסֻ֫רָהǁ <R>Exo.3:3</R>;  %%
+	 <G>3rd masculine plural</G> ǁיָסֻ֫רוּǁ <R>Exo.25:15 +, etc.; </R> %%
+	 <G>Imperative masculine singular</G> ǁסוּרǁ  <R>2Sa.2:22 +, etc.; </R> %%
+	 <G>Infinitive absolute</G> ǁסוֹרǁ <R>Dan.9:5</R>, ǁסֹרǁ v 11;  %%
+	 <G>construct</G> ǁסוּרǁ  <R>Isa.7:17 +</R> ; suffix ǁשׂוּרִיǁ <R>Hos.9:12</R> <Bib>(Ges : 6 k Now</Bib>);  %%
+	 <G>Participle</G> ǁסָרǁ <R>Job.1:1 +</R> ;  %%
+	 <G>feminine construct</G> ǁסָרַתǁ <R>Pro.11:22</R>;  %%
+	 <G>masculine plural construct</G> ǁסָרֵיǁ <R>Jer.6:28</R> (or from ǁסררǁ , or ǁשָׂרǁ );  %%
+	 <G>passive feminine</G> ǁסוּרָהǁ <R>Isa.49:21</R>, with <G>intransitive</G> meaning <Bib>(Ges : 50 f Kö : . 1, 137)</Bib>, <G>plural</G> suffix ǁסוּרַיǁ <R>Jer.17:13</R> Qere;  %%
+	 and <G>construct</G> ǁסוּרֵיǁ 2:21;—  %%
+¬¬1.	 <M>turn aside</M>, out of one’s course <R>1Sa.6:12; Deu.2:27</R>, <M>from following</M>, ǁמֵאַחֲרֵיǁ <G>personal</G> <R>2Sa.2:21, 22</R>, <G>absolute</G> v 23, <M>from attacking</M>, ǁמֵעַלǁ <R>2Ch.20:10</R>;  %%
+	 <M>turn in unto</M> (for shelter, refuge, etc.), with ǁאֶל־ǁ , <R>Gen.19:2, 3 (J) Jdg.4:18; 19:11, 12; 2Ki.4:11</R>, with ǁלְǁ <R>Jdg.20:8</R>, with ǁשָׁםǁ  18:3; 19:15, ǁשָׁ֫מָהǁ 18:15 <R>2Ki.4:8</R> ( +<G> infinitive</G>), v 10; with ǁהֵ֫נָּהǁ  <R>Pro.9:4, 16</R> (in <G>figurative</G>); for purpose implied <R>Exo.3:3 (J) Rut.4:1</R> , or expr. by <G>infinitive</G> <R>Exo.3:4 (J) Jdg.14:8; Jer.15:5</R> (in <G>figurative</G>);  %%
+	 especially <G>figurative</G> <M>turn aside</M> from right path, from GOD , his commands, etc., usually with ǁמִןǁ  <R>Exo.32:8 (J) Jdg.2:17; Deu.9:12 + 7 timesD, Pro.13:14 + 5 timesPr, + 10 times elsewhere, + 2Ch.8:15</R> (ins. ǁמִןǁ  ); with ǁמֵאַחֲרֵיǁ <R>1Sa.12:20 + 4 times</R>; with ǁמֵעַלǁ <R>Jer.32:40; Eze.6:9</R>; ǁמִןǁ  + ǁיָמִיןǁ etc. <R>Deu.5:29; 17:11; 2Ki.22:2 = 2Ch.34:2</R>;  %%
+	 <G>absolute</G> (sometimes = <M>revolt</M>) <R>Psa.14:3; Jer.5:23; Deu.11:16; 17:17</R> (<G>subject</G> ǁלֵבָבǁ  ), ǁוְסוּרַיǁ <R>Jer.17:13</R> Qere (less likely: ǁיסוריǁ Ketiv) read probably ǁוְסוּרֶיךָǁ <M>those revolting from thee</M> (Ew Gie);%%
+¬[H5494=]	  ǁסוּרֵי הַגֶּפֶן נָכְרִיָּהǁ <R>Jer.2:21</R> <M>degenerate</M> (shoots) <M>of the foreign vine</M> (<G>figurative</G>); %%
+	ǁסָרַת טַעַםǁ <R>Pro.11:22</R> a woman <M>turning aside as to discretion</M>, shewing lack of it; also from wrong path, sins (of Jerob.), etc., with ǁמִןǁ  <R>2Ki.3:3; 14:24 + 7 times 2</R>K; with ǁמֵעַלǁ <R>2Ki.10:31; 15:18</R>; with ǁמֵאַחֲרֵיǁ <R>2Ki.10:29</R>;  %%
+	 † ǁסָר מֵרָעǁ (<G>participle</G>) <R>Job.1:1, 8; 2:3 also Isa.59:15</R>; ǁסוּר מֵרָעǁ (<G>infinitive</G> and <G>imperative</G>) <R>Job.28:28; Pro.3:7; 13:19; 16:6, 17; Psa.34:15; 37:27</R>.  %%
+¬¬2.	 <M>depart</M>, usually with ǁמִןǁ  , of frogs <R>Exo.8:7</R>, flies v 25 (both J), sword <R>2Sa.12:10</R>; sceptre from Judah <R>Gen.49:10</R> (poem in J): GOD ’s hand <R>1Sa.6:3</R>, his kindness <R>2Sa.7:15</R> (MT, but read ǁאָסִירǁ  LXX Peshitta Vulgate || <R>1Ch.17:13</R> Th We Dr Klo Bu Kit HPS), his wrath <R>Eze.16:42</R> (but del. Co Siegf Toy), <M>depart from way</M> = get out of the way, cease to obstruct <R>Isa.30:11 , etc.; </R>with ǁמִתּוֹךְǁ <R>1Sa.15:6</R>; with ǁמֵעַלǁ <R>Isa.7:17; Jdg.16:19; Num.12:10 , etc.; </R> %%
+	 of GOD <M>departing</M>, ǁמִןǁ  <G>personal</G>, <R>Hos.9:12</R>, ǁמֵעַלǁ <R>Jdg.16:20; 1Sa.28:16</R>, ǁמֵעִםǁ  <R>1Sa.18:12</R>; God, with ǁמִןǁ  <R>Job.21:14; 22:17</R>, with ǁמֵעַלǁ <R>1Sa.28:15</R>; ǁרוּחַ י׳ǁ , with ǁמֵעִםǁ  <R>1Sa.16:14</R>; evil spirit, with ǁמֵעַלǁ v 23;  %%
+	 <G>absolute</G> <M>depart</M> from Babyl. <R>Isa.52:11</R>;  %%
+	 = <M>avoid</M> contact <R>Lam.4:15</R>;  %%
+	 of wicked <R>Job.15:30</R> <M>he shall not depart out of</M> ( ǁמִנִּיǁ ) <M>darkness</M>, i.e. shall not avoid it, escape it;  %%
+	 <G>participle passive</G> <M>made to depart, thrust away</M>, of Israel under <G>figurative</G> of wife <R>Isa.49:21</R> (less likely: <G>active</G>, according to <Bib>Ba : § 124 )</Bib>.  %%
+¬¬3.	 of lifeless things = <M>be removed</M>, oppressor’s yoke, with ǁמֵעַלǁ <R>Isa.14:25</R> compare v 25 10:27; staves from ( ǁמִןǁ  ) ark <R>Exo.25:15</R>;  %%
+	 <G>absolute</G> iniquity <R>Isa.6:7</R>; especially of ǁבָּמוֹתǁ  <R>1Ki.15:14; 22:44; 2Ki.12:4; 14:4; 15:4, 35; 2Ch.15:17; 20:33</R>.  %%
+¬¬4.	 = <M>come to an end</M>, <R>Amo.6:7; Isa.11:13</R>.—For ǁסָר אֶל־ǁ <R>1Sa.22:14</R> read ǁשַׂר עַל־ǁ LXX Th Dr Klo Bu Kit Löhr HPS; in 15:32 Th HPS del. ǁסָרǁ (after LXX Vulgate Peshitta ) as dittogr.; ǁסָר סָבְאָםǁ <R>Hos.4:18</R> see ǁסֹבֶאǁ  ; <R>Hos.7:14</R> read ǁיָסוֹ֫רוּǁ for ǁיָס֫וּרוּǁ (√ ǁסררǁ <LAbr>q.v.</LAbr>); <R>Jer.6:28</R>, it is uncertain whether ( ǁסוֹרְרִיםǁ ) ǁסָרֵיǁ belongs here, <M>revolters among the rebellious</M>, or sub ǁסררǁ , or even = ǁשָׂרֵיǁ <M>princes, chiefs</M><R> (compare 1Sa.22:14</R>).  %%
+¬Polel	 <G>Perfect 3rd masculine singular</G> ǁדְּרָכַי סוֹרֵרǁ <R>Lam.3:11</R> <M>he turned aside my ways</M> (my steps).  %%
+¬Hiphil 	 below <G>Perfect 3rd masculine singular</G> ǁהֵסִירǁ <R>2Ki.18:4 +</R> ;  %%
+	 <G>2nd masculine singular</G> ǁוַהֲסִרֹ֫תָǁ <G>consecutive</G> <Bib>(Dr : 110 (5) Obs.)</Bib> <R>1Ki.2:31</R>;  %%
+	 <G>1st singular</G> ǁהֲסִירֹ֫תִיǁ <R>2Ki.23:27 +</R> , ǁוַהֲסִרֹתִ֫יǁ <R>1Sa.17:46 +</R> ;  %%
+	 <G>3rd p. plural</G> ǁהֵסִ֫ירוּǁ <R>2Ch.30:14 , etc.; </R> %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיָסִירǁ <R>Isa.3:18 +</R> , <G>jussive</G> ǁיָסֵרǁ <R>Exo.8:4 +</R> , ǁוַיָּ֫סַרǁ <R>Gen.8:13 +</R> ; suffix ǁוַיְסִרֵהוּǁ <R>1Sa.18:13</R>, ǁוַיְסִרֶהָǁ <R>1Ki.15:13</R>, ǁיְסִירֶנָּהǁ <R>Lev.3:4 +</R> ;  %%
+	 <G>3rd masculine plural</G> ǁיָסִ֫ירוּǁ <R>Isa.5:23 +, etc.; </R> %%
+	 <G>Imperative masculine singular</G> ǁהָסֵרǁ <R>1Ki.20:24 +</R> , ǁהָסִירǁ <R>Eze.21:31</R> (read ǁהָסֵירǁ , ǁהָסֵרǁ );  %%
+	 <G>feminine singular</G> ǁהָסִ֫ירִיǁ <R>1Sa.1:14 , etc.; </R> %%
+	 <G>Infinitive absolute</G> ǁהָסֵרǁ <R>Gen.30:32 +</R> ;  %%
+	 <G>construct</G> ǁהָסִירǁ <R>2Ki.6:32 +, etc.; </R> %%
+	 <G>Participle</G> ǁמֵסִירǁ <R>Isa.3:1 + 3 times</R>;—  %%
+¬¬1.	 <M>cause to</M> (turn aside,) <M>depart</M>, common word for <M>remove, take away:</M> with ǁמִןǁ  , <R>Exo.8:4, 27; 33:23</R> (all J), 23:25 (E) <R>Deu.7:15; 1Sa.28:3; Jos.7:13 (J) Jdg.10:16; Isa.3:1; Psa.18:23 ( + || 2Sa.22:23</R>, read ǁאָסִיר מִמֶּנִּיǁ De Hup-Now HPS); shoulder from burden <R>Psa.81:7</R>; ǁמֵסִיר אָזְנוֹ מִשְּׁמֹעַǁ <R>Pro.28:9</R>; + often, + <R>Job.33:17</R> (ins. ǁמִןǁ  LXX Ew Di De Hi Bu et al. );  %%
+	 with ǁמֵעַלǁ , <M>take off</M> ring <R>Gen.41:42 (E) Est.3:10</R>, also 8:2 (<G>absolute</G>); garments <R>Gen.38:14, 19 (J) Deu.21:13; Zec.3:4; 1Sa.17:39</R> (armour), also <R>Exo.34:34</R> (P; <G>absolute</G>) and <R>Eze.26:16</R> (Co ins. ǁמֵעַלǁ );  %%
+	 <M>take off</M> head, ǁמֵעַלǁ <R>1Sa.17:46</R>, <G>absolute</G> <R>2Sa.4:7; 16:9; 2Ki.6:32</R>; with ǁמֵעַלǁ also often <G>figurative</G> (<M>from upon</M> = from resting on, or burdening), plagues <R>Exo.8:4; 10:17 (J) , compare Num.21:7 (E) </R>, also <R>1Sa.1:14; Amo.5:23; 1Ki.2:31</R>; reproach <R>1Sa.17:26; Isa.25:8</R>; with ǁמֵעִםǁ  = from one’s presence <R>1Sa.18:13</R>, also of GOD removing his kindness <R>1Ch.16:13 + || 2Sa.7:15</R> ( see: <b><G>Qal</G> 2</b>); with ǁמֵעַל פָּנָיוǁ , of GOD removing Israel <R>2Ki.17:18, 23; 23:27; 24:3; Jer.32:31</R>;  %%
+	 <G>absolute</G> <R>2Ki.23:27</R>;  %%
+	 often <G>absolute</G>, <R>Gen.8:13</R> <M>Noah removed the covering;</M> remove = <M>depose</M> with ǁמִןǁ  <R>1Ki.15:13 = 2Ch.15:16</R> (see ǁמִןǁ  <b>7 b</b>  %%
+¬¬¬¬¬(b)	), <G>absolute</G> <R>2Ch.36:3, compare Jdg.9:29; Job.34:20</R>; remove ǁבָּמוֹתǁ  , etc., <R>2Ki.18:4, v 22 = Isa.36:7 = 2Ch.32:12, 2Ki.23:19; 2Ch.30:14; 14:2</R>, compare 14:4; 17:5 (both with ǁמִןǁ  );  %%
+	 = <M>put away</M> strange gods, etc., <R>Gen.35:2; Jos.24:14, 23</R> (all E), <R>1Sa.7:4</R>, with ǁמִתּוֹךְǁ v 3 <R>Isa.58:9</R>; once with ǁלְǁ , ǁמֵסִיר שָׂפָה לְנֶאֱמָנִיםǁ <R>Job.12:20</R>.  %%
+¬¬2.	 rarer uses are: <M>put aside</M> = leave undone <R>Jos.11:15 (D) </R>;  %%
+	 <M>retract</M> words <R>Isa.31:2</R> (of GOD );  %%
+	 <M>reject</M> prayer <R>Psa.66:20</R>;  %%
+	 <M>abolish</M> sacrifice <R>Dan.11:31</R>;  %%
+	 <M>turn</M> one <M>away</M> ǁמֵאַחֲרֵיǁ , i.e. from following <R>Deu.7:4</R>;  %%
+	 with ǁאֶל־ǁ <G>personal</G>, <M>remove the ark unto</M> <R>2Sa.6:10 = 1Ch.13:13</R>.  %%
+¬Hophal 	 <G> Perfect 3rd masculine singular</G> ǁהוּסַרǁ <R>Lev.4:31; Dan.12:11</R>;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיוּסַרǁ <R>Lev.4:35</R>;  %%
+	 <G>Participle</G> ǁמוּסָרǁ  <R>Isa.17:1</R>;  %%
+	 <G>plural</G> ǁמוּסָרִיםǁ <R>1Sa.21:7</R> (but final ǁםǁ probably dittogr. before ǁ‍מ‍ǁ We Dr Klo Kit HPS); —<M>be taken away, removed:</M> with ǁמִןǁ  <R>Lev.4:35</R>, ǁמֵעַלǁ v 31, ǁמִלִּפְנֵי י׳ǁ <R>1Sa.21:7</R>; ǁמוּסָר מֵעִירǁ <R>Isa.17:1</R> <M>Damascus is removed from</M> being <M>a city;</M> <G>absolute</G> <M>be abolished</M> <R>Dan.12:11</R> (compare 11:31 <G>Hiphil</G>). %%
+~
+Summ@Word=o.az.am=<H5514=סִינַי=Sinai=N:N-PR-L>= ǁסִינַיǁ      «n.pr.mont.» “Sinai”;—name of mt. of law-giving in J and esp. P %%
+£Full@Word=	@Strong= H5514=  	@OS= ǁסִינַיǁ  <סִינַי>   	@Full=  ǁסִינַיǁ  <סִינַי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5514=]ǁסִינַיǁ  <G>proper name of a mountain</G><M1> Sinai</M1>;—name of mt. of law-giving in J and especially P ( ǁחֹרֵבǁ  in E and especially D): <R>Jdg.5:5 Psa. 68:9 Deu.33:2</R> (poem), also <R>Exo.16:1 (P) </R> usually ǁהַר־סִינַיǁ ( ǁ־סִינָ֑יǁ <R>Lev.7:38 +</R>  ), rarely J, <R>Exo.19:20, 23</R> and perhaps 34:2, 4, elsewhere mostly P, 24:16; 31:18; 34:29, 32 <R>Lev.7:38; 25:1; 27:34</R> and 26:46 (H), <R>Num.3:1; 28:6</R>, also <R>Neh.9:13</R>; ǁמִדְבַּר סִינַיǁ ( ǁסִינָ֑יǁ <R>Num.1:19 + ), Exo.19:1, 2; Lev.7:38; Num.1:1, 19; 3:4 , 14; 9:1, 5; 10:12; 26:64; 33:15, 16</R> (all P);—in view of these facts, and of E’s use of ǁחֹרֵבǁ  (<LAbr>q.v.</LAbr>), it is probably that <R>Exo.19:11, 18</R> (in E passages) are from R.— LXX <Gk>Σ(ε)ινα</Gk>. Identif. doubtful;  %%
+	 local tradition names <M>Jebel Musa</M>, mt. at S. end of peninsular between the two arms of Red Sea, so <Bib>Rob : i, 90 ff., especially 119-122 compare Stanley : Sinai and 42 f.et al.</Bib> , specif. its N. supr, <i><Trlit>Ras Ṣafṣâfeh</Trlit>;</i> but <Bib>Lepsius : Briefe 345 ff., 416 ff. Ebĕspecially 392 ff.et al.</Bib> advocate <M>Serbal</M>, NW. from <LAbr>Jebel Musa</LAbr> (on trad., compare <Bib>Eb : ib. 413 ff.) ; see: discussion Di</Bib> <R>Exo.19:1</R>. Against both is the working of Egyptian mines in the penins. as late as the 19th dyn. ( see: <Bib>Eb : 135, 148 ff., 159, etc.)</Bib>, involving presence of soldiers there. This, and connex. with Midian (compare also <R>Jdg.5:5</R>), have led to search for Sinai further NE, near head of Gulf of <i><Trlit>Aḳaba</Trlit></i>, or even in Seir, so <Bib>Say : 263 ff. , compare GFM</Bib> <R>Jdg.5:5; 6:1</R> and <M>Yakut</M>, cited by <Bib>Id. : 179 n. § , also see: Gall : Altisr. Kultst. 12</Bib>; on sanctity of mt. see: further <Bib>RS : i. 110f., 2nd ed. 117 f. Sm : 30</Bib>. †(incl. all refs) %%
+~
+Summ@Word=o.az.aq=<H5516=סִיסְרָא=Sisera=N:N-PR-M>= ǁסִיסְרָאǁ      «n.pr.m.»%%
+	1) general of Jabin, king of Hazor%%
+	2) returned exiles %%
+£Full@Word=	@Strong= H5516=  	@OS= ǁסִיסְרָאǁ  <סִיסְרָא>   	@Full=  ǁסִיסְרָאǁ  <סִיסְרָא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5516=]ǁסִיסְרָאǁ (_) <G>proper name masculine</G> ((GFM <R>Jdg.4:2</R>; <Bib> : xix (1898), 160</Bib> cp. Hittite names in 2));—  %%
+¬¬1.	 general of Jabin, king of Hazor <R>Jdg.4:2 + 12 times</R>Jud. 4; apparently himself king 5:20, 26, 28,<R> 30; compare 1Sa.12:9; Psa.83:10</R>;—on ǁס׳ǁ see: GFM <Bib>Ju, 107 ff.; : ;</Bib> LXX <Gk>Σ(ε)ισαρα</Gk>.  %%
+¬¬2.	 ǁבְּנֵי־סִיסְרָאǁ , returned exiles, <R>Ezr.2:53 = Neh.7:55</R>; LXX <Gk>Σεισαραθ, Σισαρα</Gk>, etc.  %%
+~
+Summ@Word=o.bb.ae=<H5523=סֻכּוֹת=Succoth=N:N-PR-L>= ǁסֻכּוֹתǁ      «n.pr.loc.»%%
+	1) (expl. from Jacob making “booths”)%%
+	2) first station of Isr. at Exodus %%
+£Full@Word=	@Strong= H5523=  	@OS= ǁסֻכּוֹתǁ  <סֻכּוֹת>   	@Full=  ǁסֻכּוֹתǁ  <סֻכּוֹת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5523=]ǁסֻכּוֹתǁ (_) <G>proper name of a place</G>;—  %%
+¬¬1.	 ǁסֻכֹּ֫תָהǁ ( ǁהǁ <G>of a place</G>) <R>Gen.33:17</R> (J explanation from Jacob’s making <M>booths</M>), elsewhere ǁסֻכּוֹתǁ  ;—city E. of Jordan <R>Jdg.8:5 + 6 timesJud. 8, Jos.13:27 (P) </R>; probably also <R>1Ki.7:46 = 2Ch.4:17</R> (reading ǁמַעְבֶּרֶת אֲדָמָהǁ <M>ford of Adamah</M> GFM <R>Jdg.7:22</R> compare <Bib>Buhl : 206</Bib> Benz <R>1Ki.7:46</R>); ǁעֵמֶק ס׳ǁ <R>Psa.60:8 = 108:8</R> is Jordan-valley near <i>Succôth</i>; on identif. compare GFM <R>Jdg.8:5</R> <Bib>Buhl : 260, GASm : 585</Bib> and reff.; according to Talmud <i><Trlit>Dêr ˓alla</Trlit></i>, 1 <G>masculine</G> N. of Jabbok <Bib>Nbr : Géogr; du 248 , so S . Merrill : East of Jordan 385 ff.</Bib>; LXX <Gk>Σοκχωθ</Gk> (<Gk>Σκηναί</Gk> Gen. 33 compare Psa.).  %%
+¬¬2.	 ǁסֻכֹּ֫תָהǁ ( ǁהǁ <G>of a place</G>) <R>Exo.12:37</R>, elsewhere ǁסֻכֹּתǁ ;—first station of Israel at Exodus, <R>Exo.12:37; 13:20; Num.33:5, 6</R> (all P); = Egyptian <i><Trlit>Thku</Trlit></i>(t) <Bib>WMM : 70</Bib>, <i><Trlit>Thkw</Trlit></i> <Bib>Steindorff : i. 603 ; on site see: Naville : Pithom (1885), especially pp. 6. 23 f. Guthe : viii (1885), 219 f.</Bib>; LXX <Gk>Σοκξωθ</Gk>.  %%
+~
+Summ@Word=o.bq.ab=<H5553=סֶ֫לַע=crag=H:N-M>= ǁסֶ֫לַע_Iǁ      «n.m.» “crag”, “cliff” %%
+£Full@Word=	@Strong= H5553=  	@OS= ǁסֶ֫לַע_Iǁ  <סֶלַע_I>   	@Full=  ǁסֶ֫לַע_Iǁ  <סֶלַע_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5553=]ǁסֶ֫לַע_Iǁ (_) <G>noun masculine</G> <R>Jdg.6:20</R> <M1>crag, cliff</M1>, synon. ǁצוּרǁ ;  %%
+	—<G>absolute</G> ǁס׳ǁ <R>Jdg.6:20 +</R> , ǁסָ֑לַעǁ <R>Num.20:10 +</R> ;  %%
+	 <G>construct</G> ǁסֶ֫לַעǁ <R>1Sa.23:23</R>; suffix ǁסַלְעִיǁ <R>2Sa.22:2 +</R> , ǁסַלְעוֹǁ <R>Isa.31:9</R>;  %%
+	 <G>plural</G> ǁסְלָעִיםǁ <R>Isa.2:21 +</R> ;—  %%
+¬¬1.	 literally <M>cliff, crag</M> <R>Jdg.6:20; Isa.2:21; 7:19; Amo.6:12; Num.20:8 , 10 , 11 (compare Neh.9:15; Psa.78:16</R>, and contracted the ǁצוּרǁ of <R>Exo.17:6), Num.24:21; Deu.32:13</R> (not elsewhere Hex) <R>Jer.13:4</R>, + 9 times; ǁשֵׁנהַסּ׳ǁ <R>1Sa.14:4</R> <M>tooth of the crag</M>, i.e. sharp crag, so <R>Job.39:28</R>; excav. in cliff as place of burial <R>Isa.22:16</R>; abode of wild animals, ǁיַעֲלֵי־ס׳ǁ v 1,<R> compare Psa.104:18; Pro.30:26</R>, of birds <R>Job.39:28; Son.2:14 </R>(in <G>figurative</G>),<R> compare Jer.48:28</R>, so of Edom <R>Obad.3 = Jer.49:16; compare (Num.24:21</R> above and) <R>Isa.42:11</R>; particular cliffs are: ǁס׳ עֵיטָםǁ <R>Jdg.15:8, 11</R> compare v 13, ǁס׳ (הָ)רִמּוֹןǁ 20:45, 47; 21:13 ǁס׳ הַמַּחְלְקוֹתǁ <R>1Sa.23:28</R> compare v 25; see: also ǁסֶלַע_IIǁ   .  %%
+¬¬2.	 <G>figurative</G>, especially ǁסַלְעִיǁ of GOD (only Psa.), <R>Psa.18:3 = 2Sa.22:2, Psa.31:4; 42:10; 71:3</R>; of Assyrian god <R>Isa.31:9</R> (probably; compare ǁצוּרǁ <R>Deu.32:31, 37</R>); ǁצֵל ס׳ כָּבֵדǁ <R>Isa.32:2</R> (<G>simile</G> of protecting care);  %%
+	 <G>figurative</G> of security <R>Psa.40:3</R> (feet on cliff), ǁמְצָדוֹת סְלָעִים מִשְׂגַּבּוֹǁ <R>Isa.33:16</R>; symb. of obstinacy ǁחִזְּקוּ פְנֵיהֶם מִסּ׳ǁ <R>Jer.5:3</R>; ǁצְחִיחַ ס׳ǁ (<M>bare cliff</M>, literally ǁ <M>cliff</M>), in <G>figurative</G> of openness, flagrancy <R>Eze.24:7, 8</R>, of razed city 26:4, 14 (only here Ez); in <G>figurative</G> of fall of Bab. <R>Jer.51:25</R>.  %%
+~
+Summ@Word=o.bw.ad=<H5570=סְנָאָה=Hassenaah=N:N-PR-M>= ǁסְנָאָהǁ      appar. «n.pr.m.» = “sons of hated” (rejected) “woman”, i.e. the poorer classes of Jerusalem. %%
+£Full@Word=	@Strong= H5570=  	@OS= ǁסְנָאָהǁ  <סְנָאָה>   	@Full=  ǁסְנָאָהǁ  <סְנָאָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H5570=]ǁסְנָאָהǁ  apparently <G>proper name masculine</G> ǁבְּנֵי ס׳ǁ <R>Ezr.2:35 = Neh.7:38</R>, ǁבְּנֵי הַסּ׳ǁ <R>Neh.3:3</R>; LXX <Gk>Σαανα</Gk>, <Gk>Σανανα(τ)</Gk>, etc., LXX L <Gk>Σενναα</Gk>; <Bib>Mey : 150, 154</Bib> reads ǁסְנֻאָהǁ ( ǁס׳ǁ for ǁשׂ׳ǁ , compare ǁסְנוּאָהǁ  ) = <M>sons of the hated</M> (rejected) <M>woman</M>, i.e. the poorer classes of Jeruslem. †(incl. all refs)%%
+~
