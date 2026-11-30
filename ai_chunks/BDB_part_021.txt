@@ -1,0 +1,683 @@
+Summ@Word=e.bf.ab=[ ǁהַיָּהǁ     ] v. e.az.ac= ǁהַיָּהǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁהַיָּהǁ  <הַיָּה>   	@Full=  ǁהַיָּהǁ  <הַיָּה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁהַיָּהǁ  <G>noun feminine</G> only ǁהַיָּתִיǁ <R>Job.6:2</R> Ketiv see ǁהַוָּהǁ  . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 e.bg.aa=<H1963=הֵיךְ=how?=H:ADV>= ǁהֵיךְǁ  «adv.» “how?”%%
+$======== %%
+£Full@Word=	@Strong= H1963=  	@OS= ǁהֵיךְǁ  <הֵיךְ>   	@Full=  ǁהֵיךְǁ  <הֵיךְ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1963=]ǁהֵיךְǁ  <G>adverb</G><M1> how</M1>? (( ǁהיךǁ , <Syriac>ܗܝܟ</Syriac> (<i><Trlit>hyk</Trlit></i>), <LAbr>id.</LAbr>, in Palest. Aramaic, as <R>Job.21:34</R> Targum , <R>Gen.3:9; Deu.1:12</R> <Bib>Targum : .</Bib>, Mat 22:12 Peshitta (though usually these words have the force of <M>as</M>), and in ǁהֵיכְדֵיןǁ <M>how, then?</M> <R>Psa.73:11 +</R>  Targum; compare <Bib>Bevan : Dan p. 29)</Bib>)—only twice, in late Hebrew, <R>1Ch.13:12 (|| 2Sa.6:9</R> ǁאֵיךְǁ  ), Dan 10:17. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 e.bh.aa=<H1964=הֵיכָל=temple=H:N-M>= ǁהֵיכָלǁ  «n.m.» “palace”, “temple”%%
+	1) rather seld. (royal) “palace”%%
+	2) of palace of God considered as king, = “house of God” or “of”  GOD , “temple” %%
+£Full@Word=	@Strong= H1964=  	@OS= ǁהֵיכָלǁ  <הֵיכָל>   	@Full=  ǁהֵיכָלǁ  <הֵיכָל> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1964=]ǁהֵיכָלǁ  <G>noun masculine</G> <R>Nah.2:7 (on Isa.44:28</R> compare Che Di) <M1>palace, temple </M1>(( see: also Late Hebrew <LAbr>id.</LAbr> <M>temple</M>, Aramaic <Aram>הֵיכָלָא</Aram>, <Aram>הֵיכְלָא</Aram>, <Syriac>ܗܰܝܟܰܠ</Syriac> (<i><Trlit>haykal</Trlit></i>), <M>palace, temple</M>, Palmyrene ǁהכלאǁ <M>temple</M> <Bib>Vog : 16</Bib>; compare Arabic <Arab>هَيْكَلٌ</Arab> (<i><Trlit>haykalun</Trlit></i>) (probably Aramaic loan-word according to <Bib>Frä : 274)</Bib>, Ethiopic <AbyssinicaSIL>ሀይከል</AbyssinicaSIL> (<i><Trlit>haykal</Trlit></i>) <M>temple;</M> Assyrian <i><Trlit>ekallu</Trlit></i>, <M>palace, temple;</M>—probably loan-word from Sum. <i><Trlit>e-gal</Trlit></i>, <M>great house</M>, compare <Bib>Schr : HI 148 COT</Bib> <R>2Ki.20:18</R> <Bib>Hpt : -vowel 11 f. Lehmann : Šamaššumukîn 126 , and on usage Dl : 338</Bib>; less likely: from ǁיכלǁ ( ǁוכלǁ ) = ǁכולǁ <M>contain</M> <Bib>Ew : 162 b Thes : 84; compare Ol : 191 b Hoffm : xxxvi. Mai 1889, 25 Dl</Bib>;  %%
+	 from an <G>originally</G> ǁיכלǁ <Bib>Lag : 121 , but compare Hom : 1890, 547)</Bib>) <G>absolute</G> ǁה׳ǁ <R>Amo.8:3 + 27 times</R>( ǁהַה׳ǁ <R>1Ki.6:17 +</R> );  %%
+	 <G>construct</G> ǁהֵיכַלǁ  <R>Mic.1:2 + 35 times</R>; suffix ǁהֵיכָלֶ֑ךָǁ <R>Psa.48:10 + 2 times</R>; ǁהֵיכָלוֹǁ <R>Jer.50:28 + 7 times</R>;  %%
+	 <G>plural</G> ǁהֵיכָלוֹתǁ <R>Hos.8:14</R>;  %%
+	 <G>construct</G> ǁהֵיכְלֵיǁ <R>Isa.13:22 + 2 times</R>; suffix ǁהֵיכְלֵיכֶםǁ <R>Joe.4:5</R>;—never in Hex, rarely in S &amp; pre-exile prophets; especially freq. in Kings Eze.&amp; late proph., also Chr; occasionally in Psa.;—  %%
+¬¬1.	 rather seldom (royal) <M>palace</M> (so alm. always in Assyrian);  %%
+	 of Ahab <R>1Ki.21:1</R>, of king of Babylon <R>2Ki.20:18 = Isa.39:7, 2Ch.36:7, compare Dan.1:4</R>, and <G>plural</G> ǁהֵיכְלֵי עֹנֶגǁ <R>Isa.13:22</R> <M>luxurious palaces;</M> at Nineveh ǁוְהַה׳ נָמוֹגǁ <R>Nah.2:7</R>; not clearly defined are ǁהֵיכַל מֶלֶךְǁ <R>Psa.45:16</R> and ǁהֵיכְלֵי שֵׁןǁ v 9; ǁהֵיכָלוֹתǁ <R>Hos.8:14</R> (in N. Israel);  %%
+	 <LAbr> see </LAbr> also ǁוְהֵילִילוּ שִׁירוֹת הֵיכָל בַּיּוֹם הַהוּאǁ <R>Amo.8:3</R> <M>and palace-songs shall be howlings in that day;</M> compare also (probably) of <Trlit>Phœnician</Trlit> palaces <R>Joe.4:5</R>; quite general ǁהֵיכְלֵי מֶלֶךְǁ <R>Pro.30:28</R>, &amp; ǁתַּבְנִית הֵיכָלǁ <R>Psa.144:12</R> (<G>simile</G> of well-proportioned daughters);—usual term for royal palace in Hebrew is ǁבֵּית הַמֶּלֶךְǁ , see ǁביתǁ .  %%
+¬¬2.	 of palace of God considered as king, = <M>house of God</M> or <M>of</M> GOD , <M>temple</M> (compare ǁהַה׳ǁ <R>Isa.6:1</R> <b>e</b> below where proph. sees ǁאדני ישֵׁב עַל־כִּסֵּאǁ ):  %%
+¬¬¬a.	 of early, pre-Solomonic house at Shiloh ǁהֵיכַל י׳ǁ <R>1Sa.1:9; 3:3</R> ( = ǁבֵּית י׳ǁ 1:7; 3:15; ǁפֶּתַח אֹהֶל מוֹעֵדǁ 2:22 om. LXX We Klo Dr) with doors ( ǁדלתותǁ , 3:15) &amp; a doorpost ( ǁמזוזהǁ 1:9)<R> (compare 2Sa.22:7 = Psa.18:7</R> <b>e</b> below).  %%
+¬¬¬b.	 of Solomon’s temple: specif. the <M>hall</M> or <M>nave</M> of the temple (the holy place, distinguished from the ǁדְּבִירǁ the inner sanctuary, the Holy of Holies, and with this included in the more general term ǁבֵּית י׳ǁ or ǁהַבַּיִתǁ , <R>1Ki.6:1, 2 +</R>  often) <R>1Ki.6:17</R> (compare v 19, 20 &amp; v 2) also v 5, 33 <R>1Ki.7:50 = 2Ch.4:22</R>; further <R>2Ch.4:7, 8; Eze.8:16</R> ǁהָאוּלָם עַל־פְּנֵי הֵיכַל הַבַּיִתǁ <R>1Ki.6:3</R>; ǁאֻלָם הַהֵיכָלǁ <R>1Ki.7:21</R> || ǁעַל־פְּנֵי הַהֵיכָלǁ <R>2Ch.3:17</R>; ǁהֵיכַל י׳ǁ <R>2Ki.18:16</R>; also in wide sense (apparently = ǁבֵּית י׳ǁ ), ǁהֵיכַל י׳ǁ <R>2Ki.23:4; 24:13</R> (|| ǁבֵּית י׳ǁ ), <R>Jer.7:4</R> (|| ǁבֵּית י׳ǁ v 2), 24:1 see: also ǁנִקְמַת הֵיכָלוֹǁ <R>Jer.50:28; 51:11</R> (both || ǁנִקְמַת י׳ǁ ); <R>2Ch.26:16; 27:2</R>, compare 29:16 (|| ǁפְּנִ֫ימָה בֵית י׳ǁ ; opposite to ǁחֲצַר ב׳ י׳ǁ ), in all three ǁהֵיכַל י׳ǁ .  %%
+¬¬¬c.	 <M>hall</M> or <M>nave</M> of Ezek.’s temple, the holy place ( see: above) (included in ǁהַבַּיִתǁ , the general term embracing the whole group of buildings) <R>Eze.41:1, 4, 15, 21, 23, 25</R> (compare v 20) 42:8.  %%
+¬¬¬d.	 general designation of <M>2nd temple</M>, ǁהַהֵיכָלǁ <R>Zec.8:9</R> (|| ǁבֵּית י׳ צְבָאוֹתǁ ); oftener ǁהֵיכַל י׳ǁ <R>Hag.2:15, 18; Zec.6:12, 13, 14, 15; Ezr.3:6, 10</R>, ǁהֵיכָלוֹǁ <R>Mal.3:1; Psa.27:4</R>; ǁבּוֹנִים הֵיכָל ליהוה אֱלֹהֵי יִשְׂרָאֵלǁ <R>Ezr.4:1</R>; ǁ״(הַ)הֵיכָל״ǁ <R>Neh.6:10</R> (|| ǁבֵּית הָאֱלֹהִיםǁ ), v 11; <R>Isa.44:28</R>, compare also 66:6.— ǁהֵיכָלǁ  occurs occasionally in Psa., without conclusive evidence, in all cases, to what temple ref. is had; apparently distinguished from ǁבֵּית י׳ǁ (as sub <b>b</b>) <R>Psa.5:8b</R> ( ǁהֵיכַל קָדְשְׁךָǁ ; see ǁבֵּיתֶ֑ךָǁ v 8a); perhaps also <R>Psa.68:30</R> (disting. from Holy of Holies by De Che; yet verse obscure); but no distinction evident <R>Psa.79:1; 138:2; Jon.2:5, 8</R> (all ǁהֵיכַל קָדְשְׁךָǁ ); compare ǁקְדשׁ הֵיכָלֶ֑ךָǁ <R>Psa.65:5</R> (|| ǁבֵּיתֶ֑ךָǁ ); as containing the worshipping assembly <R>Psa.48:10</R>.  %%
+¬¬¬e.	 of the heavenly temple where GOD sits enthroned <R>Isa.6:1</R>; his abode in the heavens <R>2Sa.22:7 = Psa.18:7, Psa.11:4</R> (|| ǁשָׁמַיִםǁ ; compare ǁזְבֻל קָדְשׁוֹǁ <R>Isa.63:15</R>, || <LAbr>id.</LAbr>), 29:9; ǁאֲדֹנָי מֵהֵיכַל קָדְשׁוֹǁ <R>Mic.1:2, compare Hab.2:20</R> ǁויהוה בְּהֵיכַל קָדְשׁוֹǁ . †(incl. all refs) %%
+~
+Summ@Word=e.bh.ab= ǁהֵילֵלǁ      v. e.bo.aa= ǁהללǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁהֵילֵלǁ  <הֵילֵל>   	@Full=  ǁהֵילֵלǁ  <הֵילֵל> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁהֵילֵלǁ  <R>Isa.14:12</R> see: sub ǁהללǁ .  %%
+~
+Summ@Word=e.bh.ac= ǁהִיםǁ      v. e.bb.aa= ǁהוּםǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁהִיםǁ  <הִים>   	@Full=  ǁהִיםǁ <הִים> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁהִיםǁ see ǁהוּםǁ  .  %%
+~
+Summ@Word=e.bh.ad= ǁהֵימָםǁ      v. e.bv.ab= ǁהוֹמָםǁ  sub. e.bv.aa= ǁהמםǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁהֵימָםǁ  <הֵימָם>   	@Full=  ǁהֵימָםǁ <הֵימָם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁהֵימָםǁ <G>proper name</G> see ǁהוֹמָםǁ  sub ǁהמםǁ .  %%
+~
+Summ@Word=e.bh.ae= ǁהֵימָןǁ      v. a.dy.aa= ǁאמןǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁהֵימָןǁ  <הֵימָן>   	@Full=  ǁהֵימָןǁ  <הֵימָן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁהֵימָןǁ  <G>proper name</G> see ǁאמןǁ .  %%
+~
+Summ@Word=e.bh.af=<H1969=הִין=hin=H:N-M>= ǁהִיןǁ      «n.m.»  “hin”, a liquid measure (ݔ )%%
+	1) a measure%%
+	2) vessel with capacity if hin%%
+$======== %%
+£Full@Word=	@Strong= H1969=  	@OS= ǁהִיןǁ  <הִין>   	@Full=  ǁהִיןǁ  <הִין> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1969=]ǁהִיןǁ  <G>noun masculine</G> <R>Lev.19:36</R> <M1>hin</M1>, a liquid measure (( LXX <Gk>εἵν (ἵν</Gk>; LXX L <Gk>ἵν</Gk>); but <Gk>χοῦς</Gk> <R>Lev.19:36</R>; Greek <Gk>ἵνιον</Gk>, Egypt. measure, = <LAbr>sextarius</LAbr>, according to <Bib>Böckh : Metrol. Unters. 244 compare Brandis : Münz- Mass- &amp; Gewichtswesen 29, 30</Bib>; the Hebrew hin (6.06 litres) was, however, much larger than the Egypt. hin (0.456 litre), see: <Bib>Hultsch : Metrol., Tab. xxi. p. 714, &amp; pp. 368, 450 ff. ; see: further Ri Smith E. Meyer : i. 228)</Bib>)—<G>absolute</G> ǁהִיןǁ  <R>Exo.30:24 + 4 times</R>Eze.45, 46; ǁהַהִיןǁ <R>Exo.29:40 + 14 times</R>;  %%
+	 <G>construct</G> ǁהִיןǁ  <R>Lev.19:36</R>;—  %%
+¬¬1.	 a measure, used of quantity of water for drinking <R>Eze.4:11</R>; usually in connexion with offerings:  %%
+¬¬¬a.	 of oil used with meal-offering <R>Exo.29:40; Num.15:4, 6, 9; 28:5</R> (all P), <R>Eze.45:24; 46:5, 6, 11, 14</R>;—usually ¼ hin to 1/10 ephah (of meal-offering); <R>Num.15:6</R> 1/3; v 9 1/2; in Eze.a (whole) hin, except 46:14 1/3 hin to 1/6 ephah.  %%
+¬¬¬b.	 used in mixing the anointing oil <R>Exo.30:24</R>.  %%
+¬¬¬c.	 of wine as drink-offering <R>Lev.23:13 (H) </R>; elsewhere P, <R>Exo.29:40; Num.15:5; 28:14</R> (all 1/4 hin) 15:7; 28:14 (both 1/3 hin), 15:10; 28:14 (both ½ hin; all with 1/10 to 3/10 ephah in case of meal-offering).  %%
+¬¬¬d.	 once of ǁשֵׁבָרǁ as drink-offering <R>Num.28:7</R> (P; ¼ hin; compare Di).  %%
+¬¬2.	 vessel with capacity of hin <R>Lev.19:36 (H) </R> ǁהִין־צֶדֶקǁ <M>a just hin</M> (|| ǁמֹאזְנֵי צ׳ǁ , ǁאַבְנֵי־צ׳ǁ , ǁאֵיפַת צ׳ǁ ).—The hin = 1/6 bath according to Joseph iii. 8, 3; 9, 4, = 6.06 litres (Hultsch), see: ǁבַּת_IIǁ   . On order of words in above passages, note that ǁהִיןǁ  ( ǁרְבִיעִת ה׳ǁ etc.) is usually appos. of liquid measured, &amp; either precedes it <R>Exo.29:40; Num.15:4; 28:14</R>, or, more often, follows it <R>Exo.30:24 + 10 times; Num.28:7</R> they are in diff. clauses; in <R>Exo.29:40</R> we find ǁבְּשֶׁמֶן … רֶבַע הַהִיןǁ ,<R> compare Num.15:6, 9; 28:5 ;—Num.28:14</R> is peculiar: ǁוְנִסְכֵּיהֶם חֲצִי הַהִין יִהְיֶה לַפָּר וּשְׁלִישִׁת הַהִין לָאַיִל וּרְבִיעִת הַהִין לַכֶּבֶשׂ יָ֑יִןǁ ( ǁייןǁ only at end). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 e.bi.aa=<H1970=הָכַר=to wrong=H:V>=[ ǁהָכַרǁ ] «vb.» only <stem>Qal</stem> or <stem>Hiph</stem>. , sense very dubious; (as Hiph.) “ye cause me to wonder”; (as Qal) “ye deal hardly with me”, “wrong me” %%
+£Full@Word=	@Strong= H1970=	@OS= ǁהָכַרǁ  <הָכַר>   	@Full=  ǁהָכַרǁ  <הָכַר> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1970=]ǁהָכַרǁ  <G>verb</G> only:  %%
+¬Qal 	 <G> </G> or <G>Hiphil</G> <Bib>(Ges : 53 R. 4 Kö : 251)</Bib> <G>Imperfect 2nd masculine plural</G> ǁתַּהְכְּרוּǁ in phrase ǁלֹא־תֵבשׁוּ תַּהְכְּרוּ־לִיǁ <R>Job.19:3</R>, sense very dubious; Schult Thes De et al. (as <G>Hiphil</G>) <M>ye cause me</M> ( ǁלְǁ = <G>accusative</G>) <M>to wonder</M> ((compare Arabic <Arab>هَكَرَ</Arab> (<i><Trlit>hakara</Trlit></i>))); others (a. <G>Qal </G>) <M>ye deal hardly with, wrong me</M> ((so context seems rather to require, see: <Bib>Ges in Add : 84 Rob-Ges. Ew Di Da RV</Bib>; compare Arabic <Arab>حَكَرَ</Arab> (<i><Trlit>ḥakara</Trlit></i>) <M>wrong, detract from;</M> Codd. read ǁתחכרוǁ , which is preferable, if this meaning be adopted; LXX <Gk>ἐπίκεισθέ μοι</Gk>, Vulgate <M>opprimentes</M>)); conjectures are ǁתְּחָֽרְפוּǁ <Bib>Ol : Hiob</Bib>; ǁתַּחַבְרוּ אֵלָ֑יǁ Me; Siegf ǁתִּתְחַבְּרוּǁ . †(incl. all refs) %%
+~
+Summ@Word=e.bi.ab= ǁהַכָּרַתǁ       ǁהַכָּרָהǁ  v. n.dn.aa= ǁנכרǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁהַכָּרַתǁ  <הַכָּרַת>   	@Full=  ǁהַכָּרַתǁ <הַכָּרַת> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁהַכָּרַתǁ <R>Isa.3:9</R> see ǁנכרǁ  .  %%
+~
+Summ@Word=e.bi.ac= ǁהַלǁ      v. e.ac.aa= ǁהֲǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁהַלǁ  <הַל>   	@Full=  ǁהַלǁ <הַל> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁהַלǁ <R>Deu.32:6</R> see: sub ǁהֲǁ above  %%
+~
+Summ@Word=e.bi.ad= ǁהָלָאǁ      v. e.bj.aa= ǁe.bj.aaǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁהָלָאǁ  <הָלָא>   	@Full=  ǁהָלָאǁ  <הָלָא> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁהָלָאǁ  see ǁהָֽ֫לְאָהǁ   %%
+$=================== %%
+~
+Summ@Root=		 e.bj.aa=<H1973=הָֽ֫לְאָה=further=H:ADV>= ǁהָֽ֫לְאָהǁ  «adv.» “out there”, “onwards”, “further”%%
+	a) of <em>place</em>%%
+	b) of <em>time</em> %%
+£Full@Word=	@Strong= H1973=  	@OS= ǁהָֽ֫לְאָהǁ  <הָלְאָה>   	@Full=  ǁהָֽ֫לְאָהǁ  <הָלְאָה> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1973=]ǁהָֽ֫לְאָהǁ  (i.e. <i><Trlit>hā-le˒āh</Trlit></i>, the final <i><Trlit>-āh</Trlit></i>, the ǁהǁ <M>locale</M>, being toneless), <G>adverb</G><M1> out there, onwards, further </M1>(( Targum ǁהָלָאǁ  , always with ǁלְǁ or ǁםֵǁ prefixed; Syriac <Syriac>ܠܗܰܠ</Syriac>, <Syriac>ܘܰܠܗܰܠ</Syriac> (<i><Trlit>lhal, walhal</Trlit></i>) <Bib>PS : 1009</Bib> <LAbr>id.</LAbr>; Arabic <Arab>هَلَا</Arab> (<i><Trlit>halā</Trlit></i>) <M>forward! on!</M> <Bib>Fl : i. 355)</Bib>)—  %%
+¬¬¬a.	 of <M>place</M> <R>Gen.19:9</R> ǁגֶּשׁ־הָֽלְאָהǁ <M>approach out there!</M> i.e. <M>make way, get back</M> ( LXX <Gk>ἀπόστα ἐκεῖ</Gk>: Vulgate <LAbr>recede illuc</LAbr>), <R>Num.17:2</R> and the fire ǁזְרֵה־הָֽלְאָהǁ scatter <M>yonder;</M> ǁמֵהָֽלְאָה לְǁ <M>beyond</M> (literally <M>off the yonder side of;</M> see ǁמִןǁ  <b>4 c</b> <R>Gen.35:21; Jer.22:19; Amo.5:27</R> <M>beyond</M> Damascus: ǁוָהָֽלְאָהǁ attached to an indication of place, to mark direction, <R>1Sa.10:3</R> and thou shalt pass on ǁמִשָּׁם וָהָֽלְאָהǁ thence <M>and anwards;</M> 20:22 ǁמִמְּךָ וָהָֽלְאָהǁ from thee <M>and onwards</M> i.e. beyond thee (opposite to to ǁמִמְּךָ וָהֵ֫נָּהǁ v 21), v 37 <R>Num.32:19</R> on the side of Jordan <M>forwards</M> (opposite to to ‘on the side of Jordan eastwards’).  %%
+¬¬¬b.	 of <M>time</M>, <R>Lev.22:27</R> from the 8th day ǁוָהָֽלְאָהǁ <M>and onwards</M>, <R>Num.15:23; 1Sa.18:9</R> ǁמהיום ההוא והלאהǁ from that day <M>and onwards</M>, <R>Eze.39:22; 43:27; Isa.18:2, 7</R>. Hence †(incl. all refs) %%
+~
+Summ@Word=e.bj.ab=<H1972=הָלָא=to cast far off=H:V>= ǁהָלָאǁ      «vb. denom.» “removed far off”%%
+$======== %%
+£Full@Word=	@Strong= H1972=  	@OS= ǁהָלָאǁ  <הָלָא>   	@Full=  ǁהָלָאǁ  <הָלָא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1972=]ǁהָלָאǁ  <G>verb denominative </G> only <G>Niphal participle</G> feminine <R>Mic.4:7</R> ǁהַנַּהֲלָאָהǁ (of sheep) <M1>removed far off</M1>. <R>Mic.4:7</R> We proposes ǁהַנַּחֲלָהǁ (√ ǁחלהǁ ) <M>her that is diseased</M> (note || ǁהַצֹּלֵעָהǁ , and<R> compare Eze.34:21</R>), so Now; Gr ǁהַנִּלְאָהǁ <M>her that is exhausted;</M> Marti allows either of these. †(incl. all refs)%%
+$=================== %%
+~
+Summ@Root=		 e.bk.aa=<H1975=הַלָּז=this=H:D>= ǁהַלָּזǁ  «pron.comm.» “this”%%
+$======== %%
+£Full@Word=	@Strong= H1975=  	@OS= ǁהַלָּזǁ  <הַלָּז>   	@Full=  ǁהַלָּזǁ  <הַלָּז> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1975=]ǁהַלָּזǁ  <G>prounoun, common</G><M1> this</M1>, a rare synonym of ǁזֶהǁ  or ǁהַזֶּהǁ , <M>this</M> ((Arabic <Arab>اَلَّذِى</Arab> (<i><Trlit>˒allaḏī</Trlit></i>) (also <Arab>اَلَّذْ</Arab> (<i><Trlit>˒allaḏ</Trlit></i>)), <G>plural</G> <Arab>اَلَّذِينَ</Arab> (<i><Trlit>˒allaḏīna</Trlit></i>), <M>who, which</M> (compare ǁזֶהǁ  , which is used also sometimes as rel.), formed from <Arab>اَلْ</Arab> (<i><Trlit>˒al</Trlit></i>) the def. <G>article</G>, and the <G>pronoun</G> <Arab>ذَا</Arab> (<i><Trlit>ḏā</Trlit></i>), ǁזֶהǁ  , ǁזוּǁ  , with the insertion of the demonstr. element <M>la</M>, and thus in fact = ǁהַזֶּהǁ : <Bib>W : i. § 347, CG p. 177)</Bib>)—ususally with <G>substantive</G> defined by the <G>article</G>, <R>Jdg.6:20</R> ǁהַסֶּלַע הַלָּזǁ <M>this</M> rock, <R>1Sa.14:1</R> ǁמֵעֵבֶר הַלָּזǁ off <M>this</M> side-across, 17:26 ǁאֶת־הַפְּלִשְׁתּי הַלָּזǁ , ( + 20:19 LXX Th We Dr <Gk>τὸ ἐργαβ ἐκεῖνο</Gk>, i.e. (or ǁהַלָּאזǁ ) ǁהָאַרְגָּב הַלָּזǁ <M>this</M> mound (<M>or</M> cairn), for ǁהאבן האזלǁ ) <R>2Ki.23:17; Zec.2:8</R>;  %%
+	 with a feminine, <R>2Ki.4:25</R> ǁהַשּׁוּנַמִּית הַלָּזǁ : without a <G>substantive</G> <R>Dan.8:16</R> ǁלְהַלָּזǁ to <M>this one</M> ( = normal ǁלָזֶהǁ ). The fuller form is †(incl. all refs)%%
+~
+Summ@NotRoot=		 e.bl.aa=<H1976=הַלָּזֶה=this=H:D>= ǁהַלָּזֶהǁ  “this”%%
+$======== %%
+$Full@Word=	@Strong= H1976=  	@OS= ǁהַלָּזֶהǁ  <הַלָּזֶה>   	@Full=  ǁהַלָּ֫זֶהǁ  <הַלָּזֶה> ; ǁהַלֵּ֫זוּǁ  <הַלֵּזוּ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1976=]ǁהַלָּ֫זֶהǁ  , ǁהַלֵּ֫זוּǁ  <M>this</M>;  %%
+	 <G>masculine</G> <R>Gen.24:65</R> ǁהַלָּזֶה הָאִישׁǁ , 37:19 ǁבַּעַל חֲלוֹמוֹת הַלָּזֶהǁ <M>this</M> dreamer (contemptuously); feminine <R>Exo.36:35</R> ǁהָאָרֶץ הַלֵּזוּǁ . †(incl. all refs) %%
+~
+Summ@NotRoot=		 e.bm.aa=<H1977=הַלֵּ֫זוּ=this=H:D>= ǁהַלֵּ֫זוּǁ   (<em>fem</em>.) e.bl.aa=[ ǁe.bl.aaǁ ] %%
+$Full@Word=	@Strong= H1977=  	@OS= ǁהַלֵּ֫זוּǁ  <הַלֵּזוּ>   	@Full=  ǁהַלּוֹחֵשׁǁ <הַלּוֹחֵשׁ> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 [H1977=]ǁהַלּוֹחֵשׁǁ <R>Neh.3:12; 10:25</R> see ǁלוֹחֵשׁǁ  .  %%
+~
+Summ@Word=e.bm.ab= ǁהלחותǁ      v. l.aw.ac= ǁלוּחִיתǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁהלחותǁ  <הלחות>   	@Full=  ǁהלחותǁ <הלחות> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁהלחותǁ <R>Jer.48:5</R> Ketiv see ǁלוּחִיתǁ  .  %%
+$=================== %%
+~
+Summ@Root=		 e.bn.aa=<H1980-הָלַךְ=to go=H:V>=[<H3212→H1980=יָלַךְ=to walk=H:V>=>H1980]= ǁהָלַךְǁ  «vb.» “go”, “come”, “walk”%%
+	@stem=Qal <asp>Impf</asp>. usually (629 t.) as if from e.bn.aa= ǁילךǁ %%
+	I) lit.%%
+	1) of persons%%
+	2) Also of animals, in similar meanings and combinations%%
+	3) in like manner of inanimate things%%
+	4) The inf. abs. is often used%%
+	a) as in other vbs., quite independently%%
+	b) to intensify meaning of finite form%%
+	c) most noteworthy is the joining of the Inf. abs.%%
+	-1) with a following Inf. abs. denoting a simutaneous action or process, and so emphasizing duration or continuance%%
+	-2) with a foll. vb. fin. c.  ǁוǁ  consec. (rare)%%
+	-3) in cases where vb. fin. is foll. by Inf. abs.   adj. denoting progress, advance%%
+	-4) twice, where vb. fin. is not  ǁהלךǁ , but another vb. denoting motion%%
+	-5) quite by itself%%
+	-6) 13 t. the Inf. abs. = Imv. & is followed by Pf. consec.%%
+					%%
+	d) akin to the use of Inf. abs. are some instances of Pt.%%
+				%%
+	5) In combination with other verbal forms%%
+			%%
+	II) Fig.; the most common uses follow; in most the origin in a literal meaning is evident:%%
+	1) “pass away”, “die”%%
+	2) “live” (‘“walk”’), in general%%
+	3) of moral and religious life%%
+	4) other fig. uses%%
+			%%
+		%%
+	@stem=Pi. (chiefly poet. and late)%%
+	1) “walk” in or with a throng%%
+	2) also of “walking about” = living%%
+	3) “depart”, “go entirely away”%%
+	4) fig. of mode of life, action, etc.%%
+		%%
+	@stem=Hithp. “walk”, “walk about”, “move to and fro”%%
+	@stem=Hiph.%%
+	1) “lead”, “bring”%%
+	2) “lead away”%%
+	3) “carry”, “bring”%%
+	4) fig. of influence on character%%
+	5) %%
+	a) “cause to walk”, “go”%%
+	b) “cause to flow”, “run”%%
+	c) “cause to depart”, “retire”, “go back”%%
+			%%
+		 %%
+£Full@Word=	@Strong= H1980= [H3212=>H1980]  	@OS= ǁהָלַךְǁ  <הָלַךְ>   	@Full=  ǁהָלַךְǁ  <הָלַךְ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1980=]ǁהָלַךְǁ (1545x)<G>verb</G><M1> go, come walk </M1>((MI ǁואהלךǁ , ǁלךǁ ; SI ǁוילכוǁ ; Late Hebrew ǁהִלֵּךְǁ (rare), Aramaic <Aram>הֲלַךְ</Aram>, <Aram>הַךְ</Aram> (also Biblical Aramaic), oftener ǁהַלֵּיךְǁ <G>Pael</G>, <Syriac>ܗܰܠܶܟ</Syriac> (<i><Trlit>halek</Trlit></i>), Palmyrene Ithpael ǁאתילכאǁ <Bib>Vog : 15, 1. 4</Bib>; Assyrian <i><Trlit>alâku</Trlit></i> Dl also Arabic <Arab>هَلَكَ</Arab> (<i><Trlit>halaka</Trlit></i>) <M>perish</M>))— %%
+¬Qal 	 <G> Perfect 3rd masculine singular</G> ǁה׳ǁ <R>Gen.26:26 +</R> ; ǁהָלָ֑ךְǁ <R>2Sa.8:6 +</R> ; %%
+	 <G>3rd p. plural</G> ǁהָֽלְכוּǁ <R>Gen.14:24 +</R> ; ǁ״(הֶ)הָֽלְכוּא״ǁ <R>Jos.10:24</R> <Bib>(Ges : 23, 3; 138, 3 b Kö : 414 f.)</Bib>, etc.; %%
+	 <G>Imperfect</G> rarely  %%
+¬¬¬a.	 <G>3rd masculine singular</G> ǁיַהֲלֹךְǁ <R>Jer.9:3 + 4 times</R>Job Psa.; ǁוַיַּהֲלֹךְǁ <R>Job.14:20</R>; %%
+	 <G>3rd feminine singular</G> ǁתִּהֲלַךְǁ <R>Psa.73:9</R>; ǁוַתִּהֲלַךְǁ <R>Exo.9:23</R> <Bib>(Ew : 138 b Ges : 69, R. 8 Kö : 415)</Bib>; %%
+	 <G>1st singular</G> ǁאֶהֱלֹךְǁ <R>Job.16:22; 23:8</R> (compare <Bib>MI : 14.15)</Bib>; ǁיַהֲלֹ֑כוּǁ <R>Job.41:11</R>; usually  %%
+¬¬¬b. [H3212=]	 (629 times) as if from ǁילךǁ ( ǁולךǁ ; <LAbr> see </LAbr> <G>Hiphil</G> <Bib>Ges : 69, 2 R. 8 Kö : 414 ff.; Prät : 1882, 310 ff.</Bib>; compare also ǁיָלַדǁ  etc.) <G>3rd masculine singular</G> ǁיֵלֵךְǁ <R>Exo.10:24 +</R> ; ǁיֵלֵ֑ךְǁ <R>Ecc.5:15 +</R> ; ǁוְיֵלַ֑ךְǁ <R>Job.27:21</R>; ǁיֵלֶךְ־ǁ <R>Exo.34:9 +</R> ; ǁוַיֵּלֶךְǁ <R>Gen.12:4 + 210 times,</R> ǁוַיֵּלַ֑ךְǁ <R>Gen.24:61 + 6 times</R>; %%
+	 <G>3rd feminine singular</G> ǁתֵּלֵךְǁ <R>Gen.24:39</R> ǁתֵּלֵ֑ךְǁ <R>Psa.97:3</R>; ǁוַתֵּ֫לֶךְǁ <R>Gen.7:18 +</R> ; %%
+	 <G>2nd masculine singular</G> ǁתֵּלֵךְǁ etc. <R>Gen.3:14 +</R> ; %%
+	 <G>2nd feminine singular</G> ǁתֵּלְכִיǁ etc. <R>Jdg.4:8 +</R> ; %%
+	 <G>1st singular</G> ǁאֵלֵךְǁ <R>Exo.3:11 +</R> ; ǁוָאֵלֵךְǁ <R>Jdg.19:18 +</R> ; ǁוָאֵלַ֑ךְǁ <R>Job.19:10</R>; ǁאֵלְכָהǁ <R>Gen.45:28 +</R> , ǁאֵילְכָהǁ <R>Mic.1:8</R>; %%
+	 <G>3rd masculine plural</G> ǁיֵלְכוּǁ <R>Exo.5:7 +</R> ; ǁיֵלֵכ֑וּןǁ <R>Psa.89:31 + 2 times</R>; ǁוַיֵּלְכוּǁ <R>Gen.9:23</R> ( ǁוילכוǁ also <Bib>SI : 4)</Bib> +; %%
+	 <G>3rd feminine plural</G> ǁתֵּלַכְנָהǁ <R>Jdg.11:40 +</R> ; %%
+	 <G>2nd masculine plural</G> ǁתֵּלְכוּǁ <R>Gen.42:38 +</R> ; ǁתֵּלְכוּןǁ <R>Deu.6:14</R>; ǁתֵּלֵכ֑וּןǁ <R>Exo.3:21; Isa.52:12</R>; %%
+	 <G>2nd feminine plural</G> ǁתֵּלַכְנָהǁ <R>Rut.1:11</R>; %%
+	 <G>1st p. plural</G> ǁנֵלֵךְǁ <R>Exo.8:23 +</R> ; ǁוַנֵּ֫לֶךְǁ <R>Deu.1:19 , etc.; </R>%%
+	 <G>Imperative</G> rarely  %%
+¬¬¬a.	 ǁהֲלוֹךְǁ <R>Pro.13:20</R> (Ketiv; Qere ǁהֹלֵךְǁ , compare De Now); %%
+	 <G>masculine plural</G> ǁהִלְכוּǁ <R>Jer.51:50</R>; usually  %%
+¬¬¬b.	 (241 times) <G>masculine singular</G> ǁלֵךְǁ <R>Gen.26:16 +</R>  ( ǁלַךǁ also <Bib>MI : 14)</Bib>, ǁלֶךְ־ǁ <R>Gen.27:9 +</R> ; ǁלְכָהǁ <R>Gen.19:32 +</R> ; ǁלְךָǁ <R>Num.23:13; Jdg.19:13; 2Ch.25:17</R>; ǁלֵ֑כָהǁ  <R>1Sa.23:27</R>; %%
+	 <G>feminine singular</G> ǁלְכִיǁ <R>Jdg.9:10</R> ǁלֵ֑כִיǁ <R>Exo.2:8</R>; %%
+	 <G>masculine plural</G> ǁלְכוּǁ <R>Gen.37:20 +</R> ; %%
+	 <G>feminine plural</G> ǁלֵ֫כְנָהǁ <R>Rut.1:8</R>, ǁלֵ֫כְןָǁ <R>Rut.1:12 , etc.; </R>%%
+	 <G>Infinitive absolute</G> ǁהָלוֹךְǁ <R>Gen.8:3 +</R> ; ǁהָלֹךְǁ <R>Gen.31:30 +</R> ; %%
+	 <G>construct</G> rarely  %%
+¬¬¬a.	 ǁהֲלֹךְǁ <R>Exo.3:19 + 4 times</R>; ǁהֲלָךְ־ǁ <R>Ecc.6:9</R>; usually  %%
+¬¬¬b.	 (129 times) ǁלֶ֫כֶתǁ <R>Mic.6:8 +</R> ; ǁלָ֑כֶתǁ <R>Pro.15:21 + 2 times</R>; suffix ǁלֶכְתִּיǁ <R>1Ki.2:8</R>; ǁלֶכְתָּםǁ <R>2Sa.17:21 + 7 times</R>(6 Ez); ǁלֶכְתָּןǁ <R>Eze.1:9, 12, 17 , etc.; </R>%%
+	 <G>Participle</G> ǁהֹלֵךְǁ <R>Gen.18:16 +</R> ; ǁהוֹלֵךְǁ <R>Gen.15:2 +</R> ; %%
+	 <G>feminine</G> ǁהֹלְכָהǁ <R>Jer.3:6</R>; ǁהֹלֶכֶתǁ <R>Gen.32:21 + 2 times +</R> ǁהֹלֶכֶת֯יǁ <R>2Ki.4:23</R>; %%
+	 <G>plural</G> ǁהֹלְכִיםǁ <R>Exo.33:15 +, etc.; </R>%%
+	 <G>construct</G> ǁהֹלְכֵיǁ <R>Jdg.5:6 + 3 times</R>; %%
+	 <G>feminine plural</G> ǁהֹלֵכֹתǁ etc. <R>Exo.2:5 + 3 times</R>;—found in all documents of Hex, especially JE (240 times; D 65 times, P 30 times + H 14 times);— %%
+¬I.	 literally  %%
+¬¬1.	 of persons,  %%
+¬¬¬a.	 <M>go, proceed, move, walk</M> <R>Gen.22:6, 8; Exo.17:5; Amo.3:3; Zep.1:17 +</R>  often; of cherubim <R>Eze.10:16</R> = living creatures 1:9, 12, 19, 20, 21, 24; opposite to to sitting ( ǁישׁבǁ ) <R>Deu.6:7; 11:19</R> (both with ǁבַּדֶּרֶךְǁ ); || running ( ǁרוץǁ ) <R>Pro.4:12; Isa.40:31, compare also 2Ch.30:6</R>; distinguished from riding, driving <R>Gen.24:65</R> (J; followed by ǁבַּשָּׂדֶה לִקְרָאתֵנוּǁ ), <R>Jdg.5:10</R> ( ǁעַל־הַדֶּרֶךְǁ ), <R>Isa.41:3</R> ( ǁבְּרַגְלָיוǁ ),<R> compare Ecc.5:1</R> (followed by ǁאֶלǁ  ), 10:7 (followed by ǁעַל־הָאָרֶץǁ ); %%
+	 on usage with <G>preposition</G> see: below; but also || ǁוַיִּרְכַּבǁ <R>1Ki.13:13; 18:45 compare 2Ki.9:16</R>; ǁוַיֵּלֶךְ רֹכֵב הַסּוּסǁ v 18 (followed by ǁלִקְרָאתוֹǁ ); ǁוַתֵּלֶךְǁ … ǁוַתָּבֹא נְהַג וָלֵךְǁ 4:24 <M>drive and go forward</M> … <M>and she went, and came</M>.  %%
+¬¬¬b.	 <M>depart, go away:</M> <R>Gen.18:33 (J) </R>, <M>and</M> GOD <M>departed</M>, <R>Gen.34:17 (P) </R> <M>then we will take our daughter and depart;</M><R> compare 1Sa.14:3; 15:27; Exo.3:19 (J) , 12:28 (P) 2Ki.5:25 +</R> ; %%
+	 <M>go, go out</M> (to a specific duty etc.): of Samuel <R>1Sa.7:16</R>, Barak <R>Jdg.4:8</R>; %%
+	 <M>go out, forth</M> (opposite to ǁשׁוּבǁ  ) <R>Rut.1:21 +</R> ; %%
+	 = <M>go into exile</M> (without modifier) <R>1Ch.5:41 compare Jer.22:10</R> ( ǁהֹלֵךְǁ of one going into exile; opposite to death); see: further ǁאֲשֶׁר הָֽלְכוּ שָׁםǁ <R>Eze.37:21</R>.  %%
+¬¬¬c.	 less often where Eng. idiom requires or prefers <M>come</M>, (approach, arrive), verb in Hebrew being referred to starting point; %%
+	 mostly with prep. (on usage with <G>preposition</G> in gen. see: below):— ǁלְכָה אֵלַיǁ <R>1Sa.17:44</R>; so in prayer to GOD , ǁוּלְכָה לִישֻׁעָ֫תָה לָ֫נוּǁ <R>Psa.80:3</R>; also in Yahweh’s exhortations to Israel <R>Isa.55:1</R> ( ǁלַמַּיִםǁ ), v 3 ( ǁאֵלַיǁ ); %%
+	 <M>come to, arrive at</M> a land ( ǁהָǁ <G>of a place</G>) <R>Gen.29:1</R>; %%
+	 <M>come unto</M> ( ǁאֶלǁ  ) a people <R>Rut.2:11</R>; %%
+	 but compare especially (without <G>preposition</G>) <G>Imperative</G> followed by another <G>Imperative</G>, etc., see: below <b>5 f</b>, &amp;particularly cases like <R>Num.22:6, 11, 17; 23:7; Isa.55:1 etc., </R>where actual summons to approach the speaker.  %%
+¬¬¬d.	 with modifiers:  %%
+¬¬¬¬(1)	  %%
+¬¬¬¬¬¬(α.)	 of space traversed: ǁאֵת כָּל־הַמִּדְבָּרǁ <R>Deu.1:19</R> (compare I. ǁאֵתǁ <b>2</b>), ǁכָּל־הַבִּתְרוֹןǁ <R>2Sa.2:29</R>; %%
+	 especially with <G>accusative</G> ǁדֶּרֶךְǁ  <M>way</M>, <R>Gen.35:3 (E) Num.20:17 (JE) Deu.1:31; 2Sa.4:7, 1Ki.13:12; Jer.52:7</R> compare ǁוְלֹא תָשׁוּב בַּדֶּרֶךְ אֲשֶׁר הָלָ֑כְתָּǁ <R>1Ki.13:9</R>; %%
+	 ǁהֹלֵךְ דֶּרֶךְǁ = <M>traveller</M> <R>Isa.35:8</R>; %%
+	 followed by ǁאֳרָחוֹתǁ <R>Jdg.5:6</R> (song), <G>participle construct</G> ǁהֹלְכֵי נְתִיבוֹתǁ v 6 <M>goers of paths</M> (wayfarers); %%
+	 with <G>accusative</G> ǁדֶּרֶךְǁ  = <M>journey</M> <R>Pro.7:19</R>;  %%
+¬¬¬¬¬¬(β.)	. with <G>accusative</G> of time <R>Deu.2:14; 2Sa.2:32, compare Jos.5:6; 14:10</R>; also, with combination of ideas of space &amp; time ǁדֶּרֶךְ שְׁלשֶׁת יָמִיםǁ <R>Exo.3:18</R> ( + ǁבַּמִּדְבָּרǁ see: below) compare 5:3; 8:23; 15:22 (all JE) <R>Num.33:8 (P) 1Ki.19:4</R>.  %%
+¬¬¬¬(2)	 with <G>preposition</G>:  %%
+¬¬¬¬¬¬(α.)	 followed by ǁבְּǁ of space (territory, country, etc.) in which ǁבַּמִּדְבָּרǁ <R>Jdg.11:16, 18</R>; compare ǁוַיֵּלֶךְ בַּבַּיִת אַחַת הֵנָּה וְאַחַת הֵנָּהǁ <R>2Ki.4:35</R> <M>and he walked in the house once hither, once thither;</M> especially + <G>accusative</G> of time or distance (compare above) <R>Jos.5:6; 14:10</R> (both D) <R>1Ki.19:4</R>; ǁבָּֽעֲרָבָהǁ <R>2Sa.2:29</R>; compare ǁבַּיַּבָּשָׁהǁ <R>Exo.14:29 = 15:19</R> (P?); ǁבְּתוֹךְ הָעֵמֶקǁ <R>Jos.8:13 (JE) </R>; followed by ǁבְּǁ of way, path ǁבְּדֶרֶךְǁ <R>1Ki.18:6</R> ǁבַּדּ׳ǁ <R>Num.21:22 (JE) Jos.24:17 (E) Deu.1:33; 2:27; Jdg.18:6; 1Sa.28:22</R>; ǁלֹא תָשׁוּב לָלֶכֶת בַּדֶּרֶךְ אֲשֶׁר הָלַכְתָּ בָּהּǁ <R>1Ki.13:17</R> ( ǁהָלַךְǁ  of both going &amp; coming); so often <G>figurative</G>, compare below <b>II. 3</b>; %%
+	 <M>walk in the streets</M> ǁבִּרְחֹבֹתǁ <R>Lam.4:18</R>, <M>walk by the way</M> ǁבַּדּ׳ǁ (opposite to ǁיָשַׁבǁ  <M>sit</M>) <R>Deu.6:7; 11:19</R>;  %%
+¬¬¬¬¬¬(β.)	 followed by ǁעַלǁ  , <M>go</M> or <M>walk on</M> (<M>by</M>) ǁעַלאיַד הַיְאֹרǁ <R>Exo.2:5</R>; ǁעַל־הַדֶּרֶךְǁ <R>1Sa.9:6</R> (i.e. <M>set out, start, upon</M> compare Dr); %%
+	 <G>construct</G> followed by ǁעלǁ <R>Jdg.5:10</R>.  %%
+¬¬¬¬(3)	 <M>go to, unto:</M>  %%
+¬¬¬¬¬¬(α.)	 followed by <G>accusative</G>, in general ǁבְּכָל־אֲשֶׁר תֵּלֵךְǁ <R>Gen.28:15 (J) </R> <M>whithersoever thou goest</M> <R>Jos.1:7, 9 (D) , compare 2Sa.7:9; 8:6, 14 = 1Ch.17:8; 18:6, 13</R>; more definitely, to a land with or without ǁארץǁ <R>Jdg.1:26; 21:21; Jer.37:12</R>; so <G>figurative</G> <R>Hos.7:11</R> <M>resort to</M> (<G>accusative</G>) <M>Asshur</M> (|| ǁקראǁ ); to a city <R>1Sa.11:14, 15; 23:5; 1Ki.2:8; 11:24; 12:1; 14:2, 4; 2Ki.9:1; 1Ch.11:4; 2Ch.8:3; Ezr.8:31</R>; to a house ǁבַּיִתǁ  <R>2Sa.13:7, 8</R>, house of GOD <R>Psa.122:1</R>; a field, <R>Gen.27:5</R> (J; + <G>Infinitive</G> of purpose); valley of salt <R>2Ch.25:11</R>.  %%
+¬¬¬¬¬¬(β.)	 followed by ǁהָǁ <G>of a place</G>, ǁאַ֫רְצָהǁ <R>Gen.11:31; 12:5</R>, ǁפַּדֶּ֫נָה אֲרָםǁ 28:2, 5, 7 (all P) compare 29:1 (E) <R>Num.32:39 (JE) 2Sa.14:23</R>; of city <R>Gen.18:22; 28:10</R> (both J) <R>Jdg.9:1; 1Sa.15:34; 16:13; 19:22; 2Sa.15:9; 1Ki.3:4; 18:45; 2Ch.10:1</R>; of river Euphrates <R>Jer.13:4, 6, 7</R>; of a wood <R>1Sa.23:16</R>; a mountain <R>Jos.2:16 (JE) </R>; compare also ǁאָ֫נָה הָֽלְכוּǁ <M>whither have they gone</M> <R>Gen.16:8; 32:18; Jos.2:6</R> (all JE)<R> compare Neh.2:16; Son.6:1 ; Jdg.19:17</R>, ǁאָ֫נֶה וָאָ֫נָהǁ <R>1Ki.2:42</R> (but also ǁאָן ה׳ǁ <R>1Sa.10:14</R>); ǁשָׁ֫מָּהǁ <R>Jer.40:4</R> but also ǁשָׁםǁ  <R>1Sa.9:6; Jer.45:5</R>; ǁהֵ֫נָּהǁ  <R>2Ki.4:35</R>.  %%
+¬¬¬¬¬¬(γ.)	 with <G>preposition</G>:  %%
+¬¬¬¬¬(a)	 most often followed by ǁאֶל־ǁ <M>unto</M>, e.g, <M>unto the place</M>, ǁהַמָּקוֹםǁ , <R>Gen.22:3 (E) 30:25 (J), ect.; of land Gen.22:2 (E) 24:4, 10 (J) 36:6 (P) Jos.22:9 (D) , etc. </R>; of city <R>Gen.22:19 (E) 1Sa.9:10; Jon.3:3 , etc.; </R>of house <R>Gen.24:38 (J) Ecc.7:2</R>; house of God <R>Ecc.4:17</R>; of people <R>Exo.19:10 (E) etc. </R>; in other designations of place, <R>Jos.8:9 (JE) , Ezr.10:6; Rut.2:9 , etc.; </R>%%
+	 also followed by ǁאֶלǁ  = <M>against</M>, of military expedition: <R>Jdg.1:10</R> against Canaanites; a city <R>Jdg.9:1; 1Ki.22:15 = 2Ch.18:5, 14</R>; also followed by ǁאֶלǁ  of individual persons <R>Gen.26:1, 26</R> (both J), 41:55 (E) <R>2Ki.6:22, 23; 22:14 = 2Ch.34:22; Jer.41:14 +</R> ; once with implic. <LAbr>coire cum femina</LAbr> <R>Amo.2:7</R> (compare ǁבּוֹאǁ  <b>1 e</b>, ); <LAbr> see </LAbr> especially ǁלַהֲלֹךְ אֶל־אֵל בַּמִּשְׁפָּטǁ <R>Job.34:23</R> of judicial inquiry by God; %%
+	 <M>come unto</M> the speaker <R>Num.22:16, 37</R> (both JE), unto the one addressed <R>Isa.60:14</R>.  %%
+¬¬¬¬¬(b)	 rarely followed by ǁעַל־ǁ <M>unto</M> (Je K Ez) with ǁבַּיִתǁ  <R>1Ki.20:43</R>, ǁשָׂדֶהǁ  <R>1Ki.2:26</R> ( + <G>accusative of a place</G>), compare ǁעַל־כָּל אֲשֶׁרǁ <R>Jer.1:7</R>, ǁעַל־אֲשֶׁר יִהְיֶה שָׁםǁ <R>Eze.1:12</R> (of the ǁרוּחַǁ  ; compare ǁאֶל־אֲשֶׁר יִהְיֶה שָׁ֫מָּהǁ v 20); also ǁוַאֲנִי הוֹלֵךְ עַל אֲשָׁר־אֲנִי הוֹלֵךְǁ <R>2Sa.15:20</R> = <M>I am going I know not where</M> compare <Bib>Lag : Psalt. Hieron. 1874, 156 f. Dr</Bib> see: further <R>Jer.3:6</R> (followed by both ǁעַלǁ  &amp; ǁאֶלǁ  ; on confusion of ǁאֶלǁ  and ǁעַלǁ  <LAbr> see </LAbr> these words); %%
+	 followed by ǁעַלǁ  <M>against</M> city <R>1Ki.22:6</R>, king <R>2Ch.22:5</R>.  %%
+¬¬¬¬¬(c)	 followed by ǁעַדǁ  <M>as far as, unto</M>, place ǁעַד־כֹּהǁ <R>Gen.22:5 (E) , compare 1Ki.12:30</R> ( ǁוַיֵּלְכוּ הָעָם לִפְנֵי הָאֶחָד עַד דָּ֑ןǁ ), <R>2Ki.6:2; 10:25; 7:15 compare 2Ch.26:8</R>; persons <R>1Sa.9:9</R>.  %%
+¬¬¬¬¬(d)	 followed by ǁלְǁ , <M>to</M> a land <R>1Ki.10:13 etc.; </R>a city <R>2Ch.8:17</R>; a mountain <R>1Ch.4:42</R>; a bamah <R>2Ch.1:3</R>; compare ǁלִמְבוֹא גְדֹרǁ <R>1Ch.4:39</R> &amp; see: below; %%
+	 also before <G>proper noun</G> of <G>personal</G> <R>Gen.24:56 (J) </R>; further ǁלַמִּלְחָמָהǁ <R>Eze.7:14</R>; ǁלְסִבְלֹתֵיכֶםǁ <R>Exo.5:4 (J) </R> <M>go to your burdens</M><R> compare Isa.60:3</R>, ǁוְהַתּוֹדָה הַשֵּׁנִית הַהוֹלֶכֶת לְמוֹאלǁ <R>Neh.12:38</R> <M>the second thanksgiving</M> choir, <M>that went the opposite way;</M> frequently ǁלְדַרְכּוֹǁ etc., <M>go</M> (<M>to, on</M>) <M>one’s way</M> <R>Gen.19:2 (J) 32:2 (E) Num.24:25; Jos.2:16</R> (both JE) <R>Jdg.18:26; 1Sa.1:18; 26:25 +</R> ; ǁלְמַסָּעָיוǁ <R>Gen.13:3 (J) </R>; compare ǁהַהוֹלֵךְ לְמֶרְחֲבֵי־אֶזָּ06ר֫֒ץǁ <R>Hab.1:6</R> <M>that marcheth through the breadth of the land</M> (of invader); %%
+	 note especially in sense of <M>depart to, go away to</M>, almost = <M>return to;</M> ǁוְהָלַכְתָּ לְאֹהָלֶיךָǁ <R>Deu.16:7</R> <M>and thou shalt go</M> (back) <M>to thy, tents</M>, so <R>Jdg.19:6; 20:8; 1Ki.8:66; 12:16 = 2Ch.10:16</R>; ǁלְבֵיתוֹǁ <R>1Sa.10:26 compare 14:8; 23:18 1Ki.14:12; 1Ch.16:43</R>; ǁלִמְקוֹמוֹǁ <R>1Sa.2:20</R> (compare VB Dr) 14:46; %%
+	 see: also <M>go away</M> or <M>off to</M> <R>1Ch.4:42; 2Ch.8:17</R>.  %%
+¬¬¬¬¬(e)	 followed by ǁבְּǁ <M>into</M> ǁבַּשָּׂדֶהǁ <R>Num.22:23</R> (of Balaam’s ass); especially in ǁה׳ בַּשְּׁבִיǁ <M>go into captivity</M> <R>Amo.9:4; Nah.3:10; Deu.28:41; Jer.20:6; 22:22; 30:16; Lam.1:18</R> ( = ǁה׳ שְּׁבִיǁ v 5)<R> compare Eze.30:17, 18; Isa.46:2; 48:11</R> ǁה׳ בַּגּוֹלָהǁ <R>Jer.48:11; Eze.25:3</R>; see: also ǁה׳ בַּכְּלִמָּהǁ <R>Isa.45:16</R>; ǁה׳ בַּמִּלְחָמָהǁ <R>1Sa.17:13</R>; ǁה׳ בַּקְּרָ֑בǁ <R>2Sa.17:11</R> <Bib>(but see: Dr)</Bib>.  %%
+¬¬¬¬(4)	 <M>go from, depart from</M>, followed by ǁמִןǁ  , e.g. <R>1Ki.2:41 , etc., </R> ǁמִשָּׁםǁ <R>Gen.42:26 (E) 1Ki.19:19</R>; compare ǁאָנָה אֵלֵךְ מֵרוּחֶ֑ךָǁ <R>Psa.139:7</R>; note especially ǁוּמַלְאַךְ י׳ הָלַךְ מֵעֵינָיוǁ <R>Jdg.6:21 compare 1Sa.14:17</R> ( ǁמֵעִמָּנוּǁ ), <R>Hos.9:6</R> ( ǁמִשֹּׁדǁ , <M>from destruction</M>); also followed by ǁמֵאֵתǁ of divorced woman <R>Jer.3:1</R> ( ǁמֵאִתּוֹǁ ), compare also <R>Gen.26:31 (J) , Jos.22:9</R> (? P) ǁמֵאֵצֶלǁ <R>1Ki.20:36</R>.  %%
+¬¬¬¬(5)	 with <G>preposition</G> denoting other relations:— %%
+¬¬¬¬¬¬(α.)	 ǁאֵתǁ of accompaniment, ǁה׳ אִתִּיǁ (on warlike expedition) <R>Gen.14:24 compare 2Sa.15:11; Jos.10:24; Jdg.1:3</R> (followed by ǁבְּǁ <M>into</M>), 7:4 , see: also <R>1Sa.23:23; 2Sa.16:17 +</R> .  %%
+¬¬¬¬¬¬(β.)	 ǁעִםǁ  <R>Jdg.4:8 , 9; 7:4; 11:8; 1Sa.30:22; 2Sa.19:26; Num.22:13, 14 (JE)  +</R> .  %%
+¬¬¬¬¬¬(γ.)	 ǁבְּǁ <M>with</M> (compare ǁבְּǁ <b>III. 1</b>, ), especially <R>Exo.10:9, compare Hos.5:6</R> ǁבְּצֹאנָ181 ֫֒וּבִבְקָרָם יֵלְכוּ לְבַקֵּשׁ אֶת־י׳ǁ , of vain sacrifices; <R>2Ch.30:6</R> <M>the runners went with</M> ( ǁבְּǁ ) <M>letters</M>.  %%
+¬¬¬¬¬¬(δ.)	 ǁבְּקֶרֶבǁ <M>in the midst of</M>, <R>Exo.34:9 (JE) </R>.  %%
+¬¬¬¬¬¬(ε.)	 ǁלִפְנֵיǁ <M>in front of, before</M>, before Cyrus <R>Isa.45:2</R>, (compare of fire &amp; pestilence, below <b>3</b>); of GOD going before Israel <R>Exo.13:21; Num.14:14, compare also Exo.23:23; 32:34</R> &amp; (in meaning) 33:14 ( ǁפָּנַי יֵלֵ֑כוּǁ ), v 15, <R>Isa.52:12</R>, with which compare ǁוה׳ לְפָנֶיךָ צִדֱק֑ךָǁ 58:8; of other gods <R>Exo.32:1, 23</R> (all JE); ǁלְנֶגְדֶּ֑ךָǁ <R>Gen.33:12 (J) </R>. ǁה׳ לִפְנֵיǁ also (less often) = <M>go</M> (and present oneself) <M>before</M> a deity or shrine <R>1Ki.12:30; 1Ch.21:30</R> (compare ǁבוא לפניǁ <R>Exo.28:30</R>, ǁקִדֵּם פְּנֵיǁ y 95ò2).  %%
+¬¬¬¬¬¬(ζ.)	 with ǁאַחַרǁ  <M>go after, follow</M>, persons <R>Gen.37:17 (J) 2Ki.7:15</R>; ǁאַחֲרֵיǁ <R>Gen.24:5, 8, 39, 61</R> (all J), <R>Jos.3:3 (D) Num.16:25 (JE)  +</R> ; compare also <b>II. 3 d</b> (going after false gods etc.); ǁמֵאַחֲרֵיהֶםǁ <R>Exo.14:19 (J) </R>.  %%
+¬¬¬¬¬¬(η.)	. ǁלְǁ with sense of dativ. ethic.: ǁוַיֵּלֶךְ לוֹ אֶל־אַרְצוֹǁ <R>Exo.18:27 (E) </R> <M>and he gat him</M> (betook himself) <M>to his country;</M> ǁאֵ֫לֶךְ לִי אֶלǁ <R>Son.4:6 </R><M>I will get me unto;</M> ǁוְנֵלְכָה־לָנוּǁ <R>1Sa.26:11</R> <M>and let us be gone</M>, compare v 12, <R>Son.2:11 </R>(of rain compare below <b>3</b>); %%
+	 <G>Imperative</G> in same construction: ǁלֶךְ־לְךָ אֶלǁ <R>Gen.22:2 (E) </R> <M>get thee unto</M>, ǁלְכוּ לָכֶם לְאָהֳלֵיכֶםǁ <R>Jos.22:4 (D) </R> also ǁלֶךְ־לְךָ מִןǁ <R>Gen.12:1 (J) </R>, &amp; ǁלְכִי־לָךְǁ <R>Son.2:10, 13 </R><M>get thee away, come away</M>.  %%
+¬¬¬¬¬¬(θ.)	 adverbial phrases of manner with <G>preposition</G>:  %%
+¬¬¬¬¬(a)	 ǁבְּǁ , ǁה׳ בְּשָׁלוֹםǁ <M>go in peace</M> <R>Gen.26:31 (J) 1Sa.29:7; 2Sa.3:21, 22, 23; 15:9</R>; ǁה׳ בְּכֹחַ הָאֲכִילָה הַהִיאǁ <R>1Ki.19:8</R>, ǁה׳ בְּחֵמָהǁ <R>2Ki.5:12, compare also 1Sa.17:39; Isa.52:12</R>; ǁוְה׳ בְּסַעֲרוֹת תֵּימָןǁ <R>Zec.9:14</R> of GOD , <M>and he shall go in</M> (or with) <M>storms of the south;</M> ǁבְּǁ pretii, ǁהַהֹלְכִים בְּנַפְשׁוֹתָםǁ <R>2Sa.23:17</R> <M>who went at risk of their life</M> (otherwise in || <R>1Ch.11:19</R>); compare  %%
+¬¬¬¬¬(b)	 ǁאֶלǁ  , ǁה׳ אֶל־נַפְשׁוֹǁ <R>1Ki.19:3</R> <M>he went for his life</M>.  %%
+¬¬¬¬¬(c)	 ǁלְǁ , ǁה׳ לְרַגְלָהּǁ <R>1Sa.25:42</R> <M>go according to her foot</M>, i.e. follow, attend her; %%
+	 ǁלֵךְ לְשָׁלוֹםǁ <M>go to, for</M> (in) <M>peace</M> <R>Exo.4:18 (E) Jud. 18;6 1Sa.1:17; 20:13, 42; 2Ki.5:19</R>; ǁוְהֹלְכִים לְתֻמָּםǁ <R>2Sa.15:11</R>.  %%
+¬¬¬¬¬¬(κ.)	 with <G>adjective</G> or noun, agreeing with <G>subject</G> of verb, in <G>accusative</G> <Bib>(Ges : 118.5)</Bib>, sometimes where Lat. &amp; Eng. use an attributive or appositive: <M>walk barefoot</M> <R>2Sa.15:30</R>; %%
+	 <M>walk naked and barefoot</M> <R>Isa.20:3</R> ( with <G>accusative</G> of duration); ǁוַתֵּלַכְנָה נְטֻו֯וֹת גָּרוֹן וגו׳ǁ <R>Isa.3:16; compare 1Ki.8:66</R>; also ǁלֹא תֵלֵךְ רָכִיל בְּעַמֶּ֑ךָǁ <R>Lev.19:16 (H) </R> <M>thou shalt not walk as a slanderer among thy people</M>, <R>Jer.9:3</R>, ǁהוֹלֵךְ רָכִילǁ <R>Pro.11:13; 20:19</R>; and even ǁהֹלְכֵי רָכִילǁ <R>Jer.6:28</R> (yet ǁרכילǁ possible <G>abstract</G>, ǁה׳ ר׳ǁ <M>walk in slander</M>); %%
+	 with <G>adverb accusative</G>, construed more generally <Bib>(Ges : 118, 5. c, Ew : 279 c)</Bib>: <M>ye shall not walk loftily</M> ( ǁרוֹמָהǁ  ) <R>Mic.2:3</R>; %%
+	 <M>they shall come bending</M> ( ǁשְׁחוֹחַǁ ) <R>Isa.60:14</R>; %%
+	 <M>and Agag came delicately</M> ( ǁמַעֲדַנֹּתǁ ) <R>1Sa.15:32; compare also Lev.26:23</R> (II. <b>3b</b>) <R>Exo.3:21; 2Sa.17:18</R>.  %%
+¬¬2.	 Also of animals, in similar meanings and combinations: ǁהָלַךְǁ  <R>Nah.2:12</R> <M>walk about, prowl</M> (lions, <G>figurative</G> of rulers of Assyria); <R>Pro.30:29</R> (<LAbr> see </LAbr> v 30, 31, of three beasts &amp; a king); %%
+	 <M>walk, go, move</M> ǁבִּמְסִלָּה אַחַת ה׳ǁ <R>1Sa.6:12</R> (of cows bringing ark), horses in Zec.’s vision <R>Zec.6:7</R> ǁוַיְבַקְשׁוּ לָלֶכֶת לְהִתְהַלֵּךְ בָּאָרֶץǁ ; %%
+	 of beasts &amp; birds <R>Jer.9:9</R>, compare 50:3 <M>both man &amp; beast, they are fled, they are gone;</M> of flocks and herds ( ǁמִקְנֶהǁ  ) ǁיֵלֵךְ עִמָּנוּǁ <R>Exo.10:26</R> <M>they shall go with us;</M> ǁה׳ מֵהַר אֶל־גִּבְעָהǁ <R>Jer.50:6</R> <M>they have gone from mt. to hill</M> (Israel under <G>figurative</G> of wandering sheep); in <R>1Sa.14:26</R> read probably ǁהָלַךְǁ  for ǁהֵלֶךְǁ  <LAbr>q.v.</LAbr>; especially in laws of clean &amp; unclean <R>Lev.11:20, 21</R> <M>every swarming winged thing that goeth on</M> ( ǁהַהֹלֵךְ עַלǁ ) <M>all fours</M>, compare v 27, 42; %%
+	 also v 27 <M>everything that goeth on its paws</M>, &amp; v 42 <M>everything that goeth on</M> (<M>its</M>) <M>belly</M>, (all P), so of serpent <R>Gen.3:14</R> <M>on thy belly</M> ( ǁעַל־גְּחֹנְךָǁ ) <M>shalt thou go</M> (J), compare also <R>Jer.46:22</R> ǁקוֹלָהּ כַּנָּחָשׁ יֵלֵךְǁ ; (where apparently rel. clause, <M>her voice like the serpent that moves</M>, i.e. like the rustling sound of a gliding serpent, compare VB); locusts <R>Joe.2:7</R> ( ǁאִישׁ בִּדְרָכָיוǁ ), v 8 ( ǁגֶּבֶר בִּמְסִלָּתוֹǁ ).  %%
+¬¬3.	 in like manner of inanimate things, as: the ark ( ǁהַתֵּבָהǁ ) <R>Gen.7:18</R> (P; followed by ǁעַל־פְּנֵי הַמָּ֑יםǁ ); ships <R>1Ki.22:49</R> (followed by ǁהָǁ <G>of a place</G>) = <R>2Ch.20:36</R> (followed by <G>accusative</G> of limit),<R> compare 2Ch.9:21</R> (followed by <G>accusative</G>) 20:37 ( ǁאֶלǁ  ); of ǁאֳנִי־שַׁיִטǁ <R>Isa.33:21</R> <M>‘galley with oars’</M> (followed by ǁבְּǁ of place in which); wheels (in Ezekiel’s vision) <R>Eze.1:17 , 19, 21; 10:11</R>; moon <R>Job.31:26</R>; wind <R>Psa.78:39; Ecc.1:6</R>; %%
+	 of streams ( ǁהַנְחָלִיםǁ ) = <M>flow</M> ǁאֶל־הַיָּםǁ <R>Ecc.1:7</R>; compare ǁאֶל־מְקוֹם שֶׁהַנְחָלִים הֹלְכִים שָׁם הֵם שָׁבִים לָלֶכֶתǁ v 7 <M>unto the place whither the streams flow, thither they flow again;</M> also ǁאֲפִיקִיםǁ , followed by ǁמַיִםǁ as <G>accusative</G> of that with wh., <R>Joe.4:18</R> || of hills <M>flowing</M> ǁחָלָבǁ  , <M>with milk;</M> compare further <G>figurative</G> ǁכָּל־בִּרְכַּיִם תֵּלַכְנָה מַיִםǁ <R>Eze.7:17; 21:12</R> <M>all knees shall flow down in water</M>, i.e. be as weak as water; ǁנְהָרוֹתǁ <R>Eze.31:4</R> (followed by ǁסָבִיבǁ  ); ǁוְהָלַךְ עַל־כָּל־גְּדוֹתָיוǁ <R>Isa.8:7</R> i.e. <M>overflow</M> (|| ǁעָלָה עַל־כָּל־אֲפִיקָיוǁ )<R> compare Jos.4:18 (JE) </R>; so of water (as <Bib>(SI : 4)</Bib> <R>Isa.8:6, 1Ki.18:35</R> ( ǁוַיֵּלְכוּ הַמַּיִם סָבִיב לַמִּזְבֵּ֑חַǁ ), <R>Psa.105:41</R> ( ǁהָֽלְכוּ בַּצִּיּוֹת נָהָרǁ , <M>they flowed through dry regions as a river</M>); %%
+	 (on <G>Infinitive absolute</G> used of waters of flood, <R>Gen.8:3, 5</R>, compare, below <b>4 c</b> (4), (5); %%
+	 of the sea ǁהַיָּם הוֹלֵךְ וְסֹעֵרǁ <R>Jon.1:11, 13</R> <M>was going on and being stormy</M> = <M>was growing more and more stormy</M> (compare below <b>4 d</b>); %%
+	 of wine ( ǁיַיִןǁ  ) <R>Son.7:10 </R><M>that goeth down, for my beloved, smoothly</M> (simile); %%
+	 also of lighting <M>go, dart</M> ( ǁבָּרָקǁ  ) <R>Job.38:35</R>, so ǁאֵשׁǁ  <R>Exo.9:23 (E) </R> ǁוַתִּהֲלַךְ אֵשׁ אָ֑רְצָהǁ <M>and fire darted to earth</M> (on form, here &amp; <R>Psa.73:9</R> below, as intens., of rapid motion, compare Thes <Bib>Ew : 138 b Kö : 415)</Bib>; ǁאֵשׁ לְפָנָיו תֵּלֵךְǁ <R>Psa.97:3</R>; of torches, in <G>figurative</G> of violent breathing of crocodile ǁמִפִּיו לַפִּידִים יַהֲלֹ֑כוּǁ <R>Job.41:11</R>; of sword ǁאַחֲרַיִךְ תֵּ֫לֶךְ חָ֑רֶבǁ <R>Jer.48:2</R>, of arrow ǁבָּרָקǁ  <R>Job.20:25</R> drawn from a wound; of pestilence ǁדֶּבֶרǁ  (personified) <R>Psa.91:6</R> ( ǁבָּאֹפֶלǁ ), <R>Hab.3:5</R> ( ǁלְפָנָיוǁ ); of fame ǁשָׁמְעוֹ הוֹלֵךְ בְּכָל־הַמְּדִינוֹתǁ <R>Est.9:4</R>; of the tongue (bad sense) ǁוּלְשׁוֹנָם תִּהֲלַךְ בָּאָרֶץǁ <R>Psa.73:9 (compare Exo.9:23</R> above; || ǁשַׁתּוּ בַשָּׁמַיִם פִּיהֶםǁ ); of sound of trumpet <R>Exo.19:19</R> (<G>Participle</G> compare <LAbr>infra</LAbr> <b>4 d</b>); of letters ǁאִגְּרוֹתǁ <R>Neh.6:17</R> (followed by ǁעַלǁ  , unto); %%
+	 of dew ( ǁטַלǁ  , || ǁעֲנַן־בֹּקֶרǁ <G>simile</G> of Israel’s ǁחֶסֶדǁ <R>Hos.6:4</R> compare 13:3 <M>like dew that passeth away;</M> so of ǁעָנָןǁ <R>Job.7:9</R> ǁכָּלָה עָנָן וַיֵּלַ֑ךְǁ ; %%
+	 of rain ǁהַגֶּשֶׁם הָלַף הָלַךְ לוֹǁ <R>Son.2:11 </R><M>the rain is over, it hath taken itself away;</M> of ark of GOD ( ǁאֲרוֹן י׳ǁ ) <R>1Sa.6:8</R> <M>depart</M> (compare also <b>5 d</b>); %%
+	 of shadow on dial <M>go forward</M> <R>2Ki.20:9</R> (opposite to ǁשׁוּבǁ  ; || ǁנָטָהǁ  v 20 &amp; ǁיָרַדǁ  <R>Isa.38:8</R>); %%
+	 <M>grow</M>, of wicked under <G>figurative</G> of trees, ǁיֵלְכוּ גַּם־עָשׂוּ פֶּ֑רִיǁ <R>Jer.12:2</R>; compare ǁיֵלְכוּ יוֹנְקוֹתָיוǁ <R>Hos.14:7</R> <M>his branches shall spread</M>, said of Israel under <G>figurative</G> of tree; of name ( = fame) <R>2Ch.26:8</R> (followed by ǁעַד־לְבֹא מִצְרַיִםǁ ); also of a thing that does not actually move; ǁוְהָלַהּ הַגְּבוּל אֶלǁ <R>Jos.17:7</R> <M>and the boundary went unto</M> etc., compare 16:8 (followed by ǁמִןǁ  &amp; ǁהָǁ <G>of a place</G>); %%
+	—in <R>2Ki.13:21</R> <M>and it</M> (the dead body) <M>went</M> i.e. was let down into the grave, read ǁוַיֵּלְכוּǁ for ǁוַיֵּלֶךְǁ LXX L Th Klo, <M>and they went away</M>.  %%
+¬¬4.	 The <G>Infinitive absolute</G> is often used  %%
+¬¬¬a.	 as in other verbs, quite independently <Bib>(Ges : 113, 1)</Bib>: ǁ… וְהָלֹךְ אַחֲרֵי אֱלֹהִים אֲחֵרִים הֲגָנֹבǁ <R>Jer.7:9</R> (series of 6 <G>Infinitive absolute</G>) (are there) stealing, murdering, and adultery and false swearing and incense-burning to the Baal, <M>and going after other gods</M> …? as <G>object</G>, ǁוְלֹא־אָבוּ בִדְרָכָיו הָלוֹךְǁ <R>Isa.42:24</R> <M>and they desired not walking in his ways;</M> as appos. of <G>object</G>, <R>Jer.23:14</R> <M>I have seen</M> … <M>an abominable thing, committing adultery and walking in lies</M> ( ǁנָאוֹף וְהָלוֹךְ בַּשֶּׁקֶרǁ ); compare ǁוָיַּעַשׂ כֵּן הָלוֹךְ עָרוֹם וְיָחֵףǁ <R>Isa.20:2</R> <M>and he did so, a walking naked and barefoot</M>, where also two <G>adverbial accusative</G> modifying the <G>Infinitive absolute</G> <Bib>(Ges : 113, 2)</Bib>.  %%
+¬¬¬b.	 to intensify meaning of finite form of ǁהָלַךְǁ  <Bib>(Ges : 113, 3)</Bib>:  %%
+¬¬¬¬(1)	 before finite verb ǁהָלוֹךְ אֵלֵךְ עִמָּךְǁ <R>Jdg.4:9</R> <M>I will surely go with thee</M>,<R> compare Jer.37:9</R>; ǁהָלֹךְ הָלַכְתָּǁ <R>Gen.31:30</R> concessive, <M>thou art indeed gone</M>, ǁהָלוֹךְ הָֽלְכוּ הָעֵצִיםǁ <R>Jdg.9:8</R> introductory, <M>the trees went forth on a time</M> to anoint them a king.  %%
+¬¬¬¬(2)	 after finite verb ǁוַיֵּלֶךְ הָלוֹךְǁ <R>2Sa.3:24</R> <M>and he is actually gone!</M> (a grave imprudence to permit it!), ǁנֵלְכָה הָלוֹךְ לְחַלּוֹת אֶת־פְּנֵי י׳ǁ <R>Zec.8:21</R> <M>let us by all means go to seek the favour of</M> GOD . <b>c</b> most noteworthy is the joining of the <G>Infinitive absolute</G>  %%
+¬¬¬¬(3)	 with a following <G>Infinitive absolute</G> denoting a simultaneous action or process, and so emphasizing duration or continuance;  %%
+¬¬¬¬¬¬(α.)	 both Infs. preceding the finite verb, ǁהָלוֹךְ וְטָפֹף תֵּלַכְנָהǁ <R>Isa.3:16</R> <M>a going and a tripping they go</M>, i.e. they keep tripping as they go; so ǁהָלוֹךְ וּבָכוֹ יֵלֵ֑כוּǁ <R>Jer.50:4</R> <M>continually weeping they shall go;</M>  %%
+¬¬¬¬¬¬(β.)	 one <G>Infinitive</G> before, &amp; one after the fin. verb ǁהָלוֹךְ יֵלֵךְ וּבָכֹהǁ <R>Psa.126:6</R> <M>continually may</M> one <M>go weeping;</M>  %%
+¬¬¬¬¬¬(γ.)	 elsewhere both after fin. verb <R>Jos.6:9</R> <M>the rearguard</M> was <M>going</M> ( ǁהֹלֵךְǁ ) <M>after the ark, continually blowing on the trumpets</M> ( ǁהָלוֹךְ וְתָקוֹעַ בַּשּׁוֹפָרוֹתǁ ), compare v 13 (where ǁהָו֯לֹךְǁ compare below; both JE), ǁוַיֵּלֶךְ … הָלוֹךְ וּבָכוֹǁ <R>2Sa.3:16</R>, of cows ǁהָֽלְכוּ הָלוֹךְ וְגָעוֹǁ <R>1Sa.6:12</R> <M>they went continually lowing</M>, ǁוַיֵּלֶךְ הָלוֹךְ וְאָכֹלǁ <R>Jdg.14:9</R> <M>and he went on, eating as he went;</M> ǁהֹלְכִים הָלוֹךְ וְדַבֵּרǁ <R>2Ki.2:11</R> <M>they were going on, talking as they went;</M> in ǁהֹלֵךְ הָלֹךְ וּדֹכֶהǁ <R>Jer.41:6</R>, the <G>participle</G> ǁבֹּכֶהǁ is peculiar, read perhaps ǁבָּכֹהǁ , and for ǁהֹלֵךְǁ read ǁהֹכִיםǁ LXX Hi compare Gf <b>(2)<\b> with a following vb.fin.  %%
+¬¬¬c.	 ǁוǁ <G>consecutive</G> (rare): ǁהֹלְכִים הָלוֹךְ וְתָֽקְעוּǁ <R>Jos.6:13 (JE) </R> they were <M>going along continually blowing</M> on the trumpets; ǁוַתֵּלָךְ הָלוֹךְ וְזָעָ֑קָהǁ <R>2Sa.13:19</R> <M>and she went, crying out as she went;</M> ǁהֹלֵךְ … הָלוֹךְ וַיְקַלֵּלǁ <R>2Sa.16:13</R> he <M>went along</M> … <M>cursing as he went;</M> so <R>1Sa.19:23</R> <M>and he went on, prophesying as he went</M>, until he came, etc.  %%
+¬¬¬¬(1)	 in cases where finite verb is following by <G>Infinitive absolute</G> + <G>adjective</G> denoting progress, advance: ǁוַיֵּלֶךְ הָלוֹךְ וְקָרֵבǁ <R>2Sa.18:25</R> <M>and he came continually nearer</M> (nearer &amp; nearer); elsewhere with idea of actual motion lost from finite verb: ǁוַיֵּלֶךְ הָלוֹךְ וָרָ֑בǁ <R>1Sa.14:19</R> <M>and the tumult kept growing greater and greater;</M> so ǁוַיֵּלֶךְ דָּוִד הָלוֹךְ וְגָדוֹלǁ <R>2Sa.5:10 = 1Ch.11:9</R>; <R> compare Jdg.4:24</R> <M>and the hand of the sons of Israel kept growing more and more severe</M> ( ǁוַתֵּלֶךְ … הָלוֹךְ וְקָשָׁהǁ ) <M>upon Jabin;</M> note especially ǁוַיִּגְדַּל הָאִישׁ וַיֵּלֶךְ הָלוֹךְ וְגָדֵל עַד־כִּי־גָדַל מְאֹדǁ <R>Gen.26:13 (J) </R> <M>and the man grew great and kept on growing greater and greater until</M> etc. ( ǁגָּדֵלǁ  particularly <G>adjective</G>).  %%
+¬¬¬¬(2)	 twice, where verbis not ǁהלךǁ , but another verb denoting motion: ǁוַיָּשֻׁבוּ הַמַּים … הָלוֹךְ וָשׁוֹבǁ <R>Gen.8:3 (J) </R> <M>and the waters retired continually more and more;</M> ǁוַיִּסַּע אַבְרָם הָלוֹךְ וְנָסוֹעַ הַנֶּ֫גְבָּהǁ <R>Gen.12:9 (J) </R> <M>and Abram journeyed on continually further toward the south country</M>.  %%
+¬¬¬¬(3)	 quite by itself is <R>Gen.8:5 (P) </R> ǁוְהַמַּיִם הָיוּ הָלוֹךְ וְחָסוֹרǁ <M>and the waters, they continually diminished</M> (were a going and a diminishing; the Infs. <G>absolute</G> being predicate).  %%
+¬¬¬¬(4)	 13 times the <G>Infinitive absolute</G> = <G>Imperative</G> &amp; is followed by <G>Perfect consecutive</G> (chiefly in Je): ǁהָלוֹךְ וְדִבַּרְתָּ֫ǁ <R>2Sa.24:12</R> <M>go and speak</M>, so <R>Jer.35:2</R>; %%
+	 ǁה׳ וְאָמַרְתָּ֫ǁ <M>go and say</M>, <R>Isa.38:5; Jer.28:13; 34:2; 35:13; 39:16</R>; ǁה׳ וְקָרָאתָǁ <R>Jer.2:2; 3:12</R>; also ǁה׳ וְרָחַצְתָּ֫ǁ <R>2Ki.5:10</R> <M>go and wash</M>, ǁה׳ וְקָנִיתָǁ <R>Jer.13:1; 19:1</R> <M>go and buy</M>, ǁה׳ וְעָמַדְתָּ֫ǁ 17:19 <M>go and stand</M>.  %%
+¬¬¬d.	 akin to the use of <G>Infinitive absolute</G> are some instances of <G>Participle</G> ǁהֹלֵךְǁ + <G>adjective</G> (or <G>participle</G>): ǁוַיֵּלֶךְ הַפְּלִשְׁתִּי הֹלֵךְ וְקָרֵבǁ <R>1Sa.17:41</R> <M>and the Philistine came continually nearer</M><R> (compare 2Sa.18:25</R> above); in other cases as predicate, with same idea of <M>growing, increasing:</M> ǁוְדָוִד הֹלֵךְ וְחָזֵק וּבֵית שָׁאוּל הֹלְכִים וְדַלִּיםǁ <R>2Sa.3:1</R> <M>and David was growing stronger and stronger, while the house of Saul were growing weaker and weaker</M>,<R> compare 2Ch.17:12; Est.9:4</R> (of individuals), <R>2Sa.15:12</R> (of people); %%
+	 + 2 <G>adjective</G> ǁוְהַנַּעַר שְׁמוּאֵל הֹלֵךְ וְגָדֵל וָטוֹבǁ <R>1Sa.2:26</R>; compare (with different order) of wind, <R>Ecc.1:6</R> <M>goeth</M> ( ǁהוֹלֵךְǁ <M>toward</M> the south, and turneth about ( ǁסוֹבֵבǁ ) unto the north, <M>the wind turneth about and about continually</M> ( ǁסוֹבֵב סֹבֵב הוֹלֵךְ הָרוּחַǁ ); %%
+	 of sea ǁהַיָּם הוֹלֵךְ וְסֹעֵרǁ <R>Jon.1:11, 13</R> <M>the sea was growing more and more stromy;</M> also ǁוַיְהִי קוֹל הַשֹּׁפָר הוֹלֵךְ וְחָזֵק מְאֹדǁ <R>Exo.19:19</R> <M>and the sound of the trumpet kept growing louder and louder;</M> &amp; in metaphorical ǁאֹרַח צַדִּיקִים כְּאוֹר נֹ֑גַהּ הוֹלֵךְ וָאוֹר עַד־נְכוֹן הַיּוֹםǁ <R>Pro.4:18</R> <M>the path of just men is like a shining light, growing lighter and lighter until the full day</M>.  %%
+¬¬5.	 In combination with other verbal forms:  %%
+¬¬¬a.	 followed by <G>Infinitive</G> of purpose ( with ǁלְǁ ) <R>Gen.25:22; 31:19; 37:25</R> (all JE) <R>Num.14:38 (P) 24:1 (JE), Jdg.8:1; 9:8, 9, 11, 13 +</R>  often; especially ǁה׳ לִקְרַאתǁ <M>go to meet</M> <R>Jos.9:11 (JE) , 2Sa.19:16; 1Ki.18:16 +</R> ; sometimes with hostile sense <R>1Sa.23:28; 1Ki.20:27; 2Ki.23:29</R>; also ǁה׳ לָשׁוּבǁ <M>go to return</M>, <R>Exo.4:21</R> (RV <M>go back</M>), compare also ǁשׁוּב לָלֶכֶתǁ <M>return again</M> <R>Ecc.1:7; 5:14</R>; %%
+	 ǁה׳ לָבוֹאǁ <M>go to come</M> (<M>enter</M>, etc.) <R>Jer.41:17 compare 2Ch.26:8</R>.  %%
+¬¬¬b.	 followed by finite verb <M>go and do</M> so and so: <R>Gen.22:13; 27:14; Exo.2:8; 4:27, 29</R> (all JE), <R>Deu.13:7, 14; 17:3; 24:2; Isa.2:3 = Mic.4:2; Jer.11:12 +</R>  often; ǁוַיֵּלֶךְ וַיָּשָׁבǁ <R>Exo.4:18 (E) </R>, ǁיֵלֵךְ וְיָשֹׁבǁ <R>Deu.20:5, 6, 7, 8</R>, ǁוַיֵּלְכוּ וַיָּשׁוּבוּǁ <R>Jdg.21:23 compare Hos.2:9; 5:15</R>; %%
+	 ǁה׳ וַיָּבוֹאǁ <M>went &amp; came</M> <R>Num.13:26 (P) , Rut.2:3; 1Sa.22:5; 2Sa.11:22; 2Ki.4:25</R>; notably ǁוַיֵּלֶךְ וַיִּשְׁלַחǁ <R>2Ki.3:7</R> <M>and he went and sent</M>.  %%
+¬¬¬c.	 following other verbs: ǁוַיָּקֻמוּ וַיֵּלְכוּǁ <R>Gen.22:19 (E) compare 24:10 (J) 43:8 (J) Num.16:25 (JE) Jdg.4:9</R>; ǁנִסְעָה וְנֵלֵ֑כָהǁ <R>Gen.33:12 (J) </R>.  %%
+¬¬¬d.	 especially as result of action expr. in preced. verb, such as verb of sending, etc.: ǁוַיְשַׁלַּח אֶת־אֶחָיו וַיֵּלֵ֑כוּǁ <R>Gen.45:24 (E) compare Jos.1:16 (D) 1Sa.6:8; Job.38:35</R>; also ǁיִשָּׂאֵהוּ קָדִים וְיֵלֵ֑ךְǁ 27:21 <M>an east wind shall carry him off, and he shall depart;</M> ǁוַיְגָֽרֲשֵׁהוּ וַיֵּלַ֑ךְǁ <R>Psa.34:1</R> (title). (<i>Cf.</i> <M>depart</M> also of inaminate things <b>3</b> above)  %%
+¬¬¬e.	 in longer series: ǁוַיֵּלֶךְ וַיֵּבְרַח וַיִּמָּלֵטǁ <R>1Sa.19:12</R>; ǁוַיִּסַּע וַיֵּלֶךְ וַיָּשָׁב … וַיֵּשֶׁבǁ <R>2Ki.19:36 = Isa.37:37; compare Num.24:25 (JE) </R>; ǁוַיָּקָם וַיֵּלֶךְ וַיָּבֹאǁ <R>Jdg.19:10</R>; also ǁוַיָּקָם וַיָּבֹא וַיֵּלֶךְǁ <R>2Ki.10:12</R>.  %%
+¬¬¬f.	 often in <G>Imperative</G> following by 2nd <G>Imperative</G> or equiv.,  %%
+¬¬¬¬(1)	 ǁלֵךְ קַח־לִיǁ <R>Gen.27:13 (J) </R> <M>go, bring me</M> (them),<R> compare Hos.1:2</R>; ǁלְכוּ רְעוּǁ <R>Gen.29:7 (J) </R> <M>go, feed</M> (them),<R> compare 37:14 42:19 Exo.4:19 +</R>  (in all about 57 times; only JED in Hex); but also  %%
+¬¬¬¬(2)	 weakened to mere introductory word (as also above passim: especially <R>2Ki.3:7 etc.), </R><M>go to</M>, or <M>come, do</M> (<M>let us do</M>) so &amp; so; ǁלְכָה נִכְרְתָה בְרִיתǁ <R>Gen.31:44</R> <M>come, let us make a compact</M>, compare ǁלְכָה נַשְׁקֶהǁ 19:32 (where <G>subject</G> feminine); ǁלְכוּ וְנֵלְכָהǁ <R>1Sa.9:9</R> <M>come, and let us go</M>, so v 10, 11:4 <R>Isa.2:3 = Mic.4:2, compare Zec.6:7 +</R> ; even ǁלֵךְ בֹא וַאֶשְׁלְחָהǁ <R>2Ki.5:5</R> <M>go to, come, and let me send</M>,<R> compare Isa.22:15; 26:20; Exo.3:4, 11</R>; further <R>Jdg.19:11, 13; 1Sa.9:5; 1Ki.1:12; Psa.34:5 +</R>  (in all about 49 times; only JE in Hex). (3) apparently intermediate, and shewing transition from (1) to (2) are: ǁלֶךְ־רֵדǁ <R>Exo.19:24; 32:7 compare Jdg.18:2</R>; ǁלְכוּ סֻרוּ רְדוּǁ <R>1Sa.15:6</R>; ǁלֵךְ עֲלֵה מִזֶּהǁ <R>Exo.33:1</R>; ǁלְכוּ וְהִתְהַלְּכוּ בָּאָרֶץǁ <R>Jos.18:8</R> &amp; ǁלְכוּ בֹּאוּ אַרְצָהǁ <R>Gen.47:17 compare 1Sa.22:5; 1Ki.1:13; 2Ki.7:9</R>; see: further ǁלֵכְנָה שֹׁבְנָהǁ <R>Rut.1:8</R> &amp; ǁשֹׁבְנָה לֵכְןָǁ v 12; also <R>2Sa.3:16; 1Ki.19:15, 20 +</R>  (in all about 36 times)  %%
+¬II.	 Figuratively; the most common uses follow; in most the origin in a literal meaning is evident:  %%
+¬¬1.	 <M>pass away, die;</M> in phrases denoting or implying death (compare Arabic <Arab>هَلَكَ</Arab> (<i><Trlit>halaka</Trlit></i>) <M>perish</M>); ǁוְהִנֵּה אָנֹכִי הוֹלֵךְ הַיּוֹם בְּדֶרֶךְ כָּל־הָאָרֶץǁ <R>Jos.23:14 (D) </R> <M>lo, I am going to-day the way of all the earth</M><R> compare 1Ki.2:2</R>; perhaps also <R>Gen.15:2 (JE) </R> <M>I pass away childless</M>, but possibly sub <b>2</b> below; also <R>2Sa.12:23</R> <M>I am going</M> ( ǁאֲנִי הֹלֵךְǁ ) <M>to him</M> <R>2Sa.12:23</R>; so of mankind ǁדּוֹר הֹלֵךְ וְדוֹר בָּאǁ <R>Ecc.1:4</R>; more explicitly, ǁהַכֹּל הוֹלֵךְ אֶל־מָקוֹם אֶחָ֑ד הַכֹּל הָיָה מִן הֶעָפָר וְהַכֹּל שָׁב אֶל־הֶעָפָרǁ <R>Ecc.3:20</R> compare 6:6; also ǁבִּשְׁאוֹל אֲשֶׁר אַתָּה הֹלֵךְ שָׁ֑מָּהǁ 9:10, &amp; ǁהֹלֵךְ הָאָדָם אֶל־בֵּית עוֹלָמוֹǁ 12:5; compare ǁבְּטֶרֶם אֵלֵךְ וְאֵינֶנִּיǁ <R>Psa.39:14</R> <M>before I depart and be not;</M> so according to some <R>2Ch.21:20</R> but compare below <b>3 a</b> (2); %%
+	 once with weaker sense followed by <G> infinitive</G>, ǁהִנֵּה אָנֹכִי הוֹלֵח לָמוּתǁ <R>Gen.25:32 (J) </R>.  %%
+¬¬2.	 <M>live</M> (‘<M>walk</M>’), in general (compare <G>Piel Hithpael</G>) (usually poetical, with modifying words): ǁכִּי־אֵלֵךְ בְּגֵיא צַלְמָוֶתǁ <R>Psa.23:4</R> <M>though I walk in a valley of deep darkness;</M> compare 138:7 &amp; ǁאֵ֫לֶךְ חֹשֶׁךְǁ <R>Job.29:3</R>; ǁקֹדֵר אֵלֵךְǁ <R>Psa.42:10</R>; ǁה׳ חֲשֵׁכִיםǁ <R>Isa.50:10</R>, see: also <R>Eze.3:14</R>; perhaps also <R>Gen.15:2</R> compare <b>1</b> above; ǁיֵלְכוּ מֵחַיִל אֶל־חָ֑יִלǁ <R>Psa.84:8</R> <M>they go from strength to strength;</M> ǁהוֹלֵךְ בַּתֹּם יֵלֶךְ בֶּטַחǁ , <R>Pro.10:9</R>; especially  %%
+¬¬3.	 of moral and religious life; ǁיְיַשֶּׁר־לָ֑כֶתǁ <R>Pro.15:21</R> <M>he maketh straight to walk</M> (walketh straight, upright);particularly  %%
+¬¬¬a.	 <M>walk in</M> ( ǁבְּǁ ) <M>ways</M> (counsels, statutes, etc.),  %%
+¬¬¬¬(1)	 in good sense:  %%
+¬¬¬¬¬¬(α.)	 ǁה׳ בְּדֶרֶךְ תָּמִיםǁ <R>Psa.101:6, compare Isa.30:21; Jer.6:16; 1Ki.8:36 = 2Ch.6:27</R>;  %%
+¬¬¬¬¬¬(β.)	 in ( ǁבְּǁ ) ways of GOD , especially D: <R>Deu.8:6</R> (|| ǁלְיִרְאָה אֹתוֹǁ ) compare 10:12, 11:22 (|| ǁלְאַהֲבָה אֶת־י׳ǁ etc.), 28:9 (|| ǁשָׁמַר מִצְוֹת י׳ǁ ); see: also 13:15 +; <R>1Ki.11:33</R> (followed by ǁלַעֲשׂוֹתǁ ), v 38 (followed by ǁוְעָשִׂיתָǁ ) <R>2Ki.21:22; Psa.119:3; 128:1</R>; ǁבְּאֹרְחֹתָיוǁ <R>Isa.2:3 = Mic.4:2</R>; further (followed by ǁדֶּרֶךְǁ  ) <R>Jdg.2:17</R>;  %%
+¬¬¬¬¬¬(γ.)	 in commandments of GOD <R>2Ch.17:4</R>;  %%
+¬¬¬¬¬¬(δ.)	 in his law(s) ( ǁתוֹרָהּǁ ) <R>Exo.16:4, 14 (J) 2Ki.10:31; Jer.9:12; 44:23</R> ( + ǁבְּחֻקֹּתǁ &amp; ǁבְּעֵדְוֹתǁ ), <R>2Ch.6:16; Dan.9:10, compare Neh.10:30</R> (of ǁאֱלֹהִיםǁ  );  %%
+¬¬¬¬¬¬(ε.)	 in his ordinances, statutes ( ǁחֻקּוֹתǁ ) <R>Lev.26:3; 1Ki.6:12; Jer.44:10, 23</R> ( see: above), <R>Eze.5:6, 7; 11:20; 18:9, 17; 20:13, 16, 19, 21</R>, compare ǁבְּחֻקּוֹת חַיִּיםǁ 33:15; also ǁבְּחֻקֵּיǁ <R>1Ki.8:61; Eze.11:12; 36:27</R>;  %%
+¬¬¬¬¬¬(ζ.)	 in his judgments ( ǁמִשְׁפָּטִיםǁ ) <R>Psa.89:31; Eze.37:24</R>;  %%
+¬¬¬¬¬¬(η.)	 in ordinances of David <R>1Ki.3:3</R>, compare also below;  %%
+¬¬¬¬¬¬(θ.)	 in way(s) of good man <R>1Sa.8:3, 5; 2Ch.21:12</R>, of David <R>2Ch.11:17; 34:2</R>, of David &amp; Sol. 17:3  %%
+¬¬¬¬(2)	 in bad sense,  %%
+¬¬¬¬¬¬(α.)	 in (evil) ways with ǁבְּǁ <R>2Ki.21:21; Eze.16:47; 23:31; 2Ch.22:3</R>; compare also (probably) <R>2Ch.21:20</R> ǁוַיֵּלֶךְ בְּלֹא חֶמְדָּהǁ <M>and he lived undesirably</M> (compare LXX Vulgate Kmp Öt); less likely: others <M>he departed</M> (died) <M>unregretted</M>, so AV RV;  %%
+¬¬¬¬¬¬(β.)	 followed by <G>accusative</G> <R>2Ki.21:21; Jer.18:15</R> ( ǁה׳ נְתִיבוֹתǁ );  %%
+¬¬¬¬¬¬(γ.)	 with <G>adverbial accusative</G> ǁהוֹלֵךְ עִקְּשׁוּת פֶּהǁ <R>Pro.6:12</R> <M>one walking in perversity</M> (falseness) <M>of mouth</M> (compare ǁצְדָקוֹתǁ <R>Isa.33:15</R>);  %%
+¬¬¬¬¬¬(δ.)	 in ( ǁבְּǁ ) ordinances, statutes ( ǁחֻקּוֹתǁ ) of bad men <R>Lev.18:3; 20:23</R> (both H) <R>2Ki.17:8, 19; Eze.20:18</R> ( ǁבְּחוּקֵּיǁ ).  %%
+¬¬¬b.	 <M>walk with</M> ( ǁאֶתǁ , ǁעִםǁ  ) i.e. associate, be familiar with: ǁבְּשָׁלוֹם וּבְמִישׁוֹר ה׳ אִתִּיǁ <R>Mal.2:6</R> <M>in peace and uprightness he walked with me</M> ( GOD ); ǁהַצְנֵעַ לֶכֶת עִם־אֱלֹהֶיךָǁ <R>Mic.6:8</R>; but also of people at variance with ǁוַהֲלַכְתֶּם עִמִּי קֶ֑רִי י׳ǁ <R>Lev.26:23</R> compare v 27, 40; &amp; of GOD at variance with people ǁעִמָּכֶם בְּקֶ֑רִיǁ … ǁוְהָלַכְתּיǁ v 24 compare v 28 (all H); with men, ǁאֶת־חֲכָמִי181ǁ <R>Pro.13:20</R>; ǁעִם אַנְשֵׁי רֶשַׁעǁ <R>Job.34:8</R>; compare <M>walk with</M> ( ǁעִםǁ  ) <M>vanity</M> <R>Job.31:5</R>.  %%
+¬¬¬c.	 <M>walk before</M> GOD ( ǁלִפְנֵי י׳ǁ ; ǁבֶּאֱמֶתǁ , ǁבְּכָל־לִבָּםǁ etc.) <R>1Ki.2:4; 3:6; 8:23, 25; 9:4; 2Ch.6:16; 7:17</R> compare ǁה׳ קְדֹרַנִּית מִפְּנֵי י׳ǁ <R>Mal.3:14</R>; %%
+	 <M>walk before the living</M> (i.e. walk <M>aright</M> before them) <R>Ecc.6:8</R>.  %%
+¬¬¬d.	 <M>walk, go, after</M> ( ǁאַחֲרֵיǁ )  %%
+¬¬¬¬(1)	 GOD <R>Deu.13:5; 1Ki.14:8; Jer.2:2; Hos.11:10 +</R> ;  %%
+¬¬¬¬(2)	 other gods, <R>Jdg.2:12</R> especially D: <R>Deu.4:3; 6:14; 8:19; 13:3; 28:14; Jer.2:23; 7:6; 8:2; 11:10; 16:11; 25:6 +</R> ; compare <M>go &amp; serve other gods</M> <R>Jos.23:16; Deu.13:7, 14; 17:3; 29:17</R> (compare 28:14 above);  %%
+¬¬¬¬(3)	 things which do not profit <R>Jer.2:8</R>;  %%
+¬¬¬¬(4)	 vanity <R>Hos.5:11</R> (reading ǁשָׁוְאǁ  compare VB); see: also <R>Amo.2:4</R>.  %%
+¬¬¬e.	 <M>walk</M> in  %%
+¬¬¬¬(1)	 one’s integrity, etc., ǁבְּתֻמִּיǁ <R>Psa.26:11 compare 84:12 Pro.10:9</R>, see: also ǁה׳ תָּמִיםǁ <R>Psa.15:2</R>, ǁהֹלְכֵי תֹםǁ <R>Pro.2:7</R>;  %%
+¬¬¬¬(2)	 bad sense, in ( ǁבְּǁ ) sin <R>1Ki.15:3, 26, 34; 16:2 , 26; 2Ki.13:6, 11 +</R>  (especially of wicked kings); (evil) counsel <R>2Ch.22:5 compare Psa.1:1</R>.  %%
+¬¬¬f.	  %%
+¬¬¬¬(1)	 ǁלֵבǁ  as <G>subject</G>,  %%
+¬¬¬¬¬¬(α.)	 = <M>thoughts</M>, ǁלֹא לִבִּי הָלַךְǁ <R>2Ki.5:26</R> <M>did not my thoughts go forth;</M>  %%
+¬¬¬¬¬¬(β.)	 <M>evil inclination</M>, <R>Job.31:7</R>; ǁאֶל־לֵב שִׁקּוּצֵיהֶם … לִבָּם הֹלֵךְǁ <R>Eze.11:21</R>; followed by ǁאַחֲרֵי גִלּוּלֵיהֶםǁ 20:16, ǁאַחֲרֵי בִצְעָםǁ 33:31;  %%
+¬¬¬¬(2)	 ǁנֶפֶשׁǁ  = <M>desire</M>, ǁטוֹב מַרְאֵה עֵינַיִם מֵהֲלָךְ־נֶפֶשׁǁ <R>Ecc.6:9</R> <M>better is sight of the eyes than outgoing of desire</M>.  %%
+¬¬4.	 other <G>figurative</G> uses: <M>depart from</M> ǁמִפְּנֵיǁ <R>Hos.11:2</R> (from prophets as God’s messengers; opposite to ǁקָרָאǁ ); %%
+	 <M>go into</M>, ǁהָֽלְכוּ בַכְּלִמָּהǁ <R>Isa.45:16</R> <M>they have gone into confusion</M> (judgment on idol-makers); etc.  %%
+¬Niphal 	 <G> Perfect 1st singular</G> ǁכְּצֵל כִּנְטוֹתוֹ נֶהֱלָ֑כְתִּיǁ <R>Psa.109:23</R> <M>like a shadow when it stretches out I am gone</M> (compare ǁהיהǁ <G>Niphal</G>)  %%
+¬Piel 	 (chiefly poetical &amp; late) <G>Perfect</G> ǁהִלַּכְתִּיǁ <R>Job.30:28; Psa.131:1</R>; ǁהִלָּ֑כְתִּיǁ <R>Psa.38:7</R>; %%
+	 <G>3rd p. plural</G> ǁהִלְּכוּǁ <R>Job.24:10; Lam.5:18</R>; %%
+	 <G>Imperfect</G> ǁיְהַלֵּךְǁ <R>Eze.18:9 + 2 times</R>; ǁוַיְהַלֵּךְǁ <R>1Ki.21:27</R>; %%
+	 <G>1st singular</G> ǁאֲהַלֵּךְǁ <R>Psa.86:11 + 2 times</R>; %%
+	 <G>3rd masculine plural</G> ǁיְהַלֵּ֑כוּǁ <R>Hab.3:11 + 2 times</R>; ǁיְהַלֵּכ֑וּןǁ <R>Psa.89:16 + 2 times</R>; %%
+	 <G>1st p. plural</G> ǁנְהַלֵּךְǁ <R>Psa.55:15; Isa.59:9</R>; %%
+	 <G>Imperative</G> ǁהַלֵּךְǁ <R>Ecc.11:9</R>; %%
+	 <G>Participle</G> ǁמְהַלֵּךְǁ <R>Pro.6:11; Psa.104:3</R>; ǁמְהַלְּכִיםǁ <R>Ecc.4:15</R>;—  %%
+¬¬1.	 <M>walk</M> in or with a throng followed by ǁבְּǁ <G>of a place</G>: ǁבְּבֵית א׳ נְהַלֵּךְ בְּרָ֑גֶשׁǁ <R>Psa.55:15</R>; %%
+	 <M>walk, tread on coals</M> ǁעַל־הַגֶּחָלִיםǁ <R>Pro.6:28</R>; %%
+	 of idols <R>Psa.115:7</R> <M>they do not walk</M>, have not the power of walking (compare ǁיִצְעָ֑דוּǁ <R>Jer.10:5</R>); %%
+	 of one <M>tramping</M>, formidable, <G>simile</G> of poverty ǁוּבָא־כִמְהַלֵּךְ רֵאשֶׁ֑ךָǁ <R>Pro.6:11</R>,—a highwayman according to Ges Ew Hi Now, compare LXX; || ǁמַחְסֹרְךָ כְּאִישׁ מָגֵןǁ (compare also <G>Hithpael</G> 24:34); %%
+	 of GOD , <M>walking</M> (in majesty), <M>marching</M>, ǁעַל־כַּנְפֵי רוּחַǁ <R>Psa.104:3</R> <M>on the wings of the wind;</M> of righteousness, personified, ǁצֶדֶק לְפָנָיו יְהַלֵּךְǁ <R>Psa.85:14</R>; %%
+	 of wisdom ǁבְּאֹרַח צְדָקָה אֲהַלֵּךְǁ <R>Pro.8:20</R> <M>in the path of righteousness do I walk</M> (stedfastly, unswervingly); %%
+	 of animals, <M>go about, prowl</M>, ǁעַל הַר־צִיּוֹן שֶׁה֯שָּׁמֵם שׁוּעָלִים הִלְּכוּ ב֑וֹǁ (Qere ǁשֶׁשָּׁמֵםǁ ) <R>Lam.5:18</R>, of ships, in (stately) movement <R>Psa.104:26</R>; %%
+	 of springs 104:10 <M>between mountains they go</M> (<M>run, flow</M>); %%
+	 of arrows <R>Hab.3:11</R> <M>at the light of thine arrows</M> that <M>go</M> (<M>fly, shoot;</M> compare <G>Hithpael</G> <R>Psa.77:18</R>).  %%
+¬¬2.	 also of <M>walking about</M> = living ǁהַמְֿהַלְּכִים תַּחַת הַשָּׁ֑מֶשׁǁ <R>Ecc.4:15</R>; ǁעָרוֹם הִלְּכוּ בְּלִי לְבוּשׁǁ <R>Job.24:10</R> <M>naked they keep going about</M> (freq.), <M>without clothing;</M> so of going about as mourner ǁקֹדֵר הִלַּכְתִּיǁ <R>Job.30:28; Psa.38:7</R> (compare <b><G>Qal</G></b> <R>Psa.42:10</R>); ǁבַּאֲפֵלוֹת נְהַלֵּךְǁ <R>Isa.59:9</R> <M>in darkness we walk</M> (of distress); on the other hand ǁבְּאוֹר פָּנֶיךָ יְהַלֵּכ֑וּןǁ <R>Psa.89:16</R> (of blessedness &amp; prosperity).  %%
+¬¬3.	 <M>depart, go entirely away</M> ( ǁמִןǁ  ) ǁמִמְּקוֹם קָדוֹשׁ יְהַלֵּ֑כוּǁ <R>Ecc.8:10</R> <M>from the holy place they must depart</M> (on text compare VB; || ǁוְיִשְׁתַּכְּחוּ בָעִירǁ ).  %%
+¬¬4.	 <G>figurative</G> of mode of life, action, etc.: of particular path of one’s life ǁבְּאֹרַח־זוּ אֲהַלֵּךְǁ <R>Psa.142:4</R>; specif. in good sense ǁוַיְהַלֵּךְ אַ֑טǁ <R>1Ki.21:27</R> <M>and he</M> (Ahab) <M>walked softly</M> (as a penitent); oftener with ǁבְּǁ of path in which: ǁבִּדְרָכַי יְהַלֵּ֑כוּǁ <R>Psa.81:14</R> <M>that in my ways they would walk!</M> compare 86:11 ( ǁבַּאֲמִתֶּ֑ךָǁ ), <R>Eze.18:9</R> ( ǁבְּחֻקּוֹתַיǁ ); in bad or doubtful sense ǁוְהַלֵּךְ בְּדַרְכֵי לִבְּךָ וּבְמַרְאֵי עֵינֶי֑ךָǁ <R>Ecc.11:9</R>; compare also ǁלֹא הִלַּכְתִּי בִּגְדֹלֹתǁ <R>Psa.131:1</R> <M>I do not walk</M> (<M>move, tread</M>) <M>among great things</M> (|| ǁוּבְנִפְלָאוֹת מִמֶּנִּיǁ ; <G>figurative</G> of humility, compare also see: a).  %%
+¬Hithpael 	 <G> Perfect</G> ǁהִתְהַלֶּךְ־ǁ <R>Gen.6:9; 1Sa.30:31</R>; ǁוְהִתְהַלֵּךְǁ <G>consecutive</G> <R>Exo.21:19; 1Sa.2:35</R>;  %%
+	 <G>2nd masculine singular</G> ǁהִתְהַלָּ֑כְתָּǁ <R>Eze.28:14; Job.38:16</R>;  %%
+	 <G>1st singular</G> ǁהִתְהַלַּכְתִּיǁ <R>Gen.24:40 + 5 times, etc.; </R> %%
+	 <G>Imperfect</G> ǁיִתְהַלֵּךְǁ <R>Pro.23:31</R>; ǁיִתְהַלָּ֑ךְǁ <R>Job.18:8; 22:14</R>;  %%
+	 <G>1st singular</G> ǁאֶתְהַלֵּךְǁ <R>Psa.43:2 + 2 times</R>; ǁוְאֶתְהַלְּכָהǁ <R>Psa.119:45</R>;  %%
+	 <G>3rd masculine plural</G> ǁיִתְהַלְּכוּǁ <R>1Sa.2:30 + 2 times</R>; ǁוַיִּתְהַלְּכוּǁ <R>Jdg.21:24 + 3 times</R>; ǁיִתְהַלָּ֑כוּǁ <R>1Sa.23:13 + 3 times</R>; ǁיִתְהַלָּכ֑וּןǁ <R>Psa.12:9</R>;  %%
+	 <G>3rd feminine plural</G> ǁוַתִּתְהַלַּכְנָהǁ <R>Zec.6:7 , etc.; </R> %%
+	 <G>Imperative</G> ǁהִתְהַלֵּךְǁ <R>Gen.13:17; 17:1</R>; ǁהִתְהַלְּכוּǁ <R>Jos.18:8; Zec.6:7</R>;  %%
+	 <G>Infinitive</G> ǁ״(לְ)הִתְהַלֵּךְ״ǁ <R>Psa.56:14 + 4 times</R>; suffix ǁהִתְהַלָּכְךָǁ <R>Pro.6:22</R>;  %%
+	 <G>Participle</G> ǁמִתְהַלֵּךְǁ <R>Gen.3:8 + 7 times</R>;  %%
+	 <G>feminine singular</G> ǁמִתְהַלֶּכֶתǁ <R>Eze.1:13</R>;  %%
+	 <G>masculine plural</G> ǁמִתְהַלְּכִיםǁ <R>1Sa.25:27</R>; —<M>walk, walk about, move to and fro:</M>  %%
+¬¬1.	 literally  %%
+¬¬¬a.	 <M>traverse</M>, in this direction and that, <R>Gen.13:17</R> (J; ǁבָּאָרֶץǁ ) <R>Jos.18:4 (JE) </R>, v 8 (<LAbr>id.</LAbr>; ǁלְכוּ וְהִתְה׳ בָּאָרֶץǁ )<R>; compare Job.1:7 = 2:2</R> (both || ǁשׁוּטǁ  ) <R>Zec.1:10, 11</R>; similarly also <R>1Ch.21:4</R>; of fiery appearance in Ezek.’s vision ǁמִתְה׳ בֵּין הַחַיּוֹתǁ <R>Eze.1:13</R>; of horses in Zec.’s vision <R>Zec.6:7</R> ( ǁלָלֶכֶת לְהִתְ׳ בָּאָרֶץǁ ), v 7 ( ǁלְכוּ הִתְהַלְּכוּ בָּא׳ǁ ), v 7;  %%
+	 <M>go in different directions</M> ǁוַיִּתְה׳ מִשָּׁם בְּנֵי יִשְׂרָאֵל … אִישׁ לְשִׁבְטוֹǁ <R>Jdg.21:24</R> (|| ǁוַיֵּצְאוּ מִשָּׁםǁ etc.);  %%
+	 so of lightning flashes as <M>arrows</M> of GOD <R>Psa.77:18</R> <M>went hither &amp; thither;</M> of water running off different ways 58:8 (<G>simile</G> of vanishing of wicked).  %%
+¬¬¬b.	 <M>walk, walk about</M> ǁהִתְהַלֵּךְ בַּחוּץ עַל־מִשְׁעַנְתּוֹǁ <R>Exo.21:19 (JE) </R> i.e. leaning upon his staff; <R>Pro.6:22</R> (distinguished from ǁשָׁכַבǁ  , ǁהֵקִיץǁ ); <R>2Sa.11:2</R> ( ǁעַל־גַּג בֵּית הַמֶּלֶךְǁ ); ǁוּבְחֵקֶר תְּהוֹם הִתְהַלָּ֑כְתָּǁ <R>Job.38:16</R> <M>and in the</M> farthest <M>ground of</M> <M>the deep hast thou walked?</M> ǁבְּתוֹךְ אַבְנֵי־אֵשׁ הִתְהַלָּ֑כְתָּǁ <R>Eze.28:14</R>; so also of GOD , walking on earth, in anthropomorphic conception ǁקוֹל י׳ אֱלֹהִים מִתְהַלֵּךְ בַּגָּןǁ <R>Gen.3:8 (J) </R> <M>the sound of</M> GOD <M>Elohim walking about in the garden;</M> of God (<i><Trlit>Ēl</Trlit></i>) ǁוְחוּג שָׁמַיִם יִתְהַלָּ֑ךְǁ <R>Job.22:14</R> <M>and the vault of heaven he walketh; walk about in front of</M> ( ǁלִפְנֵיǁ ) <R>Est.2:11</R>;  %%
+	 <M>attend, follow</M>, of retainers ǁהַמִּתְהַלְּכִים בְּרַגְלֵי אֲדֹנִיǁ <R>1Sa.25:27</R>;  %%
+	 <M>wander</M>, of Israel ǁמִגּוֹי אֶל־גּוֹיǁ <R>Psa.105:13 = 1Ch.16:20</R>;  %%
+	 <M>rove about</M>, of David and his band ǁאֲשֶׁר־הִתְהַלֶּךְ־שָׁםǁ <R>1Sa.30:31</R>; ǁוַיִּתְהַלְּכוּ בַּאֲשֶׁר יִתְהַלָּ֑כוּǁ 23:13 (on this phrase compare <Bib>Lag : Psalt. Hieron. 1874, 156 f. Dr</Bib>);  %%
+	 <M>walk about, prowl</M>, of Jehoiachin under <G>figurative</G> of lion, ǁוַיִּתְה׳ בְּתוֹךְ־אֲרָיוֹתǁ <R>Eze.19:6</R>; compare also ǁוּבָא־מִתְהַלֵּךְ רֵישֶׁ֑ךָǁ <R>Pro.24:34</R> <M>and thy poverty cometh marching</M> (compare <b><G>Piel</G></b> 6:11);  %%
+	 <M>glide, flow</M> of wine ǁיִתְה׳ בְּמֵישָׁרִיםǁ <R>Pro.23:31</R> <M>glideth down smoothly</M> (VB; compare <b><G>Qal</G> 3</b> <R>Son.7:10</R>); note especially the following, where emphasis lies not on verb, but on an auxiliary word; these cases form the natural transition to the <G>figurative</G> use:—<R>Psa.12:9</R> <M>on every side wicked men are walking;</M> ǁבְּצֶלֶם יִתְהַלֶּךְ־אִישׁǁ 39:7 <M>in appearance</M> (<M>semblance</M>, literally <M>image</M> compare <Bib>Che : crit. n.)</Bib> <M>walketh a man;</M> also ǁלָמָּה קֹדֵר אֶתְהַלֵּךְǁ 43:2 (compare <b><G>Qal</G></b> 42:10, <b><G>Piel</G></b> 38:7 <R>Job.30:28</R>).  %%
+¬¬2.	 <G>figurative</G> <M>walk about</M> = <M>live;</M> the king before ( ǁלִפְנֵיǁ ) his people <R>1Sa.12:2</R>, so of Samuel v 2; of priest 2:35 ( ǁלִפְנֵי מְשִׁיחִיǁ ); of friendly intercourse with ( ǁאֶתǁ ) men <R>1Sa.25:15</R>; compare ǁכְּרֵעַ כְּאָה־לִי הִתְהַלָּ֑כְתִּיǁ <R>Psa.35:14</R>;  %%
+	 of man’s relation to God: especially followed by ǁלִפְנֵיǁ , ǁה׳ לְפָנַי וֶהְיֵה תָמִיםǁ <R>Gen.17:1 (P) </R> <M>walk before me</M> (live constantly in my presence) <M>and</M> (<M>so</M>) <M>be perfect</M>, compare 24:40 (J), 48:15 (E); ǁה׳ לְפָנֶיךָ בֶּאֱמֶת וּבְלֵבָב שָׁלֵםǁ <R>2Ki.20:3 = Isa.38:3</R>; as token of divine favour ǁיִתְהַלְּכוּ לְפָנַי עַד־עוֹלָםǁ <R>1Sa.2:30</R> ( see: especially Dr, on sense here &amp; elsewhere); <R>Psa.116:9</R> ǁאֶתְהַלֵּךְ לִפְנֵי י׳ בְּאַרְצוֹת הַחַיִּיםǁ , 56:14 ( ǁבְּאוֹר הַחַיִּיםǁ ); ǁיִתְה׳ בִּשְׁמוֹǁ <R>Zec.10:12</R> <M>they shall walk in his name;</M> with ǁאֶתǁ , of Enoch and Noah ǁה׳ אֶת־הָאֱלֹהִיםǁ <R>Gen.5:22, 24; 6:9</R> (denoting intimacy, fellowship: all P); further ǁה׳ בַּאֲמִתֶּ֑ךָǁ <R>Psa.26:3</R> <M>I have walked in thy faithfulness;</M> ǁמִתְה׳ בְּתֻמּוֹ צַדִּיקǁ <R>Pro.20:7</R> <M>he that walketh justly in his</M> (own) <M>integrity;</M> ǁאֶתְה׳ בְּתָם־לְבָבִי בְּקֶרֶב בֵּיתִיǁ <R>Psa.101:2</R>; compare also <R>Psa.119:45</R> <M>and let me walk in a large place</M> (untrammelled, undismayed);  %%
+	 of the wicked ǁמִתְהַלֵּךְ בַּאֲשָׁמָיוǁ <R>Psa.68:22</R> <M>one going on in his guilty deeds;</M> ǁבַּחֲשֵׁכָה יִתְה׳ǁ <R>Psa.82:5</R> they <M>walk in darkness</M> (|| ǁלֹא יָֽדְעוּ וְלֹא יָבִינוּǁ );  %%
+	 of their exposure ǁעַל־שְׂבָכָה יִתְה׳ǁ <R>Job.18:8</R> <M>he walketh on net-work</M>, (snare, compare ǁשׂבכהǁ ; || ǁשֻׁלַּח בְּרֶשֶׁת בְּרַגְלָיוǁ ); especially of GOD as accompanying Israel ǁמִתְה׳ בְּקֶרֶב מַחֲנֶךָǁ <R>Deu.23:15</R> <M>walk in the midst</M>, etc., ǁבְּתוֹכְכֶםǁ <R>Lev.26:12</R>; <R>2Sa.7:7</R> <M>wherever</M> ( ǁבְּכֹל אֲשֶׁרǁ ) <M>I have walked with</M> (<M>among</M> ǁבְּǁ ) <M>all</M> (<M>the sons of</M>) <M>Isr</M>. = <R>1Ch.17:6</R>; as inhabiting a tent, on the march, ǁוָאֶהְיֶה מִתְהַלֵּךְ בְּאֹהֶל וּבְמִשְׁכָּ֑ןǁ <R>2Sa.7:6</R> <M>and I was walking in a tent and in a tabernacle</M>.  %%
+¬Hiphil 	 <G> Perfect 3rd masculine singular</G> ǁהוֹלִיךְǁ (as if from ǁילךǁ , i.e. a verb ǁפ״וǁ , compare reff. sub <b><G>Qal</G></b> <G>Imperfect</G> above) <R>2Ki.24:15</R>; suffix ǁהוֹלִיכְךָǁ <R>Deu.8:2</R>, ǁוְהוֹלִיכוֹǁ <G>consecutive</G> <R>Pro.16:29 , etc.; </R> %%
+	 <G>Imperfect</G> ǁיוֹלִיךְǁ <R>Ecc.10:20</R>, ǁיוֹלִךְǁ <R>Jer.32:5</R>;  %%
+	 <G>jussive</G> ǁיוֹלֵךְǁ <R>Deu.28:36</R>; ǁשֶׁיֹּלֵךְǁ <R>Ecc.5:14</R>; ǁוַיּוֹ֫לֶךְǁ <R>Exo.14:21</R> ǁוַיֹּ֫לֶךְǁ <R>2Ki.6:19 + 2 times</R>; ǁוַיֹּלַ֖ךְǁ <R>Lam.3:2</R>; suffix ǁוַיּוֹלִכֵנִיǁ <R>Eze.40:24; 43:1; 47:6</R> <G>1st singular</G> ǁאוֹלִיךְǁ <R>2Sa.13:13; Eze.32:14</R>, cohort. ǁוְאוֹלִיכָהǁ <R>2Ki.6:19</R>, ǁוָאוֹלֵךְǁ <R>Amo.2:10 + 3 times, etc.; </R> %%
+	 <G>Imperative</G> ǁהוֹלֵךְǁ <R>Num.17:11</R>;  %%
+	 <G>feminine singular</G> ǁהֵילִיכִיǁ <R>Exo.2:9</R> <Bib>(Bö : 461, § 1103</Bib>; but read probably ǁהוֹלִיכִיǁ <Bib>Ol : 256, b Ges : 69x)</Bib>;  %%
+	 <G>masculine plural</G> ǁהֹלִיכוּǁ <R>2Ki.17:27</R>;  %%
+	 <G>Infinitive</G> suffix ǁלְהֹלִיכוֹǁ <R>2Ch.36:6</R>;  %%
+	 <G>Participle</G> ǁמוֹלִיךְǁ <R>Jer.2:6 + 4 times</R>; suffix ǁמוֹלִיכְךָǁ <R>Deu.8:15</R>, ǁמוֹלִכֵךְǁ <R>Jer.2:17</R>; ǁמוֹלִיכָםǁ <R>Isa.63:13</R>;  %%
+	 <G>feminine plural</G> ǁמוֹלִכוֹתǁ <R>Zec.5:10</R>;—  %%
+¬¬1.	 <M>lead, bring:</M> followed by <G>accusative</G> usually of person;  %%
+¬¬¬a.	 with ǁבְּǁ of space or region through which, <R>Deu.8:15</R> (Israel in wilderness) <R>Jer.2:6; Psa.136:16</R>, so also <R>Isa.48:21</R>; ǁבַּדָּ֑רֶךְǁ <R>Jer.2:17; compare Jos.24:3 (E) , Isa.63:13; Psa.106:9</R>; also <G>figurative</G> <R>Isa.42:16</R> <M>and I will lead</M> (<M>the</M>) <M>blind in a way</M> ( ǁבְּדֶרֶךְǁ ) <M>they know not;</M>  %%
+¬¬¬b.	 with <G>accusative of person</G>, ǁבְּǁ of space + <G>accusative</G> of time ǁוָאוֹלֵךְ אֶתְכֶם אַרְבָּעִים שָׁנָה בַּמִּדְבָּרǁ <R>Deu.29:4</R>; so <R>Amo.2:10</R> (followed by <G>Infinitive</G> of purpose with ǁלְǁ ).  %%
+¬¬¬c.	 followed by <G>accusative of person</G> + <G>accusative</G> of <M>way, road</M>, <R>Deu.8:2</R>, compare ǁדֶּרֶךְ הַדָּרוֹםǁ <R>Eze.40:24</R> (<G>accusative</G> of direction).  %%
+¬¬¬d.	 followed by <G>accusative of person</G> + <G>accusative</G> of place or condition to which ǁאֶת־נְשֵׁי הַמֶּלֶךְ … הוֹלִיךְ גּוֹלָהǁ <R>2Ki.24:15</R> <M>the women of the king</M>, etc., <M>he led into exile</M> ( ǁמִירוּשָׁלַםִ בָּבֶ֑לָהǁ ); so also, of exile ǁוְהוֹלַכְתִּיהָ הַמִּדְבָּרǁ <R>Hos.2:16</R>; ǁבָּבֶלǁ  <R>Jer.32:5</R>; compare of Yahweh’s chastisement, <R>Lam.3:2</R> <M>me hath he driven and brought</M>, into <M>darkness and not</M> into <M>light;</M> followed by <G>accusative of person</G> + ǁאֶלǁ  : ǁאֶל־גּוֹיǁ etc. <R>Deu.28:36</R> (of exile); ǁאֶל־נַחֲלֵי־מַיִםǁ <R>Jer.31:9</R>; ǁאֶל־הַשַּׁעַרǁ <R>Eze.43:1</R>; ǁאֶל־הָעֵדָהǁ <R>Num.17:11</R> (P; implic. <G>object</G> being censer); ǁאֶלǁ  of <G>personal</G> <R>2Ki.6:19; Jer.52:26</R>, ǁעַלǁ  in || <R>2Ki.25:20</R>; ǁעַלǁ  also <R>1Ki.1:38</R> ǁוַיֹּלִכוּ אֹתוֹ עַל־גִּיחוֹןǁ (see sub ǁעַלǁ  <b>7 c (β.)</b>).  %%
+¬¬¬e.	 followed by <G>accusative of person</G> + ǁהָǁ <G>of a place</G>: ǁשֹׁמְרֹ֫נָהǁ <R>2Ki.6:19</R>; ǁבָּבֶ֫לָהǁ <R>2Ch.33:11; 36:6 (compare 2Ki.24:15</R> above); compare ǁשָׁ֫מָּהǁ <R>2Ki.17:27</R>.  %%
+¬¬2.	 <M>lead away</M> followed by <G>accusative of person</G> + appos.; ǁמוֹלִיךְ יוֹעֲצִים שׁוֹלָ֑לǁ <R>Job.12:17</R> <M>he</M> ( GOD ) <M>leadeth away counsellors despoiled</M> compare v 19; of Yahweh’s judgment on the wicked <R>Psa.125:5</R> GOD <M>will lead them away with</M> ( ǁאֶתǁ ) <M>the workers of iniquity</M>.  %%
+¬¬3.	 <M>carry, bring:</M> with <G>object</G> helpless, or inanimate:  %%
+¬¬¬a.	 + <G>accusative of a place</G>, Josiah to Jerusalem ( ǁיְרוּשָׁלַםִǁ ) <R>2Ch.35:24</R> ( ǁוַיְבִיאֻהוּǁ in || <R>2Ki.23:30</R>); <R> compare Zec.5:10</R> <M>whither are these carrying the ephah?</M> ǁאָ֫נָה אוֹלִיךְ אֶת־חֶרְפָּתִיǁ <R>2Sa.13:13</R>.  %%
+¬¬¬b.	 <M>carry, take, take away</M>, ǁהֵילִיכִי אֶת־הַיֶּלָדǁ <R>Exo.2:9</R> (E; on form compare above); also carry away ǁבְּיָדוֹǁ , in his hand, <R>Ecc.5:14</R>; of the spread of a careless speech <R>Ecc.10:20</R> <M>fowl of the heavens shall carry the voice</M> (|| ǁבַּעַל ה֯כְּנָפַיִם יַגֵּיד דָּבָרǁ ).  %%
+¬¬4.	 <G>figurative</G>, of influence on character: with <G>accusative of person</G> + ǁבְּǁ <M>into:</M> <R>Pro.16:29</R> <M>and he will lead him into a way</M> that is <M>not good</M> (i.e. sinful).  %%
+¬¬5.	  %%
+¬¬¬a.	 <M>cause to walk, go</M>, men (i.e. ǁעַמִּי יִשְׂרָאֵלǁ ) on ( ǁעַלǁ  ) the mountains of Israel <R>Eze.36:12</R> (|| ǁוִירֵשׁוּךָǁ , ǁוְהָיִיתָ לָהֶם לְנַחֲלָהǁ ); compare ǁוָאוֹלֵךְ אֶתְכֶם קוֹמֲמִיּוּתǁ <R>Lev.26:13</R> <M>and I caused you to walk upright</M> (<G>figurative</G>; opposite to to being bowed down by a yoke); <R>Isa.63:12</R> <M>that caused his glorious arm to go at</M> ( ǁלְǁ ) <M>the right hand of Moses</M>.  %%
+¬¬¬b.	 <M>cause to flow, run</M> <R>Eze.32:14</R> <M>and rivers like oil will I cause to flow</M>.  %%
+¬¬¬c.	 <M>cause to depart, retire, go back</M>, GOD , the sea, <R>Exo.14:21</R> ( ǁבְּǁ instr., ǁבְּרוּחַ קָדִיםǁ ).  %%
+~
+Summ@Word=e.bn.ab=<H1982=הֵ֫לֶךְ=traveller=H:N-M>= ǁהֵ֫לֶךְǁ      «n.m.» “traveller” (properly “a going”, “journey”, whence “wayfarer”, “traveller”) %%
+£Full@Word=	@Strong= H1982=  	@OS= ǁהֵ֫לֶךְǁ  <הֵלֶךְ>   	@Full=  ǁהֵ֫לֶךְǁ  <הֵלֶךְ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1982=]ǁהֵ֫לֶךְǁ  <G>noun masculine</G><M1> traveller </M1>((properly <M>a going, journey</M>, whence <M>wayfarer, traveller</M>)) only ǁוַיָּבֹא הֵלֶךְ לְאִישׁ הֶעָשִׁירǁ <R>2Sa.12:4</R> (|| ǁהָאֹרֵחַ הַבָּא לוֹǁ , ǁהָאִישׁ הַבָּא לוֹǁ );  %%
+	—in MT <R>1Sa.14:26</R> ǁהֵלֶךְ דְּבָשׁǁ , ǁה׳ǁ must be <G>construct</G> &amp; = <M>flowing</M>, or <M>dropping</M> (<M>of honey</M>), but read rather ǁהָלַךְǁ  LXX The Klo We Dr (&amp; ǁדְּבֹרוֹǁ for ǁדְּבַשׁǁ <LAbr>q.v.</LAbr>; LXX We Dr). †(incl. all refs)%%
+~
+Summ@Word=e.bn.ac=<H1978=הָלִיךְ=step=H:N-M>=[ ǁהָלִיךְǁ     ] «n.[m.]» “step”, only pl. sf.  %%
+£Full@Word=	@Strong= H1978=	@OS= ǁהָלִיךְǁ  <הָלִיךְ>   	@Full=  ǁהָלִיךְǁ  <הָלִיךְ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1978=]ǁהָלִיךְǁ  <G>noun masculine</G> <M>step</M>, only <G>plural</G> suffix ǁבִּרְחֹץ הֲלִיכַי בְּחֵמָהǁ <R>Job.29:6</R> <M>when my steps were bathed in cream</M> ( ǁחֵמָהǁ  = ǁחֶמְאָהǁ  ) hyperb. of abundance, wealth. †(incl. all refs) %%
+~
+Summ@Word=e.bn.ad=<H1979=הֲלִיכָה=walk=H:N-F>=[ ǁהֲלִיכָהǁ     ] «n.f.» “a going”, “way”, “travelling-company” %%
+£Full@Word=	@Strong= H1979=	@OS= ǁהֲלִיכָהǁ  <הֲלִיכָה>   	@Full=  ǁהֲלִיכָהǁ  <הֲלִיכָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1979=]ǁהֲלִיכָהǁ  <G>noun feminine</G><M1> a going, way, travelling-company</M1>, suffix ǁהֲלִיכָתָםǁ <R>Nah.2:6</R> Qere ( ǁהלוכתםǁ Ketiv);  %%
+	 elsewhere only <G>plural</G>, <G>construct</G> ǁהֲלִיכוֹתǁ <R>Psa.68:25, so Pro.31:27</R> Qere ( ǁהילכותǁ Ketiv), ǁהֲלִכוֹתǁ <R>Hab.3:6</R>, ǁהֲלִיכֹתǁ <R>Job.6:19</R>; suffix ǁהֲלִיכוֹתֶיךָǁ <R>Psa.68:25</R>;—  %%
+¬¬1.	 <M>going, walk</M>,  %%
+¬¬¬a.	 <R>Nah.2:6</R> <M>they shall stumble in their going;</M> elsewhere <G>plural</G> <M>goings:</M>  %%
+¬¬¬b.	 <R>Psa.68:25</R> of <M>going, marching, progress of God into the sanctuary</M> ( ǁבַּקֹּדֶשׁǁ ; so Hup Pe Che; Ew Hi De <M>in holiness</M>) ref. either to solemn processions of worshippers <Bib>(e.g. De)</Bib> or, perhaps better, to the theophanic progress of God himself (e.g. Che);  %%
+	 also with of goings = <M>doings</M> ǁצוֹפִיָּה ה׳ בֵּיתָהּǁ <R>Pro.31:27</R> <M>watching the doings of her household;</M> of God <R>Hab.3:6</R> ǁהֲלִכוֹת עוֹלָם לוֹǁ <M>ways of eternity</M> ( et al. <M>of old</M>) <M>are his</M>.  %%
+¬¬2.	 <M>travelling-company, caravan</M> ǁהֲלִיכֹת שְׁבָאǁ <R>Job.6:19</R> (|| ǁאָרְחוֹת תֵּמָאǁ ). †(incl. all refs) %%
+~
+Summ@Word=e.bn.ae=<H4109-מַהֲלָךְ=journey=H:N-M>=[<H4108→H4109-מַהֲלָךְ=path=H:N-M>=>H4109]=[ ǁמַהֲלָךְǁ     ] «n.m.» “walk”, “journey”, “going” (late)%%
+	1) “walk” ‘of 10 cubits’ breadth before the chambers’ in Ezekiel’s temple%%
+	2) “journey” fr. Bab. to Jerusalem; of dimensions of Nineveh, “a journey of three days”%%
+	3) pl. “goings”, i.e. “free access” %%
+£Full@Word=	@Strong= H4109= [H4108=>H4109]	@OS= ǁמַהֲלָךְǁ  <מַהֲלָךְ>   	@Full=  ǁמַהֲלָךְǁ  <מַהֲלָךְ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4109=]ǁמַהֲלָךְǁ  <G>noun masculine</G> <R>Neh.2:6</R> <M>walk, journey, going</M> (late);  %%
+	 <G>construct</G> ǁמַהֲלַךְǁ <R>Eze.42:4 + 2 times</R>; suffix ǁמַהֲלָֽכְךָǁ <R>Neh.2:6</R>;  %%
+	 <G>plural</G> ǁמַהְלְכִיםǁ <R>Zec.3:7</R>;—  %%
+¬¬1.	 <M>walk</M> ‘of 10 cubits’ breadth before the chambers’ in Ezekiel’s temple <R>Eze.42:4</R> <Bib>(compare Da)</Bib>.  %%
+¬¬2.	 <M>journey</M> from Bab. to Jerusalem <R>Neh.2:6</R>;  %%
+	 of dimension of Nineveh, <M>a journey of three days</M> <R>Jon.3:3</R> i.e. diameter or length, compare v 4; (according to <Bib>Herodot. : 53</Bib> one day’s journey = 150 stadia, = length of Nineveh according to <Bib>Diod : ii. 3)</Bib>.  %%
+¬¬3. [H4108=]	 plural {of [ǁמַהְלֵךְǁ] } <M>goings</M>, i.e. <M>free access</M> (VB) <R>Zec.3:7</R> . †(incl. all refs) %%
+~
+Summ@Word=e.bn.af=<H8418=תַּהֲלוּכָה=procession=H:N-F>=[ ǁתַּהֲלוּכָהǁ     ] «n.f.» “procession”, only pl.  ǁתַּהֲלֻכֹתǁ   of thanksgiving-processions at dedication of wall.%%
+$======== %%
+£Full@Word=	@Strong= H8418=	@OS= ǁתַּהֲלוּכָהǁ  <תַּהֲלוּכָה>   	@Full=  ǁתַּהֲלוּכָהǁ  <תַּהֲלוּכָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H8418=]ǁתַּהֲלוּכָהǁ  <G>noun feminine</G><M1> procession</M1>, only <G>plural</G> ǁתַּהֲלֻכֹתǁ <R>Neh.12:31</R> of thanksgiving-processions at dedication of wall. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 e.bo.aa=<H1984a=הָלַל=to shine=H:V>=[ ǁהָלַל_Iǁ ] «vb.» “shine”%%
+	@stem=Qal “when it”, viz. “his lamp”, “shone upon my head”, fig. of God’s favour.%%
+	@stem=Hiph. “flash forth light” %%
+£Full@Word=	@Strong= H1984a=	@OS= ǁהָלַל_Iǁ  <הָלַל_I>   	@Full=  ǁהָלַל_Iǁ  <הָלַל_I> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1984a=]ǁהָלַל_Iǁ   <G>verb</G><M1> shine </M1>((according to Thes et al. = II. ǁהללǁ (<LAbr>splenduit</LAbr>, from <LAbr>sonuit acute, clare</LAbr>, so Thes; these meanings, however, merely assumed); but see: <Bib>Lag : . ii. 19</Bib>; compare Arabic <Arab>هَلَّ</Arab> (<i><Trlit>halla</Trlit></i>) <M>begin to shine</M>, <Arab>هِلَالٌ</Arab> (<i><Trlit>hilālun</Trlit></i>) <M>new moon;</M> Assyrian <i><Trlit>elêlu</Trlit></i>, <M>be bright</M>, <i><Trlit>ellu</Trlit></i>, <M>bright</M> COT))— %%
+¬Qal 	 <G> </G> only <G>Infinitive</G> suffix ǁבְּהִלּוֹ נֵרוֹ עֲלֵי רֹאשִׁיǁ <R>Job.29:3</R> <M>when it</M>, viz. <M>his lamp, shone upon my head</M> (compare <Bib>Ew : 309 c)</Bib>, <G>figurative</G> of God’s favour.  %%
+¬Hiphil 	 <G> Imperfect</G> ǁיָהֵלǁ <Ref><R>Job.31:26, </R><Ref><G>3rd feminine singular</G> ǁתָּהֶלǁ <R>Job.41:10</R>;  %%
+	 <G>3rd masculine plural</G> ǁיָהֵלּוּǁ <R>Isa.13:10</R>; —<M>flash forth light</M>, of heavenly bodies, ǁאוֹרǁ  = <M>sun</M> <R>Job.31:26</R> (|| ǁיָרֵחַ יָקָר הֹלֵךְǁ );  %%
+	 followed by <G>accusative of cognate meaning with verb</G> ǁכּוֹכְבֵי הַשָּׁמַיִם וּכְסִילֵיהֶם לֹא יָהֵלּוּ אוֹרָםǁ <R>Isa.13:10</R> (|| ǁחָשַׁךְ הַשֶּׁמֶשׁǁ , &amp; ǁיָרֵחַ לֹא־יַגִּיהַּ אוֹרוֹǁ ); also of crocodile ǁעֲטִישֹׁתָיו תָּ֫הֶל אוֹרǁ <R>Job.41:10</R> <M>his sneezings flash forth light</M> (shining water-drops). †(incl. all refs)%%
+~
+Summ@Word=e.bo.ab=<H1966=הֵילֵל=star=H:N-M>= ǁהֵילֵלǁ      «n.m.» «appell.» “shining one”, epith. of king of Babylon, %%
+$======== %%
+£Full@Word=	@Strong= H1966=  	@OS= ǁהֵילֵלǁ  <הֵילֵל>   	@Full=  ǁהֵילֵלǁ  <הֵילֵל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1966=]ǁהֵילֵלǁ  <G>noun masculine appell.</G><M1> shining one</M1>, epith. of king of Babylon, ǁאֵיךְ נָפַלְתָּ מִשָּׁמַיִם ה׳ בֶּן־שָׁ֑חַרǁ <R>Isa.14:12</R> <M>how art thou fallen, shining one, son of dawn!</M> i.e. star of the morning. ((<i>Cf.</i> Assyrian <i><Trlit>muštilil</Trlit></i> epith. of (Venus as) morning-star III R 57:60 <Bib>Opp : JAS 1871, 448 Schr : 1874, 337 COT : ad loc.)</Bib>) †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 e.bp.aa=<H1984b=הָלַל=to boast=H:V>=<H1984c=הָלַל=to boast=H:V>=[ ǁהָלַל_IIǁ ] «vb.» “be boastful”, <stem>Pi</stem>. “praise”%%
+	@stem=Qal “be boastful”%%
+	@stem=Pi.%%
+	1) “praise” man or woman%%
+	2) usually praise  GOD %%
+	3) appar. “boast”, “make one’s boast”%%
+		%%
+	@stem=Pu. “be praised”%%
+	@stem=Hithpa. “glory”, “boast”, “make one’s boast”%%
+	@stem=Po‛el “make into a fool”, “make a fool of”%%
+	@stem=Po‛al “of laughter I said”, It is “mad” (folly)%%
+	@stem=Hithpo. “act madly”, or “like a madman” %%
+£Full@Word=	@Strong= : H1984b, H1984c=	@OS= ǁהָלַל_IIǁ  <הָלַל_II>   	@Full=  ǁהָלַל_IIǁ  <הָלַל_II> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1984b=]ǁהָלַל_IIǁ   <G>verb</G><M1> be boastful</M1>, <G>Piel</G><M1> praise </M1>((Arabic <Arab>هَلَّ</Arab> (<i><Trlit>halla</Trlit></i>) <M>shout</M>, both in joy &amp; (if conject. of Nö RS be right, see: cit. below) in terror; especially <num>II.</num> in formula of worship; Syriac <G>Pael</G> <Syriac>ܗܰܠܶܠ</Syriac> (<i><Trlit>halel</Trlit></i>) <LAbr>cecinit, laudavit;</LAbr> compare Late Hebrew ǁהִלּוּלǁ  <M>praise</M>, ǁהַלֵּלǁ <LAbr>id.</LAbr>, <M>Hallel</M> (<R>Psa.113—118</R>); Aramaic <Aram>הִילּוּלָא</Aram> <M>marriage-song</M>, &amp; with; on Assyrian <i><Trlit>alâlu</Trlit></i>, <M>shout for joy, rejoice</M> see: <Bib>Lyon : Sargontexte 66 (Cylinder, l. 36) also Winckler : Sargontexte 134, l. 194; 156, l. 149 KB : 44, l. 36; 80, l. 194</Bib>; all variations of <M>cry aloud</M>, compare <Bib>Nö : 1887, 723 RS : 411</Bib>; %%
+	 perhaps <G>originally</G> <M>break through</M>, or <M>out</M> (in a cry), compare <Bib>We : iii. 107 ff., especially 109 ; compare also (according to Prät : i. 369 f.)</Bib> Ethiopic <AbyssinicaSIL>ተማህለለ</AbyssinicaSIL> (<i><Trlit>tamāhlala</Trlit></i>) <M>implore</M> (compare Amhar. Tigr.), &amp; <AbyssinicaSIL>መሀለ</AbyssinicaSIL> (<i><Trlit>mahala</Trlit></i>) <M>swear</M>))— %%
+¬Qal 	 <G> Imperfect 2nd masculine plural</G> ǁתָּהֹ֑לּוּǁ <R>Psa.75:5</R>; %%
+	 <G>Participle</G> ǁהוֹלֲלִיםǁ <R>Psa.5:6 + 2 times</R>; —<M>be boastful</M> ǁאַל־תָּהֹ֑לּוּǁ <R>Psa.75:5</R> (|| ǁאַל־תָּרִימוּקָ֑רֶןǁ );  %%
+	 <G>participle</G> <M>boastful ones, boasters</M> <R>Psa.5:6</R> (|| ǁפֹּעֲלֵי אָוֶןǁ ); 73:3; 75:5 (both || ǁרְשָׁעִיםǁ ).  %%
+¬Piel 	 <G> Perfect</G> ǁהִלֵּלǁ  <R>Psa.10:3, 1</R> s. suffix ǁהִלַּלְתִּיךָǁ <R>Psa.119:164</R>;  %%
+	 <G>3rd masculine plural</G> ǁוְהִלֲלוּǁ <G>consecutive</G> <R>Isa.62:9</R>, suffix ǁהִלֲלוּךָǁ <R>Isa.64:10 , etc.; </R> %%
+	 <G>Imperfect</G> ǁיְהַלֶּל־ǁ <R>Psa.63:6; 102:19</R>; suffix ǁיְהַלֶּלְךָǁ <R>Pro.27:2</R>, ǁיְהַלֲלֶ֑ךָּǁ <R>Isa.38:18</R>, ǁוַיְהַלֲלָהּǁ <R>Pro.31:28; 31</R> s. ǁאֲהַלֵּלǁ <R>Psa.56:5 + 2 times,</R>cohort. ǁאֲהַלֲלָהǁ <R>Psa.69:31 + 2 times, etc.; </R> %%
+	 <G>Imperative feminine singular</G> ǁהַלֲלִיǁ <R>Psa.146:1; 147:12</R>;  %%
+	 <G>masculine plural</G> ǁהַלְלוּǁ <R>Psa.104:35 + 30 timesPsa. + Jer.20:13; 31:7</R>; suffix ǁהַלֲלוּ֫הוּǁ <R>Psa.22:24 + 15 times</R>Psa.;  %%
+	 <G>Infinitive absolute</G> ǁהַלֵּלǁ <R>1Ch.16:36</R>;  %%
+	 <G>construct</G> ǁהַלֵּלǁ <R>2Sa.14:25 + 16 times</R>Chr;  %%
+	 <G>Participle plural</G> ǁמְהַלֲלִיםǁ <R>1Ch.23:5 + 4 times</R>Ch;—  %%
+¬¬1.	 <M>praise</M> man or woman, <G>accusative</G> ǁוַיְהַלֲלוּ אֹתָהּ אֶל־פַּרְעֹהǁ <R>Gen.12:15 (J) </R> <M>and they praised her to Pharaoh</M>,<R> compare Pro.27:2; 31:28, 31; Son.6:9; </R> ǁוְהַמְהַלֲלִים אֶת־הַמֶּלֶךְǁ <R>2Ch.23:12</R> <M>and those praising</M> (shouting acclamations to) <M>the king;</M> see: also ǁלְהַלֵּל מְאֹדǁ <R>2Sa.14:25</R> (of Absalom’s beauty); in bad sense ǁעֹזְבֵי תוֹרָה יְהַלֲלוּ רָשָׁעǁ <R>Pro.28:4</R> <M>deserters of law praise a wicked man</M>.  %%
+¬¬2.	 usually praise ǁאֱלֹהִיםǁ  , GOD , etc.:  %%
+¬¬¬a.	 followed by <G>accusative</G> of heathen god <R>Jdg.16:24</R>.  %%
+¬¬¬b.	 <G>object</G> GOD ( ǁאֱלֹהִיםǁ  ); <R>Psa.119:164</R> ( ǁעַלǁ  <M>on account of</M>),  %%
+	<G>subject</G> heaven, earth, seas, etc., <R>Psa.69:35</R>; ǁתְּחִי נַפְשִׁי וּתְהַלֲלֶךָּǁ <R>Psa.119·164, 175</R> in summons to all creatures to praise 148:5, 13; <R>Isa.38:18</R> ǁלֹא שְׁאוֹל תּוֹדֶךָּ מָוֶת יְהַלֲלֶ֑ךָּǁ <R> (compare Psa.115:17</R>);  %%
+	often of public worship in sanctuary, <R>Isa.62:9</R> (thanksgiving in sanctuary after harvest),<R> compare 64:10 Psa.22:23</R> (|| ǁאֲסַפְּרָה שִׁמְךָǁ ), v 27; 35:18; 109:30 (both || ǁאוֹדְךָǁ ) 107:32 (|| ǁיְרוֹמֲמוּהוּǁ ) 84:5, see: also 146:2 (|| ǁאֲזַמְּרָה לֵא׳ǁ ) 149:3 ( with ǁבְּǁ instr.; || ǁיְזַמְּרוּ לוֹǁ ) also <G>object</G> ǁשֵׁם י׳ǁ (in some cases of public worship) <R>Psa.74:21; 148:5, Joe.2:26</R> (thanksgiving after harvest); ǁשֵׁם־אֱלֹהִים בְּשִׁירǁ <R>Psa.69:31</R> (|| ǁוַאֲגַדְּלֶנּוּ בְתוֹדָהǁ ), 145:2 (|| ǁאֲכָֽרֲכֶ֑ךָּǁ ); further, <R>Psa.56:5</R> ǁבֵּאלֹהִים אֲהַלֵּל דְּבָרוֹǁ , also v 11 + v 11b ǁביהוה וגו׳ǁ , but compare Hup Che on 11b as editorial addition;  %%
+	 <G>object</G> not expressed ǁהַשְׁמִיעוּ הַלֲלוּ וְאִמְרוּ הוֹשַׁע י׳ אֶת־עַמְּךָǁ <R>Jer.31:7</R>, ǁוְשִׂפְתֵי רְנָנוֹת יְהַלֶּל־פִּיǁ <R>Psa.63:6</R>.  %%
+¬¬¬c.	 use of <G>Imperative</G> deserves special notice: ǁהַלֲלוּהוּǁ <R>Psa.22:24</R> (|| ǁכַּבְּדוּהוּǁ ; of temple-worship compare v 23, 25); also in summons to angels, sun, moon, etc. (all created things) to praise GOD 148:2 , 3 , 4; 150:1;  %%
+	 of temple-worship 150:2 ( ǁבְּǁ <M>on account of</M>) v 2 ( ǁךְּǁ ), v 3 , 4 , 5 (all with ǁבְּǁ instr.); further <R>Jer.20:13</R> (|| ǁשִׁירוּ לי׳ǁ ), ǁהַלֲלוּ אֶת־י׳ǁ <R>Psa.117:1</R> (addressed to nations, || ǁשַׁבְּחוּהוּǁ ), 148:7 (created things), ǁהַלֲלִי אֱלֹהַיִךְ צִיּוֹןǁ 147:12 (|| ǁשַׁבְּחִי יְרוּשָׁלַםִ אֶת־י׳ǁ ).  %%
+¬¬¬d.	 note especially: <M>praise ye Yah!</M> ǁהַלֲלוּ־יָהּǁ <R>Psa.135:3</R>, liturgical (|| ǁזַמְּרוּ לִשְׁמוֹǁ ); elsewhere always one word see: <Bib>Baer : ψ p. 115</Bib>, &amp; always at beginning or end of Psa. (chiefly late), apparently liturgical; ǁהַלֲלוּיָ֑הֿǁ <R>Psa.104:35</R> (|| ǁבָּֽרְכִי נַפְשִׁי אֶת־י׳ǁ ), elsewhere ǁהַלֲלוּיָהּǁ :  %%
+¬¬¬¬(1)	 at beginning <R>Psa.106:1; 111:1</R> (both || ǁהודהǁ ) 112:1; 113:1 (|| ǁהַלֲלוּǁ &amp; ǁה׳ אֶת־שֵׁם י׳ǁ ), 135:1 (|| <LAbr>id.</LAbr>), 146:1 (|| ǁהַלֲלִי נַפְשִׁי אֶת־י׳ǁ ), 147:1 (followed by ǁזַמְּרָהǁ in clause with ǁכִּיǁ  ), 148:1 (|| ǁהַלֲלוּ אֶת־י׳ǁ , ǁהַלֲלוּהוּǁ ), 149:1 (|| ǁשִׁירוּ לי׳ǁ ), 150:1 (|| ǁהַלֲלוּ־אֵלǁ , ǁהַלֲלוּהוּǁ );  %%
+¬¬¬¬(2)	 at end <R>Psa.104:35</R> (above), 105:45; 106:48; 113:9; 115:18 (|| ǁנְבָרֵךְ יָהּǁ ), 116:19; 117:2; 135:21 (|| ǁבָּרוּךְ י׳ǁ ) 146:10; 147:20; 148:14; 140:9; 150:6 (|| ǁכֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּǁ ); add to these (not liturgical) ǁיְהַלֶּל־יָהּǁ <R>Psa.102:19</R>, ǁכֹּל נְשָׁמָה תְּהַלֵּל יָהּǁ 150:6, ǁלֹא הַמֵּתִים יְהַלֲלוּ־יָהּǁ 115:17.  %%
+¬¬¬e.	 also followed by ǁליהוהǁ , in Chr, of technical Levitical function (compare <Bib>Lag : . ii. 16 ff.</Bib>, who limits this technical ǁהללǁ to priests, using ǁחֲצֹצְרוֹתǁ , for a signal to the people; see: e.g. <R>Neh.12:24 compare v 27), 1Ch.16:4</R> (with instrumental music, compare ǁבִּכְלֵי נְבָלִים וּבְכִנֹּרוֹתǁ &amp; ǁבַּמְצִלְתַּיִםǁ , all v 5, and <R>Neh.12:27) 23:30; 25:3</R> (all || ǁהוֹדוֹתǁ ); exercised (apparently) by both priests and Levites <R>Ezr.3:11</R> (|| ǁהֹדוֹתǁ ) compare v 11; by Levites <R>2Ch.20:19</R> ( ǁבְּקֹל גָּדוֹלǁ ), 29:30 ( ǁבְּדִבְרֵי דָוִידǁ ) in which the people also joined <R>1Ch.16:36</R>; also <R>2Ch.5:13</R> ( ǁבַּחֲצֹצְרוֹת וּבִמְצִלְתַּיִם וּבִכְלֵי הַשִּׁירǁ compare also v 12; || ǁהֹדוֹתǁ ), v 13 (apparently of Levites &amp; priests), ǁמְהַלֲלִים לי׳ בַּכֵּלִיםǁ <R>1Ch.23:5</R> (Levites)<R> compare 2Ch.30:21</R> (Levites &amp; priests ǁבִּכְלֵי עֹז לי׳ǁ ); followed by ǁלְשֵׁם תִּפְאַרְתֶּ֑ךָǁ <R>1Ch.29:13</R> (|| ǁמוֹדִיםǁ ; David speaks in name of people); followed by ǁלְהַדְרַת־קֹ֑דֶשׁǁ <R>2Ch.20:21</R> (before the army; || ǁמְשֹׁרֲרִים לי׳ǁ ; probably of Levites, compare v 19).  %%
+¬¬¬f.	 followed by <G>accusative</G> GOD <R>Ezr.3:10</R> (priests &amp; Levites: ǁעַל־יְדֵי דָּוִידǁ ), <R>Neh.5:13</R> (people).  %%
+¬¬¬g.	 other forms, with like technical sense, but <G>absolute</G>: ǁלְהַלֵּל לְהוֹדוֹת בְּמִצְוַת דָּוִידǁ <R>Neh.12:24</R> (Levites)<R> compare 1Ch.23:5; 2Ch.8:14; 29:30</R> ( ǁעַד־לְשִׂמְחָהǁ ) <R>2Ch.31:2</R> (apparently priests &amp; Levites; ǁבְּשַׁעֲרֵי מַחֲנוֹת י׳ǁ ; || ǁלְשָׁרֵת וּלְהֹדוֹתǁ ); see: also ǁמוֹדִיעִים לְהַלֵּלǁ <R>2Ch.23:13</R> (|| ǁמְשׁוֹרֲרִים בִּכְלֵי הַשִּׁירǁ ); ǁבְּהַלֵּל דָּוִיד בְּיָדָםǁ <R>2Ch.7:6</R> (|| ǁהֹדוֹת ליהוהǁ ).  %%
+¬¬3.	 appar. <M>make one’s boast</M> compare <b>Hithpael 2</b> (followed by ǁבְּǁ <M>in, of</M>), ǁבֵּאלֹהִיםǁ <R>Psa.44:9</R> (|| ǁשִׁמְךָ לְעוֹלָם נוֹדֶהǁ ); so, according to most, in bad sense, ǁה׳ רָשָׁע עַל־תַּאֲוַת נַפְשׁוֹǁ <R>Psa.10:3</R> <M>a wicked man boasteth of the desire of his soul</M>, but Che <M>praiseth</M> ( GOD ) <M>for</M> (i.e. in a mercenary spirit).  %%
+¬Pual 	 <G> Perfect</G> <G>3rd p. plural</G> ǁהוּלָּ֑לוּǁ <R>Psa.78:63</R>;  %%
+	 <G>Imperfect</G> ǁיְהֻלַּל־ǁ <R>Pro.12:8</R>;  %%
+	 <G>Participle</G> ǁמְהֻלָּלǁ <R>2Sa.22:4 + 6 times</R>;  %%
+	 <G>feminine</G> ǁהַהֻלָּ֑לָהǁ <R>Eze.26:17</R> (compare <Bib>Ol : 250 c Sta : 220, 617 b ; MT</Bib>, however, accents as <G>Perfect</G>, regarding ǁהַǁ as = relative, see: <Bib>Sta : 176 c Ges : 52. 2, R. 6)</Bib>; —<M>be praised</M>,  %%
+¬¬1.	 human <G>subject</G>, be <M>praised, commended</M> <R>Pro.12:8</R> (opposite to ǁיִהְיֶה לָבוּזǁ );  %%
+	 of maidens, <M>praised, celebrated</M> (in song) <R>Psa.78:63</R>;  %%
+	 <G>participle</G> ( see: above) of city, <M>renowned</M> <R>Eze.26:17</R>.  %%
+¬¬2.	 of GOD , only <G>participle</G> = gerundive, ǁ <R>2Sa.22:4 = Psa.18:4</R>; ǁגָּדוֹל י׳ וּמְה׳ מְאֹדǁ <R>Psa.48:2; 96:4 = 1Ch.16:25, Psa.145:3</R>; so ǁמְה׳ שֵׁם י׳ǁ 113:3.  %%
+¬Hithpael 	 <G> Imperfect</G> ǁיִתְהַלֵּלǁ <R>1Ki.20:11 + 5 times</R>; ǁיִתְהַלָּ֑לǁ <R>Pro.20:14</R>;  %%
+	 <G>3rd feminine singular</G> ǁתִּתְהַלֵּלǁ <R>Psa.34:3</R>, ǁתִּתְהַלָּ֑לǁ <R>Pro.31:30</R>;  %%
+	 <G>2nd masculine singular</G> ǁתִּתְהַלֵּלǁ <R>Psa.52:3; Pro.27:1</R>; ǁתִּתְהַלָּ֑לǁ <R>Isa.41:16</R>;  %%
+	 <G>2nd feminine singular</G> ǁתִּתְהַלֲלִיǁ <R>Jer.49:4</R>;  %%
+	 <G>3rd masculine plural</G> ǁיִתְהַלֲלוּǁ <R>Psa.64:11; Isa.45:25</R>; ǁיִתְהַלָּ֑לוּǁ <R>Psa.49:7; Jer.4:2</R>;  %%
+	 <G>Imperative masculine plural</G> ǁהִתְהַלֲלוּǁ <R>1Ch.16:10; Psa.105:3</R>;  %%
+	 <G>Infinitive</G> ǁלְהִתְהַלֵּלǁ <R>Psa.106:5</R>;  %%
+	 <G>Participle</G> ǁמִתְהַלֵּלǁ <R>Pro.25:14; Jer.9:23</R>;  %%
+	 <G>plural</G> ǁמִתְהַלֲלִיםǁ <R>Psa.97:7</R>; —<M>glory, boast, make one’s boast:</M>—  %%
+¬¬1.	 of self-confident boasting, <G>absolute</G> <R>1Ki.20:11 compare Pro.20:14</R>; followed by ǁבְּǁ of ground of boast <R>Jer.9:22; 49:4; Psa.49:7; 52:3; Pro.25:14</R>, ǁאַל־תִּתְהַלֵּל בְּיוֹם מָחָרǁ <R>Pro.27:1</R>; of glorying in idols ǁהַמִּתְהַלֲלִים בָּאֱלִילִיםǁ <R>Psa.97:7</R>.  %%
+¬¬2.	 of glorying, making one’s boast in ( ǁבְּǁ , on the ground of) GOD : ǁבי׳ תִּתְהַלֵּל נַפְשִׁיǁ <R>Psa.34:3, compare Isa.45:25; Jer.4:2</R> (|| ǁוְהִתְבָּֽרְכוּ בוֹǁ ); followed by ǁבִּקְדוֹשׁ יִשְׂרָאֵלǁ <R>Isa.41:16</R>; see: also <R>Psa.105:3 = 1Ch.16:10</R> followed by ǁבְּשֵׁם קָדְשׁוֹǁ (|| ǁיִשְׂמַח לֵב מְבַקְשֵׁי י׳ǁ ), compare further <R>Jer.9:23</R>;  %%
+	 less often <G>absolute</G> <R>Jer.9:23; Psa.63:12; 64:11</R> &amp; 106:5 followed by ǁעִם־נַחֲלָתֶ֑ךָǁ <M>together with thine heritage</M> (|| ǁלִשְׂמֹחַ בְּשִׂמְחַת גּוֹיֶ֑ךָǁ ).  %%
+¬¬3.	 once, late = <G>passive</G> <M>be praised, commended</M>, of God-fearing woman <R>Pro.31:30</R>.  %%
+¬Poel [H1984c=]	 <G>Imperfect</G> ǁיְהוֹלֵלǁ <R>Isa.44:25 + 2 times</R>; —<M>make into a fool, make fool of</M>, <G>object</G> ǁשֹׁפְטִיםǁ <R>Job.12:17</R> (<G>subject</G> GOD ; || ǁמוֹלִיךְ יוֹעֲצִים שׁוֹלָ֑לǁ );  %%
+	 <G>object</G> ǁקֹסְמִיםǁ <R>Isa.44:25</R> (<G>subject</G> GOD || ǁמֵפֵר אֹתוֹת בַּדִּיםǁ );  %%
+	 <G>object</G> ǁחָכָםǁ  <R>Ecc.7:7</R> (<G>subject</G> ǁהָעשֶׁקǁ ; || ǁוִיאַבֵּד אֶת־לֵב מַתָּנָהǁ ).  %%
+¬Poal [H1984c]	 <G>Participle</G> ǁלִשְׂחוֹק אָמַרְתִּי מְהוֹלָ֑לǁ <R>Ecc.2:2</R> <M>of laughter I said</M>, It is <M>mad</M> (folly); ǁמְהוֹלָלַיǁ <R>Psa.102:9</R> <M>those mad against me</M> (|| ǁאוֹיְבָ֑יǁ )<G>Haphel</G>/Ref>;  %%
+	 <G>3rd masculine plural</G> ǁיִתְהֹלֲלוּǁ <R>Jer.51:7</R>, ǁיִתְהוֹלֲלוּǁ <R>Nah.2:5</R>, ǁיִתְהֹלָ֑לוּǁ <R>Jer.50:38</R>;  %%
+	 <G>Imperative masculine plural</G> ǁהִתְהֹלֲלוּǁ <R>Jer.49:9</R>, ǁהִתְהֹלָ֑לוּǁ <R>Jer.25:16</R>; —<M>act madly</M>, or <M>like a madman</M>, ǁוַיִּתְהֹלֵל בְּיָדָםǁ <R>1Sa.21:14</R> (of David) <M>and he acted like a madman in their hands;</M> of idolatrous worship by Chaldeans ǁוּבָאֵימִים יִתְה׳ǁ <R>Jer.50:38</R>; of nations, as drunken men, <G>figurative</G> of terror at Yahweh’s judgments, <R>Jer.25:16</R> (|| ǁהִתְגֹּעֲשׁוּǁ ) 51:7; also of madly driving &amp; jolting chariots <R>Nah.2:5; Jer.46:9</R>. †(incl. all refs) %%
+~
+Summ@Word=e.bp.ab=<H1985=הִלֵּל=Hillel=N:N-PR-M>= ǁהִלֵּלǁ      «n.pr.m.» (“he hath praised”) father of a judge of Israel %%
+£Full@Word=	@Strong= H1985=  	@OS= ǁהִלֵּלǁ  <הִלֵּל>   	@Full=  ǁהִלֵּלǁ  <הִלֵּל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1985=]ǁהִלֵּלǁ  <G>proper name masculine</G> ((<M>he hath praised;</M> compare Late Hebrew <G>proper noun</G> ǁהִלֵּלǁ  , <M>Hillel</M>)) father of a judge of Israel <R>Jdg.12:13, 15</R>, called ǁהַפִּרְעָתוֹנִיǁ see ǁפִּרְעָתוֹןǁ  . †(incl. all refs) %%
+~
+Summ@Word=e.bp.ac=<H1974=הִלּוּל=praise=H:N-M>=[ ǁהִלּוּלǁ     ] «n.[m.]» “rejoicing”, “praise” %%
+£Full@Word=	@Strong= H1974=	@OS= ǁהִלּוּלǁ  <הִלּוּל>   	@Full=  ǁהִלּוּלǁ  <הִלּוּל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1974=]ǁהִלּוּלǁ  <G>noun masculine</G> ((Late Hebrew <LAbr>id.</LAbr>)) only <G>plural</G> ǁהִלּוּלִיםǁ <M1>rejoicing, praise</M1>:  %%
+¬¬1.	 ǁוַיַּעֲשׂוּ הִלּוּלִיםǁ <R>Jdg.9:27</R> i.e. a vintage-rejoicing, merry-making, connected with thanksgiving ǁוַיָּבֹאוּ בֵּית אֱלֹהֵיהֶםǁ , etc. (i.e. god Baal-Berith, see v 4).  %%
+¬¬2.	 of praise to GOD , ǁקֹדֶשׁ ה׳ǁ <R>Lev.19:24 (H) </R> <M>holiness of praise</M>, i.e. a consecrated thing in token of thanksgiving for fruit, offered in 4th year (compare NH). †(incl. all refs) %%
+~
+Summ@Word=e.bp.ad=<H1947=הוֹלֵלָה=madness=H:N-F>=[ ǁהוֹלֵלָהǁ     ] «n.f.» “madness” %%
+£Full@Word=	@Strong= H1947=	@OS= ǁהוֹלֵלָהǁ  <הוֹלֵלָה>   	@Full=  ǁהוֹלֵלָהǁ  <הוֹלֵלָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1947=]ǁהוֹלֵלָהǁ  <G>noun feminine</G><M1> madness </M1>((on text see: below)), only <G>plural</G> ǁהֹלֵלוֹתǁ , ǁהוֹלֵלוֹתǁ , and only Ec: <R>Ecc.1:17</R> <M>and I set my heart</M> ( ǁוָאֶתְּנָה לִבִּיǁ ) <M>to know wisdom, and to know madness and folly</M> ( ǁהֹלֵלוֹת וְשִׂכְלוּתǁ ), compare ǁהוֹלֵלוֹתǁ 2:12 (|| <LAbr>id.</LAbr>); ǁוְלָדַעַת רֶשַׁע כֶּסֶל וְהַסִּכְלוּת ה׳ǁ 7:25, i.e. to know folly to be madness; possibly read ǁחוֹלֵלוּתǁ , compare ǁסִכְלוּתǁ  &amp; following; the moral evil of it is specif. recognised in <R>Ecc.9:3</R> (|| ǁרָעǁ ). †(incl. all refs) %%
+~
+Summ@Word=e.bp.ae=<H1948=הוֹלֵלוּת=madness=H:N-F>= ǁהוֹלֵלוּתǁ      «n.f.» id. e.bp.ad=[ ǁe.bp.adǁ ]  %%
+£Full@Word=	@Strong= H1948=  	@OS= ǁהוֹלֵלוּתǁ  <הוֹלֵלוּת>   	@Full=  ǁהוֹלֵלוּתǁ  <הוֹלֵלוּת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1948=]ǁהוֹלֵלוּתǁ  <G>noun feminine</G> <LAbr>id.</LAbr> ((formed unusually from the <G>participle</G>, an Aramaic formation, compare <Bib>Ba : 414 f.)</Bib>) ǁתְּחִלַּת דִּבְרֵי־פִּיהוּ סִכְלוּת וְאַחֲרִית פִּיהוּ הוֹלֵלוּת רָעָהǁ <R>Ecc.10:13</R> <M>the beginning of the words of his mouth is folly, and the end of his mouth</M> (his speech) <M>is evil madness</M>. †(incl. all refs) %%
+~
+Summ@Word=e.bp.af= ǁהַלֲלוּיָהּǁ       ǁהַלֲלוּיָהֿǁ  v. e.bp.aa= ǁהללǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁהַלֲלוּיָהּǁ  <הַלֲלוּיָהּ>   	@Full=  ǁהַלֲלוּיָהּǁ <הַלֲלוּיָהּ> ; ǁהַלֲלוּיָהֿǁ <הַלֲלוּיָה> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁהַלֲלוּיָהּǁ , ǁהַלֲלוּיָהֿǁ see ǁהללǁ <b><G>Piel</G></b>  %%
+~
+Summ@Word=e.bp.ag=<H3094=יְהַלֶּלְאֵל=Jehallelel=N:N-PR-M>= ǁיְהַלֶּלְאֵלǁ      «n.pr.[m.]» (“he shall praise God”)%%
+	1) a man of Judah%%
+	2) a Levite %%
+£Full@Word=	@Strong= H3094=  	@OS= ǁיְהַלֶּלְאֵלǁ  <יְהַלֶּלְאֵל>   	@Full=  ǁיְהַלֶּלְאֵלǁ  <יְהַלֶּלְאֵל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3094=]ǁיְהַלֶּלְאֵלǁ  <G>proper name masculine</G> ((<M>he shall praise God</M>, compare ǁמַהֲלַלְאֵלǁ (_)));—  %%
+¬¬1.	 a man of Judah <R>1Ch.4:16</R>.  %%
+¬¬2.	 a Levite <R>2Ch.29:12</R>. †(incl. all refs) %%
+~
+Summ@Word=e.bp.ah=<H4110=מַהֲלָל=praise=H:N-M>=[ ǁמַהֲלָלǁ     ] «n.[m.]» “praise”;—only in  %%
+£Full@Word=	@Strong= H4110=	@OS= ǁמַהֲלָלǁ  <מַהֲלָל>   	@Full=  ǁמַהֲלָלǁ  <מַהֲלָל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4110=]ǁמַהֲלָלǁ  <G>noun masculine</G> <M1>praise</M1>;  %%
+	—only in ǁוְאִישׁ לְפִי מַהֲלָלוֹǁ <R>Pro.27:21</R> the refining pot for silver, and the furnace for gold, <M>and a man according to his praise</M>, i.e. probably according to the praise of him by others, which tests him; so De Str et al.;  %%
+	 perhaps however <M>so let a man be to the mouth of his praise</M>, i.e. <M>that praises him</M>,—testing the praise to determine its worth, Thes RobGes;  %%
+	 other views are: <M>according to the measure of his boasting</M> Ew, i.e. is judged according to his success or failure in that of which he boasts; Hi <M>according to the thing of which he boasts</M>. †(incl. all refs)%%
+~
+Summ@Word=e.bp.ai=<H4111=מַהֲלַלְאֵל=Mahalalel=N:N-PR-M>= ǁמַהֲלַלְאֵלǁ      «n.pr.m.» (“praise of God”)%%
+	1) great-grandson of Seth%%
+	2) a man of Judah %%
+£Full@Word=	@Strong= H4111=  	@OS= ǁמַהֲלַלְאֵלǁ  <מַהֲלַלְאֵל>   	@Full=  ǁמַהֲלַלְאֵלǁ  <מַהֲלַלְאֵל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4111=]ǁמַהֲלַלְאֵלǁ  <G>proper name masculine</G> ((<M>praise of God</M>, compare ǁיְהַלֶּלְאֵלǁ  above)); read ǁמְהַלֶּלְאֵלǁ <Bib>Gray : 201</Bib>.—  %%
+¬¬1.	 great-grandson of Seth according to genealogy of P, <R>Gen.5:12, 13, 15, 16, 17; 1Ch.1:2</R>.  %%
+¬¬2.	 a man of Judah <R>Neh.11:4</R>. †(incl. all refs) %%
+~
+Summ@Word=e.bp.aj=<H8416=תְּהִלָּה=praise=H:N-F>= ǁתְּהִלָּהǁ      «n.f.» “praise”, “song of praise”%%
+	1) “praise”, “adoration”, “thanksgiving”, paid to  GOD %%
+	2) the act of “general”, “public”, “praise”%%
+	3) “praise-song”, as title%%
+	4) qualities, deeds, etc., of  GOD , demanding praise%%
+	5) “renown”, “fame”, “glory”%%
+$======== %%
+£Full@Word=	@Strong= H8416=  	@OS= ǁתְּהִלָּהǁ  <תְּהִלָּה>   	@Full=  ǁתְּהִלָּהǁ  <תְּהִלָּה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H8416=]ǁתְּהִלָּהǁ  <G>noun feminine</G><M1> praise, song of praise </M1>((compare Arabic <Arab>يَهْلِيلٌ</Arab> (<i><Trlit>yahlīlun</Trlit></i>), the shouting of a sacred formula; <Bib>Sprenger : Muḥammad iii. 527 We : iii. 107 ff. 114.117.214 Nö : 1887, 723 RS : i. 411 Che : 460)</Bib>) <G>absolute</G> ǁת׳ǁ <R>Isa.60:18 + 19 times +Jer.49:25</R> Ketiv, see: below;  %%
+	 <G>construct</G> ǁתְּהִלַּתǁ <R>Jer.48:2 + 2 times</R>; suffix ǁתְּהִלָּתִיǁ <R>Jer.17:14 + 6 times</R>; ǁתְּהִלָּֽתְךָǁ <R>Deu.10:21, Psa.48:11</R>, ǁתְּהִלָּתֶ֑ךָǁ <R>Psa.35:28 + 6 times</R>; ǁתְּהִלָּתֶיךָǁ <R>Psa.19:15</R>; on ǁתְּהִלָּ֫תֶ֥יךָǁ <R>Psa.9:15</R> as error for ǁ-לָּ֫תֶ֥ךָǁ or ǁ-לֹּ֫תֶ֥יךָǁ , see: <Bib>Ol : 131 k; 39 c Sta : 354 b Hup-Now et al. <i>ad loc.</i></Bib>  ǁתְּהִלָּתוֹǁ <R>Isa.42:10 + 10 times</R>;  %%
+	 <G>plural absolute</G> ǁתְּהִלֹּתǁ <R>Exo.15:11</R>;  %%
+	 <G>construct</G> ǁתְּהִלּוֹתǁ <R>Psa.22:4 + 3 times</R>;—  %%
+¬¬1.	 <M>praise, adoration, thanksgiving</M>, paid to GOD :—<R>Psa.48:11</R> ǁכשׁמך אלהים כן תהלתך על קצוי ארץǁ <M>as thy name, O God, so is thy praise to the ends of the earth</M>, 111:10 ǁתהלתו עמדת לעדǁ , ǁתָּמִיד תְּהִלָּתוֹ בְּפִיǁ <R>Psa.34:2</R> <M>continually is his praise in my mouth</M> (|| ǁאֲבָֽרֲכָה אֶת־י׳ǁ ) compare 71:6, also ǁימָּלֵא פִי תְהִלָּתֶ֑ךָǁ 71:8, ǁפִּי יַגִּיד ת׳ǁ 51:17, ǁתַּבַּעְנָה שְׂפָתַי ת׳ǁ 119:171, ǁת׳ י׳ יְדַבֶּר פִּיǁ 145:21 (|| ǁוִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹǁ );  %%
+	 as sung, <M>song of praise</M> ǁיָשִׁירוּ תְּהִלָּתוֹǁ 106:12; ǁהַמְשֹׁרֲרִים וְשִׁיר־תְּהִלָּה וְהוֹדוֹת לֵאלֹהִיםǁ <R>Neh.12:46</R>; compare ǁת׳ לֵאלֹהֵינוּǁ <R>Psa.40:4</R> (appos. ǁשִׁיר חָדָשׁǁ ) &amp; <R>Isa.42:10</R> (appos. <LAbr>id.</LAbr>), also ǁלַיְשָׁרִים נָאוָה ת׳ǁ 33:1 (|| ǁרַנֲנוּ צַדִּיקִים בי׳ǁ ); <LAbr> see </LAbr> perhaps <R>Psa.148:14</R> (Che; yet see De VB); note further ǁאֱלֹהֵי תְהִלָּתִיǁ <R>Psa.109:1</R>; ǁיוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵלǁ <R>Psa.22:4</R> <M>inhabiting the praises of Israel;</M> ǁוּמְרוֹמָם עַל־כָּל־בְּרָכָה וּתְהִלָּהǁ <R>Neh.9:5</R> <M>exalted above all blessing and praise;</M> compare also ǁתְּהִלָּתִיǁ <R>Isa.48:9</R> (|| ǁשְׁמִיǁ ), &amp; of <M>praise due</M> to GOD <R>Isa.42:8</R>.  %%
+¬¬2.	 the act of <M>general, public, praise</M> (compare also above especially <R>Psa.22:4; 33:1; 106:12; Neh.12:46</R>);  %%
+	— ǁבֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּת׳ǁ <R>Psa.100:4</R> <M>enter his gates with thanksgiving, his courts with praise;</M> ǁשִׁירוּ לי׳ שִׁיר חָדָשׁ תְּהִלָּתוֹ בִּקְהַל חֲסִידִיםǁ <R>Psa.149:1; compare Psa.22:26; 65:2; 66:2; 147:1</R>; before the army ǁהֵחֵלּוּ בְרִנָּה וּתְהִלָּהǁ <R>2Ch.20:22</R>; in exhortation to the peoples ǁהַשְׁמִיעוּ קוֹל תְּהִלָּתוֹǁ <R>Psa.66:8</R> (|| ǁבָּֽרֲכוּ עַמִּים אֱלֹהֵינוּǁ ),<R> compare Isa.42:12</R>.  %%
+¬¬3.	 <M>praise-song</M>, as title, ǁתְּהִלָּה לְדָוִדǁ <R>Psa.145:1</R> (so Late Hebrew ǁספר תהלותǁ &amp; ǁתְּהִלִּיםǁ , ǁתִּילִּיםǁ , = <M>Psalms</M>).  %%
+¬¬4.	 qualities, deeds, etc., of GOD , demanding praise:— ǁנוֹרָא תְהִלֹּתǁ <R>Exo.15:11</R> (song), i.e. terrible in attributes that call for praise (|| ǁנֶאְדָּר בַּקֹּדֶשׁǁ &amp; ǁעֹשֵׁה פֶלֶאǁ );  %%
+	 often (both <G>singular</G> and <G>plural</G>) of Yahweh’s deeds with verb ǁסִפֵּרǁ <R>Psa.9:15; 78:4; 79:13; Isa.43:21</R>, also + ǁשֵׁם י׳ǁ <R>Psa.102:22</R>; with ǁיַשְׁמִיעַǁ <R>Psa.106:2</R> (|| ǁיְמַלֵּל גְּבוּרוֹת י׳ǁ ); + ǁצִדְקֶ֑ךָǁ with ǁיֶהְגֶּהǁ <R>Psa.35:28</R>; with ǁיְבַשֵּׂ֑רוּǁ <R>Isa.60:6</R>; + ǁחַסְדֵי י׳ǁ , with ǁאַזְכִּירǁ <R>Isa.63:7</R>;  %%
+	 <LAbr> see </LAbr> also ǁלְהֹדוֹת לְשֵׁם קָדְשֶׁ֑ךָ לְהִשְׁתַּבֵּחַ בִּתְהִלָּתֶ֑ךָǁ <R>Psa.106:47 = 1Ch.16:35</R> <M>to give thanks unto thy holy name, to glory in thy praises</M> ( = praiseworthy deeds).  %%
+¬¬5.	 <M>renown, fame, glory:</M>  %%
+¬¬¬a.	 of Damascus ǁעִיר תְּהִלָּ֑ה֯ǁ <R>Jer.49:25</R> (on Qere ǁתְּהִלָּ֑תǁ see: <Bib>Hi Ges : 80. 2 b)</Bib>; compare perhaps ǁמַעֲטֵה תְהִלָּהǁ <R>Isa.61:3</R> <M>mantle of renown</M> (<M>renown as a mantle</M>, compare De VB; less likely: Di <M>splendid garment;</M> but Bi Che Du read ǁמַעֲטֵה אֵ֔בֶלǁ and translate ǁת׳ǁ <M>praise, song of praise</M>, compare <b>1. 2</b>).  %%
+¬¬¬b.	 of GOD , ǁכִּסָּה שָׁמַים הוֹדוֹ וּת׳ מָֽלְאָה הָאָרֶץǁ <R>Hab.3:3</R> <M>his splendour hath covered</M> (<M>the</M>) <M>heavens, and of his renown the earth is full</M>. Also with <G>figurative</G>, <M>praise, renown</M>, = <G>object</G> of praise, possessor of renown; used  %%
+¬¬¬¬¬(a)	 of Israel <R>Deu.26:19</R> (<G>absolute</G>), <R>Jer.13:11</R> ( + ǁלִיǁ ) 33:9 ( + ǁלִיǁ and ǁלְכֹל גּוֹיֵי הָאָרֶץǁ )—all || ǁשֵׁםǁ , ǁתִּפְאֶרֶתǁ ; see: also <R>Isa.61:11</R>, &amp; perhaps <R>Psa.148:14</R> (see sub <b>1</b> above);  %%
+¬¬¬¬¬(b)	 of Jerusalem <R>Isa.62:7</R>, also <R>Zep.3:19, 20</R> (both || ǁשֵׁםǁ ), all these with verb ǁהָיָהǁ  or ǁשִׂיםǁ ; compare ǁוְקָרָאת יְשׁוּעָה חוֹמֹתַיִךְ וּשְׁעָרַיִךְ ת׳ǁ <R>Isa.60:18</R>;  %%
+¬¬¬¬¬(c)	 of Babylon ǁוַתִּתָּפֵשׂ תְּהִלַּת כָּל־הָאָרֶץǁ <R>Jer.51:41</R>;  %%
+¬¬¬¬¬(d)	 of Moab ǁאֵין עוֹד ת׳ מוֹאָבǁ <R>Jer.48:2</R>;  %%
+¬¬¬¬¬(e)	 of GOD , ǁהוּא תְהִלָּֽתְךָ וְהוּא אֱלֹהֶיךָǁ <R>Deu.10:21</R>, ǁכִּי תְהִלָּתִי אָ֑תָּהǁ <R>Jer.17:14</R> (no verb) †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 e.bq.aa=<H1986=הָלַם=to smite=H:V>=[ ǁהָלַםǁ ] «vb.» “strike”, “hammer”, “strike down” %%
+£Full@Word=	@Strong= H1986=	@OS= ǁהָלַםǁ  <הָלַם>   	@Full=  ǁהָלַםǁ  <הָלַם> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1986=]ǁהָלַםǁ  <G>verb</G><M1> smite, hammer, strike down </M1>((compare Phenician ǁמהלםǁ (_) sub ǁמַהֲלֻמוֹתǁ  ));— %%
+¬Qal 	 <G> Perfect 3rd feminine singular</G> ǁוְהָֽלְמָהǁ <G>consecutive</G> <R>Jdg.5:26</R>;  %%
+	 <G>3rd p. plural</G> ǁהָֽלְמוּǁ <R>Jdg.5:22; Isa.16:8</R>; suffix ǁהֲלָמוּנִיǁ <R>Pro.23:35</R>;  %%
+	 <G>Imperfect 3rd masculine singular</G> suffix ǁיֶהֶלְמֵנִיǁ <R>Psa.141:5</R>;  %%
+	 <G>3rd masculine plural</G> ǁיַהֲלֹמ֑וּןǁ <R>Psa.74:6</R>;  %%
+	 <G>Participle active</G> ǁה֫וֹלֶם פָּ֑עַםǁ <R>Isa.41:7</R> (compare <Bib>Ges : 29, 3 b)</Bib>;  %%
+	 <G>passive construct</G> ǁהֲלוּמֵיǁ <R>Isa.28:1</R>; —<M>smite</M> (with hammer), followed by <G>accusative of person</G> <R>Jdg.5:26</R> (fatally; || ǁמָחַקǁ  , ǁמָחַץǁ  ); also <G>figurative</G> of correction, discipline <R>Psa.141:5</R> (|| ǁהוֹכִיחַǁ );  %%
+	 of intoxicating wine ǁגֶּפֶן שִׂבְמָה בַּעֲלֵי גוֹיִם הָֽלְמוּ שְׂרוּקֶּיהָǁ <R>Isa.16:8</R> <M>the vine of Sibma, its choice branches smote down lords of nations</M> (so Hi De Che Brd Di et al. , RVm; <M>lords</M> <G>subject</G> according to Ges Ew et al. AV RV); also ǁהֲלוּמֵי יַיִןǁ <M>smitten down by wine</M> <R>Isa.28:1; compare further Pro.23:35</R>;  %%
+	 followed by <G>accusative of thing</G> ǁה֫וֹלֶם־פָּ֑עַםǁ <R>Isa.41:7</R> <M>one striking an anvil; smite down</M>, or <M>strike off</M> <R>Psa.74:6</R> (<G>object</G> ǁפִּתּוּחִיםǁ <M>carved work</M>);  %%
+	 also <G>absolute</G> of horses’ hoofs <R>Jdg.5:22</R>.—On ǁוַהֲלֹםǁ <R>1Sa.14:16</R> see ǁהֲלֹםǁ  . †(incl. all refs)%%
+~
+Summ@Word=e.bq.ab=<H1987=הֶ֫לֶם=Helem=N:N-PR-M>= ǁהֶ֫לֶםǁ      «n.pr.m.» a man of Asher . %%
+£Full@Word=	@Strong= H1987=  	@OS= ǁהֶ֫לֶםǁ  <הֶלֶם>   	@Full=  ǁהֶ֫לֶםǁ  <הֶלֶם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1987=]ǁהֶ֫לֶםǁ  <G>proper name masculine</G> a man of Asher <R>1Ch.7:35</R>. †(incl. all refs) %%
+~
+Summ@Word=e.bq.ac=<H1989=הַלְמוּת=hammer=H:N-F>= ǁהַלְמוּתǁ      «n.f.» “hammer”, “mallet”, only cstr.  “a workman’s hammer”. %%
+£Full@Word=	@Strong= H1989=  	@OS= ǁהַלְמוּתǁ  <הַלְמוּת>   	@Full=  ǁהַלְמוּתǁ  <הַלְמוּת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1989=]ǁהַלְמוּתǁ  <G>noun masculine</G><M1> hammer, mallet</M1>, only <G>construct</G> ǁה׳ עֲמֵלִיםǁ <R>Jdg.5:26</R> <M>a workman’s hammer</M>. †(incl. all refs) %%
+~
+Summ@Word=e.bq.ad=<H3095=יַהֲלֹם=jasper=H:N-M>= ǁיַהֲלֹםǁ      «n.[m.]» a precious stone, “jasper”? (so ݔ, ݔ), or “onyx”? (appar. fr. √  ǁהלםǁ ; owing to its hardness, as able to “smite”, “hammer”?)—mentioned in lists of precious stones   . %%
+£Full@Word=	@Strong= H3095=  	@OS= ǁיַהֲלֹםǁ  <יַהֲלֹם>   	@Full=  ǁיַהֲלֹםǁ  <יַהֲלֹם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3095=]ǁיַהֲלֹםǁ  <G>noun masculine</G> a precious stone, <b>jasper?</b> (so LXX Vulgate ), or <b>onyx?</b> (compare Di <R>Exo.28:18</R>) ((apparently from √ ǁהלםǁ ; owing to its hardness, as able to <M>smite, hammer</M>?))—mentioned in lists of precious stones <R>Exo.28:18; 39:11; Eze.28:13</R>. †(incl. all refs) %%
+~
+Summ@Word=e.bq.ae=<H4112=מַהֲלֻמֿוֹת=blow=H:N-F>= ǁמַהֲלֻמֿוֹתǁ      «n.f.pl.» “strokes”, “blows”%%
+$======== %%
+£Full@Word=	@Strong= H4112=  	@OS= ǁמַהֲלֻמֿוֹתǁ  <מַהֲלֻמוֹת>   	@Full=  ǁמַהֲלֻמֿוֹתǁ  <מַהֲלֻמוֹת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4112=]ǁמַהֲלֻמֿוֹתǁ  <G>noun feminine plural</G><M1> strokes, blows </M1>((compare Phenician ǁמהלםǁ <M>stroke, stamp, impression</M>, once on a coin ǁמהלם אגדרǁ <M>coinage of Gader</M> (Gades), = <LAbr>percussura</LAbr>, <Gk>κόμμα</Gk>, <Bib>Ges : Mon. 40, xv. c also : p. 307)</Bib>)—<R>Pro.18:6</R> (compare Baer) 19:29, both times of blows on the body. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 e.br.aa=<H1988=הֲלֹם=here=H:ADV>= ǁהֲלֹםǁ  «adv.» of place, “hither” %%
+£Full@Word=	@Strong= H1988=  	@OS= ǁהֲלֹםǁ  <הֲלֹם>   	@Full=  ǁהֲלֹםǁ  <הֲלֹם> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1988=]ǁהֲלֹםǁ  <G>adverb</G><M1> of place, hither </M1>((Arabic <Arab>هَلُمَّ</Arab> (<i><Trlit>halumma</Trlit></i>) <M>hither!</M>))—<R>Exo.3:5</R> ǁאַל־תִּקְרַב הֲלֹםǁ approach not <M>hither</M>, <R>Jdg.18:3; 20:7; 1Sa.10:22; 14:16</R> and lo, the camp melted away ǁוַיֵּלֶךְ וַהֲלֹםǁ read with LXX (<Gk>ἔνθεν καὶ ἔνθεν</Gk>) Th We Dr ǁהֲלֹם וַהֲלֹםǁ <M>hither and thither</M> i.e. in different directions (compare ǁהֵנָּה וָהֵנָּהǁ <R>Jos.8:20), v 36, 38 Rut.2:14</R>;  %%
+	 ǁעַד הֲלֹםǁ <G>figurative</G> <M>hitherto, thus far</M> (i.e. to this point of dignity and greatness) <R>2Sa.7:18 ( = 1Ch.17:16). Psa.73:10</R>, if text be sound, ǁהֲלֹםǁ  must mean <M>thither</M> (sc. after the persons described v 3-9); but such sense questionable; read probably with Houb Lam.for ǁישיב עמו הלםǁ , ǁיַשְׂבִּעֵמוֹ לָ֑חֶםǁ satisfies them with bread: compare Che Hup-Now. <R>Gen.16:13</R> = <M>here;</M> but here also text is doubtful: see: Di. <R>Jdg.14:15</R> read ǁהֲלֹםǁ  for ǁהֲלֹאǁ : see ǁהֲǁ <b>1</b> <M>end</M>. †(incl. all refs)%%
+~
+Summ@Word=e.br.ab=<H1990=הָ֑ם=Ham=N:N-PR-L>= ǁהָ֑םǁ      «n.pr.loc.» only in ; not otherwise known %%
+£Full@Word=	@Strong= H1990=  	@OS= ǁהָ֑םǁ  <הָם>   	@Full=  ǁהָ֑םǁ  <הָם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1990=]ǁהָ֑םǁ  <G>proper name of a place</G> only in ǁהַזּוּזִים בְּהָ֑םǁ <R>Gen.14:5</R>; not otherwise known; Vrss ǁבָּהֶםǁ ; <Bib>Jer : Quaest. in libr. Genes.</Bib> ǁבְּחֹםǁ ; Ol conjectures ǁבַּחֲמָתǁ ; Tu Di think perhaps old name of Rabbath Ammon. †(incl. all refs) %%
+~
+Summ@Word=e.br.ac=<H1991=הֵם=wealth=H:N-M>=[ ǁהםǁ      ?,  ǁהמהǁ  ?] only in  Ew nothing “of their moaning”, “wailing”; Thes RV “wealth” %%
+£Full@Word=	@Strong= H1991=	@OS= ǁהםǁ  <הם>   	@Full=  ǁהםǁ  <הם> ; ǁהמהǁ <המה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1991=]ǁהםǁ  ?, ǁהמהǁ ? only in ǁמֵהֱמֵהֶםǁ <R>Eze.7:11</R> Ew nothing <M>of their moaning, wailing;</M> Thes RV <M>wealth</M>, compare ǁהָמוֹןǁ  <b>5</b>, but precarious; form very suspicious; prob. dittogr. for preceding ǁמֵהֶםǁ ; del. B Co. †(incl. all refs) %%
+~
+Summ@Word=e.br.ad=<H4099=הַמְּדָתָא=Hammedatha=N:N-PR-M>= ǁהַמְּדָתָאǁ      «n.pr.m.» father of Haman%%
+$======== %%
+£Full@Word=	@Strong= H4099=  	@OS= ǁהַמְּדָתָאǁ  <הַמְּדָתָא>   	@Full=  ǁהַמְּדָתָאǁ  <הַמְּדָתָא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4099=]ǁהַמְּדָתָאǁ  <G>proper name masculine</G> father of Haman ((Persian <i><Trlit>mâh</Trlit></i>, <M>moon</M> (<i><Trlit>mâha</Trlit></i>, <M>month</M>, <Bib>Spieg : 236)</Bib> + <M>data, given</M>? so (written <i><Trlit>hamaodata</Trlit></i>) Öt; LXX <Gk>Ἁμαδαθου</Gk> (always Genit.); in Greek perhaps <Gk>Μαδάτης</Gk> [<Gk>Μαδάτας</Gk>, <Gk>Μαδέτης</Gk>], compare <Bib>Xenoph : Cyr, 3. 41 Diod : xvii, 67 Pott : 1859, 424)</Bib>);— ǁהַמְּדָחָא הָֽאֲגָגִיǁ <R>Est.3:1, 10; 8:5; 9:24</R>; without ǁהאגגיǁ 9:10. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 e.bs.aa=<H1992=הֵ֫מָּה=they=H:P>= ǁהֵ֫מָּהǁ  and  ǁהֵםǁ  (without appreciable distinction in usage, except prob. in so far as the longer or shorter form was better adapted to the rhythm of particular sentences) «pron.» «3 pl. masc.» “they”%%
+	2-8) [H2007=>H1992]= ǁהֵנָּהǁ  resuming the subject with emphasis%%
+$======== %%
+£Full@Word=	@Strong= H1992= [H2007=>H1992] 	@OS= ǁהֵ֫מָּהǁ  <הֵמָּה>   	@Full=  ǁהֵ֫מָּהǁ  <הֵמָּה> ; ǁהֵםǁ <הֵם> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1992=]ǁהֵ֫מָּהǁ  and ǁהֵםǁ (without appreciable distinction in usage, except probably in so far as the longer or shorter form was better adapted to the rhythm of particular sentences: on the whole ǁהֵמָּהǁ  (alone) is somewhat more freq. than ǁהֵםǁ , ǁהָהֵםǁ on the contrary is said regularly, ǁהָהֵמָּהǁ occurring only 12 times, viz. <R>Num.9:7 (P) , Jer.14:15; Zec.14:15</R>, and in the phrase ǁבַּ(הַ)יָּמִים הָהֵמָּהǁ <R>2Ki.18:4; Jer.3:16, 18; 5:18</R>; 50:4 <R>Joe.3:2; 4:1; Zec.8:23; Neh.13:15</R>, though ǁבַּיָּמִים הָהֵםǁ is much more common) <b><span class="Gram"><G>pronoun</G> <G>3rd p. plural</G> masc.</span></b> ( ǁהֵמָּהǁ  used incorrectly for the feminine <R>Zec.5:10; Rut.1:22; Son.6:8</R>), <G>feminine</G> [H2007=]ǁהֵ֫נָּהǁ  [Late Hebrew also ǁהֵןǁ  , which occurs however in Bibl. Hebrew only after a prefix: see: below <b>8</b>], <span class="Gram">pronoun 3rd plural/span><M1> they </M1>((Biblical Aramaic <Aram>הִמּוֹ</Aram>, <LAbr>q.v.</LAbr>; <Arab>هُنَّ</Arab>, <Arab>هُمْ</Arab> (<i><Trlit>hunna, hum</Trlit></i>); Ethiopic (one form) <AbyssinicaSIL>እሙንቱ</AbyssinicaSIL>, <AbyssinicaSIL>እማንቱ</AbyssinicaSIL> (<i><Trlit>˒əmuntu, ˒əmāntu</Trlit></i>) <i><Trlit>˒emūn-tū, ˒emān-tū</Trlit>;</i> compare also for the dissyl. form, the suffix <i><Trlit>-ōmū</Trlit></i> [feminine <i><Trlit>-ōn</Trlit></i>]; perhaps also Assyrian suffix <i>šunu, šina[ni]</i>, compare reff. sub ǁהוּאǁ  )). In usage not different in genl. from ǁהוּאǁ  , ǁהִיאǁ (which see, under the corresponding headings, for fuller explanations), thus:—  %%
+¬¬1.	  %%
+¬¬¬a.	 <R>Gen.6:4; Exo.5:7</R> ǁהֵם יֵֽלְכוּǁ let <M>them</M> (emphasis) go and gather straw, <R>Num.31:16; Isa.24:14; Hos.4:14; 7:3 etc.; </R>after ǁבִּיǁ  <R>Jer.5:5; 34:7</R>. (For the use in circumstantial clauses see: <Bib>Dr : 160, 169</Bib>.)  %%
+¬¬¬b.	 <R>Jdg.1:22</R> ǁויעלו … גַם הֵםǁ , <R>Deu.2:11</R> ( ǁאַף הֵםǁ ), 3:20 <R>Jos.9:4; Eze.30:17</R>.  %%
+¬¬¬c.	 <R>Exo.18:22</R> every small matter ǁיִשְׁפְּטוּ־הֵםǁ let them judge <M>themselves</M>, v 26 <R>Jer.15:19; 17:18; Psa.109:28; Est.9:1</R>.  %%
+¬¬¬d.	 <R>Gen.33:6; 44:3; Jdg.6:5 etc. </R> %%
+¬¬¬e.	<R> compare Neh.10:38</R>.  %%
+¬¬2.	 ǁהֵנָּהǁ   %%
+¬¬¬a.	 (Resuming the <G>subject</G> with emphasis) <R>Gen.14:24</R> (note accents), <R>Deu.1:39; Psa.23:4; 27:2</R> (accents), 37:9; 107:24 <R>Eze.36:7; 44:15</R>.  %%
+¬¬¬b.	 <R>Isa.30:7; Eze.27:13, 17, 21; compare Isa.44:11</R>.  %%
+¬¬¬c.	 <R>Num.14:27a Jer.27:9; Eze.43:19</R> ǁאֲשֶׁר הֵם מִוֶּרַע צָדוֹקǁ , <R>Ecc.4:2; Neh.2:13</R>.— ǁהֵמָּה כִּדְוֵי לַחֻמִיǁ <R>Job.6:7</R> read perhaps ǁוַהֲמָה וגו׳ǁ (or ǁזָֽהֲמָהǁ ) it is <M>loathesome</M> (√ ǁזהםǁ ).  %%
+¬¬3.	  %%
+¬¬¬a.	 <R>Gen.3:7; Exo.5:8</R> ǁכִּי נִרְפִּים הֵםǁ for <M>they</M> are idle, 14:3; 15:23; 29:33 etc. (the opposite to order rare: <R>Num.11:16; Isa.61:9</R>, compare De <R>Psa.94:11</R>).  %%
+¬¬¬b.	 <R>Gen.34:21, 23; 41:26; 48:5</R> ǁשׁני בניך … לִי הֵםǁ thy two sons …, they are mine, <R>Exo.32:16 +</R>  often: Is. 41:22 ǁהָרִאשֹׁנוֹת מָה הֵנָּהǁ , 49:21 ǁאֵלֶּה אֵיפֹה הֵםǁ these—where were they? <R>Zep.2:12</R> after ǁאַתֶּםǁ  , peculiarly (compare <Bib>Dr : 198 Obs. 2)</Bib>.  %%
+¬¬¬c.	 <R>Deu.20:15</R> ǁאֲשֶׁר לֹא־מֵעָרֵי הַגּוֹיִם הָאֵלֶּה הֵנָּהǁ , <R>Jdg.19:12; 1Ki.9:20</R>.  %%
+¬¬¬d.	 <R>2Ki.7:10</R> ǁכַּאֲשֶׁר הֵמָּהǁ . (<R>Pro.19:7</R> Ketiv ǁלֹא־הֵמָּהǁ is probably corrupt: see: Comm.)  %%
+¬¬4.	  %%
+¬¬¬a.	 <R>Pro.30:24</R> ǁאַרְבָּעָה הֵם קְטַנֵּי־אָ֑רֶץǁ four things are <M>they</M>, the little ones of the earth, v 29 (compare before a rel. clause v 15, 18; 6:16; <R>Son.6:8 ; Isa.51:19</R> ǁשְׁתַּיִם הֵנָּה קֹרְאֹתַיִךְǁ , <R>1Ch.9:26</R> (see ǁהואǁ <b>4 a</b>).  %%
+¬¬¬b.	  %%
+¬¬¬¬¬¬(β.)	 <R>Gen.21:29</R> ǁמָה הֵנָּה שֶׁבַע …ǁ <i>lit.</i> What are they—these seven sheep? <R>Zec.1:9; 4:5</R>.  %%
+¬¬¬¬¬¬(γ.)	 ǁאֵלֶּה … הֵםǁ <R>Gen.25:16 ( = 1Ch.1:36) Lev.23:2; Num.3:20, 21, 27, 33; 1Sa.4:8; 1Ch.8:6; 12:15</R> ( see: <Bib>Dr : 201, 3)</Bib>.  %%
+¬¬6.	  %%
+¬¬¬a.	 In a neuter sense (rare), <R>Job.6:7</R> ǁהֵמָּה כִּדְוֵי לַחְמִיǁ <M>they</M> (i.e. such sufferings as mine) are as loathsomeness in my meat, <R>Jer.7:4</R> ǁהֵיכַל י׳ הֵמָּהǁ <M>they</M> (i.e. these buildings) are the temple of GOD ; and in the feminine, <R>Lev.5:22</R> of all that a man doeth to sin ǁבָּהֵנָּהǁ <M>therein</M>, <R>1Ch.21:10</R> ǁמֵהֵנָּהǁ (|| <R>2Sa.24:12</R> ǁמֵהֶםǁ ); <R>2Sa.12:8; Job.23:14</R> ǁכָּהֵנָּהǁ things <M>such as these</M>.  %%
+¬¬7.	 With <G>article</G> ǁהָהֵםǁ , <R>Gen.6:4; Exo.2:11; Num.14:38 +</R>  often; ǁהָהֵמָּהǁ 12 times ( see: above); ǁהָהֵנָּהǁ <R>1Sa.17:28</R>.  %%
+¬Note.	—<R>Eze.8:6</R> Ketiv ǁמָהֵםǁ stands for ǁמָה הֵםǁ (so Qere), compare ǁמַזֶּהǁ for ǁמַה־זֶּהǁ <R>Exo.4:2; 2Ki.9:18</R> ǁעַד־הֵםǁ is irregular for ǁעֲדֵיהֶםǁ ; <R>2Sa.4:6</R> ǁוְהֵנָּה וג׳ǁ is textual error for ǁוְהִנָּה שֹׁעֶרֶת הַבַּיִת סֹקְלָה חִטִּים וג׳ǁ see: We Dr ( LXX &amp; RVm).  %%
+¬¬8.	 With preps. (in lieu of the normal, and more usual, forms with suffixes ǁבָּהֶםǁ , ǁלָהֶםǁ , ǁמֵהֶםǁ etc. [ ǁכָּהֶםǁ &amp; ǁכָּהֶןǁ , however, each once only, ǁכְּמוֹהֶםǁ thrice: see ǁבְּǁ ])—  %%
+¬¬¬a.	 ǁבָּהֵמָּהǁ <R>Exo.30:4; 36:1</R> (both P), <R>Hab.1:16</R>; ǁכָּהֵמָּהǁ <R>Jer.36:32</R>; ǁלָהֵמָּהǁ <R>Jer.14:16</R>; ǁמֵהֵמָּהǁ <R>Jer.10:2; Ecc.12:12</R>.  %%
+¬¬¬b.	 ǁכָּהֵםǁ <R>2Sa.24:3</R> Yahweh add to the people ǁכָּהֵם וְכָהֵם מֵאָה פְעָמִיםǁ <M>the like of themselves</M> and <M>the like of themselves</M> 100 times, = <R>1Ch.21:3</R> (but ǁכָּהֵםǁ here only once,<R> compare Deu.1:11</R> ǁכָּכֶםǁ ), <R>2Ch.9:11; Ecc.9:12</R>.  %%
+¬¬¬c.	 ǁבָּהֵנָּהǁ <R>Lev.5:22 (P) Num.13:19 (JE) Jer.5:17</R>: ǁכָּהֵנָּהǁ <R>Gen.41:19; 2Sa.12:8</R> ǁוְאֹסִפָה לְךָ כָּהֵנָּה וְכָהֵנָּהǁ , <R>Job.23:14</R>: ǁלָהֵנָּהǁ <R>Eze.1:5, 23; 42:9; Zec.5:9</R>: ǁמֵהֵנָּהǁ <R>Lev.4:2 (P) Isa.34:16; Jer.5:6; Eze.16:51; 42:5; Psa.34:21; 1Ch.21:10 (|| 2Sa.24:12</R> ǁמֵהֶםǁ ).  %%
+¬¬¬d.	 ǁבָּהֵןǁ <R>Gen.19:29 (P) 30:26, 37 Exo.25:29; 37:16</R> (both P) <R>Lev.10:1; 11:21; 14:40; Num.10:3; 16:7</R> (all P) <R>Deu.28:52</R> Jr 4:29; 48:9; 51:43 ( ǁבָּהֶןǁ thrice only); ǁכָּהֵןǁ  <R>Eze.18:14</R> (edd.; Baer ǁכָּהֶןǁ ); ǁלָהֵןǁ  ( = <M>therefore</M>) <R>Rut.1:13</R> (also Biblical Aramaic); ǁמֵהֵןǁ <R>Eze.16:47, 52</R> (edd.; Baer ǁמֵהֶןǁ ). (With the exception of ǁכָּהֵנָּהǁ , these forms are found mostly in P and writers not earlier than Je.; <b>b</b> and <b>d</b>, however, depend solely on the punctuation.)  %%
+$=================== %%
+~
+Summ@Root=		 e.bt.aa=<H1993=הָמָה=to roar=H:V>=[ ǁהָמָהǁ ] «vb.» “murmur”, “growl”, “roar”, “be boisterous”%%
+	@stem=Qal%%
+	1) “growl” like a dog%%
+	2) “murmur”, fig. of soul in discouragement%%
+	3) “roar”, of waves%%
+	4) “be in commotion”, “stir”%%
+	5) “be boisterous”, “turbulent”%%
+		 %%
+£Full@Word=	@Strong= H1993=	@OS= ǁהָמָהǁ  <הָמָה>   	@Full=  ǁהָמָהǁ  <הָמָה> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1993=]ǁהָמָהǁ  <G>verb</G><M1> murmur, growl, roar, be boisterous </M1>(( Targum ǁהֲמָאǁ , but rare, and perhaps not genuine Aramaic; compare Arabic <Arab>هَمْهَمَ</Arab> (<i><Trlit>hamhama</Trlit></i>) <i><Trlit>murmur</Trlit></i>));— %%
+¬Qal 	 <G> Perfect 3rd masculine plural</G> ǁהָמוּǁ <R>Psa.46:7 + 2 times</R>; ǁוְהָמוּǁ <G>consecutive</G> <R>Jer.5:22 + 2 times</R>;  %%
+	 <G>Imperfect</G> ǁיֶהֱמֶהǁ Jr 6:23 + 3 times;  %%
+	 <G>2nd feminine singular</G> ǁתֶּהֱמִיǁ <R>Psa.42:12; 43:5</R>; ǁוַתֶּהֱמִיǁ 42:6; ǁאֶהֱמֶהǁ 55:18; ǁאֶהֱמָ֑יָהǁ 77:4; ǁיֶהֱמוּǁ 46:4 + 3 times; ǁוַיֶּהֱמוּǁ <R>Isa.51:15; Jer.31:35</R>; ǁיֶהֱמָיוּ֑ןǁ <R>Psa.39:7 + 2 times</R>;  %%
+	 <G>1st p. plural</G> ǁנֶהֱמֶהǁ <R>Isa.59:11</R>;  %%
+	 <G>Infinitive</G> ǁהֲמוֹתǁ <R>Isa.17:12</R>;  %%
+	 <G>Participle</G> ǁהֹמֶהǁ <R>Pro.20:1; Jer.4:19</R>;  %%
+	 <G>feminine</G> ǁהוֹמָהǁ <R>1Ki.1:41</R>, ǁהֹמִיָּהǁ <R>Pro.7:11; 9:13</R>, ǁהוֹמִיָּהǁ <R>Isa.22:2</R>;  %%
+	 <G>feminine plural</G> ǁהֹמִיּוֹתǁ <R>Pro.1:21</R>, ǁהֹמוֹתǁ <R>Eze.7:16</R> (Co ǁהַמָּוֶתǁ compare LXX Peshitta );—  %%
+¬¬1.	 <M>growl</M> like a dog ǁכַּכָּ֑לֶבǁ <R>Psa.59:7, 15</R>, <G>subject</G> wicked men;  %%
+	 <M>groan</M> (in distress, lamentation), like bears ǁכַּדֹּבִיםǁ <R>Isa.59:11</R> (|| ǁהגה כיונהǁ );  %%
+	 of doves (also in <G>simile</G>) <R>Eze.7:16</R> compare Da (if the reading is correct, <LAbr> see </LAbr> above).  %%
+¬¬2.	 <M>murmur</M>, <G>figurative</G> of soul ( ǁנֶפֶשׁǁ  ) in discouragement <R>Psa.42:6, 12; 43:5</R>; in prayer 55:18; 77:4 (both || ǁאָשִׂיחָהǁ );  %%
+	 also <G>subject</G> ǁמֵעִיםǁ , of the <M>thrill</M> of deep-felt compassion or sympathy, followed by ǁלְǁ of person pitied, <R>Jer.31:20</R> (|| ǁרהם ארחמנוǁ ), followed by ǁעַלǁ  , <R>Son.5:4;</R> further ǁכַּכִּנּוֹרǁ , <M>like the lyre</M> (<M>zither</M>) <R>Isa.16:11</R>;  %%
+	 ǁכַּחֲלִילִיםǁ , <M>like flutes</M>, <G>subject</G> ǁלֵבǁ  <R>Jer.48:36</R> (followed by ǁלְǁ ) v 36 (followed by ǁאֶלǁ  )<R>; compare Jer.4:19</R> ǁלִבִּי הֹמֶה־לִיǁ .  %%
+¬¬3.	 <M>roar</M>, of waves, <G>subject</G> ǁגַּלִּיםǁ  <R>Jer.5:22; 31:35; Isa.51:15 compare Psa.46:4</R>;  %%
+	 <G>simile</G> of roar of multitudes <R>Isa.17:12; Jer.6:23; 50:42</R>; metaphorical <LAbr>id.</LAbr>, <R>Jer.51:55</R>;  %%
+	 <M>be tumultuous</M>, of peoples <R>Psa.46:7</R> (|| ǁמָטוֹǁ ); 83:3 (|| ǁנָֽשְׂאוֹ רֹאשׁǁ ).  %%
+¬¬4.	 <M>be in commotion, stir</M>, of city <R>1Ki.1:41; Isa.22:2</R>;  %%
+	 so <G>participle feminine plural</G> as <G>substantive</G> ǁרֹאשׁ הֹמִיּוֹתǁ <R>Pro.1:21</R> <M>head of stirring, bustling</M> streets (|| ǁפתחי שׁעריםǁ );  %%
+	 of man, ǁאַךְ־הֶבֶל יֶהֱמָי֑וּןǁ <R>Psa.39:7</R> <M>surely to no purpose they bustle about</M> (|| ǁאַךְ־בְּצֶלֶם יִתְהַלֶּךְ־אִישׁǁ ).  %%
+¬¬5.	 <M>be boisterous, turbulent</M>, as with win <R>Zec.9:15</R> (but read perhaps ǁדָּמָםǁ , compare <Bib>Fi : Hexapla ii. 3, 1024 Klo : LZ, 1879, 564 Sta : 1881, 18)</Bib>;  %%
+	 also <G>participle</G> as <G>adjective</G>, of ǁשֵׁכָרǁ  (by meton.) <R>Pro.20:1</R>; of shameless woman <R>Pro.7:11; 9:13</R>. †(incl. all refs) %%
+~

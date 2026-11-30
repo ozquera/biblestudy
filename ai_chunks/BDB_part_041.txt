@@ -1,0 +1,628 @@
+Summ@Root=		 k.be.aa=<H3583=כָּחַל=to paint=H:V>=[ ǁכָּחַלǁ ] «vb.» “paint” (eyes)—only in %%
+$======== %%
+£Full@Word=	@Strong= H3583=	@OS= ǁכָּחַלǁ  <כָּחַל>   	@Full=  ǁכָּחַלǁ  <כָּחַל> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3583=]ǁכָּחַלǁ  <G>verb</G><M1> paint</M1> (eyes) ((Late Hebrew <i><LAbr>id.</LAbr>;</i> Aramaic <Aram>כְּחַל</Aram>, <Syriac>ܟܚܰܠ</Syriac> (<i><Trlit>kḥal</Trlit></i>); Ethiopic <AbyssinicaSIL>ኰሐለ</AbyssinicaSIL> (<i><Trlit>kʷaḥala</Trlit></i>) Arabic <Arab>كَحَلَ</Arab> (<i><Trlit>kaḥala</Trlit></i>)))— %%
+¬Qal 	 <G> Perfect</G> in ǁרָחַצְתְּ כָּחַלְתְּ עֵינַיִךְ וגו׳ǁ <R>Eze.23:40</R> (Co reads <G>3rd p. plural</G>);— see: also ǁפּוּךְǁ  . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 k.bf.aa=<H3584=כָּחַשׁ=to deceive=H:V>= ǁכָּחַשׁǁ  «vb.» “be disappointing”, “deceive”, “fail”, “grow lean”%%
+	@stem=Qal “my flesh hath grown lean” (away) “fr. fatness”%%
+	@stem=Niph. “thine enemies shall cringe”%%
+	@stem=Pi.%%
+	1) “deceive”%%
+	2) “act deceptively” against%%
+	3) “cringe” = “come cringing”%%
+	4) “disappoint”, “fail”%%
+		%%
+	@stem=Hithp. “shall come cringing to me” %%
+£Full@Word=	@Strong= H3584=  	@OS= ǁכָּחַשׁǁ  <כָּחַשׁ>   	@Full=  ǁכָּחַשׁǁ  <כָּחַשׁ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3584=]ǁכָּחַשׁǁ  <G>verb</G><M1> be disappointing, deceive, fail, grow lean </M1>((Late Hebrew ǁכָּחַשׁǁ  <M>grow lean;</M> <G>Hiphil</G> <M>convict of falsehood, refute;</M> Aramaic <Aram>כְּחַשׁ</Aram> <M>grow lean;</M> ǁכַּחְשָׁאǁ <M>leanness</M>, ǁכְּחִישׁוּתָאǁ <M>leanness, weakness;</M> Aph. as Late Hebrew <G>Hiphil</G>))— %%
+¬Qal 	 <G> Perfect 3rd masculine singular</G> ǁוּבְשָׂרִי כָּחַשׁ מִשָּׁ֑מֶןǁ <R>Psa.109:24</R> <M>my hath grown lean</M> (away) from <M>fatness</M> (|| ǁבִּרְכַּי כָּֽשְׁלוּ מִצּוֹםǁ ).  %%
+¬Niphal 	 <G> Imperfect</G> ǁוְיִכָּֽחֲשׁוּ אֹיְבֶיךָ לָךְǁ <R>Deu.33:29</R> <M>thine enemies shall cringe</M> (come cringing, i.e. <G>originally</G> <M>act deceptively, feigning obedience</M>) <M>to thee</M> (compare also <b>Piel 3, Hithpael</b>) <G>Piel Perfect 3rd masculine singular</G> ǁכִּחֵשׁǁ <R>1Ki.13:18; Hab.3:17</R>;  %%
+	 ǁוְכִ֫חֶשׁǁ <G>consecutive</G> (before monosyll.) <R>Lev.5:22; Job.8:18 , etc.; </R> %%
+	 <G>Imperfect</G> ( ǁבָּהּǁ ) ǁיְכַ֫חֶשׁǁ <R>Hos.9:2</R>;  %%
+	 <G>3rd feminine singular</G> ǁוַתְּכַחֵשׁǁ <R>Gen.18:15 , etc.; </R><G> infinitive absolute</G> ǁכַּחֵשׁǁ <R>Hos.4:2; Isa.59:13</R>;  %%
+	 <G>construct</G> <R>Zec.13:4</R>;—  %%
+¬¬1.	 <M>deceive</M>, <G>absolute</G> <R>Gen.18:15 (J) , Jos.7:11 (JE) , Hos.4:2</R> ( ǁאלה וכחשׁǁ together = <M>false swearing</M> according to <Bib>We : Kl. Pr.</Bib>; + ǁוְרָצֹחַ וְגָנֹב וְנָאֹ֑ףǁ ), compare ǁלֹא תִגְנֹ֑בוּ וְלֹא־תְכַחֲשׁוּ וְלֹא תְשַׁקְּרוּ אִישׁ בַּעֲמִיתוֹǁ <R>Lev.19:11 (H) </R>; ǁלְמַעַן כ׳ǁ <R>Zec.13:4</R> <M>in order to deceive;</M> followed by ǁלְǁ <G>personal</G> <R>1Ki.13:18; Job.31:28</R>;  %%
+	 followed by ǁבְǁ <G>personal and of things</G> <R>Lev.5:21</R>, ǁבְǁ <G> of things</G> v 22.  %%
+¬¬2.	 <M>act deceptively</M> against (i.e. seem to acknowledge, but not really do so), followed by ǁבְǁ <G>personal</G> <R>Jos.24:27 (E) Jer.5:12; Isa.59:13; Job.8:18</R>, apparently also ǁוְתִירוֹשׁ יכ׳ בָּהּǁ <R>Hos.9:2</R> <M>and new wine shall deny her</M> (Israel; i.e. refuse to acknowledge her as its mistress, not yield itself to her);  %%
+	 <G>absolute</G> <R>Pro.30:9</R>.  %%
+¬¬3.	 <M>cringe</M> = <M>come cringing</M> (make shew of obedience, see: <G>Niphal</G>), followed by ǁבְǁ <G>personal</G> <R>Psa.18:45</R> (<G>Hithpael</G> in || <R>2Sa.22:45</R>);  %%
+	 followed by ǁלְǁ <G>personal</G> <R>Psa.66:3; 81:16</R>.  %%
+¬¬4.	 <M>disappoint, fail</M>, <G>absolute</G> ǁכִּחֵשׁ מַעֲשֵׂה זַיִתǁ <R>Hab.3:17</R> <M>the product of the olive hath failed</M> (in sense<R> compare Hos.9:2</R> above)  %%
+¬Hithpael 	 <G> Imperfect</G> ǁיִתְכַּחֲשׁוּ לִיǁ <R>2Sa.22:45</R> <M>shall come cringing to me</M> (|| <R>Psa.18:45</R>, see: above) †(incl. all refs) %%
+~
+Summ@Word=k.bf.ab=<H3585=כַּ֫חַשׁ=lie=H:N-M>= ǁכַּ֫חַשׁǁ      «n.m.» 1. “lying”. 2. “leanness” %%
+£Full@Word=	@Strong= H3585=  	@OS= ǁכַּ֫חַשׁǁ  <כַּחַשׁ>   	@Full=  ǁכַּ֫חַשׁǁ  <כַּחַשׁ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3585=]ǁכַּ֫חַשׁǁ  <G>noun masculine</G> <R>Job.16:8</R><b> 1. lying 2. leanness</b>;  %%
+	—<G>absolute</G> ǁכ׳ǁ <R>Hos.12:1 + 2 times</R>; ǁכָּ֑חַשׁǁ  <R>Hos.10:13</R>; suffix ǁכַּחֲשִׁיǁ <R>Job.16:8</R>;  %%
+	 <G>plural</G> suffix ǁכַּחֲשֵׁיהֶםǁ <R>Hos.7:3</R>;—  %%
+¬¬1.	 <M>lying</M>, ǁאֲכַלְתֶּם פְּרִי כ׳ǁ <R>Hos.10:13</R> <M>ye have eaten the fruit of lying;</M> 7:3 (|| ǁרָעָהǁ  ), 12:1;  %%
+	 of Nineveh, ǁכ׳ פֶּרֶק מְלֵאָהǁ <R>Nah.3:1</R> <M>of lying</M> (and) <M>robbery</M> it is <M>full;</M> <R>Psa.59:13</R> (|| ǁאָלָהǁ  ).  %%
+¬¬2.	 of Job’s affliction <R>Job.16:8</R> <M>my leanness hath risen up against me</M><R> (compare Psa.109:24</R>; Targum J <R>Gen.41:27, Ecc.12:5</R>; Talmud. ǁכחשׁאǁ ; less likely: <M>my lying</M>, i.e. my affliction regarded as a lying witness, Di Buhl et al. ) †(incl. all refs) %%
+~
+Summ@Word=k.bf.ac=<H3586=כֶּחָשׁ=deceptive=H:A>=[ ǁכֶּחָשׁǁ     ] «adj.» “deceptive”, “false”—%%
+$======== %%
+£Full@Word=	@Strong= H3586=	@OS= ǁכֶּחָשׁǁ  <כֶּחָשׁ>   	@Full=  ǁכֶּחָשׁǁ  <כֶּחָשׁ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3586=]ǁכֶּחָשׁǁ  <G>adjective</G><M1> deceptive, false </M1>((on format. see: <Bib>Ba : 50 Ges : 84b)</Bib>)— ǁבָּנִים כֶּחָשִׁיםǁ <R>Isa.30:9</R> (|| ǁעַם מְרִיǁ ). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 k.bg.aa=<H3588=כִּי=for=H:CONJ>= ǁכִּי_Iǁ   «conj.» “that”, “for”, “when”%%
+	1) “that”%%
+	2) %%
+	a) Of time, “when”, of the past%%
+	b) elsewhere  ǁכִּיǁ  has a force approximating to “if”, though it usu. represents a case as more likely to occur than  ǁאִםǁ %%
+	c) “when” or “if”, with a concessive force, i.e. “though”%%
+		%%
+	3) “Because”, “since” %%
+£Full@Word=	@Strong= H3588= 	@OS= ǁכִּי_Iǁ <כִּי_I>  	@Full=  ǁכִּי_Iǁ <כִּי_I> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3588=]ǁכִּי_Iǁ  <G>conjunction</G><M1> that, for, when </M1>((Moabite <i><LAbr>id.</LAbr>:</i> Phenician ǁ‍כ‍ǁ . Probably from the same demonstr. basis found in <Syriac>ܟܳܐ</Syriac> (<i><Trlit>ko</Trlit></i>) <M>here</M>, and in certain pronouns, as Aramaic <Aram>דֵּךְ</Aram> <M>this</M> <Bib>(W : 110 f.)</Bib>; perhaps also ultim. akin with <Arab>لَىْ</Arab> (<i><Trlit>lay</Trlit></i>) <M>that, in order that</M>, and <Syriac>ܟܰܝ</Syriac> (<i><Trlit>kay</Trlit></i>) <M>then</M>, enclit., like Lat. <LAbr>nam</LAbr> in <i><LAbr>quisnam</LAbr>?</i>))—  %%
+¬¬1.	 <M>that</M> (<Gk>ὅτι</Gk>, <G>German</G> <M>dass</M>):  %%
+¬¬¬a.	 prefixed to sentences depending on an active verb, and occupying to it the place of an <G>accusative</G>: so constantly, after verbs of seeing, as <R>Gen.1:10</R> ǁוַיַּרְא אֱלֹהִים כִּי טוֹבǁ and God saw <M>that</M> it was good, 3:6; 6:2, 5; 12:14 + often, hearing 14:14; 29:33, knowing 22:12; 24:14, telling 3:11; 12:18, repenting 6:6, 7, swearing <R>Gen.22:16; Jer.22:5</R>, believing <R>Exo.4:5; Lam.4:12</R>, remembering <R>Psa.78:35</R>, forgetting <R>Job.39:15</R>;  %%
+	 ǁאָמַרǁ  = <M>command</M> (late; in early Hebrew the words said are quoted) <R>Job.36:10, 24</R>) ǁזְכֹרǁ in a command) 37:20b <R>1Ch.21:18</R> (contrast <R>2Sa.24:18</R>) etc.;  %%
+	 ǁטוֹב כּיǁ it is good <M>that</M> … <R>2Sa.18:3 +</R>  ( see: : usually the <G>infinitive</G> with , as <R>Gen.2:18</R>; see: ibid.); <R>Gen.37:26</R> ǁמַה־בֶּצַע כִּי נַהֲרֹגǁ what profit <M>that</M> we should slay (<G>imperfect</G>) …? <R>Mal.3:14</R> what profit ǁכִּי שָׁמַרְנוּǁ <M>that</M> we have kept (perfect) …? <R>Job.22:3</R> ǁהַחֵפֶץ לְשַׁדַּי כִּיǁ is it pleasure to Shaddai that …? after a <G>pronoun</G>, as <R>Psa.41:12</R> by <M>this</M> I know that thou hast pleasure in me, <M>that</M> my enemy cannot triumph over me, 42:5 <M>these</M> things will I remember … <M>that</M> (or <M>how</M>) I used to go, etc., 56:10 <M>this</M> I know <M>that</M> god is for me, <R>Job.13:16</R> ( ǁהואǁ ). And with ǁכִּיǁ  repeated pleonastic after an intervening clause <R>2Sa.19:7; Jer.26:15 +</R> ; ǁכִּי … וְכִיǁ <R>Gen.3:6; 29:12; Exo.4:31; Jos.2:9; 8:21; 10:1; 1Sa.31:7; 2Sa.5:12; 1Ki.11:21; Jer.40:7, 11</R>; ǁלֵאמֹר … וְכִיǁ <R>Gen.45:26; Jdg.10:10</R>.  %%
+¬¬¬b.	 ǁבִּיǁ  often introduces the <M>direct</M> narration (like <Syriac>ܕ</Syriac> (<i><Trlit>d</Trlit></i>), <Arab>أَنْ</Arab> (<i><Trlit>˒an</Trlit></i>), and the Greek <Gk>ὅτι</Gk> <i><Trlit>recitativum</Trlit></i>, e.g. Luke 4:21), in which case it cannot be represented in English (except by inverted commas), <R>Gen.21:30; 29:33</R> and she said, ǁכִּי שׁמע י׳ǁ Yahweh hath heard, etc.; <R>Exo.3:12 = Jdg.6:16</R> and he said, ǁכִּי אֶחְיֶה עִמָּ֑ךְǁ I will be with thee, <R>Jos.2:24; 1Sa.2:16</R> <Bib>( see: Dr)</Bib> 10:19 and ye have said to him, ǁכִּי מֶלֶךְ תָּשִׂים עָלֵינוּǁ Thou shalt set a king over us, <R>2Sa.11:23; 1Ki.1:13; 20:5; Rut.1:10</R>, compare 2:21 (but in reply to a question ǁכִּיǁ  may = <M>because</M>, see: sub <b>3</b>; and so also in sentences giving the explanation of a proper name, <R>Gen.26:22; 29:32</R> (but De <M>surely:</M> see: below), <R>Exo.2:10 (compare Gen.4:25; 41:51, 52</R>); in ǁכִּי מָהǁ , introducing an expostulation, <R>1Sa.29:8; 1Ki.11:22; 2Ki.8:13</R>, it gives the reason for a suppressed ‘Why do you say this?’).  %%
+¬¬¬c.	 especially after an oath ǁחַי אָ֫נִיǁ , ǁחַי י׳ǁ etc., introducing the fact sworn to, <R>Gen.42:16</R> by the life of Pharaoh, ǁכִּי מְרַגְּלִים אַתֶּםǁ (I say) <M>that</M> ye are spies; but though Hebrew usage probably gave it an asseverative force, Engl. idiom does not require it to be expressed: <R>Num.14:22; 1Sa.20:3</R> as GOD liveth, ǁכִּי כִפֶשַׂע בֵּינִי וּבֵין הַמָּוֶתǁ there is but a step between me and death! 26:16; 29:6 <R>Isa.49:18 +; 1Sa.14:44</R> ǁכֹּה־יַעֲשֶׂה אֱלֹהִים וְכֹה יוֹסִיף כִּי מוֹת תָּמוּתǁ thus may God do and more also: thou shalt surely die! <R>2Sa.3:35; 1Ki.2:23; Rut.1:17</R> et al. —Note that ǁכִּיǁ  when thus used is often repeated after an intervening clause, in order that its force may be fully preserved: <R>Gen.22:16f. 1Sa.14:39</R> ǁכִּי מוֹת יָמוּתǁ ( ǁאִם־יֶשְׁנוֹ בְּיוֹנָתָן בְּנִיǁ ) ǁחַי י׳ כִּיǁ 25:34 <R>2Sa.2:27</R> ǁכִּי אָז וג׳ǁ ( ǁלוּלֵא דִּבַּרְתָּǁ ) ǁכִּיǁ  , 3:9; 15:21 Qere <R>1Ki.1:30; Jer.22:24</R>.  %%
+¬¬¬d.	 ǁכִּיǁ  is used sometimes with advs. and interjs. to add force or distinctness to the affirmation which follows:  %%
+¬¬¬¬¬(a)	 so especially in ǁאַף כִּיǁ (see ǁאַףǁ  );  %%
+	 † ǁהֲכִיǁ <M>is it that</M> …<i>?</i> (as a neutral interrrog.) <R>2Sa.9:1</R>, (expecting a neg. answer) <R>Gen.29:15</R> <M>is it that</M> thou art my brother, and shalt (therefore) serve me for nothing? <R>Job.6:22</R> <M>is it that</M> I have said, Give unto me? expressing surprise <R>Gen.27:36</R> <M>is it that</M> he is called Jacob, and has (hence) supplanted me twice? <R>2Sa.23:19</R> an affirm. answer is required (wh. would i<G>masculine plural</G> ǁהֲלֹא כִיǁ ): read probably with the || <R>1Ch.11:25</R> ǁהִנּוֹǁ <M>behold, he</M>, etc.; † ǁאִם־לֹא כִּיǁ <R>Deu.32:30</R> were it not <M>that</M> …; † ǁאָמְנָם כִּיǁ <R>Job.12:2</R> of a truth (is it) <M>that</M> ye are the people, etc.; † ǁאַךְ כִּיǁ <R>1Sa.8:9</R>; ǁאֶפֶס כִּיǁ <R>Num.13:28 +</R> ; ǁגַּם כִּיǁ <R>Rut.2:21</R>; † ǁהֲלֹא כִיǁ <R>1Sa.10:1</R> (but see: LXX Dr), <R>2Sa.13:28</R>; † ǁהִנֵּה כִיǁ <R>Psa.128:4</R>; <R> compare Psa.118:10—12</R> ǁבְּשֵׁם י׳ כִּי אֲמִילַֽםǁ in the name of GOD (is it) <M>that</M>—or (I say) <M>that</M>—I will mow them down; <R>Job.39:27</R> doth the vulture mount up at thy command, ǁוְכִי יָרִים קִנּוֹǁ <M>and</M> (is it) <M>that</M> it (so) makes high its nest? <R>Isa.36:19</R> have the gods of the nations delivered each his land etc.? … ǁוְכִי הִצִּילוּǁ i.e. (Hi) <M>and</M> (is it) <M>that</M> they have delivered Samaria out of my hand? less likely: <Bib>(Ew : 354 c De Di</Bib>) <M>and that</M> they have delivered Samaria out of my hand! = how much less ( ǁאָף כִּיǁ ) have they, etc.! (|| <R>2Ki.18:34</R> ǁכִּיǁ  alone, perhaps conformed by error to v 35; <R>2Ch.32:15</R> ǁאַף כִּיǁ , which however does not decide the sense of the <G>originally</G> ǁוְכִיǁ ). <R>1Ch.29:14</R> ǁוְכִי מִיǁ read ǁומיǁ or ǁכי מיǁ .  %%
+¬¬¬¬¬(b)	 in introducing the apodosis, especially in ǁכִּי עַתָּהǁ (chiefly after ǁלוּלֵאǁ  ) <M>indeed</M> then …, <R>Gen.31:42; 43:10</R> for unless we had taried ǁכִּי עַתָּה שַׁבְנוּǁ <M>surely</M> then we had returned twice, <R>Num.22:23</R> (read ǁלוּלֵיǁ for ǁאוּלַיǁ ); so <R>1Sa.14:30</R> LXX (after ǁלוּאǁ ), and 13:13 Hi We ( ǁלֻאǁ for ǁלֹאǁ  ); after ǁאִםǁ  <R>Job.8:6</R> <M>surely</M> then he will awake over thee, etc. (But elsewhere ǁכִּי עַתָּהǁ is simple <M>for now</M>, <R>Gen.29:32; Job.7:21 +</R> ; or <M>for then</M> = <M>for in that case</M>, <R>Exo.9:15; Num.22:29; Job.3:13; 6:3 +</R>  ). It is dubious whether ǁכִּי אָזǁ has the same sense: for <R>2Sa.2:27; 19:7</R> the ǁכִּיǁ  in ǁכִּי אָזǁ may be merely resumptive of the ǁכִּיǁ  <LAbr>recitat</LAbr>. preceding (<LAbr> see </LAbr> <b>a, c</b>). Rare otherwise: <R>Exo.22:22</R> if thou afflict him ǁכִּי אִם־צָעֹק יִצְעַקǁ ’tis <M>that</M> ( = <M>indeed</M>), if he cries unto me, I will hear him, <R>Isa.7:9</R> if ye believe not ǁכִּי לֹא תֵאָמֵֽנוּ ׃ǁ <M>indeed</M> ye will not be established.  %%
+¬¬¬e.	 there seem also to be other cases in which ǁכִּיǁ  , standing alone, has an intensive force, introducing a statement with emphasis, <M>yea, surely, certainly</M> (<G>German</G> <M>ja</M>—a lighter particle than these Engl. words): see in EVV <R>Gen.22:17; Exo.18:11; Num.23:23; 1Sa.17:25; 20:26; 2Ki.23:22; Isa.32:13; 60:9; Jer.22:22; 31:19; Hos.6:9; 8:6; 9:12; 10:3; Amo.3:7; Psa.76:11; 77:12</R> (Ew Che), <R>Pro.30:2</R> (but not if construed as RVm), <R>Ecc.4:16; 7:7, 20; Job.28:1 +</R> ; <R>Lam.3:22</R> ( Peshitta Targum Ew Th Öt) the mercies of GOD , <M>surely</M> they are not consumed (read probably ǁתַמּוּǁ or ǁתָֽמְמוּǁ for ǁתמנוǁ ), <R>Rut.3:12</R> ǁכִּי אָמְנָםǁ <M>yea</M>, indeed. But it is doubtful whether ǁכִּיǁ  has this force in all the passages for which scholars have had recourse to it, and whether in some it is not simple = <M>for</M>. De <R>Pro.30:1</R> would restrict the usage to cases in which a suppressed clause may be understood.  %%
+¬¬¬f.	 <M>that</M>, expressing consecution, especially after a question implying surprise or deprecation: followed by perf., <R>Gen.20:9</R> what have I sinned against thee ǁכִּי הֵבֵאתָ עָלַיǁ <M>that</M> thou hast brought on me? <R>1Sa.17:26; 22:8; Isa.22:1</R> what aileth thee, <M>that</M> thou art gone up, etc.? v 16 36:5; 52:5 <R>Mic.4:9; Hab.2:18</R>;  %%
+	 followed by <G>participle</G> <R>Jdg.14:3; 1Sa.20:1; 1Ki.18:9</R> how have I sinned <M>that</M> thou art giving, etc.? <R>2Ki.5:7; Eze.24:19</R>;  %%
+	 usually followed by <G>imperfect</G> <R>Exo.3:11</R> who am I ǁכִּי אֵלֵךְǁ <M>that</M> I should go, etc.? 16:7 <R>Jdg.8:6; 9:28</R>; <R>2Ki.8:13; Isa.7:13; 29:16</R> (also perfect), <R>Psa.8:5</R> what is man ǁכִּי תִזְכְּרֶנּוּǁ ? <R>Job.3:12</R> or why the breasts ǁכִּי אִינָקֽ ׃ǁ <M>that</M> I should suck? 6:11 ǁמַה־כֹּחִי כִּי אֲיַחֵלǁ , 7:12, 17; 10:5f.; 13:25f; 15:12f. 14; 16:3; 21:15 +; after a neg., <R>Gen.40:15</R> here also I have done nothing ǁכִּי שָׂמוּǁ <M>that</M> they should have placed me in the dungeon, <R>Psa.44:19f.</R> our heart has not turned backward, etc., ǁכִּי דִכִּיתָנוּǁ <M>that</M> thou shouldst have crushed us, etc., <R>Isa.43:22</R> not <M>me</M> hast thou called on, ǁכִּי יָגַעְתָּ בִּיǁ <M>that</M> thou shouldst have wearied thyself with me, <R>Hos.1:6 ( see: RV), Job.41:2; Rut.1:12</R> I am too old to have an husband ǁכִּי אָמַרְתָּיǁ <M>that</M> I should have said, etc. (compare <Bib>Ew : 337a; Dr : 39 δ)</Bib>.  %%
+¬¬¬g.	 added to preps. ǁכִּיǁ  converts them, like ǁאֲשֶׁרǁ  , into conjs. …, as ǁיַעַן כִּיǁ because <M>that</M> …: see: sub ǁיַעַןǁ  , ǁעַדǁ  , ǁעַלǁ  , ǁעֵקֶבǁ  , ǁתַּחַתǁ  .  %%
+¬¬2.	  %%
+¬¬¬a.	 Of time, <M>when</M>, of the past ǁוַיְהִי כִּיǁ <R>Gen.6:1</R> (compare <Bib>Bu : 6)</Bib>, 26:8; 27:1 <R>2Sa.6:13; 7:1; 19:26 +</R>  ( ǁכַּאֲשֶׁרǁ  , and especially ǁךְּǁ with <G> infinitive</G>, are more freq.); ǁוְהָיָה כִּיǁ (simple ǁוְǁ ) <R>1Sa.1:12; 17:48</R>; <R>Jos.22:7; Jdg.2:18; 12:5</R> ǁוהיה כי יאמרוǁ and it would be, whenever (freq.) they said, <R>Jer.44:19</R> (<G>participle</G>), <R>Hos.11:1; Psa.32:3</R> ǁכי החרשׁתרǁ <M>when</M> I was silent, <R>Job.31:21, 26, 29</R>;  %%
+	 of present (usually with <G>imperfect</G>) as <R>Exo.18:16</R> ǁכִּי יִהְיֶה לָהֶם דָּבָרǁ <M>when</M> they have a matter, <R>1Sa.24:20; Isa.1:12; 30:21; Jer.14:12; Zec.7:5, 6; Mal.1:8; Psa.49:19</R> and men praise thee ǁכִּי תֵיטִיב לָ֑ךְǁ <M>when</M> thou doest well to thyself, 102:1; 127:5 +, with perfect <R>Eze.3:19-21; 33:9; Pro.11:15; 23:22</R>; especially of future, as <R>Gen.4:12</R> ǁכִּי תַעֲבֹד אֶת־הָאֲדָמָהǁ <M>when</M> thou shalt till the ground it shall not, etc., 24:41; 30:33; 31:49; 32:18 <R>Exo.7:9</R> <M>when</M> Pharaoh shall speak unto you, <R>Deu.4:25; 6:20 +</R> ; in phrase ( ǁתֹּאמַר וג׳ǁ ) ǁוְכִי תֹּאמְרוּǁ <R>Lev.25:20; Deu.18:21; Isa.8:19; 36:7; Jer.13:22</R>; and especially in ǁוְהָיָה כִּי …ǁ <R>Gen.12:12; 46:33; Deu.6:10; 15:16; 1Sa.10:7; 25:30; Isa.8:21; 10:12 +</R>  often;  %%
+	 with perfect <R>Isa.16:12; 1Ch.17:11</R> (altered from <G>imperfect</G> <R>2Sa.7:12</R>);  %%
+	 with <G>participle</G> (unusual) <R>Num.33:51; 34:2; Deu.11:31; 18:9</R>.  %%
+¬¬¬b.	 elsewhere ǁכִּיǁ  has a force approximating to <M>if</M>, though it usually represents a case as more likely to occur than ǁאִםǁ  :—(mostly with <G>imperfect</G>) <R>Gen.38:16; Num.5:10; 10:32; Deu.6:25; 7:17; 28:2, 13; 1Sa.20:13; 2Sa.19:8; 2Ki.4:29; 18:22; Jer.38:15; Pro.4:8; Job.7:13</R> ( ǁכי אמרתיǁ <M>when</M> I say), 19:28; often in laws, as <R>Exo.21:14, 33, 35, 37; 22:4 , 5 etc., Deu.13:13; 14:24; 15:7, 12; 17:2; 18:6, 21 etc.; </R> %%
+	 sometimes, in particular, to state a principle broadly, after which special cases are introduced by ǁאִםǁ  , as <R>Exo.21:2</R> <M>when</M> ( ǁכִּיǁ  ) thou buyest a Hebrew servant, he shall serve thee six years, after which v 3-5 follow four special cases with ǁאִםǁ  <M>if:</M> so 21:7 ( ǁכיǁ ), v 8-11 ( ǁאםǁ ); v 18 ( ǁכיǁ ), v 19 ( ǁאםǁ ); v 20 ( ǁכיǁ ), v 21 ( ǁאםǁ );  %%
+	 v 22 <G>feminine</G> 28-32; <R>Lev.1:2</R> ( ǁכיǁ ), v 3, 10 ( ǁאםǁ ) 4:2, 3, 13, 27, 32; 13:2 ff. <R>Num.30:3</R> ff. +; though this distinction is not uniformly observed, contrast e.g. <R>Exo.21:5 with Deu.15:16</R>; <R>Num.5:19</R> and v 20.—N.B. with ǁכִּיǁ  = <M>when</M> or <M>if</M>, the subject is often prefixed for distinctness and emphasis: <R>1Ki.8:37</R> ǁרָעָב כִּי־יִהְיֶה בָאָרֶץ דֶּבֶר כִּי יִהְיֶה וג׳ǁ , <R>Isa.28:18; Mic.5:4</R> ǁאַשּׁוּר כִּי־יָבֹא בְאַרְצֵנוּǁ , <R>Psa.62:11; Eze.3:19</R> ( ǁוְאַתָּהǁ ), 14:9, 13; 18:5, 18, 21; 33:6 (compare v 2); and especially in laws of P, as ǁאָדָם כִּי …ǁ <R>Lev.1:2; 13:2</R>, ǁנֶפֶשׁ כִּי …ǁ 2:1; 4:2; 5:1, 4, 15, similiarly 15:2, 16, 19, 25; 22:12, 13, 14 etc., rather differently <R>Num.5:20</R>.  %%
+¬¬¬c.	 <M>when</M> or <M>if</M>, with a concessive force, i.e. <M>though:</M>— %%
+¬¬¬¬¬(a)	 with <G>imperfect</G> <R>Jer.4:30; 14:12</R>; 49:16 ǁכִּי־תַגְבִּיהַּ כַּנֶּשֶׁר קִנֶּ֑ךָǁ <M>though</M> thou make high like the vulture thy nest, I will bring thee down thence, 51:53 <R>Hos.13:15; Zec.8:6; Psa.37:24; 49:19</R> <G>feminine</G> <M>though</M> in his lifetime he bless himself … he shall come, etc., perhaps also <R>Jer.46:23</R> Ew (but Hi Gf Ke <M>for</M>), 50:11 Ew Ke (Hi <M>yea</M>); and strengthened by ǁגַּםǁ  , ǁגַּם כִּיǁ <R>Isa.1:15; Psa.23:4</R> (compare <Bib>Dr : 143)</Bib>;  %%
+¬¬¬¬¬(b)	 with perf. (rare) <R>Mic.7:8</R> ǁכִּי נָפַלְתִּי קָ֑מְתִּיǁ <M>though</M> I have fallen, I rise, <R>Nah.1:10</R> (if the reading is correct), <R>Psa.21:12</R> <Bib>(Hi Ew Now)</Bib>).  %%
+¬¬3.	 <M>Because, since</M> (<Gk>ὅτι</Gk>)—  %%
+¬¬¬a.	 <R>Gen.3:14</R> <M>because</M> thou hast done this, cursed art thou, etc., v 17 18:20 the cry of S. and G.—<M>because</M> it is great … (<G>subject</G> prefixed for emphasis: compare <b>2</b> N.B.) <R>Isa.28:15</R>; in answer to a question, <R>Gen.27:20; Exo.1:19; 18:15; 2Sa.19:43 +</R> . Enunciating the conditions under which a fut. action is conceived as possible (<G>German</G> <M>indem</M>) <R>Lev.22:9; Deu.4:29</R> ǁכי תדרשׁנוǁ , 12:20 v 25, 28; 13:19; 14:24; 16:15; 19:6, 9 +, <R>1Ki.8:35</R> (compare v 33 ǁאֲשֶׁרǁ  ), v 36 ǁכִּי תוֹרֵםǁ , <R>Pro.4:8</R>b.  %%
+¬¬¬b.	 more commonly the causal sentence follows, as <R>Gen.2:3</R> and God blessed the seventh day ǁכִּי בוֹ שָׁבַת וג׳ǁ <M>because</M> on it he rested, etc., 4:25 etc., in which case it may often be rendered <M>for</M>, <R>Gen.2:5, 23; 3:20; 5:24; 6:7</R>; 12, 13 <R>Psa.6:3</R> heal me ǁכִּי נִבְהֲלוּ עֲצָמָ֑יǁ <M>for</M> my bones are vexed, 10:14; 25:16; 27:10 + very often Spec. after verbs expressive of mental emotions, as rejoicing <R>Isa.14:29; Psa.58:11</R>, being angry <R>Gen.31:35; 45:5</R>, fearing 43:18 <R>Psa.49:17 etc. Iron. 1Ki.18:27</R> <M>for</M> he is a god etc. (4 times); <R>Pro.30:4; Job.38:5</R> ǁכִּי תֵדָ֑עǁ <M>for</M> or <M>since</M> thou knowest. With <G>subject</G> prefixed <R>Psa.128:2</R>. Repeated (with anacol.) <R>Isa.49:19</R>.  %%
+¬¬¬c.	 the causal relation expressed by ǁכִּיǁ  is sometimes subtle, especially in poetry, and not apparent without careful study of a passage. Thus sometimes it justifies a statement or description by pointing to a pregnant fact which involves it, as <R>Isa.3:8a Job.6:21</R> (ground of the comparison v 15-20), 14:16 (<M>For</M> …: ground of the wishes expressed v 13-15), 16:22 (ground of v 20 <G>feminine</G>) 30:26 (<M>For</M> …), or by pointing to a general truth which it exemplifies <R>Job.5:6</R> (reason why complaining v 2-5 is foolish), 15:34; 23:14;  %%
+	 sometimes it is <M>explicative</M>, justifying a statement by unfolding the particulars wh. establish or exemplify it <R>2Sa.23:5a Isa.1:30; 5:7; 7:8; 9:4; 10:8-11</R>; 13:10 (development of v 9a), 32:6 <G>feminine</G> (developing the characters of the ǁנָבָלǁ and ǁכִּילַיǁ  , and so explaining why they will no longer be esteemed v 5); <R>Job.11:16</R> ff. (explic. of v 15b), 18:8 ff. (justifying v 7), 22:26 ff. (justifying v 25); elsewhere the cause is expressed indirectly or <G>figurative</G>ly <R>Isa.2:6</R> (reason why invitation v 5 is needed), 5:10 (sterility of the soil the cause of the desolation v 9), 18:5; 28:8 (proof of the intoxication v 7), 31:7 (reason for the exhortation v 6: the certainty that the folly of idolatry will soon be recognized), <R>Job.7:21</R> (for soon it will be too late to pardon), 27:8-10 (Job wishes his enemy the lot of the wicked, <M>because</M> this is so hopeless); or ǁכִּיǁ  relates not to the see: which immed. precedes or follows, but to several, as <R>Isa.7:16</R> <G>feminine</G> (v 17 specially the ground of the people being reduced to simple fare v 15), 21:6 ff. (ground of the statements v1-5), <R>Job.4:5</R> (ground of v 2), 14:7-12 (v 10-12 specially the ground for the appeal in v 6), 23:10-13 (ground why God cannot be found v 8 <G>feminine</G>), <R>Psa.73:21</R> (ground not of v 20, but of general train of thought v 2-14); so also <R>Gen.4:24; Deu.18:14; Isa.12:1; Jer.30:11</R> the reason lies not in the words immed. after ǁכִּיǁ  , but in the second part of the sentence; or, on the other hand, it may state the reason for a partic. word, <R>Isa.28:20</R> (justifying ‘nought but terror’ v 19), <R>Job.23:17</R> (<M>God’s</M> hostility v 16 the cause of his misery, not the calamity as such). Sometimes also ǁכִּיǁ  , in a poetical or rhet. style, gives the reason for a thought not expressed but implied, especially the answer to a question; <R>Isa.28:11</R> (the mockeries of v 10 have a meaning) ‘<M>for</M> with men of strange lips, etc. he will speak unto this people,’ who will retort the mockeries, charged with a new and terrible meaning, upon those who uttered them (v 13);  %%
+	 = (no,) <M>for</M> <R>Isa.28:28</R> (see RVm), <R>Job.22:2</R>b <M>no</M>, he that is wise is profitable to himself, 31:18; 39:14 (see v 13b), <R>Psa.44:24</R> (he cannot do this, v 23) <M>for</M> for thy sake are we killed, etc., 130:4 <M>no</M>, with thee is forgiveness;  %%
+	 = (yes,) <M>for</M> <R>Isa.49:25</R> (see the question v 24), 66:8.  %%
+¬¬¬d.	 ǁכִּי … כִּיǁ <Gk>ἀσυνδέτως</Gk> sometimes introduce the proximate and ultimate cause respectively, <R>Gen.3:19; 26:7; 43:32; 47:20; Exo.23:33</R> <M>for</M> [else] thou wilt serve their gods, <M>for</M> it will be a snare to thee, <R>Isa.2:6; 3:8; 6:5a, b; 10:22f. Job.6:3</R>f.; 8:8, 9; 24:17; 29:11f.; sometimes they introduce two co-ordinate causes (where we should insert <M>and</M>), <R>Exo.23:21, 22; Isa.6:5</R>b, c I am undone, <M>because</M> I am of unclean lips …, <M>because</M> mine eyes have seen GOD of hosts, 15:5 , 6 , 8, 9 <R>Zep.3:8f. Job.15:25, 27; 20:19</R> <G>feminine</G>; 31:11f. But ǁכִּי … וְכִיǁ also occurs, <R>Gen.33:11; Num.5:20 (if), Joe.1:15; Jdg.6:30; 1Sa.19:4; 22:17; 1Ki.2:26; Isa.65:16 +</R> .  %%
+¬¬¬e.	 after a neg. ǁכִּיǁ  <M>for</M> becomes = <M>but</M> (<G>German</G> <M>sondern</M>): <R>Gen.17:15</R> thou shalt not call her name Sarai, ǁכִּי שָׂרָה שְׁמָהּǁ <M>for</M> ( = <M>but</M>) Sarah shall be her name, 24:3f.; 45:8 <R>Exo.1:19; 16:8</R> not against us are your murmurings, ǁכי על־י׳ǁ <M>for</M> (they are) agst. GOD = <M>but</M> agst. GOD , <R>Deu.21:17; 1Sa.6:3</R> ( ǁאַלǁ  ), 27:1 <Bib>( see: Dr)</Bib>, <R>1Ki.21:15; Isa.10:7; 28:27; 29:23; 30:5; Psa.44:8; 118:17 +</R>  often;  %%
+	 so in ǁלא כיǁ <M>nay, for</M> = <M>nay, but</M>, as <R>Gen.18:15</R> ǁלֹא כִּי צָחָֽקְתְּǁ <M>nay</M>, <M>but</M> thou didst laugh, 19:2; 42:12 <R>Jos.5:14; 1Sa.2:16</R> MSS LXX <Bib>( see: Dr)</Bib>, 12:12 <R>2Sa.16:18; 24:24; 1Ki.2:30; 3:22; 11:22; Isa.30:16</R> <M>nay, but</M> we will flee upon horses.  %%
+¬Note.	— ǁכִּיǁ  is sometimes of difficult and uncertain interpretation, and in some of the passages quoted a different explanation is tenable. Authorities especially read the Hebrew differently, when the choice is between <M>for</M> and <M>yea</M>. E.g. <R>Isa.8:23</R> <Bib>Ges Ew : 330 b</Bib> <M>doch</M> (<M>no, but</M>);  %%
+	 Hi Di <M>for</M> (taking v 22 as RVm);  %%
+	 Ch <M>surely:</M> 15:1 Ges Ew Hi Di <M>surely;</M> De <M>for:</M> 39:8 Ges Hi De <M>surely;</M> Di <M>for</M> (explanation of ǁטוֹבǁ ): <R>Eze.11:16</R> Hi Ke Co <M>surely;</M> Ew Sm <M>because</M>.—In <R>Exo.20:25</R> the tense of ǁוַתְּחַלֲלֶהָǁ makes it probably that ǁכִּיǁ  is <M>for</M> <Bib>(Dr : 153)</Bib>. <R>Job.22:29</R> is taken with least violence to usage ( ǁגַּאֲוָהǁ  ) as Hi: <M>When</M> they humble thee, and thou sayest ( = complainest) Pride! he will save, etc. %%
+~
+Summ@Word=k.bg.ab=H3588b+H0518b%%
+	1)= ǁכִּי אםǁ   each part. retaining its independent force, and relating to a <em>different</em> clause:%%
+	a) “that if”%%
+	b) “for if”%%
+		%%
+	2) (About 140 t.) the two particles being closely conjoined, and relating to the <em>same</em> clause—%%
+	a) <em>limiting</em> the prec. clause, “except”%%
+	b) the <em>if</em> being neglected, and treated as pleonastic, so that the clause is no longer a limitation of the preceding clause but a contradiction of it: “but rather”, “but”%%
+	c) after an oath, “surely”%%
+		 %%
+£Full@Word=	@Strong= H3588b+H0518b 	@OS= ǁכִּי אִם־ǁ <כִּי אִם־>  	@Full=  ǁכִּי אִם־ǁ <כִּי אִם־> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 H3588b+[H0518b=]ǁכִּי אִם־ǁ ((the ǁאִםǁ following by makkeph, except <R>Gen.15:4; Num.35:33; Neh.2:2</R>, where ǁכִּי־אִםǁ is read by the Mass., <R>Pro.2:3</R>: <Bib>Fr : 241)</Bib>)—  %%
+¬¬1.	 each particle retaining its independent force, and relating to a <M>different</M> clause:  %%
+¬¬¬a.	 <M>that if</M> <R>Jer.26:15</R>; after an oath ( ǁכִּיǁ  not translated: see ǁכִּיǁ  <b>1 c</b>) <M>if</M> <R>1Sa.14:39; Jer.22:24</R>, <M>surely not</M> ( ǁאִםǁ  <b>1 b 2</b>) <R>2Sa.3:35; 1Sa.25:34</R> ( ǁכִּיǁ  being resumptive of the ǁכִּיǁ  before ǁלוּלֵיǁ : see ǁכִּיǁ  <b>1 c</b>); <R>Exo.22:22</R> (in apod.) <M>indeed if</M> … (see ǁכִּיǁ  <b>1 d</b>).  %%
+¬¬¬b.	 <M>for if</M> <R>Exo.8:17; 9:2; 10:4; Deu.11:20 +</R> , <M>for though</M> <R>Isa.10:22; Jer.37:20; Amo.5:22</R>, <M>but if</M> <R>Jer.7:5</R>.  %%
+¬¬2.	 (About 140 times) the two particles being closely conjoined, and relating to the <M>same</M> clause—  %%
+¬¬¬a.	 <M>limiting</M> the prec. clause, <M1>except</M1> (after a negative, or an oath, or question, the equivalent of a negative)—the most usual term for expressing this idea: followed by verb <R>Gen.32:27</R> I will not let thee go;  %%
+	 ǁכִּי אִם־בֵּרַכְתָּֽנִיǁ literally <M>but</M> ( ǁכִּיǁ  <b>3 e</b> <M>if</M> thou bless me (sc. I will let thee go), i.e., subordinating the second clause to the first, ‘I will not let thee go, <M>except</M> thou bless me;’ <R>Lev.22:6</R> he shall not eat of the holy things ǁכִּי אִם־רָחַץǁ <M>except</M> he have washed his flesh, <R>Isa.65:6; Amo.3:7; Rut.3:18; Lam.5:21</R>f. <Bib>(Ew Näg Ke Che Öt)</Bib>, turn thou us unto thee, etc., <M>unless</M> thou have utterly rejected us, (and) art very wroth with us ( = <M>Or</M> hast thou utterly rejected us? etc. Ew Öt);  %%
+	 followed by a noun, <M>except, but</M>, <R>Gen.28:17</R> this is nothing ǁכִּי אִם־בֵּית הָאֱ׳ǁ <M>but</M> the house of God, 39:9 he withholds from me nothing ǁכִּי אִם־אוֹתָךְǁ <M>except</M> thee, <R>Lev.21:2; Num.14:30</R> (after ǁאִםǁ  ), 26:65 (compare 32:12 ǁבִּלְתִּיǁ ), <R>Jos.14:4; 1Sa.30:17, 22; 2Sa.12:3</R> ǁאֵין כֹּל כִּי אִם־ǁ (so <R>2Ki.4:2), 19:29; 1Ki.17:1</R> (after ǁאִםǁ  ), 22:31 <R>2Ki.5:15; 9:35; 13:7; Jer.22:17; 44:14 +</R> ; after ǁאַלǁ  , <R>2Ch.23:6</R>;  %%
+	 followed by an <G>adverb</G> clause, <R>Gen.42:15; Num.35:33; 2Sa.3:13</R> (but ǁכִּי אִםǁ and ǁלִפְנֵיǁ are mutually exclusive: read probably with LXX ǁכִּי אִם־הֵבֵיאתָǁ );  %%
+	 after an <G>interrogative</G> <R>Isa.42:19</R> who is blind ǁכִּי אִם־עַבְדִּיǁ <M>but</M> my servant? (who is blind in comparison with him?), <R>Deu.10:12; Mic.6:8; Ecc.5:10; 2Ch.2:5</R>.  %%
+¬¬¬b.	 the <M>if</M> being neglected, and treated as pleonastic (compare ǁאִםǁ  <b>1 c</b>), so that the clause is no longer a limitation of the preceding clause but a contradiction of it: <M1>but rather, but</M1> ( = a slightly strengthened ǁכִּיǁ  ), <R>Gen.15:4</R> this man shall not be thy heir: ǁכִּי אִם־אֲשֶׁר וג׳ǁ <M>but</M> one that shall come forth from thy own bowels, he shall be they heir<R> (compare 1Ki.8:19), 32:29</R> thy name shall no more be called Jacob ǁכִּי אִם־יִשְׂרָאֵלǁ <M>but</M> Israel (compare ǁכִּיǁ  alone 17:15), 47:18 we will not hide it from my lord, <M>but</M> the money … is all made over to, etc., <R>Exo.12:9</R> not boiled in water, <M>but</M> roast with fire, <R>Deu.7:5; 12:5; 16:6; Jos.23:8; 1Sa.2:15</R> he will not take of thee boiled flesh ǁכֻּי אִם־חָֽי ׃ǁ <M>but</M> raw, 8:19 ǁלֹא כִּי אִם־מֶלֶךְ יִהְיֶה עָלֵינוּǁ nay, <M>but</M> a king shall be over us (compare ǁכיǁ alone, 10:19; 12:12), 21:5 <R>2Sa.5:6; 1Ki.18:18; 2Ki.10:23</R> ( ǁפֶּןǁ ), <R>Isa.33:21; 55:10, 11; 59:2; Jer.3:10; 7:32; 9:23; 16:15; 20:3; Eze.36:22; 44:10; Amo.8:11; Psa.1:2, 4; Pro.23:17</R> ( ǁאַלǁ  ) +;  %%
+	 with the principal verb repeated (as <R>Gen.15:4; 1Ki.8:19), Lev.21:14; Eze.44:22; Num.10:30; 2Ki.23:23; Jer.39:12</R> Ketiv (Qere om. ǁאִםǁ  ), compare 7:23. Occas. in colloq. language, the neg., it seems, is left to be understood: <R>1Sa.26:10</R> as GOD liveth, (by no means,) ǁכִּי אִםǁ <M>but</M> GOD shall smite him, <R>2Sa.13:33</R> Ketiv (by no means,) <M>but</M> Amnon alone is dead (Qere om. ǁאִםǁ  ). Followed by <G>imperative</G> <R>Isa.65:18; Eze.12:23; Jer.39:12; 2Ch.25:8</R>. Sometimes also, though rarely (and not certainly). ǁכִּי אִםǁ appears to have the force of <M>only</M> even without a previous neg.: <R>Gen.40:14</R> ǁכִּי אִם־זְכַרְתַּנִי אִתְּךָǁ <M>only</M> have (?) me in remembrance with thyself (but read perhaps ǁאַךְǁ  for ǁכִּיǁ  ; see: <Bib>Dr : 119 δ </Bib>; the use of a bare perfect, without ǁלוּǁ  , or even waw <G>consecutive</G>, to express a wish or command is unexampled), <R>Num.24:22</R> ǁכִּי אִם־יִהְיֶה לְבָעֵר קָֽיִן ׃ǁ <M>only, nevertheless</M>, the Kenite shall be for extermination <Bib>(compare Di)</Bib>, <R>Job.42:8 (De Di) </R> ǁכִּי אִם־פָּנָיו אֶשָּׂאǁ . with after an oath ǁכִּי אִםǁ appears to = a strengthened ǁכִּיǁ  (compare ǁבִּלְתִּי אִםǁ , ǁעְר אִםǁ : ǁאִםǁ  <b>1 c</b>), introducing the fact sworn to (see ǁכִּיּǁ <b>1 c.</b>): <R>2Ki.5:20</R> as GOD liveth, ǁכִּי אִם־רַצְתִּיǁ <M>surely</M> I will run (perfect of certitude) after him, etc., <R>Jer.51:14</R> <Bib>(Ges Hi Gf RV)</Bib> <M>surely</M> I will fill thee with men (viz. assailants), etc. (but Ew Ke Ch treat the particles as separate ( ǁכִּיǁ  as ǁכִּיǁ  <b>1 c</b>): though I have filled thee with men—i.e. increased thy population—, yet shall they—the assailants—lift up the shout against thee), <R>2Sa.15:21</R> Ketiv (Qere omits ǁאִםǁ  ); after an assever. particle <R>Rut.3:12</R> Ketiv ǁוְעַתָּה כִּי אָמְנָם כִּי אִם גּוֹאֵל אָנֹכִיǁ and now, yea indeed, <M>surely</M> I am thy kinsman (Qere omits ǁאִםǁ  ); the oath being understood, <R>Jdg.15:7</R> if ye do thus, ǁכִּי אִם־נִקַּמְתִּיǁ <M>surely</M> (Ges <M>hercle</M>) I will avenge myself, <R>1Sa.21:6</R> ǁכִּי אִם־אִשָּׁה עֲצֻרָה לָנוּǁ <M>of a truth</M> women have been kept from us, etc., <R>1Ki.20:6</R> <M>surely</M> tomorrow I will send, etc., <R>Pro.23:18</R> <Bib>( see: De)</Bib> <M>surely</M> there <M>is</M> a reward; perhaps also <R>Job.42:8</R>.  %%
+~
+Summ@Word=k.bg.ac=H3588c+H5921b+H3651b= ǁכִּי עַל כֵּןǁ      “forasmuch as” %%
+£Full@Word=	@Strong= H3588c+H5921b+H3651b= 	@OS= ǁכִּי עַל כֵּןǁ  <כִּי עַל כֵּן>   	@Full=  ǁכִּי עַל כֵּןǁ [H3588c+H5921b+H3651b=] <כִּי עַל כֵּן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 H3588c+H5921b+[H3651b=]ǁכִּי עַל כֵּןǁ  <M>forasmuch as</M>, a peculiar phrase found <R>Gen.18:5; 19:8; 33:10; 38:26; Num.10:31; 14:43; Jdg.6:22; 2Sa.18:20</R> Qere (rightly), <R>Jer.29:28; 38:4</R>—literally <M>for therefore</M>, emphasizing the ground pleonastically <Bib>(Ew : 353 a)</Bib>. The <G>originally</G> force of the phrase is traceable in some of the passages in which it occurs, as <R>Gen.18:5</R> let me fetch a morsel of bread, and comfort your heart;  %%
+	 ǁכִּי־עַל־כֵּן עֲבַרְתֶּם עַל עַבְדְּכֶםǁ <M>for therefore</M> (sc. to partake of such hospitality) are ye come to your servant, <R>Num.14:43</R> the Amalekite and the Canaanite are there, and ye will fall by the sword, ǁכִּי־עַל־כֵּן שַׁבְתֶּםǁ <M>for therefore</M> (to encounter such a fate) have ye turned back from GOD , etc.: but in process of time the distinct sense of its component parts was no doubt gradually obscured, and it thus came to be used conventionally, as a <M>mere</M> particle of causation, even where there was no preceding statement to which ǁעַל כֵּןǁ <M>therefore</M> could be explicitly referred. ǁאֲשֶׁר עַל כֵּןǁ appears to be used similarly (compare ǁאֲשֶׁרǁ  <b>8 c</b>) <R>Job.34:27</R>. †(incl. all refs)%%
+~
+Summ@Word=k.bg.ad= ǁכִּי_IIǁ      v. k.at.aa= ǁכוהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁכִּי_IIǁ  <כִּי_II>   	@Full=  ǁכִּי_IIǁ <כִּי_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁכִּי_IIǁ  , <M>branding</M>, see: sub ǁכוהǁ .  %%
+~
+Summ@Word=k.bg.ae=<H3589=כִּיד=ruin=H:N-M>=[ ǁכִּידǁ     ] «n.[m.]» only , meaning unknown; rd. prob. “his misfortune”%%
+$======== %%
+£Full@Word=	@Strong= H3589=	@OS= ǁכִּידǁ  <כִּיד>   	@Full=  ǁכִּידǁ  <כִּיד> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3589=]ǁכִּידǁ  <G>noun masculine</G> only suffix ǁכִּידוֹǁ <R>Job.21:20</R>, meaning unknown; read probably ǁפִּידוֹǁ <M>his misfortune</M> (as 12:5 etc.) †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 k.bh.aa= ǁכידǁ  (√ of foll.; cf. perh. Ar.  in sense “labour, take pains, strive”, or “struggle” with,  “war”). %%
+£Full@Word=	@Strong=  	@OS= ǁכידǁ  <כיד>   	@Full=  ǁכידǁ <כיד> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁכידǁ ((√ of following; compare perhaps Arabic <Arab>كَادَ</Arab> (<i><Trlit>kāda</Trlit></i>) in sense <M>labour, take pains, strive</M>, or <M>struggle</M> with, <Arab>كَيْدٌ</Arab> (<i><Trlit>kaydun</Trlit></i>) <M>war</M>)). %%
+~
+Summ@Word=k.bh.ab=<H3591=כִּידוֹן=javelin=H:N-M>= ǁכִּידוֹן_Iǁ      «n.[m.]» “dart”, “javelin” %%
+£Full@Word=	@Strong= H3591=  	@OS= ǁכִּידוֹן_Iǁ  <כִּידוֹן_I>   	@Full=  ǁכִּידוֹן_Iǁ  <כִּידוֹן_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3591=]ǁכִּידוֹן_Iǁ   <G>noun masculine</G> <M1>dart, javelin </M1>((Late Hebrew <LAbr>id.</LAbr>))—<G>absolute</G> ǁכ׳ǁ <R>Jos.8:18 + 6 times</R>; ǁכִּידֹןǁ <R>Jer.50:42</R>;  %%
+	 <G>construct</G> ǁכִּידוֹןǁ <R>1Sa.17:6</R>; —<M>dart, javelin</M> (distinct from ǁחֲנִיתǁ  <M>spear, lance</M>, <LAbr>q.v.</LAbr>), ǁ״נטה בַּכּ׳ אשׁר ביד(ך)״ǁ <R>Jos.8:18</R> , compare v 26; ǁרַעַשׁ כ׳ǁ <R>Job.41:21</R> <M>the rushing sound of a dart;</M> ǁבְּחֶרֶב וּבַחֲנִית וּבְכ׳ǁ <R>1Sa.17:45</R> (weapons of Goliath), ǁכ׳ נְחשֶׁת בֵּין כְּתֵפָיוǁ v 6 ( ǁחֲנִיתǁ  in v 7); + ǁחֲנִיתǁ  <R>Job.39:23</R> also; ǁקֶשֶׁת וְכ׳ǁ <R>Jer.6:23; 50:42</R>. †(incl. all refs) %%
+~
+Summ@Word=k.bh.ac=<H3592=כִּידֹן=Chidon=N:N-PR-M>= ǁכִּידֹן_IIǁ      «n.pr.m.»  %%
+£Full@Word=	@Strong= H3592=  	@OS= ǁכִּידֹן_IIǁ  <כִּידֹן_II>   	@Full=  ǁכִּידֹן_IIǁ  <כִּידֹן_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3592=]ǁכִּידֹן_IIǁ   <G>proper name masculine</G> <R>1Ch.13:9</R>, LXX L <Gk>Χεδων</Gk>, A <Gk>Χειλω</Gk>; = ǁנָכוֹןǁ  <R>2Sa.6:6</R> ( LXX <Gk>Νωδαβ</Gk>, A <Gk>Ναχων</Gk>, LXX L <Gk>Ορνα</Gk>). †(incl. all refs) %%
+~
+Summ@Word=k.bh.ad= ǁכִּידוֹדǁ      v. k.an.aa= ǁכדדǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁכִּידוֹדǁ  <כִּידוֹד>   	@Full=  ǁכִּידוֹדǁ  <כִּידוֹד> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכִּידוֹדǁ  see: sub ǁכדדǁ ;  %%
+~
+Summ@Word=k.bh.ae= ǁכִּידוֹרǁ      v. k.ao.aa= ǁכדרǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁכִּידוֹרǁ  <כִּידוֹר>   	@Full=  ǁכִּידוֹרǁ  <כִּידוֹר> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכִּידוֹרǁ  see: sub ǁכדרǁ .  %%
+~
+Summ@Word=k.bh.af=<H3594=כִּיּוּן=Kiyyun=N:N-PR-T>= ǁכִּיּוּןǁ      «n.pr.dei» , prob. = As. , planet <em>Saturn</em>, regarded as god %%
+£Full@Word=	@Strong= H3594=  	@OS= ǁכִּיּוּןǁ  <כִּיּוּן>   	@Full=  ǁכִּיּוּןǁ  <כִּיּוּן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3594=]ǁכִּיּוּןǁ  <G>proper name dei.</G> <R>Amo.5:26</R>, probably = Assyrian <i><Trlit>kaivânu</Trlit></i>, planet <i><Trlit>Saturn</Trlit></i> (Arabic and Persian <Arab>كَيْوَانٌ</Arab> (<i><Trlit>kaywānun</Trlit></i>), Syriac <Syriac>ܟܶܐܘܳܢ</Syriac> (<i><Trlit>kewon</Trlit></i>)), regarded as god;  %%
+	 <G>originally</G> pronunc. ǁכֵּיוָןǁ <Bib>Schr : ad loc., compare Kö : 151</Bib> (pointing ǁכִּיּוּןǁ  intended to suggest √ ǁכוןǁ as something <M>established, firm</M>); <i><Trlit>kaimâ̆nu</Trlit></i> = <i><Trlit>kaiânu</Trlit></i>, according to <Bib>Jen : iii. 502</Bib> who der. from ǁכוןǁ (compare Thes; so <Bib>Zim : 17) ; less likely: Hpt : ii. 266, 281 f.</Bib> reads ǁכַּיָּוָןǁ (for ǁכְּאָמָןǁ ), reading the Babyl. name <i><Trlit>Ka˒âmânu;</Trlit></i> see: also <Bib>M-A : 1892, xi. 86 n. 39</Bib>. †(incl. all refs) %%
+~
+Summ@Word=k.bh.ag= ǁכִּיוֹרǁ      v. k.ax.aa= ǁכור_Iǁ  %%
+$Full@Word=	@Strong=  	@OS= ǁכִּיוֹרǁ  <כִּיוֹר>   	@Full=  ǁכִּיּוֹרǁ <כִּיּוֹר> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכִּיּוֹרǁ , see ǁכור_Iǁ  .  %%
+~
+Summ@Word=k.bh.ah= ǁכִּילַיǁ       ǁכֵּלַיǁ  v. n.dm.aa= ǁנכלǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁכִּילַיǁ  <כִּילַי>   	@Full=  ǁכִּילַיǁ  <כִּילַי> ; ǁכֵּלַיǁ <כֵּלַי> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכִּילַיǁ  , ǁכֵּלַיǁ <R>Isa.32:5, 7</R> see ǁנכלǁ <Bib>(Kö : 118)</Bib>.  %%
+~
+Summ@Word=k.bh.ai=<H3597=כֵּילַפּוֹת=axe=H:N-F>= ǁכֵּילַפּוֹתǁ      «n.[f.]» “axe”— %%
+£Full@Word=	@Strong= H3597=  	@OS= ǁכֵּילַפּוֹתǁ  <כֵּילַפּוֹת>   	@Full=  ǁכֵּילַפּוֹתǁ  <כֵּילַפּוֹת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3597=]ǁכֵּילַפּוֹתǁ  <G>noun feminine</G> <M1>axe </M1>((loan-word (compare <Bib>Frä : 74)</Bib> from Assyrian <i><Trlit>kalappatu</Trlit></i> see: <Bib>Dl : 333)</Bib>)— ǁבְּכַשִּׁיל וְכ׳ יַהֲלֹמ֑וּןǁ <R>Psa.74:6</R> (|| ǁקַרְדֻּמּוֹתǁ v 5). †(incl. all refs) %%
+~
+Summ@Word=k.bh.aj= ǁכִּימָהǁ      v. k.av.aa= ǁכוםǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁכִּימָהǁ  <כִּימָה>   	@Full=  ǁכִּימָהǁ  <כִּימָה> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכִּימָהǁ  see: sub ǁכוםǁ .  %%
+~
+Summ@Word=k.bh.ak=<H3599=כִּיס=purse=H:N-M>= ǁכִּיסǁ      «n.m.» “bag”, “purse” %%
+£Full@Word=	@Strong= H3599=  	@OS= ǁכִּיסǁ  <כִּיס>   	@Full=  ǁכִּיסǁ  <כִּיס> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3599=]ǁכִּיסǁ  <G>noun masculine</G> <R>Pro.1:14</R> <M1>bag, purse </M1>((perhaps kindred with ǁכּוֹםǁ , <LAbr>q.v.</LAbr> Arabic <Arab>كِيسٌ</Arab> (<i><Trlit>kīsun</Trlit></i>) (probably from Persian <Arab>كِيسَهْ</Arab> (<i><Trlit>kīsah</Trlit></i>) <Bib>Lane : 2640)</Bib>; Ethiopic <AbyssinicaSIL>ኪስ</AbyssinicaSIL> (<i><Trlit>kis</Trlit></i>) Late Hebrew ǁכִּיסǁ  ; Aramaic <Aram>כִּיסָא</Aram>, <Syriac>ܟܺܝܣܳܐ</Syriac> (<i><Trlit>kiso</Trlit></i>); Palmyrene ǁמן כיסהǁ <M>from his purse</M> = at his own expense, <Bib>Vog : p. 13 )</Bib>)—<M>bag</M>, in which were carried:  %%
+¬¬¬a.	 weights (see ǁאֶבֶןǁ  <b>5</b>) <R>Deu.25:13; Mic.6:11; Pro.16:11</R>;  %%
+¬¬¬b.	 money, i.e. <M>a purse</M> <R>Isa.46:6; Pro.1:14</R>. †(incl. all refs) %%
+~
+Summ@Word=k.bh.al= ǁכִּיֹּרǁ       ǁכִּירǁ   ǁכִּירַיִםǁ  v. k.ax.aa= ǁכור_Iǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁכִּיֹּרǁ  <כִּיֹּר>   	@Full=  ǁכִּיֹּרǁ  <כִּיֹּר> ; ǁכִּירַיִםǁ <כִּירַיִם> ; ǁכִּירǁ  <כִּיר> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכִּיֹּרǁ  , ǁכִּירǁ  , ǁכִּירַיִםǁ see ǁכור_Iǁ  .  %%
+~
+Summ@Word=k.bh.am= ǁכִּישׁוֹרǁ      v. k.dm.aa= ǁכשׁרǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁכִּישׁוֹרǁ  <כִּישׁוֹר>   	@Full=  ǁכִּישׁוֹרǁ  <כִּישׁוֹר> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכִּישׁוֹרǁ  see: sub ǁכשׁרǁ .  %%
+~
+Summ@Word=k.bh.an= ǁכָּ֫כָהǁ      v. k.ap.aa= ǁכהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁכָּ֫כָהǁ  <כָּכָה>   	@Full=  ǁכָּ֫כָהǁ  <כָּכָה> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכָּ֫כָהǁ  see: sub ǁכהǁ above  %%
+~
+Summ@Word=k.bh.ao= ǁכִּכָּרǁ      v. k.df.aa= ǁכָּרַרǁ %%
+£Full@Word=	@Strong=  	@OS= ǁכִּכָּרǁ  <כִּכָּר>   	@Full=  ǁכִּכָּרǁ  <כִּכָּר> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכִּכָּרǁ  see: sub ǁכררǁ ;  %%
+~
+Summ@Word=k.bh.ap= ǁכֹּלǁ      v. k.bo.aa= ǁכלל_Iǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁכֹּלǁ  <כֹּל>   	@Full=  ǁכֹּלǁ  <כֹּל> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכֹּלǁ  see ǁכלל_Iǁ  .  %%
+$=================== %%
+~
+Summ@Root=		 k.bi.aa=<H3607=כָּלָא=to restrain=H:V>=[ ǁכָּלָאǁ ] «vb.» “shut up”, “restrain”, “withhold”%%
+	@stem=Qal%%
+	1) “shut up”%%
+	2) “restrain”%%
+	3) “withhold”%%
+		%%
+	@stem=Niph. “and the rain from heaven was restrained”%%
+	@stem=Pi. <asp>Inf. cstr</asp>. %%
+£Full@Word=	@Strong= H3607=	@OS= ǁכָּלָאǁ  <כָּלָא>   	@Full=  ǁכָּלָאǁ  <כָּלָא> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3607=]ǁכָּלָאǁ  <G>verb</G><M1> shut up, restrain, withhold </M1>((Late Hebrew <i><LAbr>id.</LAbr>;</i> Aramaic <Aram>כְּלָא</Aram>, <Syriac>ܟܠܴܐ</Syriac> (<i><Trlit>klo</Trlit></i>); Ethiopic <AbyssinicaSIL>ከልአ</AbyssinicaSIL> (<i><Trlit>kal˒a</Trlit></i>) <M>restrain, hinder;</M> Assyrian <i><Trlit>kâiû</Trlit></i>, <i><LAbr>id.</LAbr>;</i> Arabic <Arab>كَلَأَ</Arab> (<i><Trlit>kala˒a</Trlit></i>) <M>protect</M> <Bib>Qor 21:43 compare Ba : 1887, 605 Anm. 4)</Bib>)— %%
+¬Qal 	 <G> Perfect 3rd masculine singular</G> suffix ǁכְּלָאוֹǁ <R>Jer.32:3</R>;  %%
+	 <G>3rd feminine singular</G> ǁכָּֽלְאָהǁ <R>Hag.1:10</R>;  %%
+	 <G>2nd feminine singular</G> suffix ǁכְּלִתִ֫נִיǁ <R>1Sa.25:33</R>;  %%
+	 <G>1st singular</G> ǁכָּלִאתִיǁ <R>Psa.119:101</R>;  %%
+	 <G>3rd p. plural</G> ǁכָּֽלְאוּǁ <R>Hag.1:10</R>, ǁכָּלוּǁ <R>1Sa.6:10</R>;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיִכְלֶהǁ <R>Gen.23:6</R>;  %%
+	 <G>2nd masculine singular</G> ǁתִּכְלָאǁ <R>Psa.40:12</R>;  %%
+	 <G>2nd feminine singular</G> ǁתִּכְלָ֑אִיǁ <R>Isa.43:6</R>;  %%
+	 <G>1st singular</G> ǁאֶכְלָאǁ <R>Psa.40:10</R>;  %%
+	 <G>Imperative</G> suffix ǁכְּלָאֵםǁ <R>Num.11:28</R>;  %%
+	 <G>Infinitive construct</G> ǁלִכְלוֹאǁ <R>Ecc.8:8</R>;  %%
+	 <G>Participle passive</G> ǁכָּלוּאǁ <R>Jer.32:2</R>, ǁכָּלֻאǁ <R>Psa.88:9</R>; (on the metaphorical forms, as if from ǁכלהǁ , see: <Bib>Ges : 75, 21 c Kö : 611)</Bib>;—  %%
+¬¬1.	 <M>shut up</M>, with <G>accusative</G> <R>1Sa.6:10</R> ( + ǁבְǁ <G>of a place</G>), <R>Jer.32:3</R>;  %%
+	 <G>participle passive</G> <R>Jer.32:2</R> ( ǁבְǁ <G>of a place</G>), <G>figurative</G> <R>Psa.88:9</R> (opposite to ǁיצאǁ ).  %%
+¬¬2.	 <M>restrain</M>, with <G>accusative</G> <R>1Sa.25:33</R> ( + ǁמִבּוֹא בְדָמִיםǁ ), <R>Psa.119:101</R> ( + ǁמִכָּל־ǁ ); ǁכְּלָאֵםǁ (sc. ǁמֵהִתְנַבֵּאǁ ) <R>Num.11:28</R>; ǁכ׳ שְׂפָתַיǁ <R>Psa.40:10</R>; ǁכ׳ אֶת־הָרוּחַǁ <R>Ecc.8:8. On Psa.74:11</R> see ǁכלהǁ <b><G>Piel</G> 2.  %%
+¬¬3.	 </b><M>withhold</M>, ǁכ׳ אֶת־קִבְרוֹ מִמְּךָ מִקְּבֹר מֵתֶ֑ךָǁ <R>Gen.23:6 (P) </R>, ǁכ׳ רַחֲמֶיךָ מִמֶּ֑נּיǁ <R>Psa.40:12, Hag.1:10</R>b, probably also see: a (read ǁמָ֑לǁ for MT LXX ǁמִטָּ֑לǁ , We);  %%
+	 <G>absolute</G> ǁאַל־תִּכְלָאִיǁ (sc. exiles) <R>Isa.43:6</R> (|| ǁתְּנִיǁ ).  %%
+¬Niphal 	 <G> Imperfect</G> ǁוַיִּכָּלֵא הַגֶּשֶׁם מִן־הַשָּׁמַיִםǁ <R>Gen.8:2 (J) </R>, <M>and the rain from heaven was restrained</M>, compare ǁוַיִּכָּֽלְאוּ מַיִם רַבִּיםǁ <R>Eze.31:15</R> (in <G>figurative</G>; || ǁמנעǁ ); ǁוַיִּכָּלֵא הָעָם מֵהָבִיאǁ <R>Exo.36:6 (P) </R>.  %%
+¬Piel 	 [<G>Perfect</G> ǁכִּלָּאǁ and] <G>Infinitive construct</G> ǁלְכַלֵּאǁ see ǁכלהǁ <b><G>Piel</G></b> †(incl. all refs) %%
+~
+Summ@Word=k.bi.ab=<H3608=כֶּ֫לֶא=prison=H:N-M>= ǁכֶּ֫לֶאǁ      «n.[m.]» “confinement”, “restraint”, “imprisonment” %%
+£Full@Word=	@Strong= H3608=  	@OS= ǁכֶּ֫לֶאǁ  <כֶּלֶא>   	@Full=  ǁכֶּ֫לֶאǁ  <כֶּלֶא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3608=]ǁכֶּ֫לֶאǁ  <G>noun masculine</G> <M1>confinement, restraint, imprisonment</M1>;  %%
+	—<G>absolute</G> ǁכ׳ǁ <R>1Ki.22:27 + 6 times</R>; suffix ǁכִּלְאוֹǁ <R>2Ki.25:29; Jer.52:33</R>;  %%
+	 <G>plural</G> ǁכְּלָאִיםǁ <R>Isa.42:22</R>; —<M>confinement</M>, in combin. ǁבֵּית (ה)כ׳ǁ (compare Assyrian <i><Trlit>bît kīli</Trlit></i>, <M>prison</M>, <Bib>Dl : 328)</Bib> <R>1Ki.22:27 = 2Ch.18:26, 2Ki.17:4; Jer.37:15, 18; Isa.42:7</R>; ǁבָּֽתֵּי כְלָאִיםǁ v 22 (compare ǁבַּיִתǁ  <b>1(ε.) (2)</b> above; see: also ǁכלואǁ (_)); ǁבִּנְדֵי כִלְאוֹǁ <R>2Ki.25:29 = Jer.52:33</R> <M>garments of imprisonment</M> = prison-garb. †(incl. all refs)%%
+~
+Summ@Word=k.bi.ac=<H3628=כְּלִיא=prison=H:N-M>= ǁכלואǁ      Kt,  ǁכְּלִיאǁ  Qr «n.[m.]» id. k.bi.ab=[ ǁk.bi.abǁ ] %%
+£Full@Word=	@Strong= H3628=  	@OS= ǁכלואǁ  <כלוא>   	@Full=  ǁכלואǁ  <כלוא> ; ǁכְּלִיאǁ <כְּלִיא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3628=]ǁכלואǁ  Qere ǁכְּלִיאǁ Ketiv <G>noun masculine</G> <LAbr>id.</LAbr>;— ǁבֵּית הַכּ׳ǁ <R>Jer.37:4; 52:31</R> (see ǁכֶּלֶאǁ  above) †(incl. all refs) %%
+~
+Summ@Word=k.bi.ad=<H4356=מִכְלָה=fold=H:N-M>= ǁמִכְלָה_Iǁ      «n.[m.]» “enclosure”, “fold” %%
+£Full@Word=	@Strong= H4356=  	@OS= ǁמִכְלָה_Iǁ  <מִכְלָה_I>   	@Full=  ǁמִכְלָה_Iǁ  <מִכְלָה_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4356=]ǁמִכְלָה_Iǁ   (incorrect for ǁמכלאǁ ) <G>noun masculine</G> <M1>enclosure, fold</M1>;— ǁגָּזַר מִמּ׳ צֹאןǁ <R>Hab.3:17</R>;  %%
+	 <G>plural construct</G> ǁלקח מִמִּכְלְאֹת צֹאןǁ <R>Psa.78:70</R> (<G>object</G> David);  %%
+	 <G>plural</G> suffix ǁלקח מִמִּכְלְאֹתֶיךָǁ 50:9 (obj. he-goats).— ǁמִכְלָה_IIǁ   see: sub ǁכלהǁ . †(incl. all refs)%%
+~
+Summ@Word=k.bi.ae=<H3610=כִּלְאַיִם=two=H:N-M>= ǁכִּלְאַיִםǁ      «n.[m.]du.» “two kinds” %%
+£Full@Word=	@Strong= H3610=  	@OS= ǁכִּלְאַיִםǁ  <כִּלְאַיִם>   	@Full=  ǁכִּלְאַיִםǁ  <כִּלְאַיִם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3610=]ǁכִּלְאַיִםǁ  <G>noun masculine dual</G><M1> two kinds </M1>((Arabic <Arab>كِلَانَ</Arab>, <Arab>كِلَا</Arab> (<i><Trlit>kilāna, kilā</Trlit></i>) <M>both;</M> Ethiopic <AbyssinicaSIL>ክልኤ</AbyssinicaSIL> (<i><Trlit>kəl˒e</Trlit></i>) <M>two;</M> perhaps also ǁכלאיǁ <Bib>MI : 23</Bib> <M>both, two</M>, <Bib>Nö : 1889, 61, compare Dr : xcii .; Sm u. So : 1886</Bib> suggest <M>reservoirs;</M> see: also ǁכְּלִיǁ  ))— ǁבְּהֶמְתְּךָ לֹא תַּרְבִּיעַ כ׳ǁ <R>Lev.19:19</R> <M>not cause thy cattle to breed</M> (in) <M>two kinds;</M> ǁשָֽׂדְךָ לֹא תִּזְרַע כ׳ǁ v 19 (H); ǁלֹא תִּזְרַע כַּרְמְךָ כ׳ǁ <R>Deu.22:9</R> (both ǁכִּלְאָ֑יִםǁ ); ǁבֶּגֶד כ׳ǁ <R>Lev.19:19 (H) </R>;—only in law of H and D against mixtures. †(incl. all refs) %%
+~
+Summ@Word=k.bi.af=<H3609=כִּלְאָב=Chileab=N:N-PR-M>= ǁכִּלְאָבǁ      «n.pr.m.» second son of David%%
+$======== %%
+£Full@Word=	@Strong= H3609=  	@OS= ǁכִּלְאָבǁ  <כִּלְאָב>   	@Full=  ǁכִּלְאָבǁ  <כִּלְאָב> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3609=]ǁכִּלְאָבǁ  <G>proper name masculine</G> second son of David, <R>2Sa.3:3</R> = ǁדָּנִיֵּאלǁ  <R>1Ch.3:1</R>, see ǁדָּנִיֵּאלǁ  <b>1.</b> above †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 k.bj.aa= ǁכלבǁ  (√ of foll.; meaning unknown; Thes regards  ǁכֶּלֶבǁ  as onomatop.) %%
+£Full@Word=	@Strong=  	@OS= ǁכלבǁ  <כלב>   	@Full=  ǁכלבǁ <כלב> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁכלבǁ ((√ of foll.; meaning unknown; Thes regards ǁכֶּלֶבǁ  as onomatop.))  %%
+~
+Summ@Word=k.bj.ab=<H3611=כֶּ֫לֶב=dog=H:N-M>= ǁכֶּ֫לֶבǁ      «n.m.» “dog” %%
+£Full@Word=	@Strong= H3611=  	@OS= ǁכֶּ֫לֶבǁ  <כֶּלֶב>   	@Full=  ǁכֶּ֫לֶבǁ  <כֶּלֶב> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3611=]ǁכֶּ֫לֶבǁ  <G>noun masculine</G> <R>1Sa.24:15</R> <M1>dog </M1>((Late Hebrew <i><LAbr>id.</LAbr>;</i> Phenician ǁכלבǁ ; Aramaic <Aram>כַּלְבָּא</Aram>, <Syriac>ܟܰܠܒܳܐ</Syriac> (<i><Trlit>kalbo</Trlit></i>); Arabic <Arab>كَلْبٌ</Arab> (<i><Trlit>kalbun</Trlit></i>); Ethiopic <AbyssinicaSIL>ከልብ</AbyssinicaSIL> (<i><Trlit>kalb</Trlit></i>) Assyrian <i><Trlit>kalbu</Trlit></i> <Bib>Dl : 328)</Bib>)—<G>absolute</G> ǁכ׳ǁ <R>Jdg.7:5 + 16 times,</R> ǁכָּ֑לֶבǁ <R>Psa.59:7, 15</R>;  %%
+	 <G>plural</G> ǁכְּלָבִיםǁ <R>1Ki.14:11 + 12 times</R>;  %%
+	 <G>construct</G> ǁכַּלְבֵיǁ <R>Job.30:1</R>; suffix ǁכְּלָבֶיךָǁ <R>Psa.68:24</R>; —<M>dog:</M>  %%
+¬¬¬a.	 literally <R>1Ki.14:11; 16:4; 21:19 , 23, 24; 22:38; 2Ki.9:10, 36</R> (all of fierce, hungry dogs, devouring dead bodies and licking blood)<R>; compare Jer.15:3</R> and ( ǁלְשׁוֹךָ כְּלָבֶיךָǁ ) <R>Psa.68:24</R>; eating torn flesh, <R>Exo.22:30 (E) </R>, ǁכַּלְבֵי צֹאנִיǁ = <M>my sheep-dogs</M>, only <R>Job.30:1</R> (in both these with implied inferiority); dog-sacrifice was a heathen rite <R>Isa.66:3</R> (<Bib>Di et al. ); see: especially RS : i. 273 (291), 325 (343)</Bib>;  %%
+	 in various <G>simile</G> <R>Jdg.7:5; Pro.26:11, 17; Psa.59:7, 15</R>; in proverbial sayings: ǁלֹא יֶחֱרַץ־כ׳ לִשֹׁנוֹǁ <R>Exo.11:7</R> (see ǁחרץ_Iǁ  ); ǁלְכ׳ חַי הוּא טוֹב מִן־הָאַרְיֵה הַמֵּתǁ <R>Ecc.9:4</R>.  %%
+¬¬¬b.	 applied, <G>figurative</G>, to men, in contempt <R>1Sa.17:43</R>, so of psalmist’s enemies <R>Psa.22:17, 21</R>, or in excessive humility <R>2Ki.8:13</R>; still more emphatically ǁכ׳ מֵתǁ <M>a dead dog</M>, ǁהַכּ׳ הַמֵּתǁ <R>2Sa.9:8; 16:8</R>; also ǁרֹאשׁ כ׳ǁ 3:8; ǁכְּלָבִים אִלְּמִיםǁ <R>Isa.56:10</R> (of misleading prophets), ǁהַכּ׳ עַזֵּי נֶפֶשׁǁ v 11 (<LAbr>id.</LAbr>); ǁכ׳ǁ was name given to male temple-prostitutes <R>Deu.23:19</R> ( see: Dr; compare ǁקָדֵשׁǁ ). †(incl. all refs) %%
+~
+Summ@Word=k.bj.ac=<H3612=כָּלֵב=Caleb=N:N-PR-M>= ǁכָּלֵבǁ      «n.pr.m.» son of  ǁיְפֻנֶּהǁ  %%
+£Full@Word=	@Strong= H3612=  	@OS= ǁכָּלֵבǁ  <כָּלֵב>   	@Full=  ǁכָּלֵבǁ  <כָּלֵב> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3612=]ǁכָּלֵבǁ  <G>proper name masculine</G> ((Nabataean <G>proper noun</G> ǁכלבאǁ <Bib>Eut (Nö) : p. 55</Bib>. ǁכלבוǁ <Bib>Vog : 6; compare also We : Skizzen u. Vorarbeiten iii. 217</Bib>; on ǁכָּלֵבǁ  = <M>dog-clan</M>, see: <Bib>RS : 17, 190 f., 219, 254)</Bib>);  %%
+	—son of ǁיְפֻנֶּהǁ  ( LXX <Gk>Χαλεβ</Gk><M>;</M> compare <Bib>Lag : 78)</Bib>, called ǁהַקְּנִזִּיǁ (see ǁקְנַזǁ  ) in JE, <R>Num.32:12; Jos.14:6, 14, compare 15:17 = Jdg.1:13, Jdg.3:9</R> (where ǁקְנַזǁ  is brother of ǁכ׳ǁ ), also <R>1Ch.4:15</R>; treated as full Judahite only in P <R>Num.13:6</R> ( see: GFM Jud. <G>feminine</G>) the one of the spies who (with Joshua) reported well of Canaan 14:6, 24, 30, 38; also 26:65; 34:19 <R>Deu.1:36; Jos.14:13; 15:13, 14, 16, 18; 21:12 (P = 1Ch.6:41) Jdg.1:12, 14, 15, 20</R> (|| with Jos. 15); = clan of Caleb <R>1Sa.30:14</R> (disting. from Judah). Caleb is called ǁבֶּן־חֶצְרוֹןǁ <R>1Ch.2:18</R>, compare v 19, 42, 46, 48, 49, 50 = ǁכְּלוּבָ֑יǁ  v 9; ǁבְּכָלֵב אֶפְרָתָהǁ <R>1Ch.2:24</R>, read perhaps ǁבָּא כ׳ǁ , so LXX Vulgate , compare Kau (see ǁאֶפְרָתָהǁ  above) †(incl. all refs) %%
+~
+Summ@Word=k.bj.ad=<H3614=כָּלִבִּי=Calebite=N:N-PR-G>= ǁכָּלִבִּיǁ      «adj.gent.»  Qr %%
+£Full@Word=	@Strong= H3614=  	@OS= ǁכָּלִבִּיǁ  <כָּלִבִּי>   	@Full=  ǁכָּלִבִּיǁ  <כָּלִבִּי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3614=]ǁכָּלִבִּיǁ  <G>adjective of a people</G> of ǁכָּלֵבǁ  <R>1Sa.25:3</R> Qere (Ketiv ǁכְּלִבּוֹǁ ). †(incl. all refs) %%
+~
+Summ@Word=k.bj.ae=<H3620=כְּלוּב=Chelub=N:N-PR-M>= ǁכְּלוּבǁ      «n.pr.m.»%%
+	1) a name in Judah%%
+	2) father of one of David’s officers %%
+£Full@Word=	@Strong= H3620=  	@OS= ǁכְּלוּבǁ  <כְּלוּב>   	@Full=  ǁכְּלוּבǁ  <כְּלוּב> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3620=]ǁכְּלוּבǁ  <G>proper name masculine</G>  %%
+¬¬1.	 a name in Judah <R>1Ch.4:11</R>, LXX <Gk>Χαλεβ</Gk> (according to <Bib>We : Centib. 20, 218</Bib> = ǁכָּלֵב בֶּן־חֶזְרוֹןǁ ; read also for ǁכַּרְמִיǁ v 1).  %%
+¬¬2.	 father of one of David’s officers, according to <R>1Ch.27:26</R> ( LXX <Gk>Χοβουδ</Gk>, A <Gk>Χελουβ</Gk>, LXX L <Gk>Χαλουβ</Gk>). †(incl. all refs) %%
+~
+Summ@Word=k.bj.af=<H3621=כְּלוּבָ֑י=Chelubai=N:N-PR-M>= ǁכְּלוּבָ֑יǁ      «n.pr.m.» a son of Hezron of Judah %%
+£Full@Word=	@Strong= H3621=  	@OS= ǁכְּלוּבָ֑יǁ  <כְּלוּבָי>   	@Full=  ǁכְּלוּבָ֑יǁ  <כְּלוּבָי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3621=]ǁכְּלוּבָ֑יǁ  <G>proper name masculine</G> a son of Hezron of Judah, according to <R>1Ch.2:9</R> ( LXX <Gk>Χαβελ</Gk>, A <Gk>Χαλεβ</Gk>, LXX L <Gk>Χαλωβι</Gk>), = ǁכָּלֵבǁ  v 18 etc. (see ǁכָּלֵבǁ  <b>2</b>). †(incl. all refs) %%
+~
+Summ@Word=k.bj.ag=<H3619=כְּלוּב=basket=H:N-M>= ǁכְּלוּבǁ      «n.m.» “basket”, “cage”%%
+$======== %%
+£Full@Word=	@Strong= H3619=  	@OS= ǁכְּלוּבǁ  <כְּלוּב>   	@Full=  ǁכְּלוּבǁ  <כְּלוּב> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3619=]ǁכְּלוּבǁ  <G>noun masculine</G> <R>Jer.5:27</R> <M1>basket, cage </M1>((√ doubtful; Late Hebrew <LAbr>id.</LAbr>, ǁכְּלִיבָהǁ ; Aramaic <Syriac>ܟܽܘܠܒܳܫܳܐ</Syriac> (<i><Trlit>kulbošo</Trlit></i>) in Lexx.; TelAm. <i><Trlit>kilubi</Trlit></i>, <M>bird-net</M>, compare <Bib>Zim : vi. 145, 147)</Bib>)—<G>absolute</G> ǁכִּכְלוּבמָלֵא עוֹףǁ <R>Jer.5:27</R> <M>like a cage full of birds;</M> <G>construct</G> ǁכְּלוּב קַיִץǁ <R>Amo.8:1, 2</R> <M>a basket of summer fruit</M>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 k.bk.aa=<H3615=כָּלָה=to end=H:V>= ǁכָּלָה_Iǁ  «vb.» “be complete”, “at an end”, “finished”, “accomplished”, “spent”%%
+	@stem=Qal%%
+	1) %%
+	a) “be complete”, “at an end”, of a period of time%%
+	b) “be completed”, “finished”, of a work%%
+	c) “be accomplished”, “fulfilled”%%
+	d) be idealy complete, “be determined”, always in a bad sense, “plotted”%%
+			%%
+	2) %%
+	a) “be spent”, “used up” (prop. “come to an end”), of water%%
+	b) “waste away”, “be exhausted”, “fail”%%
+	c) “come to an end”, “vanish” = “perish”, “be destroyed”%%
+			%%
+		%%
+	@stem=Pi.%%
+	1) %%
+	a) “complete”, “bring to an end”, “finish”, a thing, task, work, etc.%%
+	b) “complete” a period of time%%
+	c) “finish” doing a thing%%
+	d) “make an end”, “end”%%
+	e) “accomplish”, “fulfil”, “bring to pass”%%
+	f) “accomplish” in thought, “determine”%%
+			%%
+	2) %%
+	a) “put an end to”, “cause to cease”%%
+	b) “cause to fail”, “exhaust”, “use up”, “spend”%%
+	c) “destroy”, sts. “exterminate”%%
+			%%
+		 %%
+£Full@Word=	@Strong= H3615=  	@OS= ǁכָּלָה_Iǁ  <כָּלָה_I>   	@Full=  ǁכָּלָה_Iǁ  <כָּלָה_I> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3615=]ǁכָּלָה_Iǁ (_) <G>verb</G><b> be complete, at an end, finished, accomplished, spent </b>((Late Hebrew <LAbr>id.</LAbr>, <G>Piel</G>; Phenician ǁכלהǁ ; Assyrian <i><Trlit>kalû</Trlit></i>, <M>put an end to</M>, and <M>cease, vanish</M> <Bib>Dl : 329</Bib>; late Aramaic <Aram>כְּלָא</Aram> <M>cease, perish</M> (not Targum ); %%
+	 on root-meaning <M>enclose</M> compare ǁכלאǁ and <Bib>Ba : 1887, 605)</Bib>)— %%
+¬Qal 	 <G> Perfect</G> ǁכ׳ǁ <R>1Ki.6:38 +</R> ; %%
+	 <G>3rd feminine singular</G> ǁכָּֽלְתָהǁ <R>1Sa.20:7 +</R> ; %%
+	 <G>1st singular</G> ǁכָּלִיתִיǁ <R>Psa.39:11</R>; %%
+	 <G>3rd p. plural</G> ǁכָּלוּǁ <R>Job.19:27 +</R> ; %%
+	 <G>2nd masculine plural</G> ǁכְּלִיתֶםǁ <R>Mal.3:6</R>; ǁוּכְלִיתֶםǁ <G>consecutive</G> <R>Eze.13:14</R>; %%
+	 <G>1st p. plural</G> ǁכָּלִינוּǁ <R>Psa.90:7 , etc.; </R>%%
+	 <G>Imperfect</G> ǁיִכְלֶהǁ <R>Pro.22:8</R>; %%
+	 <G>jussive</G> ǁיִ֫כֶלǁ <R>Job.33:21</R> ( see: <Bib>Dr : 177-173 Ges : 109. 2 b Anm. Da : § 51 R. 5; 64 R. 6)</Bib>;  %%
+	 <G>3rd feminine singular</G> ǁתִּכְלָהǁ  <R>1Ki.17:14</R>; ǁוַתֵּ֫כֶלǁ <R>Exo.39:32 + 2Sa.13:39</R> ( see: below);  %%
+	 <G>3rd masculine plural</G> ǁיִכְלוּǁ <R>Isa.1:28 +</R> , ǁיִכְלָי֑וּןǁ <R>Isa.31:3 , etc.; </R> %%
+	 <G>Infinitive construct</G> ǁכְּלוֹתǁ <R>Rut.2:23 +, etc.; </R>—  %%
+¬¬1.	  %%
+¬¬¬a.	 <M>be complete, at an end</M>, of a period of time <R>Gen.41:53</R> (E; opposite to ǁחלל_IIIǁ  <G>Hiphil</G> <M>begin</M> v 54), <R>Jer.8:20</R> (|| ǁעברǁ ); so of action or event, with emphasis on time <R>Isa.10:25; 24:13; Rut.2:23; 2Ch.29:28</R> (opposite to ǁהֵחֵלǁ v 27), v 34 <R>Dan.12:7</R> (|| ǁקֵץǁ  v 6, 9);—<LAbr> see </LAbr> also <b>2 b</b> below  %%
+¬¬¬b.	 <M>be completed, finished</M>, of a work: temple <R>1Ki.6:38; 1Ch.28:20; 2Ch.8:16</R> (|| ǁשָׁלֵםǁ  ), tabernacle <R>Exo.39:32 (P) </R>.  %%
+¬¬¬c.	 <M>be accomplished, fulfilled</M>, only of purposed wrath, or prediction of GOD , <R>Eze.5:13</R> (|| ǁכַּלּוֹתִיǁ see: b see <b><G>Piel</G></b>), <R>Dan.11:36; 2Ch.36:22 = Ezr.1:1</R>.  %%
+¬¬¬d.	 be ideally complete, <M>be determined</M>, always in bad sense, <M>plotted</M>, <G>subject</G> ǁהָרָעָהǁ : followed by ǁמֵעִםǁ  of agent <R>1Sa.20:7</R>, also v 9 ( + ǁלָבוֹא עַלǁ ), + v 33 (read ǁכָּֽלְתָהǁ , for MT ǁכָּלָה הִיאǁ , LXX We Dr Kit Bu); ǁכ׳ הָרָעָה אֶל־אֲדֹנֵינוּ וְעַל־כָּל־בֵּיתוֹǁ 25:17; followed by ǁמֵאֵתǁ of agent <R>Est.7:7</R> ( + ǁאֵלָיוǁ ).  %%
+¬¬2.	  %%
+¬¬¬a.	 <M>be spent, used up</M> (proposes <M>come to an end</M>), of water <R>Gen.21:15 (E) meal 1Ki.17:14, 16</R>.  %%
+¬¬¬b.	 <M>waste away, be exhausted, fail</M>, literally of fading grass <R>Isa.15:6</R> (|| ǁיָבֵשׁǁ , ǁלֹא היהǁ ), of vintage 32:10 (opposite to ǁבּוֹאǁ  ), of vanishing cloud <R>Job.7:9</R> (in <G>simile</G>, || ǁהלךǁ );  %%
+	 <G>figurative</G> of fleeting days of life v 6 (|| ǁקללǁ ),<R> compare Psa.102:4</R> and ǁכָּלוּ בְיָגוֹן חַיַּיǁ <R>Psa.31:11, Jer.20:18</R>; see: also <b>1 a</b> above;  %%
+	 of flesh <R>Job.33:21</R>, compare of vital strength <R>Psa.71:9</R>, ǁבָּשָׂר וּשְׁאֵרǁ <R>Pro.5:11</R>, ǁכ׳ שְׁאֵרִי וּלְבָבִיǁ <R>Psa.73:26</R>, <G>subject</G> ǁרוּחִיǁ 143:7; once of GOD ’s compassion ǁלֹא־כָלוּ רִחֲמָיוǁ <R>Lam.3:22</R> (|| ǁתמםǁ , on text see VB); especially of eyes exhausted by weeping <R>Lam.2:11</R>, strained by looking (<G>figurative</G>) for relief or refreshment, <M>fail, languish</M> 4:17 <R>Psa.69:4; Job.11:20; 17:5; Jer.14:6</R> (of wild asses); followed by ǁאֶלǁ  <R>Lam.4:17</R>; followed by ǁלְǁ in spiritual sense <R>Psa.119:82, 123</R>; similarly (followed by ǁלִǁ ) of ǁנפשׁǁ exhausted by <M>longing</M> <R>Psa.84:3</R> (|| ǁנכסףǁ ), 119:81, ǁכָּלוּ כִלְיֹתַי בְּחֵקִיǁ <R>Job.19:27</R>; so also <R>2Sa.13:39</R> where read ǁוַתֵּכֶל רוּחַ הַמֶּלֶךְǁ (for MT ǁוַתְּכַל דָּוִד הַמּ׳ǁ ) <M>and the spirit of the king pined</M> to go forth unto Absalom, compare LXX L We Klo Dr Kit Bu. with <M>come to an end, vanish</M> = <M>perish, be destroyed</M>, by GOD ’s judgment <R>Isa.1:28</R> (|| ǁשֶׁבֶרǁ ), 16:4 (|| ǁאָפֵםǁ , ǁתָּמַםǁ  ), 29:20 (|| ǁאָפֵםǁ , ǁנִכְרַתǁ ), 31:3 (|| ǁכשׁלǁ , ǁנפלǁ ), ǁוּבַחֶרֶב וּבָרָעָב יִכְלוּǁ <R>Jer.16:4</R>, compare 44:27 (|| ǁתָּמַםǁ  ), <R>Eze.5:12</R> (|| ǁמוּתǁ  , ǁנָפַלǁ  ), 13:14 <R>Mal.3:6; Psa.37:20</R> (|| ǁאבדǁ ), <R>Job.4:9</R> (|| <LAbr>id.</LAbr>), <R>Psa.71:13</R> (|| ǁבּוֹשׁǁ  ); hyperbol., of severe discipline 39:11; 90:7 (|| ǁנבהלǁ ); of prosperity of a people <R>Isa.21:16</R>; ǁשֵׁבֶט עֶבְרָתוֹ יִכְלֶהǁ <R>Pro.22:8</R> <M>the rod of his wrath perishes</M> (less likely: Ew et al. <M>is accomplished</M>, of God’s wrath).—<R>Dan.12:7</R> read perhaps ǁוְכִכְלוֹת יַד נֹפֵץ עַם קֹדֶשׁǁ <M>and when the power of the shatterer of the holy people should come to an end</M>, so Bev after LXX (for difficult MT ǁוּכְכַלּוֹת נַפֵּץ יַד־עַם־קֹדֶשׁǁ ).  %%
+¬Piel 	 below <G>Perfect</G> ǁכִּלָּהǁ <R>Gen.18:33 +</R> , ǁכִּלָּאǁ <R>Pro.16:30</R> Baer (van d. H. ǁכִּלָּהǁ ), suffix ǁכִּלָּנוּǁ <R>2Sa.21:5</R>, ǁכִּלָּםǁ <R>Lam.2:22</R>;  %%
+	 <G>3rd feminine singular</G> ǁוְכִלְּתָהǁ <G>consecutive</G> <R>Hos.11:6</R>, suffix ǁוְכִ֫לַּתּוּǁ <G>consecutive</G> <R>Zec.5:4</R>;  %%
+	 <G>1st singular</G> ǁכִּלִּיתִיǁ <R>Num.25:11</R>, ǁכִּלֵּיתִיǁ <R>Isa.49:4</R>, ǁוְכִלֵּיתִ֫יǁ <R>Eze.6:12 + 2 times</R>; suffix ǁכִּלִּיתִיםǁ <R>Eze.22:31</R>, ǁוְכִלִּיתִיךָǁ <G>consecutive</G> <R>Exo.33:5</R>;  %%
+	 <G>3rd p. plural</G> ǁכִּלּוּǁ <R>Gen.24:19 +, etc.; </R> %%
+	 <G>Imperfect</G> ǁיְכַלֶּהǁ <R>Isa.10:18</R>; ǁוַיְכַלǁ <R>Gen.2:2</R>;  %%
+	 <G>3rd feminine singular</G> ǁוַתְּכַלǁ <R>Gen.24:19 + 2Sa.13:39</R> (but read ǁוַתֵּכֶלǁ We Dr et al. , and see: <b><G>Qal</G> 2 b</b>);  %%
+	 <G>1st singular</G> ǁאֲכַלֶּהǁ <R>Gen.24:25 + 4 times</R>; ǁוָאֲכַלǁ <R>Eze.43:8</R>; suffix ǁאֲכֶלְךָǁ <R>Exo.33:3</R> <Bib>(Kö : 545)</Bib>;  %%
+	 <G>3rd masculine plural</G> ǁיְכַלּוּǁ <R>Job.36:11 +</R>  21:13 Qere (Ketiv ǁיבלוǁ ; see ǁבלהǁ above), + etc.;  %%
+	 <G>Imperative</G> ǁכַּלֵּהǁ <R>Psa.59:14 +</R>  74:11 (but text doubtful, see: below, <b>2</b>);  %%
+	 <G>masculine plural</G> ǁכַּלּוּǁ <R>Exo.5:13</R>;  %%
+	 <G>Infinitive absolute</G> ǁכַּלֵּהǁ <R>1Sa.3:12 + 5 times</R>;  %%
+	 <G>construct</G> ǁלְכַלֵּאǁ <R>Dan.9:24</R> (metaplastic form), ǁכַּלּוֹתǁ <R>1Sa.2:33 +, etc.; </R> %%
+	 <G>Participle</G> ǁמְכַלֶּהǁ <R>Jer.14:12; Job.9:22</R>;  %%
+	 <G>feminine plural</G> ǁמְכַלּוֹתǁ <R>Lev.26:16</R>;—  %%
+¬¬1.	  %%
+¬¬¬a.	 <M>complete, bring to an end, finish</M> a thing, task, work, etc., with <G>accusative of a thing</G> <R>Exo.5:13, 14</R> ( +<G> infinitive</G>; both J), <R>1Ki.6:9, 14; 7:1; Eze.42:15, Gen.2:6; 6:16; Exo.40:33 (P) , Rut.2:21; 2Ch.31:1; 2Ch.7:11; Ezr.9:1</R>, so ǁלְכַלֵּא הַפֶּשַׁעǁ <R>Dan.9:24</R> <M>to make an end of the transgression</M> (compare VB Bev); <R>Lev.23:22</R> (modified from 19:9 <LAbr>q.v.</LAbr> below);  %%
+	 <G>accusative</G> om. <R>2Ch.31:7</R> (opposite to ǁהֵחֵל לְǁ ), 24:10, 14 <R>Neh.3:34</R>.  %%
+¬¬¬b.	 <M>complete</M> a period of time ǁיָמִיםǁ <R>Eze.4:6, 8</R>;  %%
+	 <M>complete</M> one’s days, enjoy the full measure of human life <R>Job.21:13; 36:11</R>, or <M>bring</M> one’s years <M>to an end</M> <R>Psa.90:9</R>, with added idea of transitoriness.  %%
+¬¬¬c.	 <M>finish</M> doing a thing, usually followed by ǁלǁ <G> infinitive</G> <R>Gen.18:33; 24:15, 19 , 22</R> (all J), 17:22 <R>Exo.31:18; Num.4:15</R> (all P), <R>Amo.7:2; 1Ki.1:41; 2Ch.29:29; Rut.3:3 + 31 timesincl. 2Sa.11:19</R>, where <G>object</G> of infin. precedes it, see: Dr, so <R>Lev.19:9</R> (compare 23:22 above); + <R>1Ch.27:24</R> ( ǁלְǁ <G> infinitive</G> om.; opposite to ǁהֵחֵל לְǁ ), <R>2Ch.29:17</R>; + <R>Dan.12:7</R> (<G>infinitive</G> without ǁלְǁ ; but see <b><G>Qal</G> 2 c</b> near the end);  %%
+	 followed by ǁמִןǁ  <G> infinitive</G>, <R>1Sa.10:13; 2Sa.6:18 = 1Ch.16:2, Exo.34:33; Lev.16:20; Jos.19:51</R> (all P), <R>Eze.43:23</R>.  %%
+¬¬¬d.	 <M>make an end, end</M>, followed by ǁבְּǁ <M>make an end with</M>, finish dealing with <R>2Ch.20:23; Ezr.10:17</R>;  %%
+	 <G>absolute</G>, opposite to ǁהֵחֵלǁ , ǁבַּגָּדוֹל הֵחֵל וּבַקָּטֹן כִּלָּהǁ <R>Gen.44:12 (J) </R> <M>he began with the eldest and with the youngest he ended;</M> so <G>infinitive absolute adverbial</G> ǁהָחֵל וְכַלֵּהǁ <R>1Sa.3:12</R> <M>a beginning and an ending</M>, i.e. doing it thoroughly <Bib>( see: Dr)</Bib>; also ǁעַד־כַּלֵּהǁ = <M>utterly</M> <R>2Ki.13:17, 19</R>, <M>to extremity</M> <R>Ezr.9:14</R> (of GOD ’s anger), ǁעַד־לְכַלֵּהǁ (late) = <M>completely</M> <R>2Ch.24:10</R> (until all had given), 31:1 (until all were destroyed).  %%
+¬¬¬e.	 <M>accomplish, fulfil, bring to pass</M>, a thing <R>Rut.3:18</R>;  %%
+	 with <G>accusative</G> of GOD ’s wrath ( ǁחֲמָתוֹǁ ) <R>Lam.4:11</R>;  %%
+	 so ( ǁחֲמָתִיǁ  , ǁאַפִּיǁ ) + ǁבǁ <G>personal</G> <R>Eze.5:13; 6:12; 7:8; 13:15; 20:8, 21</R>.  %%
+¬¬¬f.	 <M>accomplish</M> in thought, <M>determine</M> (compare <b><G>Qal</G> 1 d</b>) followed by ǁרָעָהǁ  <R>Pro.16:30</R> (|| ǁחשׁבǁ ).  %%
+¬¬2.	  %%
+¬¬¬a.	 <M>put an end to, cause to cease</M> <R>Num.17:25</R> ( + ǁמֵעָלַיǁ ); ǁוַיְכַל־בַּהֶבֶל יְמֵיהֶםǁ <R>Psa.78:33</R> <M>and he consumed</M> (<M>caused to vanish</M>) <M>in vanity their days</M>.  %%
+¬¬¬b.	 <M>cause to fail, exhaust, use up, spend</M>, ǁחִצַּי אֲכַלֶּה־בָּםǁ <R>Deu.32:23</R> <M>my arrows will I exhaust against them;</M> exhaust one’s strength ǁכֹּחַǁ <R>Isa.49:4</R> (|| ǁיָגַעǁ ); the eyes (by weeping; compare <b><G>Qal</G> 2 b</b>) <R>1Sa.2:33; Job.31:16</R>;  %%
+	 of a disease, <M>consume</M> the eyes <R>Lev.26:16 (H) </R>.  %%
+¬¬¬c.	 <M>destroy</M>, sometimes <M>exterminate:</M>  %%
+¬¬¬¬(1)	 men <G>subject</G>, with <G>accusative of person</G> <R>2Sa.21:5; 22:39</R> (|| ǁמחץǁ ), <R>Deu.7:22; 2Ch.8:8; Jer.10:25</R> (|| ǁאכלǁ ), <R>Lam.2:22; Psa.119:87</R>; especially in phrase ǁעַד כַּלּוֹתָםǁ <R>1Sa.15:18</R> (on text see: Dr), <R>2Sa.22:38</R> (|| ǁהשׁמידǁ ) = <R>Psa.18:38, 1Ki.22:11 = 2Ch.18:10</R>;  %%
+¬¬¬¬(2)	 God <G>subject</G>, with <G>accusative of person</G> <R>Jos.24:20 (E) , Isa.10:18</R> (Assyrian host, under <G>figurative</G> of forest); <R>Jer.5:3; Exo.32:10; 33:3, 5 (JE) , Num.16:21; 17:10; 25:11</R> (all P), <R>Lev.26:44 (H) , Eze.20:13; 22:31; 43:8; Job.9:22</R>; ǁעַד כַּלֹּתוֹ אֹתְךָǁ <R>Deu.28:21</R>, ǁעַד כַּלּוֹתִי אוֹתָםǁ <R>Jer.9:15; 49:37</R>;  %%
+	 <G>absolute</G> <R>Psa.59:14</R>; so also (if the reading is correct) 74:11 (see VB; Bi Che ǁבְּקֶרֶב חֵקְךָ תִּכְלָאǁ and thy right hand (why) <M>keepest thou in thy bosom</M>);  %%
+	 <G>accusative</G> + ǁבǁ instr. <R>Jer.14:12</R> (by sword, famine, and pestilence);  %%
+	 sometimes the instrument of GOD ’s judgment becomes grammat. <G>subject</G>;  %%
+	 <G>subject</G> ǁהַחֶרֶבǁ <R>Hos.11:6</R> (<G>object</G> ǁבַּדָּיוǁ , of city; || ǁאכלǁ ), <G>subject</G> ǁעֵגֶלǁ  <R>Isa.27:10</R> (<G>object</G> ǁסְעִפֶֿיהָǁ ; || ǁרָעָהǁ  ), <G>subject</G> flying roll <R>Zec.5:4</R> (<G>object</G> house).  %%
+¬Pual 	 <G> Perfect</G> <G>3rd p. plural</G> ǁכָּלּוּǁ <R>Psa.72:20</R> <M>be finished, ended;</M> <G>Imperfect 3rd masculine plural</G> ǁוַיְכֻלּוּǁ <R>Gen.2:1</R> <M>be completed</M> (P).  %%
+~
+Summ@Word=k.bk.ab=<H3617=כָּלָה=consumption=H:N-F>= ǁכָּלָהǁ      «n.f.» “completion”, “complete destruction”, “consumption”, “annihilation” %%
+£Full@Word=	@Strong= H3617=  	@OS= ǁכָּלָהǁ  <כָּלָה>   	@Full=  ǁכָּלָהǁ  <כָּלָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3617=]ǁכָּלָהǁ  <G>noun feminine</G><b> completion, complete destruction, consumption, annihilation</b>; always this form;—  %%
+¬¬1.	 <M>completion</M>, but only as <G>adverb</G>, and dubious: <M>completely, altogether</M> <R>Gen.18:21</R> (J; read ǁכֻּלָּםǁ Ol Kau Buhl), <R>Exo.11:1</R> (if the reading is correct)  %%
+¬¬2.	 <M>complete destruction, consumption, annihilation:</M>  %%
+¬¬¬a.	 almost always by God, especially ǁעָשָׂה כ׳ǁ <R>Isa.10:23</R> ( + ǁוְנֶחֱרָצָהǁ ), <R>Nah.1:8</R> (2 <G>accusative</G>, if the reading is correct; <Bib>Buhl : 1885, 181</Bib> proposes ǁבְּקָמָיוǁ for ǁמְקוֹמָהּǁ see: <Bib>Id. : HWB 12 Kau : , Text Krit. Erläut. p. 65</Bib>; see: also ǁמָקוֹםǁ  sub ǁקוםǁ ), v 9 <R>Jer.4:27; Neh.9:31</R> (2 <G>accusative</G>);  %%
+	 + ǁאֵתǁ <G>personal</G> = <M>with</M>, pergn. sense, = <M>in dealing with</M> (compare II. ǁאֵתǁ <b>1 d</b>), <R>Zep.1:18</R> ( ǁכ׳ אַךְ נִבְהָלָהǁ ), <R>Jer.5:18; 30:11 = 46:28</R> ( ǁאֹתְךָǁ = ǁאִתְּךָǁ ), <R>Eze.11:13; 20:17</R> ( ǁאוֹתָםǁ = ǁאִתָּםǁ ); + ǁבְּכָל־גּוֹיִםǁ <R>Jer.30:11; 46:28</R>; without ǁעשׂהǁ : ǁכ׳ וְנֶחֱרָצָה שָׁמַעְתִּיǁ <R>Isa.28:22</R>, ǁעַד־כ׳ וְנ׳ǁ <R>Dan.9:27</R> (on both<R> compare Isa.10:23; Zep.1:18</R>);  %%
+	 ǁלְכָלָהǁ <M>for annihilation</M> <R>Eze.13:13</R> (if the reading is correct, see: Co), ǁוְלֹא לְהַשְׁחִית לְכ׳ǁ <R>2Ch.12:12</R>.  %%
+¬¬¬b.	 by men, ǁוְכ׳ אַל־תַּעֲשׂוּǁ <R>Jer.5:10</R>; ǁוְכ׳ בְיָדוֹǁ <R>Dan.11:16</R> <M>and</M> (i.e. <M>with</M>) <M>annihilation in his hand</M>. †(incl. all refs)%%
+~
+Summ@Word=k.bk.ac=<H3616=כָּלֶה=longing=H:A>=[ ǁכָּלֶהǁ     ] «adj.» “failing” with desire, longing, only  %%
+£Full@Word=	@Strong= H3616=	@OS= ǁכָּלֶהǁ  <כָּלֶה>   	@Full=  ǁכָּלֶהǁ  <כָּלֶה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3616=]ǁכָּלֶהǁ  <G>adjective</G><M1> failing</M1> with desire, longing, only <G>feminine plural</G> ǁוְעֵינֶיךָ רֹאוֹת וְכָלוֹת אֲלֵיהֶםǁ <R>Deu.28:32</R> <M>while thine eyes look and fail longingly for them</M> (compare verb ǁכלהǁ <b><G>Qal</G> 2 b</b>, and ǁכִּלָּיוֹןǁ (_)) †(incl. all refs) %%
+~
+Summ@Word=k.bk.ad=<H3622=כְּלוּהוּ=Chelluh=N:N-PR-M>= ǁכלוהיǁ      Kt,  ǁכְּלוּהוּǁ  Qr «n.pr.m.» one of those who had strange wives  %%
+£Full@Word=	@Strong= H3622=  	@OS= ǁכלוהיǁ  <כלוהי>   	@Full=  ǁכלוהיǁ  <כלוהי> ; ǁכְּלוּהוּǁ <כְּלוּהוּ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3622=]ǁכלוהיǁ  Ketiv, ǁכְּלוּהוּǁ Qere <G>proper name masculine</G> ((? √ I. ǁכלהǁ ))—one of those who had strange wives <R>Ezr.10:35</R>, LXX <Gk>Χελκεια</Gk>, A <Gk>Χελια</Gk>, LXX L <Gk>Χελιασουβ</Gk>. †(incl. all refs) %%
+~
+Summ@Word=k.bk.ae=<H3631=כִּלָּיוֹן=failing=H:N-M>= ǁכִּלָּיוֹןǁ      «n.m.» 1. “failing”, “pining”; 2. “annihilation” %%
+£Full@Word=	@Strong= H3631=  	@OS= ǁכִּלָּיוֹןǁ  <כִּלָּיוֹן>   	@Full=  ǁכִּלָּיוֹןǁ  <כִּלָּיוֹן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3631=]ǁכִּלָּיוֹןǁ  <G>noun masculine</G><b> 1. failing, pining; 2. annihilation </b>((on format. compare <Bib>Lag : 200)</Bib>);—  %%
+¬¬1.	 cstr. ǁכִּלְיוֹן עֵינַיִםǁ <R>Deu.28:65</R> <M>failing of eyes</M> (in longing, compare foregoing, and see: Dr).  %%
+¬¬2.	 ǁכִּלָּיוֹן חָרוּץǁ <R>Isa.10:22</R> <M>annihilation, strictly decided.</M> †(incl. all refs) %%
+~
+Summ@Word=k.bk.af=<H3630=כִּלְיוֹן=Chilion=N:N-PR-M>= ǁכִּלְיוֹןǁ      «n.pr.m.» one of Naomi’s sons %%
+£Full@Word=	@Strong= H3630=  	@OS= ǁכִּלְיוֹןǁ  <כִּלְיוֹן>   	@Full=  ǁכִּלְיוֹןǁ  <כִּלְיוֹן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3630=]ǁכִּלְיוֹןǁ  <G>proper name masculine</G> one of Naomi’s sons <R>Rut.1:2, 5; 4:9</R> , LXX <Gk>Κελαιων, Χελαιων, Χελεων</Gk>, LXX L <Gk>Χελλαιων</Gk> ((on <G>etymologically</G> compare Jer.; <LAbr> see </LAbr> <Bib>Lagĕd. 2, 62, 5)</Bib>). †(incl. all refs) %%
+~
+Summ@Word=k.bk.ag=<H4357=מִכְלָה=perfection=H:N-F>=[ ǁמִכְלָה_IIǁ     ] «n.[f.]» “completeness”, “perfection”;—only pl. cstr. intens.  %%
+£Full@Word=	@Strong= H4357=	@OS= ǁמִכְלָה_IIǁ  <מִכְלָה_II>   	@Full=  ǁמִכְלָה_IIǁ  <מִכְלָה_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4357=]ǁמִכְלָה_IIǁ   <G>noun feminine</G> <M1>completenes, perfection</M1>;  %%
+	—only <G>plural construct</G> intens. ǁמִכְלוֹת זָהָבǁ <R>2Ch.4:21</R> <M>perfections of gold</M> = purest gold.— ǁמִכְלָה_Iǁ   see: sub ǁכלאǁ . †(incl. all refs)%%
+~
+Summ@Word=k.bk.ah=<H8502=תִּכְלָה=perfection=H:N-F>= ǁתִּכְלָהǁ      «n.f.» “completeness”, “perfection”;— %%
+£Full@Word=	@Strong= H8502=  	@OS= ǁתִּכְלָהǁ  <תִּכְלָה>   	@Full=  ǁתִּכְלָהǁ  <תִּכְלָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H8502=]ǁתִּכְלָהǁ  <G>noun feminine</G><M1> completeness, perfection</M1>;  %%
+	— ǁלְכָל־ת׳ רָאִיתִי קֵץǁ <R>Psa.119:96</R> <M>to all perfection have I seen an end</M>. †(incl. all refs)%%
+~
+Summ@Word=k.bk.ai=<H8503=תַּכְלִית=limit=H:N-F>= ǁתַּכְלִיתǁ      «n.f.» “end”, “completeness” %%
+£Full@Word=	@Strong= H8503=  	@OS= ǁתַּכְלִיתǁ  <תַּכְלִית>   	@Full=  ǁתַּכְלִיתǁ  <תַּכְלִית> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H8503=]ǁתַּכְלִיתǁ  <G>noun feminine</G><M1> end, completeness</M1>;  %%
+	— ǁת׳ǁ <G>absolute</G> <R>Job.11:7; 28:3</R>;  %%
+	 <G>construct</G> <R>Neh.3:21 + 2 times</R>;—  %%
+¬¬1.	 <M>end</M>, ǁוְעַד־ת׳ בֵּית וגו׳ǁ <R>Neh.3:21</R> <M>even unto the end of the house of</M> Eliashib; ǁעַד־ת׳ אוֹר עִם־חֹשֶׁךְǁ <R>Job.26:10</R> <M>unto the end of</M> ( = boundary betw.) <M>light and darkness;</M> ǁוּלְכָל־ת׳ הוּא חוֹקֵרǁ 28:3 <M>and to every end</M> ( = to the farthest limit) <M>he exploreth;</M> ǁעַד־ת׳ שַׁדַּי תִּמְצָאǁ <R>Job.11:7</R> <M>unto the end of Shadday wilt thou reach</M> (so as to know him fully)?  %%
+¬¬2.	 <M>completeness</M>, as <G>accusative</G> of manner <Bib>(Da : § 70 b)</Bib> ǁת׳ שִׂנְאָה שְׂנֵאתִיםǁ <R>Psa.139:22</R> <M>with completeness of hatred I hate them</M>. †(incl. all refs) %%
+~
+Summ@Word=k.bk.aj=<H3627=כְּלִי=article/utensil=H:N-M>= ǁכְּלִיǁ      «n.m.» “article”, “utensil”, “vessel”%%
+$======== %%
+£Full@Word=	@Strong= H3627=  	@OS= ǁכְּלִיǁ  <כְּלִי>   	@Full=  ǁכְּלִיǁ  <כְּלִי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3627=]ǁכְּלִיǁ (_) <G>noun masculine</G> <R>Hos.8:8</R> <M1>article, utensil, vessel </M1>((Late Hebrew <i><LAbr>id.</LAbr>;</i> according to Thes from ǁכלהǁ = <LAbr>conficere</LAbr>, like Ger. <M>Zeug</M> from <M>zeugen;</M> proposes therefore anything <M>finished, made, produced;</M> according to <Bib>Ba : 1887, 605</Bib> from meaning <M>enclose, contain;</M> he finds <G>plural</G> of ǁכְּלִיǁ  in ǁכלאיǁ <Bib>M-I : 23</Bib> (compare ǁכלאיםǁ )))— ǁכ׳ǁ <G>absolute</G> <R>Jer.18:4 +</R> ; ǁהַכֶּ֑לִיǁ <R>1Sa.17:49; 21:6</R>;  %%
+	 <G>construct</G> ǁכְּלִיǁ  <R>Hos.13:15 +</R> ; suffix ǁכֶּלְיְךָǁ <R>Deu.23:25</R>;  %%
+	 <G>plural</G> ǁכֵּלִיםǁ <R>Exo.22:6 +</R> ;  %%
+	 <G>construct</G> ǁכְּלֵיǁ <R>Gen.24:53 +</R> ; suffix ǁכֵּלַיǁ <R>Gen.31:37 + 2 times</R>; ǁכֵּלֶיךָǁ <R>Gen.27:3; Eze.12:4</R>; ǁכֵּלֵינוּǁ <R>1Sa.9:7</R>; ǁכְּלֵיכֶםǁ <R>Gen.43:11 +</R> ; ǁכְּלֵיהֶםǁ <R>Jos.7:11 +</R> ;—  %%
+¬¬1.	 in gen., <M>article, object</M>, made of any material, <M>thing</M>, especially thing of value ǁכ׳ זָהָבǁ <R>1Sa.6:8, 15</R> (images of mice, etc.), personal or household property <R>Gen.31:37</R> (E; see: b ǁכֹּל כְּלֵי־בֵיתֶ֑ךָǁ ), 45:20 (E), ǁכִּלֵי בֵית־טוֹבִיָּהוּǁ <R>Neh.13:8, Jos.7:11 (JE) </R>, ǁכֶּסֶף אוֹ כֵּלִיםǁ <R>Exo.22:6 (E) </R> <M>money</M> or <M>articles</M> (property), ǁכְּלִי־פָּ֑זǁ <R>Job.28:17</R> (apparently <G>collective</G>);  %%
+	 <M>things carried</M>, <G>plural</G> = <M>stuff, load, baggage</M> (<M>impedimenta</M>) <R>1Sa.17:22</R> , apparently = <M>baggage-train</M> 10:22; 25:13; 30:24 <R>Isa.10:28; (compare Gen.31:37</R> above);  %%
+	 ǁכְּלֵי גוֹלָהǁ <M>things of exile</M>, i.e. the most necessary articles, such as exiles may take, <R>Jer.46:19; Eze.12:3, 4</R>b, 7b, compare v 4a, 7a;  %%
+	 = <M>ornament</M> or <M>jewels</M> <R>Gen.24:53</R> (J ǁכ׳ כֶסֶף וכ׳ זָהָבǁ , probably = ornafnents), ǁכ׳ כסף וכ׳ זהבǁ also <R>Exo.3:22; 11:2; 12:35</R> (all E); <R>Isa.61:10, Exo.35:22; Num.31:50</R>, ǁכְּלֵי מַעֲשֶׂהǁ v 51 (all P), ǁכְּלִי יְקָרǁ <R>Pro.20:15</R> (in <G>figurative</G>), ǁכ׳ תִפְאַרְתֵּךְǁ <R>Eze.16:17, 39; 23:26</R> (all in <G>figurative</G>); ǁכְּלֵי נְחשֶׁתǁ as merchandise <R>Eze.27:13</R>; ǁכֵּלִיםǁ as cargo of ship <R>Jon.1:5</R>; ǁכסף וזהב וּכְלֵי נְחשֶׁת וּבַרְזֶלǁ <R>Jos.6:19, 24</R> (JE; spoil of war); of any household article (on which one sits) <R>Lev.15:4, 6, 22, 23, 26</R> (all P);  %%
+	 of skin <R>Num.31:20</R>, or wood v 20 (P) ǁכְּלִי חֶמְדָּהǁ <R>Nah.2:10</R> <M>precious thing</M>, so <R>Hos.13:15</R> (<G>figurative</G>), <R>Jer.25:34</R> (<G>simile</G>), <R>2Ch.32:27; Dan.11:8</R>, ǁכלי חֲמֻדוֹתǁ <R>2Ch.20:25</R> (apparently = ornaments); also ǁכְּלִי אֵין־חֵפֶץ בּוֹǁ <R>Jer.22:28</R> (<G>figurative</G> of Coniah, || ǁעֶצֶב נִבְזֶה נָפוּץǁ ), <R>Hos.8:8</R> (<G>simile</G><R>; compare Jer.48:38</R> below);  %%
+	 specif. of <M>garments</M> (one’s ‘things’): ǁכְּלִי־גֶבֶרǁ <R>Deu.22:5</R> (|| ǁשִׂמְלַֹת אִשָּׁהǁ ), so ǁכְּלִי־עוֹרǁ <R>Lev.13:49</R> (compare ǁמְלֶאכֶת עוֹרǁ v 48), v 52, 53, 57, 58, 59 (all P).  %%
+¬¬2.	 <M>utensil, implement, apparatus:</M>  %%
+¬¬¬a.	 <M>implement</M> of hunting and (especially) war, = <M>weapon</M> <R>Gen.27:3 (J) , 1Sa.20:40; 21:9</R> ( ǁגַּם חַרְבִּי וְגַם כֵּלַיǁ ), <R>1Ki.11:8 = 2Ch.23:7, 1Ki.11:11; Isa.54:16, 17; Jer.22:7</R>; probably also <R>Num.35:22</R>, ǁכְּלִי בַּרְזֶלǁ v 16, ǁכְּלִי עֵץ־יָדǁ v 18 (all P); ǁכְּלֵי חָמָםǁ <R>Gen.49:5</R> (poem); ǁכְּלִי מַשְׁחֵתוֹǁ <R>Eze.9:1</R>, ǁכ׳ מַפָּצוֹǁ v 2;  %%
+	 <G>figurative</G> of God’s weapons ǁכְּלֵי־מָוֶתǁ <R>Psa.7:14</R> (|| ǁחִצָּיוǁ ); ǁכ׳ זַעְמוֹǁ <R>Isa.13:5; Jer.50:25</R>;  %%
+	 of entire equipment of warrior, <M>armour</M> or <M>armament</M> offensive and defensive <R>1Sa.17:54</R> (compare v 5 ff.), 21:6, 9 (see: <Bib>Dr : 139, 293)</Bib>, 31:9, 10 = <R>1Ch.10:9, 10</R>; hence ( ǁכֵּלָיוǁ ) ǁנשֵֹׁא כֵלִיםǁ <M>armour</M>- or <M>weapon-bearer</M> <R>Jdg.9:54; 1Sa.14:1, 6, 7, 12 , 13 , 14, 17; 16:21; 31:4 , 5, 6 = 1Ch.10:4 , 5, 2Sa.18:15; 23:37 = 1Ch.11:39</R>;  %%
+	 <G>figurative</G> ǁוְכֵלַי כֵּלָיו רָעִיםǁ <R>Isa.32:7</R> <M>and a knave, his weapons</M> (i.e. devices, Che ‘machinations’) <M>are evil;</M> more precisely ǁכְּלֵי מִלְחָמָהǁ <R>Jdg.18:11, 16, 17; 1Sa.8:12; 2Sa.1:27; Deu.1:41; Jer.21:4; 51:20</R> (<G>figurative</G>), <R>Eze.32:27; 1Ch.12:34</R> (van d. H. v 33); ǁכְּלֵי צְבָא מִלְחָמָהǁ <R>1Ch.12:38</R> (van d. H.) v 37); ǁכְּלֵי קְרָבǁ <R>Ecc.9:18</R>; ǁבֵּית כֵּלָיוǁ <R>2Ki.20:13 = Isa.39:2</R> is perhaps <M>armoury;</M> ǁכ׳ǁ <R>Eze.40:42</R> is sacrificial knife.  %%
+¬¬¬b.	 <M>instrument</M> of music ǁכְּלֵי (הַ)שִּׁירǁ <R>Amo.6:5; 1Ch.15:16; 16:42; 2Ch.5:13; 7:6 23:13; 34:12</R>; ǁכְּלֵי דָוִידǁ 29:26, 27, ǁכ׳־שִׁיר דָּוִידǁ <R>Neh.12:36</R>; ǁכְּלִי נֶבֶלǁ <R>Psa.71:22</R>, ǁכ׳ נְבָלִיםǁ <R>1Ch.16:5</R>; ǁכֵּלִיםǁ alone <R>1Ch.23:5, compare Num.31:6</R> (P ǁכְּלֵי הַקֹּדֶשׁǁ );—for ( ǁליהוהǁ ) ǁבִּכְלֵי עֹזǁ <R>2Ch.30:21</R> read ǁבְּכָל־עֹזǁ <Bib>(Kau, compare Be)</Bib>.  %%
+¬¬¬c.	 <M>implement</M> of labour, <M>tool</M> ǁכ׳ בַרְזֶלǁ <R>1Ki.6:7</R>, or of one’s calling, pursuit ǁקַח־לְךָ כְּלִי רֹעֶה אֱוִלִיǁ <R>Zec.11:15</R> (otherwise <R>1Sa.17:40</R>, see: <b>3</b>).  %%
+¬¬¬d.	 <M>equipment</M> of oxen (yoke, etc.) <R>2Sa.24:22; 1Ki.19:21</R>.  %%
+¬¬¬e.	 ǁכְּלֵי רִכְבּוֹǁ <R>1Sa.8:12</R> <M>his chariot-equipments</M>.  %%
+¬¬¬f.	 as gen. term for <M>utensils</M> and <M>furniture</M> of Sol.’s palace <R>1Ki.10:21 = 2Ch.9:20</R>; especially (very often) of tabern. <R>Exo.25:9, 39; 27:3 +</R>  (in Hex always P), and temple <R>1Ki.7:45, 47, 48; 2Ki.12:14 +</R> ; of both palace and temple <R>Jer.27:18, 19, 21</R>; combinations are ǁכְּלֵי הַמִּשְׁכָּןǁ <R>Exo.27:19</R>, ǁכ׳ הַמִּזְבֵּחַǁ 38:3, ǁכ׳ יהוהǁ <R>Isa.52:11</R>, ǁכ׳ בֵית י׳ǁ <R>Jer.27:16; 28:3, 6; Ezr.1:7</R>, ǁכְּלֵי חֶמְדַּת בֵּית י׳ǁ <R>2Ch.36:10</R>, ǁכ׳ בֵית אֱלֹהִיםǁ <R>2Ch.28:24; 36:18; Neh.13:9; Dan.1:2</R>, ǁכ׳ הַמִּקְדָּשׁǁ <R>Neh.10:40</R>; ǁכ׳ הַשָּׁרֵתǁ <R>Num.4:12</R> <M>utensil of ministry</M>, ǁכ׳ עֲבֹדָתָםǁ <R>Num.4:26; 1Ch.9:28; 28:14</R> , ǁכ׳ עֲבוֹדַת בֵּית י׳ǁ <R>1Ch.28:13</R>, ǁכ׳ מִשְׁמֶרֶת מַשָּׂאָםǁ <R>Num.4:32</R>; also ǁכ׳ הַקֹּדֶשׁǁ <R>1Ki.8:4; 1Ch.9:29</R>;  %%
+	 <M>of appliances</M> of idol-worship <R>2Ki.23:4</R>.  %%
+¬¬3.	 less likely: <M>vessel, receptacle</M>, of various materials and for various purposes <R>Gen.43:11 (J) ; 1Sa.9:7; Deu.23:25</R>;  %%
+	 = <M>sack</M> <R>Gen.42:25</R> (E; ǁשַׂקǁ  in || clause, compare ǁאַמְתַּחַתǁ  v 27);  %%
+	 ǁכְּלִי הָרֹעִיםǁ <M>shepherd’s bag</M> or <M>wallet</M> <R>1Sa.17:40</R>, compare v 49; ǁכ׳ חֶרֶשׂǁ <R>Jer.32:14</R> is <M>earthernware receptacle</M> for deed of sale; for liquids <R>1Ki.17:10; 2Ki.4:3 , 4, 6</R> , ǁכ׳ מַשְׁקֶהǁ <R>1Ki.10:21 = 2Ch.9:20</R>, ǁכְּלֵי שַׁמְנָהּǁ <R>Num.4:9</R>, compare v 10; ǁוְלֹא הוּרַק מִכְּלִי אֶל־כֶּ֑לִיǁ <R>Jer.48:11</R> (<G>figurative</G>), compare v 12 (|| ǁנְבָלִיםǁ ); for cooking <R>Lev.6:21</R> ( ǁכ׳ חֶרֶשׂǁ ), v 21 ( ǁכ׳ נְחשֶׁתǁ ); see: also ǁ״(הַ)יּוֹצֵר״ǁ <R>2Sa.17:28; Jer.19:11</R> (<G>simile</G>), <R>Psa.2:9</R> (<G>simile</G>), ǁלַצֹּרֵף כֶּ֑לִיǁ <R>Pro.25:4</R>; ǁכ׳ פָתוּחַǁ <R>Num.19:15</R> <M>an open</M> (<M>uncovered</M>) <M>vessel</M>. ǁכ׳ טָהוֹרǁ <R>Isa.66:20</R> <M>a clean vessel;</M> <G>figurative</G> of Eliakim’s relatives ǁכְּלֵי הַקָּטָ֑ן מִכְּלֵי הָאַגָּנוֹת וְעַד כָּל־כְּלֵי הַנְּבָלִיםǁ <R>Isa.22:24</R> <M>the vessels of smallness</M> <Bib>(Da : § 32, R 5)</Bib>, <M>from the basin-vessels to all the pitcher-vessels</M>.  %%
+¬¬4.	 specif. ǁכְּלֵי־גֹמֶאǁ <R>Isa.18:2</R> <M>vessels</M> (boats) <M>of paper-reed</M>.  %%
+$=================== %%
+~
+Summ@Root=		 k.bl.aa= ǁכלה_IIǁ  (√ of foll.; meaning unknown).  %%
+£Full@Word=	@Strong=  	@OS= ǁכלה_IIǁ  <כלה_II>   	@Full=  ǁכלה_IIǁ <כלה_II> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁכלה_IIǁ  ((√ of foll.; meaning unknown)).  %%
+~
+Summ@Word=k.bl.ab=<H3629=כִּלְיָה=kidney=H:N-F>=[ ǁכִּלְיָהǁ     ] «n.f.» only pl. “kidneys” %%
+£Full@Word=	@Strong= H3629=	@OS= ǁכִּלְיָהǁ  <כִּלְיָה>   	@Full=  ǁכִּלְיָהǁ  <כִּלְיָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3629=]ǁכִּלְיָהǁ  <G>noun feminine</G> only <G>plural</G> <M1>kidneys </M1>((Late Hebrew ǁכִּלְיָהǁ  (<G>plural</G>); Aramaic <Aram>כּוּלְיָא</Aram> or <Aram>כּוֹלְיָא</Aram> (only <G>plural</G>), <Syriac>ܟܽܘܠܢܳܐ</Syriac> (<i><Trlit>kulno</Trlit></i>); Ethiopic <AbyssinicaSIL>ኵሊት</AbyssinicaSIL> (<i><Trlit>kʷəlit</Trlit></i>) LXX <Gk>οἱ νεφροί</Gk>));  %%
+	—<G>absolute plural</G> ǁכְּלָיוֹתǁ <R>Jer.11:20 + 5 times</R>; ǁכְּלָיֹתǁ <R>Exo.29:13 + 13 times</R>;  %%
+	 <G>construct</G> ǁכִּלְיוֹתǁ <R>Deu.32:14; Isa.34:6</R>; suffix ǁכִּלְיוֹתַיǁ <R>Job.16:3 + 2 times</R>; ǁכִּלְיֹתַיǁ <R>Job.19:27</R>; ǁכִּלְיוֹתָ֑יǁ <R>Psa.16:7; Pro.23:16</R>; ǁכִּלְיֹתָ֑יǁ <R>Psa.139:13; Lam.3:13</R>; ǁכִּלְיוֹתֵיהֶםǁ <R>Jer.12:2</R>; —<M>kidneys:</M>  %%
+¬¬1.	 literally, as physical organ,  %%
+¬¬¬a.	 of man, only poetical, as created by GOD <R>Psa.139:13</R>; as the most sensitive and vital part, in metaphorical of man wounded by GOD ’s arrows <R>Job.16:13; Lam.3:13</R>.  %%
+¬¬¬b.	 of sacrifical animals, offered as choice part to GOD <R>Lev.3:4, 10, 15; 4:9; 7:4; 9:10, 19</R>; ǁשְׁתֵּי הַכּ׳ǁ <R>Exo.29:13, 22; Lev.3:4, 10, 15; 4:9; 7:4; 8:16, 25</R> (all P); in <G>figurative</G> of sacrif. Edomites ǁחֵלֶב כִּלְיוֹת אֵילִיםǁ <R>Isa.34:6</R>; transferred to wheat, ǁחֵלֶב כִּלְיוֹת חִטָּהǁ <R>Deu.32:14</R> <M>kidney-fat</M> (i.e. the choicest, richest) <M>of wheat</M>.  %%
+¬¬2.	 <G>figurative</G>, as seat of emotion and affection <R>Job.19:27; Pro.23:16; Psa.16:7; 73:21</R>; ǁקָרוֹב אַתָּה בְּפִיהֶם וְרָחוֹק מִכּ׳ǁ <R>Jer.12:2</R> <M>near art thou in their mouth, and far from their affections;</M> hence, as involving character, the <G>object</G> of God’s examination, always || ǁלֵבǁ  : ǁבֹּחֵן כ׳ וָלֵבǁ <R>Jer.11:20 compare Psa.7:10</R>, ǁחֹקֵר לֵב בֹּחֵן כ׳ǁ <R>Jer.17:10</R>, ǁבֹּחֵן צַדִּיק רֹאֶה כ׳ וָלֵבǁ 20:12, ǁצָרְו֯פָה כ׳ וְלִבִּיǁ <R>Psa.26:2</R>. †(incl. all refs)%%
+~
+Summ@Word=k.bl.ac= ǁכַּלָּהǁ       ǁכְּלוּלָהǁ  v. k.bo.aa= ǁכלל_IIǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁכַּלָּהǁ  <כַּלָּה>   	@Full=  ǁכַּלָּהǁ <כַּלָּה> ; ǁכְּלוּלָהǁ  <כְּלוּלָה> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכַּלָּהǁ , ǁכְּלוּלָהǁ  see ǁכלל_Iǁ  .  %%
+$=================== %%
+~
+Summ@Root=		 k.bm.aa= ǁכלחǁ  (√ of I.  ǁכֶּלַחǁ , mng. dub.; Ar.  is “contract the face, look hard, stern”; ,  “a hard year” (through dearth, etc.)). %%
+£Full@Word=	@Strong=  	@OS= ǁכלחǁ  <כלח>   	@Full=  ǁכלחǁ <כלח> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁכלחǁ ((√ of ǁכֶּלַח_Iǁ   , meaning doubtful; Arabic <Arab>كَلَحَ</Arab> (<i><Trlit>kalaḥa</Trlit></i>) is <M>contract the face, look hard, stern;</M> <Arab>كَلَاحِ</Arab>, <Arab>كُلَاحٌ</Arab> (<i><Trlit>kalāḥi, kulāḥun</Trlit></i>) <M>a hard year</M> (through dearth, etc.))). %%
+~
+Summ@Word=k.bm.ab=<H3624=כֶּ֫לַח=vigor=H:N-M>= ǁכֶּ֫לַח_Iǁ      «n.m.» poss. “firm” or “rugged strength” %%
+£Full@Word=	@Strong= H3624=  	@OS= ǁכֶּ֫לַח_Iǁ  <כֶּלַח_I>   	@Full=  ǁכֶּ֫לַח_Iǁ  <כֶּלַח_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3624=]ǁכֶּ֫לַח_Iǁ   <G>noun masculine</G> possible <M1>firm</M1> or <M1>rugged strength</M1> ( see: √ above), ǁתָּבוֹא בְכ׳ אֱלֵי־קָ֑בֶרǁ <R>Job.5:26</R> <M>thou shalt come in firm strength</M> (with thy body vigorous, powers unimpaired) <M>unto the grave;</M> ǁעָלֵימוֹ אָבַד כָּ֑לַחǁ 30:2 <M>upon whom vigour has perished</M>. †(incl. all refs) %%
+~
+Summ@Word=k.bm.ac=<H3625=כֶּ֫לַח=Calah=N:N-PR-L>=[ ǁכֶּ֫לַח_IIǁ     ],  ǁכָּ֑לַחǁ  «n.pr.loc.» city in Assyria %%
+£Full@Word=	@Strong= H3625=	@OS= ǁכֶּ֫לַח_IIǁ  <כֶּלַח_II>   	@Full=  ǁכֶּ֫לַח_IIǁ  <כֶּלַח_II> ; ǁכָּ֑לַחǁ <כָּלַח> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3625=]ǁכֶּ֫לַח_IIǁ   , ǁכָּ֑לַחǁ <G>proper name of a place</G> city in Assyria <R>Gen.10:11, 12</R> = Assyrian <i><Trlit>Kalḫu</Trlit></i>, <Bib>Schr : ad loc. Dl : 261</Bib>, modern <i><Trlit>Nimrûd</Trlit></i>, at NE. angle of Upper Zab and Tigris ( see: Billerbeck u. Jeremias <Bib>BAS : iii. 1895, 130 ff.)</Bib> †(incl. all refs) %%
+~
+Summ@Word=k.bm.ad=<H3626=כׇּל־חֹזֶה=Col-hozeh=N:N-PR-M>= ǁכָּל־חֹזֶהǁ      «n.pr.m.»%%
+	1) father of one of the builders, Shallun%%
+	2) a name in Judah %%
+£Full@Word=	@Strong= H3626=  	@OS= ǁכָּל־חֹזֶהǁ  <כָּל־חֹזֶה>   	@Full=  ǁכָּל־חֹזֶהǁ  <כָּל־חֹזֶה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3626=]ǁכָּל־חֹזֶהǁ  <G>proper name masculine</G>  %%
+¬¬1.	 father of one of the builders, Shallun <R>Neh.3:15</R>.  %%
+¬¬2.	 a name in Judah <R>Neh.11:5</R> (relation to <b>1</b> unknown). †(incl. all refs) %%
+~
+Summ@Word=k.bm.ae= ǁכְּלִיǁ       ǁכִּלָּיוֹןǁ  v. k.bl.aa= ǁכלה_Iǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁכְּלִיǁ  <כְּלִי>   	@Full=  ǁכְּלִיǁ  <כְּלִי> ; ǁכִּלָּיוֹןǁ  <כִּלָּיוֹן> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכְּלִיǁ  , ǁכִּלָּיוֹןǁ  , etc., see ǁכלה_Iǁ  .  %%
+~
+Summ@Word=k.bm.af= ǁכִּלְיָהǁ      v. k.bl.aa= ǁכלה_IIǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁכִּלְיָהǁ  <כִּלְיָה>   	@Full=  ǁכִּלְיָהǁ  <כִּלְיָה> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁכִּלְיָהǁ  see ǁכלה_Iǁ  .  %%
+~
+Summ@Word=k.bm.ag= ǁכִּלְכֵּלǁ       ǁכֵּלְכֹּלǁ  v. k.au.aa= ǁכולǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁכִּלְכֵּלǁ  <כִּלְכֵּל>   	@Full=  ǁכִּלְכֵּלǁ <כִּלְכֵּל> ; ǁכַּלְכֹּלǁ  <כַּלְכֹּל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁכִּלְכֵּלǁ <G>verb</G>, ǁכַּלְכֹּלǁ  <G>proper name masculine</G> see: sub ǁכולǁ .  %%
+$=================== %%
+~
+Summ@Root=		 k.bn.aa=<H3634=כָּלַל=to perfect=H:V>= ǁכָּלַל_Iǁ  «vb.» “complete”, “perfect” %%
+£Full@Word=	@Strong= H3634=  	@OS= ǁכָּלַל_Iǁ  <כָּלַל_I>   	@Full=  ǁכָּלַל_Iǁ  <כָּלַל_I> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3634=]ǁכָּלַל_Iǁ   <G>verb</G><M1> complete, perfect </M1>((Late Hebrew <M>comprehend, include</M>, <G>Piel</G> <M>complete</M>, ǁכְּלָלǁ  <M>a general rule</M>, ǁבִּכְלָלǁ <M>in general;</M> Biblical Aramaic and Syriac <G>Shaphel</G> ǁשׁכללǁ , <Syriac>ܫܰܟܠܶܠ</Syriac> (<i><Trlit>šaklel</Trlit></i>) <M>complete, finish;</M> Assyrian <i><Trlit>kalâlu</Trlit></i> <num>III.</num> 1. 2. <M>complete;</M> Arabic <Arab>كَلَّ</Arab> (<i><Trlit>kalla</Trlit></i>) is <M>be wearied, fatigued;</M> Aramaic <Aram>כְּלִילָא</Aram>, <Syriac>ܟܠܻܝܠܴܐ</Syriac> (<i><Trlit>klilo</Trlit></i>) is <M>a crown</M>, hence den. ǁאַכְלֵילǁ , <Syriac>ܟܰܠܶܠ</Syriac> (<i><Trlit>kalel</Trlit></i>) <M>to crown;</M> Ethiopic I. 2 <AbyssinicaSIL>ከለለ</AbyssinicaSIL> (<i><Trlit>kallala</Trlit></i>) <M>to crown</M>, <AbyssinicaSIL>አክሊል</AbyssinicaSIL> (<i><Trlit>˒aklil</Trlit></i>) <M>a crown</M>, <AbyssinicaSIL>ተክሊል</AbyssinicaSIL> (<i><Trlit>taklil</Trlit></i>) <M>crowning</M> (of bride), <M>nuptials</M>; compare Arabic <Arab>إِكْلِيلٌ</Arab> (<i><Trlit>˒iklīlun</Trlit></i>) <M>a crown</M> <Bib>(Frä : 62)</Bib>))— %%
+¬Qal 	 <G> Perfect</G> <R>Eze.27:4</R> ǁבֹּנַיִךְ כָּֽלְלוּ יָפְיֵךְǁ thy builders have <M>perfected</M> thy beauty (of Tyre, under <G>figurative</G> of ship), v 11. †(incl. all refs) %%
+~
+Summ@Word=k.bn.ab=<H3605=כֹּל=all=H:N-M>= ǁכֹּלǁ      once  ǁכּוֹלǁ  «n.m.» “the whole”, “all”%%
+	1) with foll. gen. (as usually) “the whole of”, to be rendered, however, often in our idiom, to avoid stiffness, “any” or “every”%%
+	2) Absolutely:%%
+	a) without the art., “all things”, “all”%%
+	b) with the art.  ǁהַכֹּלǁ %%
+	-a) where the sense is limited by the context to things (or persons) just mentioned%%
+	-b) in a wider sense, “all”, whether of all mankind or of all living things, the universe, or of all the circumstances of life (chiefly late)%%
+			%%
+		 %%
+£Full@Word=	@Strong= H3605=  	@OS= ǁכֹּלǁ  <כֹּל>   	@Full=  ǁכֹּלǁ  <כֹּל> ; ǁכּוֹלǁ <כּוֹל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3605=]ǁכֹּלǁ  once ǁכּוֹלǁ (<R>Jer.33:8</R> Ketiv), <G>noun masculine</G><M1> the whole, all </M1>((Moabite, Phenician, <LAbr>id.</LAbr>; Aramaic <Aram>כּוֹל</Aram>, <Syriac>ܟܽܠ</Syriac> (<i><Trlit>kul</Trlit></i>); Arabic <Arab>كُلٌّ</Arab> (<i><Trlit>kullun</Trlit></i>); Sabean ǁכלǁ , compare <Bib>DHM : 36-38;</Bib>. Ethiopic <AbyssinicaSIL>ኵል</AbyssinicaSIL> (<i><Trlit>kʷəll</Trlit></i>) Assyrian <i><Trlit>kullatu</Trlit></i>))—<G>absolute</G> ǁכֹּלǁ  , <G>construct</G> ǁכֹּלǁ  <R>Gen.2:5, 16, 20 +</R>  often, once ǁכֹּל־ǁ <R>Psa.138:2</R> <Bib>( see: Ba)</Bib>, but more usually ǁכָּל־ǁ (with makk.: without it, <R>Psa.35:10; Pro.19:7</R>; <Bib>Kö : 84, 95)</Bib>;  %%
+	 suffix <G>2nd masculine singular</G> in p. ǁכֻּלָּךְǁ <R>Mic.2:12</R>;  %%
+	 <G>2nd feminine singular</G> ǁכֻּלֵּךְǁ <R>Isa.14:29, 31</R>, ǁכֻּלָּךְǁ <R>Isa.22:1; Son.4:7 </R>(perhaps for assonance with accompanying ǁלָךְǁ , ǁבָּךְǁ );  %%
+	 <G>3rd masculine singular</G> ǁכֻּלֹּהǁ <R>2Sa.2:9</R> <Bib>( see: Dr)</Bib> + 17 times (never in Pent.), ǁכֻּלּוֹǁ <R>Gen.25:25 + 16 times</R>;  %%
+	 <G>3rd feminine singular</G> ǁכֻּלָּהּǁ <R>Gen.13:10 + 15 times,</R> ǁכֻּלָּאǁ <R>Eze.36:5</R>; ǁכֻּלָּנוּǁ (16 times); ǁכֻּלְּכֶםǁ (18 times); ǁכֻּלָּםǁ (often), ǁכּוּלָּםǁ <R>Jer.31:34</R>, ǁכֻּלָּ֑הַםǁ <R>2Sa.23:6</R> (and probably <R>Jer.15:10</R> ǁכֻּלְּהֶםǁ );  %%
+	 <G>3rd feminine plural</G> ǁכֻּ֫לָּנָהǁ <R>Gen.42:36; Pro.31:29</R>; ǁכֻּלָּֽהְנָה׃ǁ <R>1Ki.7:37</R>:—<M>the whole</M>,  %%
+¬¬1.	 with following gen. (as usually) <M>the whole of</M>, to be rendered, however, often in our idiom, to avoid stiffiness, <M>all</M> or <M>every:</M>  %%
+¬¬¬a.	 <R>Gen.2:2</R> ǁכָּל־צְבָאָםǁ <M>the whole of</M> their host, v 13 ǁכָּל־אֶרֶץ כּוּשׁǁ <M>the whole of</M> the land of Kush;  %%
+	 ǁכָּל־הַלַּיְלָהǁ <M>the whole of</M> the night;  %%
+	 ǁכָּל־יִשְׂרָאֵלǁ <M>the whole of</M> Israel = <M>all</M> Israel; <R>Deu.4:29</R> ǁבְּכָל־לְבָֽבְךָǁ with <M>the whole of</M> thy heart = with <M>all</M> thy heart;  %%
+	 + very often With a <M>plural</M> noun, usually determined by the <G>article</G> or a genitive: <R>Gen.5:5</R> ǁכל־ימי אדםǁ <M>the whole of</M> ( = <M>all</M>) the days of Adam, 37:35 ǁכל־בניוǁ <M>the whole of</M> ( = <M>all</M>) his sons, <R>Isa.2:2</R> ǁכל־הגויםǁ <M>all</M> the nations; <R>Gen.43:9 +</R>  often ǁכל הימיםǁ = <M>continually</M>. In poetry, however, the noun may remain undetermined, ǁכָּל־יָדַיִםǁ <M>the whole of</M> hands = <M>every</M> hand, <R>Isa.13:7; Jer.48:37; Eze.21:12</R>;  %%
+	 ǁכל־פניםǁ i.e. <M>every</M> face <R>Isa.25:8</R> Joel 2:6; ǁכל שׁלחנותǁ <R>Isa.28:8</R>; ǁכל חוצותǁ 51:20 <R>Lam.2:19</R> et al. Before an <G>infinitive</G> <R>Gen.30:41; Deu.4:7; 1Ki.8:52; 1Ch.23:31</R>. Freq. with sfs., as ǁכֻּלּוֹǁ ( ǁכֻּלֹּהǁ ) <M>the whole of him</M> <R>Gen.25:25; Job.21:23; Son.5:16, </R><M>the whole of it</M> <R>Lev.13:13; Jer.2:21; Nah.2:1; Pro.24:31</R>;  %%
+	 ǁכֻּלָּהּǁ <M>the whole of it</M> <R>Gen.13:10; Exo.19:18; 25:36; Amo.8:8</R>;  %%
+	 ǁכֻּלָּךְǁ <M>all of thee</M> <R>Son.4:7  +</R>  ( see: <LAbr>ad</LAbr> init.);  %%
+	 ǁכֻּלָּנוּǁ <M>the whole of us</M> <R>Gen.42:11; Deu.5:3; Isa.53:6, 6</R>; ǁכֻּלְּכֶםǁ <R>Deu.1:22; 4:4; 1Sa.22:7, 7</R>; ǁכֻּלָּםǁ <R>Gen.11:6; 43:34; Jos.8:24</R> ǁויפלו כֻּלָּםǁ , <R>Jdg.11:6</R> ǁכְּיַד כֻּלָּםǁ , <R>Isa.7:19; 31:3 +</R>  often—Twice, strangely, with hyperbole intensive force, <R>Psa.39:6</R> ǁכָּל־הֶבֶלǁ <M>the whole of</M> vanity are all men (? om. ǁכלǁ , as v 12), 45:14 ǁכָּל־כְּבוּדָּהǁ <M>the whole of</M> gloriousness is the king’s daughter.  %%
+¬¬¬b.	 followed often by a singular, to be understood <M>collectively</M>, whether with or without the <G>article</G>: <R>Gen.1:21</R> ǁאת כל נפשׁ החיהǁ <M>the whole of</M> living souls = every living soul, 2:9 ǁכל עץ נחמד למראהǁ <M>the whole of</M> trees (every kind of tree) pleasant to view, 6:12 + ǁכָּל־בָּשָׂרǁ , 7:14 ǁכל צפור כל כנףǁ <M>all</M> birds of <M>every kind of</M> wing (so <R>Eze.17:23</R>), v 21 ǁכל האדםǁ the whole of mankind (so <R>Num.12:3; 16:29; Jdg.16:17</R> et al. ); poetical ǁכל־אדםǁ <R>Psa.39:6; 64:10 +; 1Sa.14:52</R> ǁכל אישׁ גבור וכל־בן־חילǁ , 17:19, 24 ǁכל אישׁ ישׂראלǁ , 22:2; <R>Isa.9:16</R> ǁכל פהǁ  %%
+¬¬¬c.	 <M>the whole of</M> mouths = every mouth, 15:2; 24:10 ǁכָּל־בַּיִתǁ + often (in 2:12-16 the <G>singular</G> and <G>plural</G> interchange); <R>Psa.7:12 +</R>  ǁבכל־יוםǁ , 10:5 + ǁבכל־עתǁ = at <M>all</M> seasons. So ǁכל־העץǁ <R>Gen.1:29</R>, ǁכל־הבּןǁ <R>Exo.1:22</R> = <M>all</M> the sons, ǁכל־המקוםǁ 20:24 <R>Deu.11:24</R> = <M>all</M> the places, ǁכל־המרכבǁ <R>Lev.15:9, v 26 Deu.4:3</R> ǁכל־האישׁ אשׂרǁ = all the <M>men</M> who …, 15:19 ǁכל־הבכורǁ , <R>Jer.4:29</R> ǁכל־העיר עזובהǁ <M>all</M> the cities (notice the following ǁבָּהֶןǁ );  %%
+	 ǁכל־היוםǁ = <M>all</M> the days (see ǁיוֹםǁ  <b>7 f</b>), etc. In late Hebrew extended to such phrases as ǁבְּכָל־דּוֹר וָדוֹרǁ <R>Psa.45:18; 145:13; Est.9:28</R>; ǁבכל־עיר ועירǁ <R>2Ch.11:12; 28:25; 31:19; Est.8:11, 17; 9:28</R>; <R>2Ch.32:28; Est.2:11; 3:14; 4:3; 8:13, 17; 9:21 , 27, 28</R> , (compare ǁוְǁ <b>1 i</b> <M>b</M>). with the gen. after ǁכלǁ is often a rel. sentence, introduced by ǁאשׁרǁ : <R>Gen.1:31</R> ǁאת כל אשׁר עשׂהǁ <M>the whole</M> of what he had made, 7:22; 13:1 + very often Sometimes, with a <G>preposition</G>, ǁכל אשׁרǁ has the force of <M>wheresoever, whithersoever</M>, as Jos.1:9 ǁבְּכֹל אֲשֶׁר תִּלךְǁ <M>wheresoever</M> thou goest, v 16 ǁאֶל־כָּל־אֲשֶׁרǁ <M>whithersoever</M> (see ǁאֲשֶׁרǁ  <b>4 b</b> (γ.)). Very rarely in such cases is there ellipse of the rel., as <R>Gen.39:4</R> ǁוְכָל־יֶשׁ־לוֹ נָתֶן בְּיָדִיǁ (contrast v 5, 8), <R>Exo.9:4</R> ǁמכל־לבני ישׂראלǁ , <R>Isa.38:16</R> ǁוּלְכָל־בָּהֶן חַיֵּי רוּחִיǁ , <R>Psa.71:18</R> ǁלְכָל־יָבוֹאǁ (74:3, see: <b>2 a</b>) <R>2Ch.32:31</R>; peculiarly also in <Bib>Chr (Dr : 505)</Bib>, <R>1Ch.29:3</R> ǁמִכָּל־הֲכִינוֹתִיǁ , <R>2Ch.30:18</R> <G>feminine</G> <R>Ezr.1:6</R>; compare with ǁכֹּלǁ  (<b>2 a</b>) <R>1Ch.29:11 a 2Ch.30:17; Ezr.1:5</R>.  %%
+¬¬¬d.	 with a <M>suffix</M> two idiomatic uses of ǁכלǁ have to be noticed:  %%
+¬¬¬¬¬(a)	 ǁכלǁ is often made more independent and emphatic by being placed with a suffix <M>after</M> the word which it qualifies, to which it then stands in apposition (compare in Syriac, Arabic, Ethiopic), as <R>2Sa.2:9</R> ǁיִשְׂרָאֵל כֻּלֹּהǁ , <R>Jer.13:19; 48:31; Isa.9:8; 14:29, 31</R> ǁפלשׁת כלךǁ Philistia, <M>all of</M> thee! <R>Mic.2:12; Hab.2:6; Job.34:13; Psa.67:4, 6</R>; especially in Ezek., as 14:5; 29:2 ǁמצדים כֻּלָּהּǁ 32:12, 30;  %%
+	 with change of person (compare the idiom in <R>Isa.22:16; 48:1; 54:1 etc.), 1Ki.22:28 = Mic.1:2</R> ǁשׁמעו עמים כלםǁ Hear, nations, <M>all of</M> them! <R>Mal.3:9</R> ǁהַגּוֹי כֻּלּוֹǁ . So even with ǁכלǁ preceding: <R>Num.16:3</R> ǁכָּל־הָעֵדָה כֻּלָּםǁ , <R>Isa.14:18; Jer.30:16; Eze.11:15</R> ǁכל בית ישׂראל כֻּלֹּהǁ <M>the whole of</M> the house of Israel, <M>the whole of</M> it (so 20:40; 36:10), 35:15; 36:5 <R>Psa.8:8</R> (compare Sabean DHM);  %%
+¬¬¬¬¬(b)	 with the suffix of <G>3rd masculine singular</G>, understood as referring to the <M>mass</M> of things or persons meant, ǁכֻּלֹּהǁ or ǁכֻּלּוֹǁ , literally <M>the whole of it</M>, is equivalent to <M>all of them, every one</M>, <R>Exo.14:7</R> and captains ǁעַל־כֻּלּוֹǁ upon <M>the whole of it</M> (the ǁרֶכֶבǁ  collectively) = <M>all of them</M>, <R>Isa.1:23</R> <M>the whole of</M> it (the people) loveth bribes, 9:16; 15:3 <R>Jer.6:13; 8:6, 10</R>; 20:7 <R>Hab.1:9, 15; Psa.29:9</R> and in his temple ǁכֻּלּוֹ אֹמֵר כָּבוֹדǁ <M>the whole of</M> it ( = every one there) says, Glory! 53:4 (|| 14:3 ǁהַכֹּלǁ ); perhaps <R>Isa.16:7; Jer.48:38; + Pro.19:6</R> Ew Hi ( ǁוְכֻלֹּה רֵעַǁ ): <R>Jer.15:10</R> read ǁכֻּלְּהֶם קִלֲלוּנִיǁ .  %%
+¬¬¬e.	 Hebrew idiom in certain cases affirms, or denies, of an <M>entire</M> class, where Engl. idiom affirms, or denies, of an <M>individual</M> of the class; thus in a compar. or hypoth. sentence ǁכלǁ is = <M>any</M>, and with a neg. = <M>none;</M>  %%
+¬¬¬¬¬(a)	 <R>Gen.3:1</R> the serpent was more subtil ǁמכל חית השׂדהǁ than <M>all</M> beasts of the field (in our idiom: than <M>any</M> beast of the field), <R>Deu.7:7; 1Sa.9:2</R>;  %%
+¬¬¬¬¬(b)	 <R>Lev.4:2</R> a soul when it sins through ignorance ǁמכל מצות י״יǁ in <M>all</M> the commandments of Jehovah ( = in <M>any</M> of the commandments, etc.), 19:23 when ye … plant ǁכל־עץ מאכלǁ = <M>any</M> tree for food, <R>Num.35:22</R> or if he have cast upon him ǁכָּל־כְּלִיǁ = <M>any</M> weapon, <R>1Ki.8:37</R> b;  %%
+	 joined with a <G>participle</G> in a hypoth. sense <Bib>(Dr : 121 n. Ges : 116, 5 R. 5)</Bib>, <R>Gen.4:14</R> ǁכל מצאיǁ <M>all my finders</M> ( = if any one find me), he will slay me, v 15 a <R>Num.21:8</R> ǁכָּל־הַנָּשׁוּךְǁ = <M>whosoever</M> ( = if <M>any one</M>) is bitten, <R>1Sa.2:13</R>;  %%
+¬¬¬¬¬(c)	 with a neg., <R>Gen.2:5</R> <M>all</M> plants of the field ǁטֶרֶם יִהְיֶהǁ were not as yet = no plant of the field as yet was, 4:15 b ǁלבלתי הכות־אתו כל־מצאוǁ for the not-smiting him of all finding him = that none finding him should smite him, <R>Exo.10:15</R> ǁולא־נותר כל ירקǁ = and no green things were left, 12:16 ǁכל־מלאכה לא יעשׂהǁ <M>all</M> work shall not be done = no work shall be done, <R>Deu.28:14; Jdg.13:4</R> ǁאַל־תֹּאכְלִי כָּל־טָמֵאǁ eat not of <M>all that is</M> unclean, 19:19 ǁאֵין מַחְסוֹר כָּל־דָּבָרǁ there is no lack of <M>all things</M> i.e. of <M>any thing</M>, <R>Psa.143:2</R> ǁכי לא־יצדק לפניך כל־חיǁ , + very often (so <Gk>οὐ πᾶς</Gk>, as a Hebraism, in the N.T., e.g. <R>Mar.13:20 </R><Gk>οὐκ ἂν ἐσώθη πᾶσα σάρξ</Gk>, <R>Luk.1:37 </R><Gk>οὐκ ἀδυνατήσει</Gk> … <Gk>πᾶν ῥῆμα</Gk>, as <R>Jer.32:17</R> ǁלֹא־יִּפָּלֵא מִמְּךָ כּל־דָּבָרǁ , Gal 2:16 <Gk>οὐ δικαιωθήσεται</Gk> … <Gk>πᾶσα σάρξ</Gk>, etc.) Usually, in such cases, ǁכלǁ (or its gen.) is without the <G>article</G>, being left purposely <G>indefinite</G>: in <R>Psa.49:18</R> (<b>2 b</b> <M>a</M>) ǁהַכֹּלǁ is emphasis (In <R>Num.23:13</R> ǁוְכֻלּוֹ לֹא תִרְאֶהǁ the context shews that ǁכֹּלǁ  is opposite to to a part).  %%
+¬¬¬f.	 very anomalously, severed from its gen., <R>2Sa.1:9</R> ǁנַפְשִׁי בִי כִּי־כָל־עוֹדǁ , <R>Job.27:3</R> ǁכִּי־כָל־עוֹד נִשְׁמָתִי בִיǁ , <R>Hos.14:3</R> (if the reading is correct) ǁכָּל־תִּשָּׂא עָוֹןǁ . On <R>Ecc.5:15</R> ǁכָּל־עֻמַּת־שֶׁ׳ǁ see ǁעֻמָּהǁ .  %%
+¬Note.	— When the gen. after ǁכלǁ is a noun feminine or <G>plural</G>, the pred. usually agrees with this (as being the really important idea), e.g. <R>Gen.5:5</R> ǁויהיו כל ימי אדםǁ , <R>Num.14:1</R> ǁוַתִּשָּׂא כָל־הָעֵדָהǁ , <R>Nah.3:1; Psa.150:6</R> ǁכֹּל הַנְּשָׁמָה תְּהַלֵּלǁ ; exceptions being very rare, <R>Isa.64:10 b Pro.16:2</R> <Bib>(Ges : 141. 1 R. 2)</Bib>.  %%
+¬¬2.	 Absolutely:  %%
+¬¬¬a.	 without the <G>article</G>, <M>all things, all</M> (mostly neuter, but sometimes <G>masculine</G>), the sense in which ‘all’ is to be taken being gathered from the context, <R>Gen.9:3</R> ǁנתתי לכם את כֹּלǁ , 16:12 ǁוְיַד כֹּל בּוֹǁ , 20:16 ǁואת כֹּל ונוכחתǁ , 33:11 ǁוכי ישׁ לי כֹלǁ , <R>Num.8:16</R> ǁבכור כֹּל מבני ישׂראלǁ , 11:6 ǁאֵין כֹּלǁ <M>nought of all things!</M> = <M>there is nothing</M> (so <R>2Sa.12:3; Pro.13:7, compare 2Ki.4:2), 13:2</R> ǁכֹּל נשׂיא בהםǁ <R> (compare 2Sa.23:39; 1Ch.3:9</R>: usually so ǁהַכֹּלǁ ), <R>Deu.28:47</R> ǁמֵרֹב כֹּלǁ , v 48, 37 ǁבְּחֹסֶר כֹּלǁ <R> (compare Jer.44:18), Isa.30:5</R> ǁכֹּל הֹבִאישׁǁ <M>all</M> exhibit shame, 44:24 ǁי׳ עשֶֹׁה־כֹּלǁ , <R>Jer.44:12</R> ǁוְתַמּוּ כֹלּǁ (unusual), <R>Zep.1:2; Psa.8:7; 74:3</R> (read ǁכֹּל הֵרַעǁ ), 145:15 ǁעיני כֹלǁ , <R>Pro.16:4; 26:10; 28:5; Job.13:1</R> ǁהן כֹּל ראתה עיניǁ , 42:2 <R>1Ch.29:11 b 2Ch.32:22</R> (<G>masculine</G>), <R>Dan.11:37</R> ( see: also <b>1 c</b> <M>end</M>); ǁמִכֹּלǁ <R>Gen.6:19, 20</R> b ǁשְׁנַיִם מִכֹּלּǁ , 14:20; 27:33 <R>Jer.17:9</R> ǁעקוב הלב מִכֹּלǁ , <R>Dan.11:2</R> (<G>masculine</G>) After a neg. = <M>anything</M>, <R>Deu.4:25</R> ǁתְּמוּנַת כֹּלǁ the likeness of <M>anything</M>, 8:9; 28:55 <R>Pro.30:30</R>. In the gen. also, very rarely, to express the idea of <M>all</M> as comprehensively as possible: <R>Eze.44:30</R> ǁכָּל־בִּכּוּרֵי כֹל וְכָל־תְּרוּמַת כֹּלǁ ; <R>Psa.119:128</R> (if the reading is correct) ǁכָּל־פִּקּוּדֵי כֹלǁ all the statutes <M>about everything</M>.  %%
+¬¬¬b.	 with <G>article</G> ǁהַכֹּלǁ :  %%
+¬¬¬¬¬(a)	 where the sense is limited by the context to things (or persons) just mentioned, <R>Exo.29:24</R> ǁושׂמת הַכֹּל ביד אהרןǁ , <R>Lev.1:9</R> ǁוהקטיר הכהן את הַכֹּלּǁ , v 13; 8:27 <R>Deu.2:36</R> ǁאת הַכֹּל נתן י׳ לפנינוǁ , <R>Jos.11:19 (compare 2Sa.19:31; 1Ki.14:26 = 2Ch.12:9), 21:43</R> ǁהַכֹּל בָּאǁ (compare 23:14), <R>1Sa.30:19</R> ǁהַכֹּל השׁיב דודǁ , <R>2Sa.17:3</R> (corrupt: see: LXX Dr), 24:23 (<R>1Ch.21:23), 1Ki.6:18</R> ǁהַכֹּל ארזǁ <R> (compare 7:33 2Ki.25:17 = Jer.52:22), 2Ki.24:16</R> ǁהַכֹּל גבוריםǁ , <R>Isa.65:8</R> ǁלבלתי השׁחית הַכֹּלǁ , <R>Psa.14:3</R>; or implied, <R>Gen.16:12</R> ǁיָדוֹ בַכֹּלǁ , 24:1 ǁברך את אברהם בַּכֹּלǁ , <R>2Sa.23:5</R> (poetical) ǁעֲרֻכָה בַכֹּלǁ , is 29:11 (peculiarly) ǁחָזוּת הַכֹּלǁ the vision <M>of the whole</M>, <R>Jer.13:7, 10</R> ǁלא יצלח לַכֹּלǁ , <R>Eze.7:14</R> ǁוְהָכִין הַכֹּלǁ (but Co ǁוְהָכִינוּ הָכֵןǁ ), <R>Psa.49:18</R> ǁלא במותו יקח הַכֹּלǁ : more freq. later, viz. <R>1Ch.7:5</R> (as regards <M>all</M>), 28:19; 29:19 <R>2Ch.28:6; 29:28; 31:5; 35:7; 36:17, 18; Ezr.1:11; 2:42; 8:34, 35; 10:17</R> ( ǁוַיְכַלּוּ בַכֹּלǁ : see: BeRy), <R>Ecc.5:8</R> ( ǁבַּכֹּלǁ , apparently = <M>in all respects</M>), 10:19; 12:13.  %%
+¬¬¬¬¬(b)	 in a wider sense, <M>all</M>, whether of all mankind or of all living things, the universe (<Gk>τὸ πᾶν</Gk>), or of all the circumstances of life (chiefly late), <R>Jer.10:16 = 51:19</R> ǁכי יוצר הַכֹּל הואǁ , <R>Psa.103:19 (compare 1Ch.29:12), 119:91</R> ǁהַכֹּל עֲבָדֶיךָǁ , 145:9 ǁטוֹב י׳ לַכֹּלǁ , <R>1Ch.29:12, 14, 16; Dan.11:2</R>, and especially in Ec., as 1:2, 14; 2:11, 17; 3:19; 12:8 ǁהַכֹּל הֶבֶלǁ , 2:16 ǁהכל נשׁכחǁ , 3:1 ǁלַכֹּל זְמָןǁ , v 11, 19, 20; 6:6; 7:15; 9:1, 2, 2, 3; 10:3, 19; 11:5. ǁכַּכֹּלǁ , <R>Job.24:24</R> (if the reading is correct) ǁכַּכֹּל יִקָּֽפְצוּןǁ like <M>all</M> men (i.e. like men in general). %%
+~
+Summ@Word=k.bn.ac=<H3632=כָּלִיל=entire=H:A>= ǁכָּלִילǁ      «adj.» and «subst.» “entire”, “whole”, “holocaust” %%
+£Full@Word=	@Strong= H3632=  	@OS= ǁכָּלִילǁ  <כָּלִיל>   	@Full=  ǁכָּלִילǁ  <כָּלִיל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3632=]ǁכָּלִילǁ  <G>adjective</G> and <G>substrantive</G><M1> entire, whole, holocaust</M1>, <G>construct</G> ǁכְּלִילǁ , feminine construction ǁכְּלִילַתǁ :—<b>  %%
+¬¬1.	 <G>adjective</G></b> <R>Eze.16:14</R> (of Jerusalem) the report ǁבְּיָפְיֵךְ כִּי כָּלִיל הוּאǁ , 28:12 ǁכְּלִיל יֹֽפִי׃ǁ (of the king of Tyre) <M>entire, perfect</M> in beauty; 27:3 ǁאֲנִי כְּלִילַת יֹֽפִי׃ǁ (of Tyre), <R>Lam.2:15</R> (of Jerusalem) ǁהֲזֹאת הָעִיר שֶׁיֹּאמְרוּ כְּלִילַת יֹפִיǁ .<b>  %%
+¬¬2.	 <G>substrantive</G>  %%
+¬¬¬a.	 <M>entirety, whole</M>, <R>Exo.28:31</R> thou shalt make the robe of the ephod ǁכְּלִיל תְּכֵלֶתǁ a <M>whole</M> of purple (i.e. wholly purple); so 39:22; <R>Num.4:6</R> ǁבֶּגֶד כְּלִיל תְּכֵלֶתǁ ; <R>Jdg.20:40</R> ǁוהנה עלה כְּלִיל־הָעִיר השׁמימהǁ the <M>whole</M> of the city (perhaps with allusion to meaning <b>b</b>);  %%
+	 as <G>adverb accusative</G>, <R>Isa.2:18</R> ǁוְהָאֱלִילִים כָּלִיל יַחֲלֹףǁ will pass away <M>in entirety, wholly</M>.  %%
+¬¬¬b.	 as a sacrif. term, <M>entire-</M> or <M>whole</M>-offering, <M>holocaust</M>, of a sacrifice consumed <M>wholly</M> on the altar ((compare Phenician ǁכללǁ <Bib>CIS : I, i, 165, 167; RS : Rel. Sem. 237)</Bib>), usually a descriptive syn. of ǁעוֹלָהǁ : <R>Deu.33:10</R> ǁיָשִׂימוּ קְטוֹרָה בְּאַפֶּ֔ךָ וְכָלִיל עַל מִזְבְּחֶֽךָ׃ǁ , <R>Psa.51:21</R> ǁאז תחפץ זבחי צדק עוֹלָה וְכָלִילǁ , in app. <R>1Sa.7:9</R> ǁויעלה עוֹלָה כָּלִיל ליהוהǁ ; of the priests’ ǁמִנְחָהǁ  , <R>Lev.6:15</R> ǁליהוה כָּלִיל תָּקְטָֽרǁ , v 16 ǁוְכָל־מִנְחַת כֹּהֵן כָּלִיל תִּהְיֶה לֹא תֵאָכֵלǁ ;  %%
+	 <G>figurative</G> <R>Deu.13:17</R> (of idol. city) ǁושׂרפת באשׁ את־העיר ואת־כל שׁללהּ כָּלִיל לי׳ אלהיךǁ and thou shalt burn the city and all its spoil as <M>a whole-offering</M> to GOD . †(incl. all refs)%%
+~
+Summ@Word=k.bn.ad=<H4358=מִכְלוֹל=perfection=H:N-M>= ǁמִכְלוֹלǁ      «n.m.» “perfection”, i.e. (prob.) “gorgeous attire” %%
+£Full@Word=	@Strong= H4358=  	@OS= ǁמִכְלוֹלǁ  <מִכְלוֹל>   	@Full=  ǁמִכְלוֹלǁ  <מִכְלוֹל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4358=]ǁמִכְלוֹלǁ  <G>noun masculine</G><M1> perfection</M1>, i.e. (probably) <M1>gorgeous attire</M1>, <R>Eze.23:12; 38:4</R> (of warriors) ǁלְבֻשֵׁי מִבְלוֹלǁ . †(incl. all refs) %%
+~
+Summ@Word=k.bn.ae=<H4360=מַכְלֻל=perfection=H:N-M>=[ ǁמַכְלֻלǁ     ] «n.m.» “a thing made perfect”, i.e. (prob.) “gorgeous garment” (or “stuff”),  %%
+£Full@Word=	@Strong= H4360=	@OS= ǁמַכְלֻלǁ  <מַכְלֻל>   	@Full=  ǁמַכְלֻלǁ  <מַכְלֻל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4360=]ǁמַכְלֻלǁ  <G>noun masculine</G><M1> a thing made perfect</M1>, i.e. (probably) <M1>gorgeous garment</M1> (or stuff), <R>Eze.27:24</R> ǁהֵמָּה רֹכְלַיִךְ בְּמַכְלֻלִים בִּגְלֹמֵי תְּכֵלֶת וְרִקְמָה וג׳ǁ . †(incl. all refs) %%
+~
+Summ@Word=k.bn.af=<H4359=מִכְלָל=perfection=H:N-M>= ǁמִכְלָלǁ      «n.m.» “completeness”, “perfection”, %%
+$======== %%
+£Full@Word=	@Strong= H4359=  	@OS= ǁמִכְלָלǁ  <מִכְלָל>   	@Full=  ǁמִכְלָלǁ  <מִכְלָל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4359=]ǁמִכְלָלǁ  <G>noun masculine</G><M1> completeness, perfection</M1>, <R>Psa.50:2</R> ǁמִצִּיּוֹן מִכְלַל יֹ֑פִיǁ out of Zion, the <M>perfection</M> of beauty (compare ǁכָּלִילǁ  <b>1</b>), hath God shined. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 k.bo.aa= ǁכלל_IIǁ  (assumed as √ of foll., but dubious; cf. NH  ǁכַּלָּהǁ ; Aram.  ǁכַּלְּתָאǁ ; Ar. ; As. , expl. by Dl Prol. 130f. (cf. Id 11 WB 330) as prop, “closed bridal chamber” (ideogr. = “closed chamber”), fr. √  ǁכלאǁ  or  ǁכלהǁ , thence “bride” (cf. harem); acc. to RS K 136f. 292  ǁכַּלָּהǁ  = “one closed in”, or “reserved” (sc. for her husband); Ges al. “one crowned” (cf. Aram. etc.  ǁכלילאǁ  “crown”), but form much against this; Nö ZMG 1886, 737 'ventures no explanation'). %%
+£Full@Word=	@Strong=  	@OS= ǁכלל_IIǁ  <כלל_II>   	@Full=  ǁכלל_IIǁ <כלל_II> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁכלל_IIǁ  ((assumed as √ of following, but dubious; compare Late Hebrew ǁכַּלָּהǁ ; Aramaic <Aram>כַּלְּתָא</Aram>, <Syriac>ܟܰܠܬܳܐ</Syriac> (<i><Trlit>kalto</Trlit></i>); Arabic <Arab>كَنَّةٌ</Arab> (<i><Trlit>kannatun</Trlit></i>); Assyrian <i><Trlit>kallâtu</Trlit></i>, explanation by <Bib>Dl : . 130 f. (compare Id. : HWB 330)</Bib> as proposes <M>closed bridal chamber</M> (ideogr. = <M>closed chamber</M>), from √ ǁכלאǁ or ǁכלהǁ , thence <M>bride</M> (compare <M>harem</M>); according to <Bib>RS : 136 f. 292</Bib> ǁכַּלָּהǁ = <M>one closed in</M>, or <M>reserved</M> (sc. for her husband);  %%
+	 Ges et al. <M>one crowned</M> (compare Aramaic etc. ǁכלילאǁ <M>crown</M>), but form much against this; <Bib>Nö : 1886, 737</Bib> ‘ventures no explanation’)).  %%
+~
+Summ@Word=k.bo.ab=<H3618=כַּלָּה=daughter-in-law=H:N-F>= ǁכַּלָהǁ      «n.f.» “daughter-in-law”, “bride” %%
+%Full@Word=	@Strong= H3618=  	@OS= ǁכַּלָהǁ  <כַּלָה>       	@Full=  ǁכַּלָּהǁ <כַּלָּה>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3618=]ǁכַּלָּהǁ <G>noun feminine</G><M1> daughter-in-law, bride</M1>;  %%
+	—<G>absolute</G> ǁכ׳ǁ <R>Jer.2:32 + 14 times</R>suffix ǁכַּלָּתוֹǁ <R>Gen.11:31 + 5 times</R>; ǁכַּלָּתָהּǁ <R>Rut.1:22 + 2 times, etc.; </R> %%
+	 <G>plural</G> suffix ǁכַּלֹּתֶיהָǁ <R>Rut.1:6</R>-8, ǁכַּלּוֹתֶיהָǁ 1:7, ǁכַלּוֹתֵיכֶםǁ <R>Hos.4:13, 14</R>;—  %%
+¬¬1.	 <M>daughter-in-law</M>, in ref. to husband’s father <R>Gen.38:11, 16; 24 (J) , compare 1Ch.2:4; 1Sa.4:19; Eze.22:11; Mic.7:6; Gen.11:31 (P) , Lev.18:15; 20:12</R> (both H); husband’s mother <R>Rut.1:6, 7, 8, 22; 2:20 , 22; 4:15</R>.  %%
+¬¬2.	 <M>bride</M>, usually  %%
+¬¬¬a.	 just before marriage <R>Isa.49:18; 61:10; 62:5</R>; <R>Jer.2:32</R> (all in <G>simile</G>, etc.), || ǁחָתָןǁ  7:34; 16:9; 25:10; 33:11 <R>Joe.2:16; Son.4:8, 9, 10, 11, 12; 5:1</R>.  %%
+¬¬¬b.	 also just after marriage = <M>young wife</M> <R>Hos.4:13, 14</R>; read ǁהַכַּלָּהǁ likewise <R>2Sa.17:3</R> (for MT ǁהַכֹּלǁ ), LXX We Dr Klo Kit Bu. †(incl. all refs) %%
+~
+Summ@Word=k.bo.ac=<H3623=כְּלוּלָה=betrothal=H:N-F>=[ ǁכְּלוּלָהǁ     ] «n.f.» “betrothal”;—only pl.  %%
+£Full@Word=	@Strong= H3623=	@OS= ǁכְּלוּלָהǁ  <כְּלוּלָה>   	@Full=  ǁכְּלוּלָהǁ  <כְּלוּלָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3623=]ǁכְּלוּלָהǁ  <G>noun feminine</G><M1> betrothal</M1>;  %%
+	—only <G>plural</G> ǁכְּלוּלֹתָ֑יִךְǁ (compare ‘<M>espousals</M>’) <R>Jer.2:2</R> <M>thy betrothal-time</M> (|| ǁנְעוּרַיִךְǁ ). †(incl. all refs)%%
+~
+Summ@Word=k.bo.ad=<H3636=כְּלָ֑ל=Chelal=N:N-PR-M>= ǁכְּלָ֑לǁ      «n.pr.m.» one of those who took strange wives %%
+$======== %%
+£Full@Word=	@Strong= H3636=  	@OS= ǁכְּלָ֑לǁ  <כְּלָל>   	@Full=  ǁכְּלָ֑לǁ  <כְּלָל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3636=]ǁכְּלָ֑לǁ  <G>proper name masculine</G> one of those who took strange wives <R>Ezr.10:30</R>, LXX <Gk>Χαηλ</Gk>, A <Gk>Χαληλ</Gk>, LXX L <Gk>Χαλαμαναι</Gk>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 k.bp.aa=<H3637=כָּלַם=to be humiliated=H:V>=[ ǁכָּלַםǁ ] «vb.» only <stem>Niph</stem>. <stem>Hoph</stem>. “be humiliated”, <stem>Hiph</stem>. “humiliate”%%
+	@stem=Niph. “be humiliated”, “ashamed”, “put to shame”, “dishonoured”, “confounded”%%
+	@stem=Hiph.%%
+	1) “put to shame” = “insult”, “humiliate”%%
+	2) “exhibit shame”%%
+		%%
+	@stem=Hoph.%%
+	1) “we were not insulted”, “humiliated”%%
+	2) “they were put to shame”, “dishonoured”, “confounded”%%
+		 %%
+£Full@Word=	@Strong= H3637=	@OS= ǁכָּלַםǁ  <כָּלַם>   	@Full=  ǁכָּלַםǁ  <כָּלַם> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3637=]ǁכָּלַםǁ  <G>verb</G> only  %%
+¬Niphal 	 <G> Hophal</G><M1> be humiliated</M1>, <G>Hiphil</G><M1> humiliate </M1>((Late Hebrew <G>Hiphil</G>, <i><LAbr>id.</LAbr>;</i> Aramaic <Aram>כְּלַם</Aram> Aph. Ithpeal; Arabic <Arab>كَلَمَ</Arab> (<i><Trlit>kalama</Trlit></i>) is <M>wound;</M> <Arab>كَلَّمَ</Arab> (<i><Trlit>kallama</Trlit></i>) also <M>speak to, converse with</M>));  %%
+	—<G>Niphal Perfect 2nd feminine singular</G> ǁוְנִכְלַמְתְּǁ <G>consecutive</G> <R>Jer.22:22 + 2 times</R>;  %%
+	 <G>1st singular</G> ǁנִכְלַמְתִּיǁ <R>Jer.31:19; Ezr.9:6</R>, ǁנִכְלָ֑מְתִּיǁ <R>Isa.50:7</R>;  %%
+	 <G>3rd p. plural</G> ǁנִכְלְמוּǁ <R>Isa.45:16 + 2 times</R>;  %%
+	 <G>Imperfect 3rd feminine singular</G> ǁתִּכָּלֵםǁ <R>Num.12:14</R>;  %%
+	 <G>2nd feminine singular</G> ǁתִּכָּֽלְמִיǁ <R>Isa.54:4</R>;  %%
+	 <G>3rd masculine plural</G> ǁיִכָּֽלְמוּǁ <R>Isa.41:11 + 5 times</R>;  %%
+	 <G>2nd masculine plural</G> ǁתִּכָּֽלְמוּǁ <R>Isa.45:17</R>;  %%
+	 <G>Imperative masculine plural</G> ǁהִכָּֽלְמוּǁ <R>Eze.36:32</R>;  %%
+	 <G>Infinitive construct</G> ǁהִכָּלֵםǁ <R>Jer.3:3; 8:12</R>;  %%
+	 <G>Participle</G> ǁנִכְלָםǁ <R>Psa.74:21</R>;  %%
+	 <G>masculine plural</G> ǁנִכְלָמִיםǁ <R>2Sa.10:5 + 2 times</R>;  %%
+	 <G>feminine plural</G> ǁנִכְלָמוֹתǁ <R>Eze.16:27</R>; —<M>be humiliated, ashamed, put to shame, dishonoured, confounded;</M>  %%
+¬¬1.	 <M>be humiliated, ashamed</M>, before men <R>Num.12:14 (E) , 2Sa.10:5 = 1Ch.19:5, 2Sa.19:4, compare Psa.74:21</R>; before enemies (by defeat, etc.) <R>Isa.45:17</R> (|| ǁבושׁǁ ), 50:7; 54:4 (|| ǁבושׁǁ , ǁחפרǁ );  %%
+	 before God, followed by ǁלְǁ <G> infinitive</G>, ǁוְנִכְלַמְתִּי אֱלֹהַי לְהָרִים פָּנַי אֵלֶיךָǁ <R>Ezr.9:6</R> (|| ǁבושׁǁ ); <R>Jer.3:3; Eze.16:27, 54</R> (|| ǁנָשָׂא כְלִמָּהǁ ), 43:10, 11 (all + ǁמִןǁ  <G>causative</G>) 16:61, so probably Levites, at Hezekiah’s reforms <R>2Ch.30:15</R>.  %%
+¬¬2.	 <M>be put to shame, dishonoured, confounded</M>, by judgments of GOD , all || ǁבושׁǁ : <R>Jer.22:22</R> ( ǁמִןǁ  of cause), <R>Eze.36:32</R> (<LAbr>id.</LAbr>), <R>Jer.31:19</R> ( ǁכִּיǁ  of cause), 8:12 <R>Isa.41:11; 45:16</R> ( + ǁהָלַךְ בַּכְּלִמָּהǁ ), <R>Psa.35:4; 69:7</R>; + ǁחפרǁ <R>Psa.40:15; 70:3</R>.  %%
+¬Hiphil 	 <G> Perfect 3rd masculine singular</G> suffix ǁהִכְלִמוֹǁ <R>1Sa.20:34</R>;  %%
+	 <G>3rd masculine plural</G> suffix ǁהֶכְלַמְנוּםǁ <Bib>(Ges : 53, 3 R. 6)</Bib> <R>1Sa.25:7</R>;  %%
+	 <G>Imperfect</G> ǁיַכְלִיםǁ <R>Pro.28:7</R>;  %%
+	 <G>2nd masculine singular</G> suffix ǁוַתַּכְלִימֵנוּǁ <R>Psa.44:10</R>;  %%
+	 <G>2nd masculine plural</G> suffix ǁתַּכְלִימוּנִיǁ <R>Job.19:3</R>, ǁ-מוּהָǁ <R>Rut.2:15</R>;  %%
+	 <G>Infinitive construct</G> ǁהַכְלִיםǁ <R>Jer.6:15; Pro.25:8</R>;  %%
+	 <G>Participle</G> ǁמַכְלִיםǁ <R>Jdg.18:7</R> (but see: below), ǁמַכְלִםǁ <R>Job.11:3</R>;—  %%
+¬¬1.	 <M>put to shame</M> = <M>insult, humiliate</M>, with <G>accusative</G> <R>1Sa.20:34; 25:7</R> (compare <G>Hophal</G> v 15) <R>Job.19:3</R>;  %%
+	 <M>humiliate</M> by rebuke <R>Rut.2:15; Job.11:3</R>;  %%
+	 <M>humiliate</M> by defeat <R>Pro.25:8; Psa.44:10</R>;  %%
+	 <M>cause shame to</M> <R>Pro.28:7;—Jdg.18:7</R> is crpt. (see Be VB GFM; Be proposes ǁמַחְסוֹר כל־דברǁ there was no <M>lack of anything</M>, for MT ǁמַכְלִים ד׳ǁ ; GFM conjectures ǁמְכַלֵּא מִדָּבָרǁ <M>there is no one to restrain</M> (us) <M>from anything</M> in the land).  %%
+¬¬2.	 <M>exhibit shame</M> <R>Jer.6:15</R> (|| ǁבושׁǁ ).  %%
+¬Hophal 	 <G> Perfect</G> %%
+¬¬1.	 <G>1st p. plural</G> ǁלֹא הָכְלַמְנוּǁ <R>1Sa.25:15</R> <M>we were not insulted, humiliated</M> (compare <b><G>Hiphil</G> 1</b>).  %%
+¬¬2.	 <G>3rd p. plural</G> ǁחָכְלְמוּǁ <R>Jer.14:3</R> <M>they were put to shame, dishonoured, confounded</M> (|| ǁבושׁǁ ). †(incl. all refs) %%
+~
+Summ@Word=k.bp.ab=<H3639=כְּלִמָּה=shame=H:N-F>= ǁכְּלִמָּהǁ      «n.f.» “insult”, “reproach”, “ignominy” %%
+£Full@Word=	@Strong= H3639=  	@OS= ǁכְּלִמָּהǁ  <כְּלִמָּה>   	@Full=  ǁכְּלִמָּהǁ  <כְּלִמָּה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3639=]ǁכְּלִמָּהǁ  <G>noun feminine</G><M1> insult, reproach, ignominy</M1>;  %%
+	—<G>absolute</G> ǁכ׳ǁ <R>Isa.45:16 + 9 times</R><G>construct</G> ǁכְּלִמַּתǁ <R>Jer.20:11 + 3 times</R>; suffix ǁכְּלִמָּתִיǁ <R>Job.20:3 + 3 times, etc.; </R> %%
+	 <G>plural</G> ǁכְּלִמּוֹתǁ <R>Mic.2:6; Isa.50:6</R>;—  %%
+¬¬1.	 specif., <M>insult, reproach</M>, ǁלֹא יִסַּג כ׳ǁ <R>Mic.2:6</R> <M>reproaches do not cease;</M> ǁמוּסַר כְּלִמָּתִיǁ <R>Job.20:3</R> = <M>my beshaming</M> (<M>insulting</M>) <M>correction</M>, i.e. the correction which insults me.  %%
+¬¬2.	 in gen., <M>reproach, ignominy</M>, opposite to ǁכָּבוֹדǁ <R>Psa.4:3</R>; ǁהלך בַּכּ׳ǁ <R>Isa.45:16</R> <M>go into ignominy</M> ( + ǁבּוֹשׁǁ  , ǁנִכְלַםǁ ); often || ǁבֹּשֶׁתǁ  <R>Isa.30:3; 61:7; Psa.44:16</R>, <G>subject</G> of ǁכִּסָּהǁ <R>Jer.3:25</R> <M>our ignominy covereth us</M>, so under <G>figurative</G> of garment, after ǁלָבַשׁǁ <R>Psa.35:26</R> ( + ǁבושּׁǁ , ǁחפרǁ in see: a), 109:29; || ǁחֶרְפָּהǁ  <R>Psa.69:8</R> (<G>subject</G> of ǁכִּסְּתָה פָּנָ֑יǁ ), <R>Jer.51:51</R> (<i><LAbr>id.</LAbr>;</i> ǁבושׁǁ in || clause), <R>Psa.71:13</R> ( + ǁבושׁǁ in || clause); || ǁבֹּשֶׁתǁ  + ǁחֶרְפָּהǁ  69:20; || ǁאִוֶּלֶתǁ  <R>Pro.18:13</R>; || ǁרֹקǁ  <R>Isa.50:6</R>; ǁכ׳ עוֹלָםǁ <R>Jer.20:11</R> ( ǁבושׁǁ in || clause); ǁכְּלִמָּתֵךְǁ <R>Eze.16:63</R> (<LAbr>id.</LAbr> ||); often in Ezek. ǁנשׂא כ׳ǁ <M>bear ignominy</M>, <R>Eze.16:52</R> , (|| ǁבושׁǁ ), v 54 ( ǁנִכְלַםǁ in || clause); 32:24, 25, 30 (all + ǁאֶת־יוֹרְדֵי בוֹרǁ <M>with those who go down to the pit;</M> ref. to ignominious death), 36:7; 39:26 (if the reading is correct = <M>bear the humiliating sense</M> of undeserved kindness from GOD ; but text doubtful, Hi Co, <LAbr>q.v.</LAbr>, ǁכ׳ǁ ǁנשׁוǁ ; Sm Da defend); ǁנשׂא כְּלִמַּת הַגּוֹיִםǁ , i.e. caused by the nations, 34:29; 36:6, also v 15 (|| ǁחֶרְפַּת עַמִּיםǁ ), probably also <R>Psa.89:51</R> (read ǁכְּלִמַּתǁ , compare VB Che Bae); ǁוְנ׳ כְּלִמָּתָם וְתוֹעֲבוֹתָם אֲשֶׁר עָשׂוּǁ <R>Eze.44:13</R>. †(incl. all refs) %%
+~
+Summ@Word=k.bp.ac=<H3640=כְּלִמּוּת=shame=H:N-F>= ǁכְּלִמּוּתǁ      «n.f.» “ignominy”;—only cstr.  %%
+£Full@Word=	@Strong= H3640=  	@OS= ǁכְּלִמּוּתǁ  <כְּלִמּוּת>   	@Full=  ǁכְּלִמּוּתǁ  <כְּלִמּוּת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3640=]ǁכְּלִמּוּתǁ  <G>noun feminine</G><M1> ignominy</M1>;  %%
+	—only <G>construct</G> ǁוּכְלִמּוּת עוֹלָםǁ <R>Jer.23:40</R> (|| ǁהֶרְפַּת עוֹלָםǁ ). †(incl. all refs)%%
+~
+Summ@Word=k.bp.ad=<H3638=כִּלְמָד=Chilmad=N:N-PR-L>= ǁכִּלְמָדǁ      «n.pr.loc.» , named after  ǁאַשּׁוּרǁ  %%
+%Full@Word=	@Strong= H3638=  	@OS= ǁכִּלְמָדǁ  <כִּלְמָד>       	@Full=  ǁכִּלְמַדǁ <כִּלְמַד>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3638=]ǁכִּלְמַדǁ <G>proper name of a place</G> (if the reading is correct) <R>Eze.27:23</R>, named after ǁאַשּׁוּרǁ  , LXX <Gk>Χαρμαν</Gk>; = modern <i><Trlit>Kalwâdha</Trlit></i> near Bagdad, according to G. <Bib>Smith : i, 61 Dl : 206</Bib>, compare Schr; but text dubious see: Co; Targum ǁומדיǁ , whence <Bib>Mez : Stadt Ḥarrân 34</Bib> ǁכָּל־מָדַיǁ <M>all Media;</M> JKi Hi Co ǁכְּלִמּוּדǁ ( ǁרְכֻלָּתֵךְǁ ) Asshur was <M>as thine apprentice</M> ( see: sub ǁלמדǁ <M>in trading;</M> but sense not very prob. †(incl. all refs)%%
+~
+Summ@Word=k.bp.ae=<H3641a=כַּלְנֵ֑ה=Calneh=N:N-PR-L>= ǁכַּלְנֵ֑הǁ      «n.pr.loc.» in Babylonia,  (J) %%
+%Full@Word=	@Strong= H3641a= 	@OS= ǁכַּלְנֵ֑הǁ  <כַּלְנֵה>       	@Full=  ǁכַּלְּנֵ֑הǁ <כַּלְּנֵה>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3641a=]ǁכַּלְּנֵ֑הǁ (van d. H., so Norzi; Baer ǁכַּלְנֶ֑הǁ  ) <G>proper name of a place</G> in Babylonia, <R>Gen.10:10 (J) </R>, LXX <Gk>Χαλαννη</Gk>; <Bib>Dl : 225</Bib> proposes identif. with Bab. <i><Trlit>Kul-unu</Trlit></i> = <i><Trlit>Zirlab</Trlit></i> (conquered by Sargon in 710: COT <R>Gen.10:10; Amo.6:2</R>), but dubious, and site of Zirlab unknown. †(incl. all refs) %%
+~
+Summ@Word=k.bp.af=<H3641b=כַּלְנֶה=Calno=N:N-PR-L>= ǁכַּלְנֶהǁ      «n.pr.loc.» city (conquered by Assyria under Sargon?)%%
+$======== %%
+£Full@Word=	@Strong= H3641b= 	@OS= ǁכַּלְנֶהǁ  <כַּלְנֶה>   	@Full=  ǁכַּלְנֶהǁ  <כַּלְנֶה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3641b=]ǁכַּלְנֶהǁ  <R>Amo.6:2</R>, probably = ǁכַּלְנוֹǁ <R>Isa.10:9</R> <G>proper name of a place</G> city (conquered by Assyria under Sargon?) possible = ǁכַּנֶּהǁ  (<LAbr>q.v.</LAbr>) <R>Eze.27:23</R>, LXX om. in <R>Amo.6:2</R>, <Gk>Ξαλαννη</Gk> <R>Isa.10:9</R>; perhaps = Kullani <Bib>(Wkl : 225) i.e. (Tomkins : PSBA Jan. 1883, 61)</Bib> Kullanhou, near Aleppo, conquered by Tiglath-Pileser III in 73:8 <Bib>(COT : ii, 195) ; or (Di) Kunulua (KG : 217 KB : i, 107)</Bib>, SE. of Antioch (compare Dr <R>Amo.6:2</R>). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 k.bq.aa=<H3642=כָּמַהּ=to pine=H:V>= ǁכָּמַהּǁ  «vb.» “faint”, only fig.—<stem>Qal</stem>  %%
+£Full@Word=	@Strong= H3642=  	@OS= ǁכָּמַהּǁ  <כָּמַהּ>   	@Full=  ǁכָּמַהּǁ  <כָּמַהּ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H3642=]ǁכָּמַהּǁ  <G>verb</G><M1> faint </M1>((Arabic <Arab>كَمِهَ</Arab> (<i><Trlit>kamiha</Trlit></i>) is <M>be pale</M> of face, <M>gray</M> (of daylight), <M>weak-eyed</M>, <Arab>أَكْمَهُ</Arab> (<i><Trlit>˒akmahu</Trlit></i>) <M>blind from birth;</M> Syriac <Syriac>ܟܡܰܗ</Syriac> (<i><Trlit>kmah</Trlit></i>) <M>be blind</M>)), only <G>figurative</G>— %%
+¬Qal 	 <G> Perfect 3rd masculine singular</G> ǁכ׳ לְךָ בְשָׂרִיǁ <R>Psa.63:2</R> <M>faint</M> (with longing) <M>for thee</M> (|| ǁצָֽמְאָה לְךָ נַפְשִׁיǁ ). †(incl. all refs) %%
+~

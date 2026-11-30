@@ -1,0 +1,938 @@
+Summ@Word=t.dj.ab=<H7461a=רַ֫עַד=trembling=H:N-M>= ǁרַ֫עַדǁ      «n.m.» “trembling” %%
+£Full@Word=	@Strong= H7461a= 	@OS= ǁרַ֫עַדǁ  <רַעַד>   	@Full=  ǁרַ֫עַדǁ  <רַעַד> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7461a=]ǁרַ֫עַדǁ  <G>noun masculine</G><M1> trembling</M1>;— ǁיִרְאָה וָר׳ יָבֹא בִיǁ <R>Psa.55:6</R>; ǁיֹאחֲזֵמוֹ רָ֑עַדǁ <R>Exo.15:15</R>. †(incl. all refs) %%
+~
+Summ@Word=t.dj.ac=<H7461b=רְעַדָה=trembling=H:N-F>= ǁרְעַדָהǁ      «n.f.» id. t.dj.ab=[ ǁt.dj.abǁ ]%%
+$======== %%
+%Full@Word=	@Strong= H7461b= 	@OS= ǁרְעַדָהǁ  <רְעַדָה>       	@Full=  ǁרְעָדָהǁ <רְעָדָה>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7461b=]ǁרְעָדָהǁ <G>noun feminine</G> <LAbr>id.</LAbr>;  %%
+	 <G>subject</G> of ǁאָֽחֲזָהǁ <R>Isa.33:14; Psa.48:7</R>; || ǁיִרְאָהǁ  2:11; || ǁפַּחַדǁ <R>Job.4:14</R>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.dk.aa=<H7462b=רָעָה=to pasture=H:V>=<H7473=רֹעִי=to shepherd=H:V>= ǁרָעָה_Iǁ  «vb.» “pasture”, “tend”, “graze”%%
+	@stem=Qal%%
+	1) trans.%%
+	2) intrans.%%
+		%%
+	@stem=Niph. poss.%%
+	@stem=Hiph. v. %%
+£Full@Word=	@Strong= : H7462b, H7473= 	@OS= ǁרָעָה_Iǁ  <רָעָה_I>   	@Full=  ǁרָעָה_Iǁ  <רָעָה_I> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7462b=]ǁרָעָה_Iǁ (_) {[H7473=]ǁרֹעִיǁ}<G>verb</G><M1> pasture, tend, graze </M1>((Assyrian <i><Trlit>rê˒û</Trlit></i> verb <M>pasture</M>, n. <M>ruler</M>, TelAm. <i><Trlit>ruh̬i</Trlit></i> (as Canaanism) <Bib>Wkl : 181, 11</Bib>; Arabic <Arab>رَدَى</Arab> (<i><Trlit>radā</Trlit></i>), Ethiopic <AbyssinicaSIL>ርዕየ</AbyssinicaSIL> (<i><Trlit>rə˓ya</Trlit></i>) Aramaic <Aram>רְעָא</Aram>, <Syriac>ܪܥܳܐ</Syriac> (<i><Trlit>r˓o</Trlit></i>), all = BH));— %%
+¬Qal 	 <G> Perfect 3rd masculine singular consecutive</G> ǁוְרָעָהǁ <R>Mic.5:3 +</R> , <G>1st singular</G> suffix <G>consecutive</G> ǁוּרְעִיתִיםǁ <R>Eze.34:13, 3</R> <G>plural</G> suffix <G>consecutive</G> ǁוְרָעוּםǁ <R>Jer.23:4 , etc.; </R> %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיִרְעֶהǁ <R>Isa.27:10 +</R> , <G>jussive</G> ǁיֵרַעǁ <R>Job.20:26</R>, suffix ǁיִעֶנָּהǁ <R>Psa.80:14</R>, ǁוַיִּרְעֵםǁ <R>Psa.78:72</R> ( ǁוַיִּר׳ǁ <G>Hiphil</G> van d. H.), etc.;  %%
+	 <G>Imperative masculine singular</G> ǁרְעֵהǁ <R>Mic.7:14 +</R> , suffix ǁרְעֵםǁ <R>Psa.28:9</R>;  %%
+	 <G>feminine singular</G> ǁרְעִיǁ  <R>Son.1:8; </R><G>masculine plural</G> ǁרְעוּǁ  <R>Gen.29:7</R>;  %%
+	 <G>Infinitive construct</G> ǁלִרְעוֹתǁ 37:12 +, etc.;  %%
+	 <G>Participle</G> ǁרֹעֶהǁ 30:36 +, suffix ǁרֹעִיǁ <R>Psa.23:1 +</R> ;  %%
+	 <G>feminine singular</G> ǁרֹעָהǁ <R>Gen.29:9; Pro.25:19 , etc.; </R>—  %%
+¬¬1.	 <G>transitive</G>  %%
+¬¬¬a.	 <M>pasture, tend</M> (<LAbr>pascere</LAbr>), literally, with <G>accusative</G> ǁצֹאןǁ  <R>Gen.30:31, 36; 37:12</R> (all J), <R>Exo.3:1 (E) , 1Sa.17:15; 25:16; Isa.61:5</R>, <G>accusative</G> of asses <R>Gen.36:24 (P) </R>, kids <R>Son.1:8;</R> <G>accusative</G> ( ǁצפּאןǁ ) om. <R>Gen.29:7; 37:13</R> ( ǁבǁ <G>of a place</G>) v 16 (all J), <R>Son.1:7 </R>(|| ǁחִרְבִּיץǁ ), <R>Job.24:2</R> ( LXX Me Siegf Bu ǁוְרֹעוֹǁ );—metaphorical ǁגֹּרֶן וָיֶקֶב לֹא יִרְעֵםǁ <R>Hos.9:2</R>, but read ǁיֵדָעֵםǁ LXX We Now GASm; ǁמָוֶת יִרְעֵםǁ <R>Psa.49:15</R>.  %%
+¬¬¬b.	 <G>figurative</G> of GOD , <G>accusative of person</G>, <R>Gen.48:15 (E) </R> God, who <M>shepherded</M> me;  %%
+	 with <G>accusative</G> of people, as flock <R>Hos.4:16; Isa.40:11; Mic.7:14</R> ( ǁבְּשִׁבְטֶ֑ןǁ ), <R>Eze.34:13</R> (pregn., with ǁאֶלǁ  <G>of a place</G>), v 14, 15 ( + ǁהִרְבִּיץǁ ), v 16 <R>Psa.28:9</R>.  %%
+¬¬¬c.	 <G>figurative</G> of ruler, and teacher, <G>accusative</G> of people, as flock, <R>2Sa.5:2 = 1Ch.11:2, 2Sa.7:7 = 1Ch.17:6, Psa.78:72; Jer.3:15; 23:2, 4; Eze.34:2, 3, 8, 10, 23; Zec.11:4, 7</R> , 9; of guiding, ǁשִׂפְתֵי צַדִּיק יִרְעוּ רַבִּיםǁ <R>Pro.10:21</R>; with ǁבǁ of people <R>Psa.78:71</R>;  %%
+	 <G>absolute</G> <R>Mic.5:3</R>;  %%
+¬¬¬c.	 <G>accusative of person reflexive</G> <M>pastured</M> (fed, enriched) <M>themselves</M> <R>Eze.34:2, 8, 10</R>  %%
+¬¬¬d.	 especially <G>participle</G> ǁרֹעֶחǁ , etc., as <G>substantive</G> = <M>shepherd, herdsman:</M>  %%
+¬¬¬¬(1)	 literally, ǁרֹעֵה צֹאןǁ <R>Gen.4:2; 46:32, 34; 47:3</R> (all J), ǁרֹעֶח בַּצּ׳ǁ 37:2 (E), <R>1Sa.16:11; 17:34</R>; ǁרֹעֵי מִקְנֶהǁ <R>Gen.13:7 (J) </R>; ǁ״(ה)ר׳״ǁ alone, <G>singular</G> <R>Amo.3:12 + 7 times</R>(all in <G>simile</G>); ǁרֹעָהǁ <M>shepherdess</M>, <R>Gen.29:9 (J) </R>; ǁכִּלִי רֹעֶה אֱוִילִיǁ <R>Zec.11:15</R> (see ǁכְּלִיǁ  <b>2 c</b> as symbol;  %%
+	 <G>plural</G> ǁ״(הָ)רֹעִים״ǁ <R>Amo.1:2; Exo.2:17, 19 (J) , 1Sa.21:8</R> ( ǁאַבִּיר הָר׳ǁ ; Gr Dr Bu Kit Löhr ǁא׳ הָרָצִיםǁ ; LXX <Bib>Lag : 45 HPS</Bib> ǁאֹבִּיל הָעֲיָרִיםǁ , but compare We) + 8 times + <R>Isa.31:4</R> (<G>simile</G>), 38:12 (read ǁרֹעִיםǁ for ǁרֹעִיǁ <Bib>Perles : 29 Du Che compare Di</Bib>), compare (suffix) <R>Gen.13:8 (J) </R>; ǁכְּלִי הָרֹעִיםǁ <R>1Sa.17:40</R> (see ǁכְּלִיǁ  <b>3</b>);— ǁבֵּית־עֵקֶד הָרֹעִיםǁ  ,  %%
+¬¬¬¬(2)	 <G>figurative</G> of ruler (as often Assyrian; compare Greek (Homer) <Gk>ποιμένα λαῶν</Gk>), <G>absolute singular</G> <R>Jer.17:16</R> <G>figurative</G> of prophet (but Aq Symm Peshitta Gie Du Co ǁמֵרָעָהǁ ). <R>Zec.10:2; 11:16; 13:7</R>b + 8 times Jer. Ez; suffix of GOD , ǁדֹעִיǁ <R>Isa.44:28</R> (of Cyrus), <R>Zec.13:7</R>a (read ǁרֹעִי הָאֱוִילִיǁ We Now GASm);  %%
+	 <G>absolute plural</G> <R>Isa.56:11; Jer.2:8; 3:15; Mic.5:4; Zec.10:3; 11:5, 8 + 18 times Jer. Ez ;34, + </R>(of Assyrian leaders) <R>Nah.3:18</R>; ǁרֹעֵי יִשׂ׳ǁ <R>Eze.34:2</R>; ǁרֹעֵי צֹאנוֹǁ <R>Isa.63:11</R> (but read ǁרֹעֵהǁ [of Moses] LXX Targum Di Du et al. ).  %%
+¬¬¬¬(3)	 epith. of GOD : ǁי׳ רֹעִיǁ <R>Psa.23:1</R>, ǁרֹעֵה יִשׂ׳ǁ 80:2, ǁרֹעֶה אֶבֶן יִשׂ׳ǁ , <R>Gen.49:24</R> (poem in J; read <G>construct</G> ǁרֹעֵהǁ , compare Comm.); ǁמֵרֹעֶה אֶחָדǁ <R>Ecc.12:11</R> DeWild, more likely: <M>president</M> of assembly of sages Siegf SS  %%
+¬¬2.	 <G>intransitive</G> <M>feed, graze:</M>  %%
+¬¬¬a.	 literally of cows, sheep, etc.: with ǁבǁ <G>of a place</G> <R>Gen.41:2, 18 (E) , 1Ch.27:29</R>;  %%
+	 with <G>accusative</G> of pasture <R>Isa.30:23</R>;  %%
+	 with ǁעַלǁ  <G>of a place</G> <R>Zep.2:7</R> ( ǁעֲלֵי הַיָּםǁ for MT ǁעֲלֵיהֶםǁ , see: Now); ǁאֶל־מוּלǁ <G>of a place</G> <R>Exo.34:3 (J) </R>;  %%
+	 <G>absolute</G> <R>Isa.5:17; 11:7</R> (|| ǁרבץǁ ; but see ǁרעה_IIǁ (_)) 27:10 (|| <LAbr>id.</LAbr>), 65:25 <R>Jon.3:7; Job.1:14</R>.  %%
+¬¬¬b.	 <G>figurative</G> of idolater, <R>Isa.44:20</R> <M>he feedeth on ashes</M> (<G>accusative</G>); <R> compare Hos.12:2</R> Ephr. <M>feedeth on wind</M> (<G>accusative</G>); ǁפִּי כְסִילִים יִר׳ אִוֶּלֶתǁ <R>Pro.15:14</R> (so Vrss Qere; Ketiv ǁפניǁ for ǁפיǁ ) <M>the mouth of fools feeds on folly</M> (Toy; Buhl √ II. ǁרעהǁ , <Bib>Gerber : 162</Bib> sub III. ǁרעהǁ );  %%
+	 in Ct, with ǁבǁ <G>of a place</G>, <G>figurative</G> of lover <R>Son.2:16; 6:2, 3;</R> of breasts (like gazelles) 4:5.  %%
+¬¬¬c.	 <G>figurative</G>, of Israel as flock <R>Isa.14:30</R> (|| ǁרבץǁ ), read ( ǁיַǁ ) ǁבְּכָרִיǁ <M>in my pasture(s)</M>, for MT ǁבְּכוֹרֵיǁ , Koppe Ew Di Du (otherwise Che, compare Marti); <R>Zep.3:13</R> (|| <LAbr>id.</LAbr>); with ǁעַל־דְּרָכִיםǁ <R>Isa.49:9</R>;  %%
+	 with <G>accusative</G> of pasture-land <R>Jer.50:19; Mic.7:14; Eze.34:14</R>b ( + ǁאֶלǁ  <G>of a place</G>), v 18, 19;  %%
+	 hence <M>crop, strip</M>, i.e. devastate, of conqueror, with <G>accusative</G> of land <R>Mic.5:5</R>, compare ǁאֶת־יָדוֹǁ <R>Jer.6:3</R>; so ǁיִרְעוּךְ קָדְקֹדǁ 2:16;  %%
+	 <G>accusative</G> of Israel under <G>figurative</G> of vine (<G>subject</G> foes, as beasts) <R>Psa.80:14</R>.  %%
+¬¬¬d.	 <G>subject</G> wind, with <G>accusative of person</G> <R>Jer.22:22</R>, i. e. drive them away;  %%
+	 <G>subject</G> fire, with <G>accusative of thing</G> ǁיֵרַעǁ <R>Job.20:26</R>, but read perhaps ǁיֵרָעǁ , <G>Niphal</G> <Bib><Bib>(Ol Di Hoffm Siegf Bu; otherwise Du)</Bib>.— ǁרֹעֶה עֲקָרָהǁ 24:21 is difficult; Bu ǁהֵרַעǁ for ǁר׳ǁ ;  %%
+	 more radical conjectures in <G>Dual Niphal</G> possible <R>Job.20:26</R>, see: <b>2 d</b> above <G>Hiphil</G> <R>Psa.78:72</R> van d. H., see: <b>1 c</b> above %%
+~
+Summ@Word=t.dk.ab= ǁרֹעֶהǁ       ǁרֹעָהǁ  v. t.dk.aa= ǁt.dk.aaǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרֹעֶהǁ  <רֹעֶה>   	@Full=  ǁרֹעֶהǁ <רֹעֶה> ; ǁרֹעָהǁ <רֹעָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁרֹעֶהǁ <M>shepherd</M>, ǁרֹעָהǁ <M>shepherdess</M>, see: √ <b>1 d</b>.  %%
+~
+Summ@Word=t.dk.ac=<H7471=רְעִי=pasture=H:N-M>= ǁרְעִיǁ      «n.[m.]» “pasture”;— %%
+£Full@Word=	@Strong= H7471=  	@OS= ǁרְעִיǁ  <רְעִי>   	@Full=  ǁרְעִיǁ  <רְעִי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7471=]ǁרְעִיǁ  <G>noun masculine</G> <M1>pasture</M1>;  %%
+	— ǁעֶשְׂרִים בָּקָר ר׳ǁ <R>1Ki.5:3</R> <M>twenty cattle</M> (from) <M>pasture</M> ( see: <Bib>Ges : 131 c ; Kit</Bib> ǁבְּקַרǁ  ). †(incl. all refs) %%
+~
+Summ@Word=t.dk.ad= ǁרֹעִיǁ      v. t.dk.aa= ǁt.dk.aaǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרֹעִיǁ  <רֹעִי>   	@Full=  ǁרֹעִיǁ <רֹעִי> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרֹעִיǁ <R>Isa.38:12; Zec.11:17</R>, see: √ <b>1 d</b> (1),(2).  %%
+~
+Summ@Word=t.dk.ae=<H4829=מִרְעֶה=pasture=H:N-M>= ǁמִרְעֶהǁ      «n.m.» “pasturage”, “pasture” %%
+£Full@Word=	@Strong= H4829=  	@OS= ǁמִרְעֶהǁ  <מִרְעֶה>   	@Full=  ǁמִרְעֶהǁ  <מִרְעֶה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4829=]ǁמִרְעֶהǁ  <G>noun masculine</G> <R>Eze.34:14</R> <M1>pasturage, pasture</M1>;  %%
+	—<G>absolute</G> ǁמ׳ǁ <R>Gen.47:4 +</R> ;  %%
+	 <G>construct</G> ǁמִרְעֵהǁ <R>Isa.32:14</R>; suffix ǁמִרְעֵהוּǁ <R>Job.39:8</R>, ǁמִרְעֵיכֶםǁ <R>Eze.34:18</R>; —<M>pasturage</M>, ǁלַצֹּאןǁ <R>Gen.47:4 (J) , compare 1Ch.4:39, 41</R>, also <R>Isa.32:14</R>; ǁמ׳ שָׁמֵן וָטוֹבǁ v 40, compare (<G>figurative</G>) <R>Eze.34:14 , 18</R>a; of cattle <R>Joe.1:18</R>, stag <R>Lam.1:6</R>;  %%
+	 = <M>pasture</M>, of wild ass <R>Job.39:8</R>;  %%
+	 of ǁכְּפִירִיםǁ  <R>Nah.2:12</R> (but read ǁמְעָרָהǁ  <M>cave</M>, for ǁמרעהǁ , We Now, || ǁמֶעוֹןǁ ); ǁיֶתֶר מִרְעֵיכֶםǁ <R>Eze.34:18</R>b (<G>figurative</G>). †(incl. all refs) %%
+~
+Summ@Word=t.dk.af=<H4830=מַרְעִית=pasturing=H:N-F>=[ ǁמַרְעִיתǁ     ] «n.f.» “pasturing”, “shepherding”, “pasturage”%%
+$======== %%
+£Full@Word=	@Strong= H4830=	@OS= ǁמַרְעִיתǁ  <מַרְעִית>   	@Full=  ǁמַרְעִיתǁ  <מַרְעִית> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4830=]ǁמַרְעִיתǁ  <G>noun feminine</G><M1> pasturing, shepherding, pasturage</M1> (always <G>figurative</G>);—suffix ǁמַרְעִיתִיǁ <R>Jer.23:1; Eze.34:31</R>, ǁמַרְעִיתֶ֑ךָǁ <R>Psa.74:1; 79:13 , etc.; </R>—  %%
+¬¬1.	 <M>pasturing, shepherding</M>, ǁצֹאן מַרְעִיתִיǁ , of Israel as flock of GOD , <R>Jer.23:1; Eze.34:31, compare Psa.74:1; 79:13; 100:3 +</R>  95:7 (read ǁצ׳ מ׳ וְעֶם יָדוֹǁ , compare Hup-Now Che).  %%
+¬¬2.	 <M>pastureage</M>, <R>Hos.13:6</R> (Now ǁכִּרְעוֹתָםǁ ), <R>Isa.49:9; Jer.25:36</R>.  %%
+¬¬3.	 by meton. = <M>flock</M> <R>Jer.10:21</R>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.dl.aa=<H7462c=רָעָה=to accompany=H:V>=[ ǁרָעָה_IIǁ ] «vb.» prob. “associate with”%%
+	@stem=Qal “cherish faithfulness”%%
+	@stem=Hithp. “do not make companionship with a bad-tempered man” %%
+£Full@Word=	@Strong= H7462c=	@OS= ǁרָעָה_IIǁ  <רָעָה_II>   	@Full=  ǁרָעָה_IIǁ  <רָעָה_II> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7462c=]ǁרָעָה_IIǁ   <G>verb</G> probably <M1>associate with </M1>((compare <Bib>Schulthess : 69 ff. but also Nö : liv (1900), 154 f.</Bib>; Assyrian <i><Trlit>ru˒a, ruttu</Trlit></i>, <M>neighbour, fellow</M> (<G>masculine</G> et <G>feminine</G>; compare <Bib>Jäger : i.483, 486) ; so Bed</Bib>. <Arab>أُرْعُوَّةٌ</Arab> (<i><Trlit>˒ur˓uwwatun</Trlit></i>) <M>master, owner</M>, <Bib>Wallin : (1851), 9 Jayakar : xxi. 851</Bib>; Ethiopic <AbyssinicaSIL>መርዓ</AbyssinicaSIL> (<i><Trlit>mar˓ā</Trlit></i>) <M>marriage;</M> Arabic <Arab>رَاعِى</Arab>, <Arab>راعيها</Arab> (<i><Trlit>rā˓ī, r˒˓yh˒</Trlit></i>), Ethiopic <AbyssinicaSIL>አርዑት</AbyssinicaSIL> (<i><Trlit>˒arə˓ut</Trlit></i>) <M>yoke;</M> Late Hebrew ǁרֵעוּתǁ <M>friendship</M> is from Biblical Hebrew ǁרֵעַǁ ));— %%
+¬Qal 	 <G> Imperative masculine singular</G> ǁוּרְעֵה אֱמוּנָהǁ <R>Psa.37:3</R> <M>cherish faithfulness</M> <Bib>(Hup-Now RV Che Du Dr)</Bib>;  %%
+	 less likely: <M>feed securely</M> (Bae; ǁרעה_Iǁ  ;  %%
+	 <M>feed on</M> (his) <M>faithfulness</M> Amos RV);  %%
+	 <G>Participle</G> ǁרֹעֶה כְסִילִיםǁ <R>Pro.13:20</R> <M>one associating with fools</M>, so ǁר׳ זֹלְלִיםǁ 28:7, ǁר׳ זוֹנוֹתǁ 29:3 (Thes et al. think these <G>figurative</G> from I. ǁרעהǁ , see: <b>2 b</b>).  %%
+¬Hithpael 	 <G> 2nd masculine singular</G> ǁאַל־תִּתְרַע אֶת־בֶּעֶל אָ֑ףǁ <R>Pro.22:24</R> 3 perhaps also <G>3rd feminine plural</G> ǁתִּתְרָעֶינָהǁ <R>Isa.11:7</R> <Bib>(Lag : i. 21; Deceased Wife’s Sister 399 Brd Du Che</Bib>) cow and bear <M>shall be each other’s companions;</M> + <G>Infinitive construct</G> ǁהִתְרָעֹתǁ <R>Pro.18:24</R> (Toy, for MT ǁהִתְרֹעֵעַǁ ) there are [ ǁיֵשׁǁ  for ǁאִישׁǁ  ] friends (merely) <M>to be companions</M> (see ǁרעע_IIǁ  near the end). †(incl. all refs)%%
+~
+Summ@Word=t.dl.ab=<H7453=רֵעַ=neighbor=H:N-M>= ǁרֵעַ_IIǁ      «n.m.» “friend”, “companion”, “fellow” %%
+%Full@Word=	@Strong= H7453=  	@OS= ǁרֵעַ_IIǁ  <רֵעַ_II>       	@Full=  ǁרֵעֶ_IIǁ <רֵעֶ_II>   ; ǁרֵיעַǁ <רֵיעַ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7453=]ǁרֵעֶ_IIǁ  , ǁרֵיעַǁ (_) <G>noun masculine</G> <R>Pro.17:17</R> <M1>friend, companion, fellow</M1>; ǁר׳ǁ <G>absolute</G> <R>2Sa.13:3 +</R> , <G>construct</G> <R>1Ch.27:33</R>; suffix ǁרֵעִיǁ  <R>Job.31:9 +</R> , ǁרֵעֲךָǁ <R>Deu.5:17 +</R> , ǁרֵעֶ֑ךָǁ <R>Exo.2:13 +</R> , also ǁרֵעֶיךָǁ <R>2Sa.12:11</R> (<G>singular</G>; <Bib>Ges : 93 ss)</Bib>, ǁרֵעֵ֫הוּǁ <Bib>(Ges : 84 a i)</Bib> <R>Gen.11:3 + 114 times,</R> ǁרֵעוֹǁ <R>Jer.6:21</R>, ǁרֵעָהּǁ 3:20;  %%
+	 <G>plural</G> ǁרֵעִיםǁ <R>Jer.3:1 +</R> , <G>construct</G> ǁרֵעֵיǁ <R>Job.2:11</R>; suffix ǁרֵעָיוǁ 32:3, ǁרֵעֵ֫הוּǁ <Bib>(Ges : 91 k)</Bib> 42:10 <R>1Sa.30:26</R>, ǁרֵי֣עֲכֶםǁ <R>Job.6:27 , etc.; </R> %%
+¬¬1.	 <M>friend</M> <R>Gen.38:12, 20 (J) , 1Sa.30:26; 2Sa.13:3; 1Ki.16:11</R> ( LXX om.); ǁרִעֲךָ אֲשֶׁר כְּנַפְשְׁךָǁ <R>Deu.13:7</R>, ǁמֶתֶקּ רֵעֵהוּǁ <R>Pro.27:9</R> (text doubtful, see: Toy); <R>Mic.7:5</R> (|| ǁאַלּוּףǁ ), <R>Jer.9:3</R> (|| ǁאָחǁ ), 19:9 <R>Lam.1:2</R> ( + ǁאֹהֲבֶיהָǁ ), <R>Psa.35:14</R> (|| ǁאָחǁ ) + 3 times <Gk>ψψ</Gk>; especially <R>Job.2:11; 6:14 + 8 timesJb, Pro.17:17; 18:24 + 8 times</R>Pro.(12:26 see ǁמֵרֵעַǁ (_)), <R>Son.5:1 </R>(|| ǁדּוֹדִיםǁ ); associates <R>Zec.3:8</R>; term. techn. ǁר׳ הַמֶּלֶךְǁ <R>1Ch.27:33</R> (see ǁרֵעֶהǁ  ),<R> compare 2Sa.16:17</R>; of lover <R>Son.5:16 </R>(|| ǁדּוֹדִיǁ ), husband <R>Jer.3:20</R>, paramours <R>Hos.3:1; Jer.3:1</R>; metaphorical ǁרֵעֲ לִבְנוֹת יַעֲנָהǁ <R>Job.30:29</R> (|| ǁאָת לְתַנִּיםǁ ).  %%
+¬¬2.	 in weaker sense, 2, even <M>another person</M>, with whom one stands in <G>reciprocal</G> relations, <R>Exo.2:13; 20:16, 17</R> (Gi v 13:14 ) = <R>Deu.5:17, 18; Exo.21:14; 22:7, 8, 10, 25</R> (all E), <R>Lev.19:13, 16, 18; 20:10</R> (all H), <R>Deu.4:42; 15:2 + 11 timesDt, Jos.20:5 (D) , Jdg.7:14; Jer.9:7; 22:13; 29:23; Eze.18:6, 11, 15; 22:11 , 12; Hab.2:15; Job.16:21; Rut.4:7; Psa.15:3; 28:3; 101:5; Pro.3:28, 29; 6:1</R> (|| ǁזָרǁ !) + 18 times Pr; ǁשָׁכֵן וְרֵעוֹǁ <R>Jer.6:21</R>; <R>1Sa.15:28</R> <M>hath given</M> (the kingdom) <M>to thy fellow</M>, = another than thou, so 28:17 <R>2Sa.12:11</R>; so also ǁאִישׁ … רֵעֵהוּǁ <M>a</M> (given, certain) <M>man</M> over against <M>his fellow</M> (diff. from <b>3</b>) <R>Exo.21:18, 35; 22:6 , 9, 13; 33:11</R> (all E), <R>Deu.19:11; 22:26; Jdg.7:13; 1Ki.8:31; 20:35; Jer.7:5; 1Ch.6:22; Rut.3:14; Ecc.4:4</R>; similarly ǁשָׂעִיר אֶל־רֵעֵהוּǁ <R>Isa.34:14</R>.  %%
+¬¬3.	 in <G>reciprocal</G>, phrase ǁאִישׁ … רֵעֵחוּǁ <R>Gen.11:3</R> they said <M>one</M> to <M>another</M> ( ǁאִישׁǁ  distrib.), <M>each</M> the speech of <M>the other</M> v 7, absent <M>one</M> from <M>the other</M> 31:49, compare 43:33 (all J), <R>Exo.11:2; 18:7, 16; 32:27</R> (all E), <R>Jdg.6:29; 7:22; 10:18; 2Sa.2:16 + 4 times 1S, 2Ki.3:23; 7:3, 9; 2Ch.20:23; Isa.3:5</R> (|| ǁאִישׁ בְּאִישׁǁ ), 13:8; 19:2 (|| ǁאִישׁ בְּנָחִיוǁ ), 41:6 <R>Jer.5:8 + 11 timesJe, Eze.33:26; Zec.3:10 + 6 times</R>Zech.(11:6 read ǁרֹעֵהוּǁ <Bib>Sta : i (1881), 26)</Bib>, <R>Mal.3:16</R> John 1:7; so of things <R>Gen.15:10 (J) </R>.— ǁרֵעַ_Iǁ   see ǁרועǁ ; ǁרֵעַ_IIIǁ   see ǁרעה_IIIǁ  .  %%
+~
+Summ@Word=t.dl.ac=<H7463=רֵעֶה=friend=H:N-M>= ǁרֵעֶהǁ      «n.m.» “friend” %%
+£Full@Word=	@Strong= H7463=  	@OS= ǁרֵעֶהǁ  <רֵעֶה>   	@Full=  ǁרֵעֶהǁ  <רֵעֶה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7463=]ǁרֵעֶהǁ  <G>noun masculine</G><M1> friend </M1>((compare <Bib>Sta : 184 Lag : 156 Ba : § 12 a)</Bib>);  %%
+	—<G>construct</G> in term. techn. ǁרֵעֶה הַמֶּלֶךְǁ <Bib>(Ges : 93 ll Kö : . l, 78 f.)</Bib> <R>1Ki.4:5</R> ( = ǁרֵעַǁ <R>1Ch.27:33</R>), compare ǁרֵעֶה דָּיִדǁ <R>2Sa.15:37; 16:16</R>; ins. also 15:32 (compare v 37) LXX We Dr et al.; in simple sense <R>Pro.27:10</R> Ketiv (Qere ǁרֵעַǁ ; compare Kö). †(incl. all refs) %%
+~
+Summ@Word=t.dl.ad=<H7462d=רָעָה=to befriend=H:V>=[ ǁרָעָהǁ     ] «vb. denom.» <stem>Pi</stem>. “be a special friend”;— %%
+£Full@Word=	@Strong= H7462d=	@OS= ǁרָעָהǁ  <רָעָה>   	@Full=  ǁרָעָהǁ  <רָעָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7462d=]ǁרָעָהǁ  <G>verb denominative Piel</G><M1> be a special friend</M1>;  %%
+	—<G>Perfect 3rd masculine singular</G> ǁמֵרֵעֵהוּ אֲשֶׁר רֵעָה לוֹǁ <R>Jdg.14:20</R> his comrade who <M>had been ‘best man’</M> (GFM) to him. †(incl. all refs)%%
+~
+Summ@Word=t.dl.ae=<H7464=רֵעָה=companion=H:N-F>=[ ǁרֵעָהǁ     ] «n.f.» “companion”, “attendant” %%
+£Full@Word=	@Strong= H7464=	@OS= ǁרֵעָהǁ  <רֵעָה>   	@Full=  ǁרֵעָהǁ  <רֵעָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7464=]ǁרֵעָהǁ  <G>noun feminine</G><M1> companion, attendant</M1>;  %%
+	—of maidens, <G>plural</G> suffix ǁרֵעוֹתָ֑יǁ <R>Jdg.11:37</R> Qere (less likely: Ketiv ǁרעיתיǁ ), ǁרֵעוֹתֶיהָǁ v 38 <R>Psa.45:15</R>. †(incl. all refs)%%
+~
+Summ@Word=t.dl.af=<H7474=רַעְיָה=darling=H:N-F>=[ ǁרַעְיָהǁ     ] «n.f.» “companion” %%
+£Full@Word=	@Strong= H7474=	@OS= ǁרַעְיָהǁ  <רַעְיָה>   	@Full=  ǁרַעְיָהǁ  <רַעְיָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7474=]ǁרַעְיָהǁ  <G>noun feminine</G><M1> companion</M1>;—of beloved bride, suffix ǁרַעְיָתִיǁ <R>Son.1:9, 15; 2:2, 10, 13; 4:1, 7; 5:2; 6:4;</R> so of attendant maidens <R>Jdg.11:37</R> Ketiv, but see: foregoing. †(incl. all refs) %%
+~
+Summ@Word=t.dl.ag=<H7468=רְעוּת=neighbor=H:N-F>= ǁרְעוּת_Iǁ      «n.f.» “fellow” (-“woman”) %%
+£Full@Word=	@Strong= H7468=  	@OS= ǁרְעוּת_Iǁ  <רְעוּת_I>   	@Full=  ǁרְעוּת_Iǁ  <רְעוּת_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7468=]ǁרְעוּת_Iǁ   <G>noun feminine</G><M1> fellow (-woman)</M1>;  %%
+	—suffix in <G>reciprocal</G> phrase ǁאִשָּׁה מֵאֵתרְעוּתָהּǁ <R>Exo.11:2 (E) </R> <M>each from her fellow</M> (|| ǁאִישׁ מֵאֵת רֵעֵהוּǁ , compare ǁרֵעַ_IIǁ   <b>3</b>)<R>; compare Jer.9:19</R>; of birds of prey ( ǁדַּוּוֹתǁ ) <R>Isa.34:15</R> compare v 16; people under <G>figurative</G> of sheep <R>Zec.11:9</R>; ǁרְעוּתָהּǁ <R>Est.1:19</R> = <M>another than she</M><R> (compare 1Sa.15:28</R> ǁרֵעַ_IIǁ   <b>2</b>). †(incl. all refs)%%
+~
+Summ@Word=t.dl.ah=<H7327=רוּת=Ruth=N:N-PR-F>= ǁרוּתǁ      «n.pr.f.» “Ruth” (for  ǁרְעוּתǁ , i.e. “friendship”) %%
+£Full@Word=	@Strong= H7327=  	@OS= ǁרוּתǁ  <רוּת>   	@Full=  ǁרוּתǁ  <רוּת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7327=]ǁרוּתǁ  <G>proper name feminine</G><M1> Ruth </M1>((for ǁרְעוּתǁ , i.e. <M>friendship</M>, Syriac <Syriac>ܪܥܽܘܬ</Syriac> (<i><Trlit>r˓ut</Trlit></i>), Thes <Bib>Lag : 84, 156; ii. 41 Kö : . 1, 481)</Bib>);—Moabitess, ancestress of David, <R>Rut.1:4, 14, 16, 22; 2:2 , 8, 21, 22; 3:9; 4:5, 10, 13</R>; <Gk>Ρουθ</Gk>. †(incl. all refs) %%
+~
+Summ@Word=t.dl.ai=<H7466=רְעוּ=Reu=N:N-PR-M>= ǁרְעוּǁ      «n.pr.m.» son of Peleg %%
+£Full@Word=	@Strong= H7466=  	@OS= ǁרְעוּǁ  <רְעוּ>   	@Full=  ǁרְעוּǁ  <רְעוּ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7466=]ǁרְעוּǁ  <G>proper name masculine</G> ((proposes name of a god, <Bib>Duval : vi. 126 Mez : Ḥarrân 23, compare Hom : ii. 208)</Bib>);—son of Peleg: <R>Gen.11:18, 19, 20, 21 (P) , 1Ch.1:25</R>; <Gk>Ραγαυ</Gk>. †(incl. all refs) %%
+~
+Summ@Word=t.dl.aj=<H7467=רְעוּאֵל=Reuel=N:N-PR-M>= ǁרְעוּאֵלǁ      «n.pr.m.»%%
+	1) Moses’ father-in-law%%
+	2) Edomite%%
+	3) Gadite%%
+	4) Benjamite %%
+£Full@Word=	@Strong= H7467=  	@OS= ǁרְעוּאֵלǁ  <רְעוּאֵל>   	@Full=  ǁרְעוּאֵלǁ  <רְעוּאֵל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7467=]ǁרְעוּאֵלǁ  <G>proper name masculine</G> <Gk>Ραγουηλ</Gk>:  %%
+¬¬1.	 Moses’ father-in-law <R>Exo.2:18</R> (J; LXX L <Gk>Ιοθορ</Gk>), <R>Num.10:29 (JE) </R>; elsewhere ǁיִתְרוֹǁ  <LAbr>q.v.</LAbr>  %%
+¬¬2.	 Edomite <R>Gen.36:4, 10, 13, 17 (P) , || 1Ch.1:35, 37</R>.  %%
+¬¬3.	 Gadite <R>Num.2:14</R>, see ǁדְּעוּאלǁ .  %%
+¬¬4.	 Benjamite <R>1Ch.9:8</R>. †(incl. all refs) %%
+~
+Summ@Word=t.dl.ak=<H7472=רֵעִי=Rei=N:N-PR-M>= ǁרֵעִיǁ      «n.pr.m.» courtier of David  %%
+£Full@Word=	@Strong= H7472=  	@OS= ǁרֵעִיǁ  <רֵעִי>   	@Full=  ǁרֵעִיǁ  <רֵעִי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7472=]ǁרֵעִיǁ  <G>proper name masculine</G> ((compare Palmyrene <G>proper noun</G> ǁרעיǁ <M>friendly</M>(?) <Bib>Cook : 109)</Bib>);—courtier of David (if the reading is correct) <R>1Ki.1:8</R>; <Gk>Ρησει</Gk>, LXX L <Gk>οἱ ἑραῖροι αὐροῦ</Gk>. †(incl. all refs) %%
+~
+Summ@Word=t.dl.al=<H4828=מֵרֵעַ=companion=H:N-M>=[ ǁמֵרֵעַǁ     ] «n.m.» “friend”, “companion”%%
+$======== %%
+£Full@Word=	@Strong= H4828=	@OS= ǁמֵרֵעַǁ  <מֵרֵעַ>   	@Full=  ǁמֵרֵעַǁ  <מֵרֵעַ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4828=]ǁמֵרֵעַǁ  <G>noun masculine</G><M1> friend, companion </M1>((strange formation;  %%
+	 <G>originally</G> doubtful; <Bib>Wetzst : Syriac Dreschtafel, 1873, 289</Bib> cp. <Arab>رَعَى</Arab> (<i><Trlit>ra˓ā</Trlit></i>) <i><Trlit>miryâ˓</Trlit></i>, name of bell-wether among Syriac nomads (proposes [inseparable] <M>companion</M>), and der. from ǁריעǁ , proposes <M>closely joined;</M> compare <Bib>Gerber : 97, 162)</Bib>);—suffix ǁמֵרֵעֵ֫הוּǁ <R>Gen.26:26 +</R> , ǁמְרֵעֵ֫הוּǁ <R>Pro.19:7</R>, ǁמֵרֵעֶ֑ךָǁ <R>Jdg.15:2</R>;  %%
+	 <G>plural</G> ǁמֵרֵעִיםǁ 14:11; —<M>companion, confidential friend</M>, <R>Gen.26:26</R> (J; compare ǁרֵעֶהǁ  ); of bridegroom’s escort <R>Jdg.14:11</R>; ‘bestman’ (GFM) v 20; 15:2, 6;  %%
+	 more gen. <M>friends</M> (|| ǁאחיםǁ ) <R>2Sa.3:8; Pro.19:7; 12:26</R> is doubtful, Död Hi De et al. ǁמִרְעֵהוּǁ ; Toy conjectures poss. ǁמֵרָעָהǁ ( ǁיָסֻרǁ ), see: further ǁתורǁ . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.dm.aa= ǁרעה_IIIǁ  (Aram.  ǁרְעָאǁ  ), “take pleasure” (in), “desire”, = Ar.  [Heb.  ǁרָצָהǁ ], whence Aram.  ǁרְעוּתָאǁ , “desire”,  ǁרַעֲיָנָאǁ ,  ǁרַעֲיוֹנָאǁ , , “opinion, thought, disposition”, and following late and Aram, words in Heb., cf. Nö ZMG liv (1900), 155; > De Siegf Qoh. 18 al. from I.  ǁרעהǁ  2 b, cf. , and Ar.  “watch, regard, respect” (Lane) [Ba WU 46f. Kau Arimaismen 82f. derive foll. from I.  ǁרעהǁ  = “observe, attend to”, specif, “tend sheep”, also “aim at, purpose”]). %%
+£Full@Word=	@Strong=  	@OS= ǁרעה_IIIǁ  <רעה_III>   	@Full=  ǁרעה_IIIǁ <רעה_III> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁרעה_IIIǁ  ((Aramaic <Aram>רְעָא</Aram> <Syriac>ܪܥܶܐ</Syriac> (<i><Trlit>r˓e</Trlit></i>), <M>take pleasure</M> (in), <M>desire</M>, = Arabic <Arab>مرياع</Arab> (<i><Trlit>mry˒˓</Trlit></i>) [Hebrew ǁרָצָהǁ  ], whence Aramaic <Aram>רְעוּתָא</Aram> <M>desire</M>, ǁרַעֲיָנָאǁ , ǁרַעֲיוֹנָאǁ , <Syriac>ܪܶܥܝܳܢܳܐ</Syriac> (<i><Trlit>re˓yono</Trlit></i>) <M>opinion, thought, disposition</M>, and following late and Aramaic words in Hebrew, compare <Bib>Nö : liv (1900), 155 ; less likely: De Siegf : Qoh. 18et al.</Bib> from I. ǁרעהǁ <b>2 b</b>,<R> compare Hos.12:2</R>, and Arabic <Arab>رضى</Arab> (<i><Trlit>rḍy</Trlit></i>) <M>watch, regard, respect</M> (Lane) <Bib>Ba : WU 46 f. Kau : Aramaismen 82 f.</Bib> deriv following from I. ǁרעהǁ = <M>observe, attend to</M>, specif. <M>tend sheep</M>, also <M>aim at, purpose</M>)). %%
+~
+Summ@Word=t.dm.ab=<H7454=רֵעַ=thought=H:N-M>=[ ǁרֵעַ_IIIǁ     ] «n.[m.]» “purpose”, “aim” %%
+£Full@Word=	@Strong= H7454=	@OS= ǁרֵעַ_IIIǁ  <רֵעַ_III>   	@Full=  ǁרֵעַ_IIIǁ  <רֵעַ_III> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7454=]ǁרֵעַ_IIIǁ   <G>noun masculine</G> <M1>purpose, aim</M1>;  %%
+	—suffix ǁרֵעִיǁ  <R>Psa.139:2</R> (of man), <G>plural</G> suffix ǁרֵעֶיךָǁ v 17 (of <i><Trlit>El</Trlit></i>). †(incl. all refs)%%
+~
+Summ@Word=t.dm.ac=<H7469=רְעוּת=longing=H:N-M>= ǁרְעוּת_IIǁ      «n.f.» “longing”, “striving” %%
+£Full@Word=	@Strong= H7469=  	@OS= ǁרְעוּת_IIǁ  <רְעוּת_II>   	@Full=  ǁרְעוּת_IIǁ  <רְעוּת_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7469=]ǁרְעוּת_IIǁ   <G>noun feminine</G><M1> longing, striving</M1>;  %%
+	—<G>construct</G>, ǁהֶבֶל וּר׳ רוּחַǁ <R>Ecc.1:14; 2:11, 17, 26; 4:4; 6:9</R>; ǁעָמָל וּר׳ רוּחַǁ 4:6. †(incl. all refs) %%
+~
+Summ@Word=t.dm.ad=<H7475=רַעְיוֹן=striving=H:N-M>= ǁרַעְיוֹןǁ      «n.[m.]» id. t.dm.ac=[ ǁt.dm.acǁ ] %%
+£Full@Word=	@Strong= H7475=  	@OS= ǁרַעְיוֹןǁ  <רַעְיוֹן>   	@Full=  ǁרַעְיוֹןǁ  <רַעְיוֹן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7475=]ǁרַעְיוֹןǁ  <G>noun masculine</G> <LAbr>id.</LAbr>;  %%
+	—<G>construct</G>, ǁרַעְיוֹן רוּחַǁ <R>Ecc.1:17</R>, ǁהֶבֶל וְר׳ רוּחַǁ 4:16 (compare foreg.), ǁבְּכָל־עֲמָלוֹ וּבְר׳ לִבּוֹǁ 2:22. †(incl. all refs)%%
+~
+Summ@Word=t.dm.ae= ǁרֹעָהǁ      v. t.dq.aa= ǁרעע_IIǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁרֹעָהǁ  <רֹעָה>   	@Full=  ǁרֹעָהǁ <רֹעָה> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרֹעָהǁ see ǁרעע_IIǁ  .  %%
+$=================== %%
+~
+Summ@Root=		 t.dn.aa=<H7477=רָעַל=to quiver=H:V>=[ ǁרָעַלǁ ] «vb.» “quiver”, “shake”, “reel”;—<stem>Hoph</stem>.  %%
+£Full@Word=	@Strong= H7477=	@OS= ǁרָעַלǁ  <רָעַל>   	@Full=  ǁרָעַלǁ  <רָעַל> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7477=]ǁרָעַלǁ  <G>verb</G><M1> quiver, shake, reel </M1>((Aramaic <Aram>רְעַל</Aram>, <Syriac>ܪܥܶܠ</Syriac> (<i><Trlit>r˓el</Trlit></i>), <M>quiver, shake, tremble;</M> Arabic <Arab>رَعْلٌ</Arab> (<i><Trlit>ra˓lun</Trlit></i>) <M>the hanging part</M> of a sheep’s split ear, also (Frey) a kind of <M>veil</M> of which a part hangs down in front;  %%
+	 <Arab>أَرْعَلُ</Arab> (<i><Trlit>˒ar˓alu</Trlit></i>) <M>dangling;</M> <Trlit>Lih\y</Trlit>. has <G>proper noun</G> ǁרעלǁ <Bib>DHM : Arabic 38)</Bib>);— %%
+¬Hophal 	 <G> Perfect</G> <G>3rd p. plural</G> ǁהַבְּרשִׁים הָרְעָ֑לוּǁ <R>Nah.2:4</R> <M>are made in quiver</M>. see: also ǁעָרַלǁ  . †(incl. all refs) %%
+~
+Summ@Word=t.dn.ab=<H7478=רַ֫עַל=reeling=H:N-M>= ǁרַ֫עַלǁ      «n.[m.]» “reeling”;—only  %%
+£Full@Word=	@Strong= H7478=  	@OS= ǁרַ֫עַלǁ  <רַעַל>   	@Full=  ǁרַ֫עַלǁ  <רַעַל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7478=]ǁרַ֫עַלǁ  <G>noun masculine</G> <M1>reeling</M1>;  %%
+	—only ǁסַף־ר׳ǁ <R>Zec.12:2</R> <M>goblet of reeling</M> (<G>figurative</G> of Jerusalem). †(incl. all refs)%%
+~
+Summ@Word=t.dn.ac=<H7479=רְעָלָה=veil=H:N-F>=[ ǁרְעָלָהǁ     ] «n.[f.]» prob. “veil”;—pl.  %%
+£Full@Word=	@Strong= H7479=	@OS= ǁרְעָלָהǁ  <רְעָלָה>   	@Full=  ǁרְעָלָהǁ  <רְעָלָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7479=]ǁרְעָלָהǁ  <G>noun feminine</G> probably <M1>veil </M1>((compare Arabic above));  %%
+	—<G>plural</G> ǁהָֽרְעָלוֹתǁ <R>Isa.3:19</R>, in list of finery. †(incl. all refs)%%
+~
+Summ@Word=t.dn.ad= ǁמַרְעֲלָהǁ      v. m.dm.av= ǁm.dm.avǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁמַרְעֲלָהǁ  <מַרְעֲלָה>   	@Full=  ǁמַרְעֲלָהǁ  <מַרְעֲלָה> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁמַרְעֲלָהǁ   %%
+~
+Summ@Word=t.dn.ae=<H8653=תַּרְעֵלָה=reeling=H:N-F>= ǁתַּרְעֵלָהǁ      «n.f.» “reeling” %%
+£Full@Word=	@Strong= H8653=  	@OS= ǁתַּרְעֵלָהǁ  <תַּרְעֵלָה>   	@Full=  ǁתַּרְעֵלָהǁ  <תַּרְעֵלָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H8653=]ǁתַּרְעֵלָהǁ  <G>noun feminine</G><M1> reeling</M1> (compare ǁרַ֫עַלǁ  );— ǁכּוֹס הַתּ׳ǁ <R>Isa.51:17, 22</R>; ǁיַיִן תּ׳ǁ <R>Psa.60:5</R> drink <M>reeling as wine</M>. †(incl. all refs)%%
+~
+Summ@Word=t.dn.af=<H7480-רְעֵלָיָה=Reelaiah=N:N-PR-M>=<H7485-רַעַמְיָה=Raamiah=N:N-PR-M>= ǁרְעֵלָיָהǁ      «n.pr.m.» companion of Zerub., , =  ǁרַעַמְיָהǁ  %%
+$======== %%
+£Full@Word=	@Strong= : H7480, H7485=  	@OS= ǁרְעֵלָיָהǁ  <רְעֵלָיָה>   	@Full=  ǁרְעֵלָיָהǁ  <רְעֵלָיָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7480=]ǁרְעֵלָיָהǁ  <G>proper name masculine</G> companion of Zerub., <R>Ezr.2:2</R> (<Gk>Ρεελεια</Gk>, LXX L <Gk>Δεμίου</Gk>), = [H7485=]ǁרַעַמְיָהǁ <R>Neh.7:7</R> (<Gk>Νααμια</Gk>, ǁאǁ <Gk>Δαεμια</Gk>, LXX L <Gk>Δαιμίας</Gk>, A <Gk>Ρεελμα</Gk>). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.do.aa= ǁרעםǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרעםǁ  <רעם>   	@Full=  ǁרעםǁ <רעם> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁרעםǁ ((√ of following, probably onomatop.; <Bib>Gerber : 47</Bib> proposes <M>move violently</M> as <G>originally</G> meaning, but ref. to thunderous <M>sound</M> everywhere, except <R>Eze.27:35</R> where text doubtful, see: below; compare Aramaic <Aram>רַעַם</Aram> <Aram>רְעִים</Aram> n. <M>thunder</M>, ǁרְעֵםǁ verb <M>thunder;</M> especially Aph. Ithpael <M>utter</M> (loud) <M>complaints;</M> <Syriac>ܪܥܶܡ</Syriac>, <Syriac>ܪܰܥܡܳܐ</Syriac> (<i><Trlit>r˓em, ra˓mo</Trlit></i>) n. <M>thunder</M>, <Syriac>ܪܥܶܡ</Syriac> (<i><Trlit>r˓em</Trlit></i>) verb <M>thunder, lament</M>, compare Late Hebrew ǁרָעַםǁ  <G>Hiphil</G> <M>thunder</M>, <G>Hithpael</G> <M>complain;</M> Ethiopic <AbyssinicaSIL>ረዓም</AbyssinicaSIL> (<i><Trlit>ra˓ām</Trlit></i>) n. <M>thunder</M>, Assyrian <i><Trlit>rîmu</Trlit></i>, <i><LAbr>id.</LAbr>;</i> Arabic <Arab>رَغِمَ</Arab> (<i><Trlit>rağima</Trlit></i>) <M>vex, dislike</M>, etc.)).  %%
+~
+Summ@Word=t.do.ab=<H7482=רַ֫עַם=thunder=H:N-M>= ǁרַ֫עַםǁ      «n.[m.]» “thunder” %%
+£Full@Word=	@Strong= H7482=  	@OS= ǁרַ֫עַםǁ  <רַעַם>   	@Full=  ǁרַ֫עַםǁ  <רַעַם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7482=]ǁרַ֫עַםǁ  <G>noun masculine</G> <M1>thunder</M1>;  %%
+	—ascribed to GOD : ǁר׳ǁ <G>absolute</G> <R>Isa.29:6</R>, ǁבְּסֵתֶר רַ֑עַםǁ <R>Psa.81:8</R> (Baer Gi; i. e. thunder-cloud); suffix ǁקוֹל רַעַמְךָǁ 77:19; 104:7;  %%
+	 <G>construct</G> ǁרַעַם גבורתוǁ <R>Job.26:14</R> (<G>figurative</G> of GOD ’s display of might; opposite to ǁשֵׁמֶץǁ  );  %%
+	 <G>figurative</G> of captins, ǁר׳ שָׂרִיםǁ 39:25, i.e. thunderous shouting ( + ǁתְּרוּעָהǁ  ). †(incl. all refs)%%
+~
+Summ@Word=t.do.ac=<H7481=רָעַם=to thunder=H:V>=[ ǁרָעַםǁ     ] «vb. denom.» “thunder”%%
+	@stem=Qal “make the sound of thunder”, “thunder”%%
+	@stem=Hiph. “thunder”, “cause to thunder” %%
+£Full@Word=	@Strong= H7481=	@OS= ǁרָעַםǁ  <רָעַם>   	@Full=  ǁרָעַםǁ  <רָעַם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7481=]ǁרָעַםǁ  <G>verb denominative </G><M1> thunder</M1>;— %%
+¬Qal 	 <G> </G> <M>make the sound of thunder, thunder</M> <G>Imperfect 3rd masculine singular</G> ǁיִרְעַםǁ <M>let</M> the sea <M>thunder</M> (in praise, || ǁשׂמחǁ , ǁגילǁ , ǁעלזǁ , ǁהריעǁ , ǁמחא כףǁ , ǁרנןǁ ) <R>Psa.96:11 = 1Ch.16:32, Psa.98:7</R>.—<G>Perfect</G> <G>3rd p. plural</G> ǁרָֽעֲמוּ פָּנִיםǁ <R>Eze.27:35</R> is doubtful: <M>faces tremble</M> (Toy <M>are convulsed</M>), or <M>they tremble</M> (compare Hi-Sm Krae; AV RV <M>are troubled</M>) <M>in face</M>, lacks <G>etymologically</G> support (otherwise Gerber 47, but see: √ above); LXX Peshitta Co ǁדָּֽמְעוּ פְּנֵיהֶםǁ .  %%
+¬Hiphil 	 <Bib>(Gerber : 47)</Bib> <M>thunder, cause thunder;</M>—<G>Perfect 3rd masculine singular</G> ǁהִרְעִיםǁ <R>Psa.29:3</R>;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיַרְעֵםǁ (on— ǁֵǁ see: <Bib>Kö : , 210)</Bib> <R>Psa.18:14 +</R> ; ǁוַיַּרְעֵםǁ <R>1Sa.7:10</R>;  %%
+	 <G>2nd masculine singular</G> ǁתַּרְעֵםǁ <R>Job.40:9; 1Sa.1:6</R> see: below; —<M>thunder</M>, of GOD (God) 2:10; 7:10 (both with ǁעַלǁ  <G>personal</G> <M>against</M> whom), <R>Psa.18:14 = 2Sa.22:14, Psa.29:3; Job.37:4, 5</R>, compare 40:9.— ǁהְרְּעִמָהּǁ <R>1Sa.1:6</R> is apparently <G>Infinitive construct</G> suffix <Bib>(Ges : 20 h; 22 s)</Bib>, but not understood by LXX and doubtful: AV RV <M>to make her fret</M>, compare Aramaic <M>utter</M> (loud) <M>complaints</M> (Weir in <Bib>Dr : 291) ; perhaps corrupt HPS</Bib>. †(incl. all refs) %%
+~
+Summ@Word=t.do.ad= ǁרַעְמָאǁ      v. t.do.af= ǁרַעְמָה_IIǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרַעְמָאǁ  <רַעְמָא>   	@Full=  ǁרַעְמָאǁ <רַעְמָא> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרַעְמָאǁ see: ǁרַעְמָה_IIǁ   .  %%
+~
+Summ@Word=t.do.ae=<H7483=רַעְמָה=thunder=H:N-F>= ǁרַעְמָה_Iǁ      «n.f.» “vibration” ? “quivering” mane ? of horse’s neck:  %%
+£Full@Word=	@Strong= H7483=  	@OS= ǁרַעְמָה_Iǁ  <רַעְמָה_I>   	@Full=  ǁרַעְמָה_Iǁ  <רַעְמָה_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7483=]ǁרַעְמָה_Iǁ   <Bib>(Gi : Intr. 127 f.)</Bib> <G>noun feminine</G><b> vibration? quivering</b> mane? of horse’s neck: <R>Job.39:19</R> <M>hast thou clothed his neck</M> (<M>with</M>) ǁר׳ǁ ? so most, but very uncertain. †(incl. all refs) %%
+~
+Summ@Word=t.do.af=<H7484=רַעְמָה=Raama=N:N-PR-M + N:N-PR-L>= ǁרַעְמָה_IIǁ     ,  ǁרַעְמָאǁ  «n.pr.m.» ‘son’ of Cush %%
+£Full@Word=	@Strong= H7484=  	@OS= ǁרַעְמָה_IIǁ  <רַעְמָה_II>   	@Full=  ǁרַעְמָה_IIǁ  <רַעְמָה_II> ; ǁרַעְמָאǁ <רַעְמָא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7484=]ǁרַעְמָה_IIǁ   , ǁרַעְמָאǁ <Bib>(Gi : Intr. 124 ff.)</Bib> <G>proper name masculine</G> ‘son’ of Cush, ǁהָǁ <R>Gen.10:7</R> = ǁאָǁ <R>1Ch.1:9 </R>(Baer, see: his note; van d. H. Gi ǁהָǁ see: b); <Gk>Ρεγχμα Ρεγμα</Gk>; ǁהָǁ as trading people <R>Eze.27:22</R>, <Gk>Ραμα, Ραγμα</Gk>. Identified by many with city <Gk>Ῥεγ(α)μα</Gk> <Bib>(Ptol : vi. 7, 14)</Bib>, <Gk>῾ηγμα</Gk> (Steph. Byz.), in SE. Arabia, on Persian Gulf (so even <Bib>DHM : xxx (1876), 122 Glas : ii. 251, 325)</Bib> but this is <Arab>رجمة</Arab> (<i><Trlit>rjmt</Trlit></i>) in inscription <Bib>(Glas : ib. 252)</Bib>; more likely: Sabean ǁרעֿמהǁ near <i><Trlit>Me˓în</Trlit></i> in SW. Arabia <Bib>(Hom : 131 Hal : 535, 11 , compare DHM</Bib>); perhaps = <Gk>Ῥαμμανῖται</Gk> of <Bib>Strabo : xvi, 4, 24 , see: Di</Bib> <R>Gen.10:7</R>. †(incl. all refs) %%
+~
+Summ@Word=t.do.ag= ǁרַעַמְיָהǁ      v. t.dn.af= ǁרְעַלָיָהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרַעַמְיָהǁ  <רַעַמְיָה>   	@Full=  ǁרַעַמְיָהǁ <רַעַמְיָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁרַעַמְיָהǁ ((? <M>thunder of</M> GOD )) <R>Neh.7:7</R> see ǁרְעֵלָיָהǁ  .  %%
+~
+Summ@Word=t.do.ah=<H7486=רַֽעַמְסֵס=Rameses=N:N-PR-L>= ǁרַֽעַמְסֵסǁ      «n.pr.loc.», =  ǁרַעְמְסֵסǁ , “Ramses”, city in Egypt%%
+$======== %%
+£Full@Word=	@Strong= H7486=  	@OS= ǁרַֽעַמְסֵסǁ  <רַעַמְסֵס>   	@Full=  ǁרַֽעַמְסֵסǁ  <רַעַמְסֵס> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7486=]ǁרַֽעַמְסֵסǁ  <G>proper name of a place</G> <R>Exo.1:11 (J) </R>, = ǁרַעְמְסֵסǁ <R>Gen.47:11; Exo.12:37; Num.33:3, 5</R> (all P), <M1>Ramses</M1>, city in Egypt; <Gk>Ραμες(ς)η</Gk>; built by King Rameses II (hence its name; the king used Israelitish <i>corvée</i> according to <R>Exo.1:11</R>), near <i><Trlit>Tel el-Maskhuta</Trlit></i> (Pithom), but not certainly identified, see ǁפִּתֹםǁ  and reff.; ǁאֶרֶץ ר׳ǁ <R>Gen.47:11</R> of district round. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.dp.aa=<H7488a=רָעַן=to be fresh=H:V>=[ ǁרָעַןǁ ] «vb.» only <stem>Pa‛lel</stem> “be” or “grow luxuriant”, “fresh”, “green”;— %%
+£Full@Word=	@Strong= H7488a=	@OS= ǁרָעַןǁ  <רָעַן>   	@Full=  ǁרָעַןǁ  <רָעַן> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7488a=]ǁרָעַןǁ  <G>verb</G> only <b><Trlit>Pa˓lel.</Trlit> be</b> or <M1>grow luxuriant, fresh, green</M1>;  %%
+	—<G>Perfect 3rd feminine singular</G> ǁרַעֲנָֽנָהǁ <Bib>(De : Hiob)</Bib> <R>Job.15:32</R> (of branch, in <G>figurative</G>). †(incl. all refs)%%
+~
+Summ@Word=t.dp.ab=<H7488b=רַעֲנָן=fresh=H:A>= ǁרַעֲנָןǁ      «adj.» “luxuriant”, “fresh”%%
+$======== %%
+£Full@Word=	@Strong= H7488b= 	@OS= ǁרַעֲנָןǁ  <רַעֲנָן>   	@Full=  ǁרַעֲנָןǁ  <רַעֲנָן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7488b=]ǁרַעֲנָןǁ  <G>adjective</G><M1> luxuriant, fresh</M1>;  %%
+	—<G>masculine</G> ǁר׳ǁ <R>Deu.12:2 +</R> ;  %%
+	 <G>feminine</G> ǁרַעֲנָנָהǁ <R>Son.1:16; </R><G>masculine plural</G> ǁרַעֲנַנִּיםǁ <R>Psa.92:15</R>; —<M>luxuriant</M>, of trees: ǁבְּרוֹשׁǁ  <R>Hos.14:9</R>, ǁזַיִתǁ  <R>Psa.52:10</R> (both <G>simile</G>), <R>Jer.11:16</R> (<G>figurative</G>);  %%
+	 <G>simile</G> also, ǁכְּאֶזְרָה ר׳ǁ <R>Psa.37:35</R> (but read ǁכְּאֶרֶז הַלְּבָנוֹןǁ LXX and most); especially in phrase ǁתַּחַת כָּל־עֵץ ר׳ǁ place of idolatrous rites, <R>Deu.12:2; 1Ki.14:23; 2Ki.16:4 = 2Ch.28:4, 2Ki.17:10; Jer.2:20; 3:6, 13; Isa.57:5; Eze.6:13</R>; ǁעַל־עֵץ ר׳ǁ <R>Jer.17:2</R> (if the reading is correct); leaf v 8 (<G>figurative</G>); leafy couch <R>Son.1:16; </R><M>fresh</M>, oil <R>Psa.92:11</R>;  %%
+	 <M>fresh, flourishing</M>, pers. (<G>figurative</G>, as trees) v 15 ( + ǁדְּשֵׁנִיםǁ ). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.dq.aa= ǁרעע_Iǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרעע_Iǁ  <רעע_I>   	@Full=  ǁרעע_Iǁ <רעע_I> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁרעע_Iǁ  ((√ of foll.; orig. meaning doubtful)).  %%
+~
+Summ@Word=t.dq.ab=<H7455=רֹעַ=evil=H:N-M>= ǁרֹעַǁ      «n.[m.]» “badness”, “evil”%%
+	1) “badness”, “bad quality”, of cattle%%
+	2) “wilfulness”%%
+	3) ethical, “evil”, “badness”%%
+	4) “sadness” %%
+£Full@Word=	@Strong= H7455=  	@OS= ǁרֹעַǁ  <רֹעַ>   	@Full=  ǁרֹעַǁ  <רֹעַ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7455=]ǁרֹעַǁ  <G>noun masculine</G> <M1>badness, evil</M1>;  %%
+	— ǁר׳ǁ <G>absolute</G> <R>Gen.41:19 + 4 times</R>Je;  %%
+	 <G>construct</G> <R>Hos.9:15 + 13 times</R>;—  %%
+¬¬1.	 <M>badness, bad quality</M>, of cattle <R>Gen.41:19 (E) </R>, figs <R>Jer.24:2, 3, 8; 29:17</R> .  %%
+¬¬2.	 <M>wilfulness</M>, ǁרֹעַ לבבǁ <R>1Sa.17:28</R> <Bib>(Gerber : 161</Bib> makes <b>2</b> and <b>4</b> [<G>infinitive</G> of] verb).  %%
+¬¬3.	 ethical, <M>evil, badness</M>, only in phrase: ǁרֹעַ מעלליםǁ <M>evil of doings</M> <R>Deu.28:20; Isa.1:16; Jer.4:4; 21:12; 23:2, 22; 25:5; 26:3; 44:22; Hos.9:15; Psa.28:4</R> (compare ǁרַע מעלליםǁ <R>1Sa.25:3</R>).  %%
+¬¬4.	 <M>sadness</M>, ǁר׳ פָּנִיםǁ <R>Ecc.7:3</R>, ǁר׳ לֵבǁ <R>Neh.2:2</R> (compare ǁרַעַעǁ <b>2</b>). †(incl. all refs) %%
+~
+Summ@Word=t.dq.ac=<H7451a=רַע=bad=H:A>= ǁרַע_Iǁ      «adj.» “bad”, “evil”%%
+	1) “bad”, “disagreeable”, “malignant”%%
+	2) “bad”, “unpleasant”, giving pain, unhappiness, misery%%
+	3) “evil”, “displeasing”%%
+	4) “bad of its kind”%%
+	5) “bad”, , i.e. of low value%%
+	6)    ǁמִןǁ  comp., “worse than”%%
+	7) “sad”, “unhappy”%%
+	8) “devise evil” (hurtful) “device”%%
+	9) “bad”, “unkind”, vicious in disposition or temper%%
+	10) ethically “bad”, “evil”, “wicked” %%
+£Full@Word=	@Strong= H7451a= 	@OS= ǁרַע_Iǁ  <רַע_I>   	@Full=  ǁרַע_Iǁ  <רַע_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7451a=]ǁרַע_Iǁ (_) <G>adjective</G><M1> bad, evil </M1>((distinction from n., and verb <G>Perfect 3rd masculine singular</G>, is sometimes not easy, and opinions differ));  %%
+	—<G>masculine singular</G> ǁרַעǁ <R>Gen.6:5 +</R> ; ǁרָ֑עǁ 31:24 +;  %%
+	 <G>plural</G> ǁרָעִיםǁ 13:13 +;  %%
+	 <G>construct</G> ǁרָעֵיǁ <R>Eze.7:24</R> <Bib>(del. Co)</Bib>;  %%
+	 <G>feminine singular</G> ǁרָעָהǁ  <R>Gen.37:2 + 37 times</R>(this form usually noun), <G>plural</G> ǁרָעוֹתǁ 28:8 + 14 times; ǁרָעֹתǁ 41:27 (18 times noun);—  %%
+¬¬1.	 <M>bad, disagreeable, malignant:</M> of a woman, ǁרָעָה בְּעֵינֵיǁ <R>Exo.21:8</R> (E; perhaps, with changed accent, verb <G>3rd feminine singular</G> ǁרָ֫עָהǁ  ) <M>disagreeable, unpleasing in the eyes of</M>, <G>plural</G> <R>Gen.28:8 (P) </R>; of poisionous herb <R>2Ki.4:41</R>, malignant boils <R>Deu.28:35; Job.2:7</R>, diseases <R>Deu.7:15; 28:59; 2Ch.21:19; Ecc.6:2</R>, deadly sword <R>Psa.144:10</R>, arrows <R>Eze.5:16</R>, severe judgments 14:21, wonders <R>Deu.6:22</R>; ǁמַלְאֲכֵּי רָעִיםǁ <R>Psa.78:49</R> = fierce messengers (of God; <Bib>Ew : 287 a Ges : 130 e)</Bib>, wild beasts <R>Gen.37:20, 33 (JE) Lev.26:6 (H) Eze.5:17; 14:15, 21; 34:25</R>; unclean thing <R>Deu.23:10</R>.  %%
+¬¬2.	 <M>bad, unpleasant</M>, giving pain, unhappiness, misery: ǁימים רעיםǁ <M>evil days</M> (of trial and hardship) <R>Gen.47:9 (P) Pro.15:15</R>; ǁעִנְיָן רעǁ <R>Ecc.1:13; 5:13</R>; ǁעִנְיַןǁ 4:8, compare 2:17; 9:3; ǁהַמַּעֲשֶׂה הָרָעǁ 4:3;  %%
+	 ǁהדבר הרעǁ <M>evil report</M> <R>Exo.33:4 (J) </R>, so ǁדִּבָּה רָעָהǁ <R>Gen.37:2 (JE) Num.14:37 (P) </R>, ǁשׁם רעǁ <R>Deu.22:14, 19; Neh.6:13</R>, ǁשְׁמוּעָה רָעָהǁ <R>Jer.49:23; Psa.112:7</R>;  %%
+	 of things: painful discipline <R>Pro.15:10</R>, evil occurrence <R>1Ki.5:18</R>, <M>evil</M>(-bringing) <M>net</M> <R>Ecc.9:12</R>, instruments <R>Isa.32:7</R>: ǁכל הדבר הרעǁ <R>Jos.23:15 (D) </R> <M>all evil</M> (injurious) <M>things;</M> ǁרַעǁ it is <M>bad, harmful</M> <R>Isa.3:11; Jer.2:19</R>;  %%
+	 of speech, ǁדבּרǁ , ǁרע או טובǁ <R>Gen.24:50 (J) </R> in prov., speak <M>bad or good</M> = anything at all, ǁטטוב עד רעǁ 31:24, 29 (E), ǁלְמֵרָע ועד טובǁ <R>2Sa.13:22</R>, of the divine spirit as producing an ecstatic state of frenzy and violence <R>1Sa.16:14, 15, 16, 23; 18:10; 19:9</R> (see ǁרוּחַǁ  <b>9</b>).  %%
+¬¬3.	 <M>evil, displeasing</M> ǁעָשָׂה רָ֔ע בְּעֵינֵי סַרְנֵי פְלִשְׁתִּיםǁ <R>1Sa.29:7</R>.  %%
+¬¬4.	 <M>bad of its kind</M>, land <R>Num.13:19 (J) </R>, place 20:5 (JE), waters <R>2Ki.2:19</R>, figs <R>Jer.24:2, 3 , 8</R>, kine <R>Gen.41:3, 4, 19, 20, 21, 27 (E) </R>, ǁמוּם רעǁ <R>Deu.15:21</R>, compare 17:1.  %%
+¬¬5.	 <M>bad</M>, i. e. of low value <R>Lev.27:10 , 12, 14, 33 (H) , compare Mal.1:8</R>; ǁרַע רַע יֹאמַר הַקּוֹנֶהǁ <R>Pro.20:14</R> .  %%
+¬¬6.	 + ǁמִןǁ  compare, <M>worse than</M>, <R>2Sa.19:8</R>; as superl., ǁרָעֵי גוֹיִםǁ <R>Eze.7:24</R> <M>worst of nations</M> <Bib>(del. Co)</Bib>.  %%
+¬¬7.	 <M>sad, unhappy:</M> ǁלֶב־רָ֑עǁ <M>sad heart</M> (compare opposite to ǁטובǁ , ǁיטבǁ ) <R>Pro.25:20</R>; of face <R>Gen.40:7 (E) Neh.2:2</R>; ǁרע לְפָּנָיןǁ v 1.  %%
+¬¬8.	 ǁהָשַׁב מַחֲשֶׁבֶת(ה)רָעָהǁ <M>devise evil</M> (hurtful) <M>device</M> <R>Eze.38:10; Est.9:25</R>.  %%
+¬¬9.	 <M>bad, unkind</M>, vicious in disposition or temper: ǁוְלֵב־רָ֑עǁ <M>when the mind is vicious</M>, harmful <R>Pro.26:23</R>;  %%
+	 ǁרַע עָ֑יִןǁ <M>one evil</M> of eye <R>Pro.23:6; 28:22</R>; ǁרוּחַ רָעָהǁ <R>Jdg.9:23</R> <M>bad temper</M>.  %%
+¬¬10.	 ethically <M>bad, evil, wicked:</M>  %%
+¬¬¬a.	 in gen., ǁאם טוב ואם רעǁ <R>Ecc.12:14</R> <M>whether good or bad</M>.  %%
+¬¬¬b.	 of persons, ǁאישׁ דעǁ <R>1Sa.30:22</R>; ǁאדם רעǁ <R>Psa.140:2</R>; ǁהמן הרע הזהǁ <R>Est.7:6</R> <M>this wicked Haman</M>, so ǁרָ֑עǁ = <M>evil man</M> <R>Psa.10:15, Job.21:30; Pro.11:21; 12:13; 24:20</R>, ǁרָעִיםǁ = <M>evil men</M> <R>Gen.13:13 (J) Jer.6:29; 15:21; Eze.30:12; Job.35:12; Pro.4:14; 12:12; 14:19; 15:3</R>;  %%
+	 ǁרָעוֹתǁ <M>evil women</M> <R>Jer.2:33</R>;  %%
+	 ǁשׁכנים רעיםǁ 12:14 <M>evil neighbours;</M> of ǁהַדּוֹרǁ <R>Deu.1:35</R>, ǁהָעָםǁ <R>Jer.13:10</R>; ǁהָעֵדָהǁ <R>Num.14:27, 35 (P) </R>, ǁהמשׁפחהǁ <R>Jer.8:3</R>;  %%
+	 ǁרַע כְּעֵינֵי י׳ǁ <M>wicked</M> in the eyes of GOD <R>Gen.38:7 (JE) = 1Ch.2:3</R>; ǁעָשָׂה הָרָע בְּעֵינֵי י׳ǁ <R>Num.32:13 (R) Deu.4:25; 9:18; 17:2; 31:29; Jdg.2:11 + 48 times, +</R>( with suffix of God) <R>2Ki.21:15; Isa.65:12; 66:4; Jer.7:30; 32:30; Psa.51:6; 2Sa.12:9</R>, probably also <R>Jer.18:10</R> (read ǁהָרָעǁ for ǁהָרָעָהǁ ).  %%
+¬¬¬c.	 of thoughts, ǁיֵצֶרǁ <R>Gen.6:5; 8:21 (J) </R>, ǁהַלֵּב הָרָעǁ <R>Jer.3:17; 7:24; 11:8; 16:12; 18:12</R>; words, ǁרעותǁ <R>Pro.15:28</R>.  %%
+¬¬¬d.	 <M>deeds, actions</M>, ǁעשׂה (ך)דבר הרעǁ <R>Deu.13:12; 17:5; 19:20; Neh.13:17</R>; ǁעשׂה הרעותǁ <R>Jer.3:5</R>; ǁדבר רעǁ <R>Psa.64:6; 141:4; Ecc.8:3, 5</R>; ǁדבריםǁ <R>1Sa.2:23; 2Ki.17:11</R>; ǁדֶּרֶךְǁ  <R>1Ki.13:33; Jer.18:11; 23:22 + 11 times</R>; ǁדרכיםǁ <R>2Ki.17:13; 2Ch.7:14; Eze.20:44; 33:11; 36:31; Zec.1:4</R>; ǁמעשׂינוּǁ <R>Ezr.9:13</R>; ǁמעלליםǁ <R>Zec.1:4; Neh.9:35</R> (compare ǁרֹעַǁ  <b>4</b>); ǁכֶּצַע רעǁ <R>Hab.2:9</R>; ǁמרוצתםǁ <R>Jer.23:10</R>; ǁ״(ה)תועבות (ה)רעות״ǁ <R>Eze.6:11; 8:9</R> <Bib>(del. Co)</Bib>; ǁכִּי רָעוֹת כִּמְגוּרָםǁ <R>Psa.55:16</R> <M>for evil deeds are in their dwelling</M>. %%
+~
+Summ@Word=t.dq.ad=<H7451b=רַע=evil=H:N-M>= ǁרַע_IIǁ      «n.m.» “evil”, “distress”, “misery”, “injury”, “calamity”%%
+	1) “evil”, “distress”, “adversity”%%
+	2) “evil”, “injury”, “wrong”%%
+	3) ethical “evil” %%
+£Full@Word=	@Strong= H7451b= 	@OS= ǁרַע_IIǁ  <רַע_II>   	@Full=  ǁרַע_IIǁ  <רַע_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7451b=]ǁרַע_IIǁ (_) <G>noun masculine</G> <R>Job.30:26</R> <M1>evil, distress, misery, injury, calamity</M1>;  %%
+	—<G>absolute</G> ǁרַעǁ <R>Num.11:1 +</R> , ǁבְּרָעǁ <R>Exo.5:19 +</R> , ǁרָ֑עǁ <R>Gen.48:16 +</R> ;—  %%
+¬¬1.	 <M>evil, distress, adversity:</M> ǁיָרֵא רַעǁ <M>fear evil</M> <R>Psa.23:4; Zep.3:15</R>; ǁבּוֹרֵא רָ֑עǁ <R>Isa.45:7</R> (of God), ǁהביא רעǁ 31:2; ǁמתאננים רַעǁ <R>Num.11:1 (J) </R> <M>murmuring respecting distress</M> <Bib>(see Di)</Bib>; ǁאם טוב ואם רעǁ <R>Jer.42:6</R> <M>whether prosperity or adversity;</M> ǁיוֹם רעǁ <R>Amo.6:3</R> <M>day of calamity;</M> ǁיְמֵי רעǁ <R>Psa.49:6; 94:13</R>; ǁכי טיב קויבא רעǁ <R>Job.30:26</R>;  %%
+	 ǁבְּרָעǁ <M>in adversity</M> <R>Exo.5:19 (E) Psa.10:6</R>; ǁיִפֹּל בְּרָ֑עǁ <R>Pro.13:17</R>; ǁאֶרְאֶה בָרָ֑עǁ <R>Gen.44:34 (J) </R>; ǁבכל־רעǁ <R>Pro.5:14</R>, ǁמכל רעǁ <R>Gen.48:16 (E) Psa.121:7</R>; see: also <R>Mic.1:12; Psa.140:12; Job.5:19; 31:29; Pro.12:21; 19:23</R>.  %%
+¬¬2.	 <M>evil, injury, wrong:</M> <R>Hab.2:9; Job.2:10; Pro.21:10</R>;  %%
+	 ǁעשׂה רעǁ , + ǁעִםǁ  <G>personal</G> <R>Gen.31:29 (E) </R>; ǁלǁ <G>personal</G> <R>Jer.39:12</R>;  %%
+	 as <G>object</G> of ǁחשּׁךǁ <R>Hos.7:15</R>, ǁחרשׁǁ <R>Pro.6:14; 12:20; 14:22</R>, ǁהשׁיבǁ <R>Psa.54:7</R>, ǁגמלǁ 7:5 <R>Pro.31:12</R>, ǁבקּשׁǁ 17:11, ǁשׁלּםǁ 20:22, ǁאמרǁ <R>Psa.41:6</R>, ǁדבּרǁ 109:20; ǁדבּר בְּרָעǁ 73:8 <M>speak about injury;</M> ǁלֹא יִתְנַכֵּא טוֹב כִּי אִם רָ֑עǁ <R>1Ki.22:8, 18</R> = 2Ch.(18:7 ǁלְרָעָהǁ ), 18:17 ǁלְרָ֑עǁ ;  %%
+	 ǁלרעǁ <M>for harm, injury</M> <R>Isa.59:7; Jer.7:6; 25:7; Psa.56:6; Pro.1:16; 21:12; Ecc.8:9</R>; ǁרַע יֵרוֹעַǁ <R>Pro.11:15</R> (but read ǁרֹעַǁ  Gr SS, see: Toy).  %%
+¬¬3.	 ethical <M>evil</M>, <R>Deu.30:15; 2Sa.14:17; Isa.5:20; Amo.5:14; Mic.7:3 + 10 times</R>; ǁעשׂה רעǁ <R>2Ki.21:9; 2Ch.12:14; 33:9; Neh.9:28 + 8 times</R>; ǁפֹּעֲלֵי רעǁ <R>Mic.2:1</R>; ǁאהב רעǁ 3:2 (Qere), <R>Psa.52:5</R>; ǁשׂנא רעǁ <R>Amo.5:15; Psa.97:10; Pro.8:13</R>; ǁמאס רעǁ <R>Psa.36:5</R>; ǁמאס ברעǁ <R>Isa.7:15, 16</R>;  %%
+	 ǁבִּעֵר הרע מִןǁ <M>consume evil from</M> <R>Deu.13:6 + 8 times</R>Deu; ǁלֹא יְגֻרְךָ רָ֑עǁ <R>Psa.5:5</R> (<G>adjective</G> = <M>evil man</M> Hup De et al. ); ǁידע טוב ורעǁ <R>Gen.2:9, 17; 3:5 , 22</R> (all J), <R>Deu.1:39</R>; ǁסר מֵרָעǁ <R>Isa.59:15; Psa.34:15; 37:27; Pro.3:7 + 8 times</R>; ǁכי ברע הואǁ <R>Exo.32:22 (J) </R> <M>he is set on evil;</M> ǁרע רשׁעיםǁ <R>Psa.7:10</R>; ǁרע מעלליםǁ <R>1Sa.25:3, compare Mic.3:4</R> (see ǁרֹעַǁ  <b>3</b>);  %%
+	 ǁדִּבְרֵי רָעǁ <M>deeds of evil</M> <R>Jer.5:28</R>; ǁתַּהְפֻּכוֹת רָ֑עǁ <R>Pro.2:14</R>; ǁאֹרַח רעǁ <R>Psa.119:101</R>; ǁעֲצַת רעǁ <R>Eze.11:22</R>; ǁמֵחְשְׁבוֹת רעǁ <R>Pro.15:26</R>; ǁאִישׁ רעǁ 29:6; ǁאַנְשֵׁי רעǁ 28:5; ǁאֵשֶׁת רעǁ 6:24 (but read ǁרֵעַǁ Gr Bi Toy).  %%
+~
+Summ@Word=t.dq.ae=<H7451c=רָעָה=distress=H:N-F>= ǁרָעָהǁ      «n.f.» “evil”, “misery”, “distress”, “injury”%%
+	1) “evil”, “misery”, “distress”%%
+	2) “evil”, “injury”, “wrong”%%
+	3) ethical “evil” %%
+£Full@Word=	@Strong= H7451c= 	@OS= ǁרָעָהǁ  <רָעָה>   	@Full=  ǁרָעָהǁ  <רָעָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7451c=]ǁרָעָהǁ (_) <G>noun feminine</G><M1> evil, misery, distress, injury</M1>;  %%
+	—<G>absolute</G> ǁר׳ǁ <R>Gen.26:29 +</R> ;  %%
+	 <G>construct</G> ǁרָעַתǁ 6:5 +; suffix ǁרָֽעָתִיǁ <R>Psa.35:4 +</R> ; ǁרָעָֽתְךָǁ <R>1Ki.2:44 +</R> ; ǁרָֽעָתֵכִיǁ <R>Jer.11:15</R> (text doubtful); ǁרָֽעַתְכֶםǁ <R>1Sa.12:17 , etc.; </R> %%
+	 <G>plural</G> ǁרָעוֹתǁ <R>Deu.31:17 +</R> ; ǁרָעֹתǁ <R>Jer.44:9; Exo.23:2</R>; suffix ǁרָעוֹתֵיכֶםǁ <R>1Sa.10:19 +, etc.; </R>—  %%
+¬¬1.	 <M>evil, misery, distress:</M> ǁפַּחַד רָעָהǁ <R>Pro.1:33</R>, ǁבאה (ה)רעהǁ <R>Eze.7:5</R>; with ǁעַלǁ  <R>Isa.47:11</R> (read ǁבאהǁ for ǁבאǁ ), <R>Jer.5:12 + 5 times</R>; with ǁאֶלǁ  <R>Jer.2:3; 51:60</R>; † ǁהביא רעהǁ <R>Jer.4:6; 1Ki.21:29</R>; + ǁאֶלǁ  <R>2Sa.17:14 + 8 times</R>K Je; + ǁעַלǁ  <R>1Ki.9:9 = 2Ch.7:22, Jer.19:3 + 6 times</R>Jer.+ 8 times; + ǁאֶלǁ  et ǁעלǁ <R>Jer.19:15; 36:31</R>; ǁיוֹם רעהǁ 17:17, 18 + 5 times; ǁיְמֵי הרעהǁ <R>Ecc.12:1</R> (i.e., spring days, fatal to old people, Wetzst in <Bib>De : Koh. 447)</Bib>;  %%
+	 ǁרָעוֹתǁ <M>evils</M> <R>Deu.31:17 , 21 (JE) , 32:23 (poem), Psa.34:20; 40:13; 88:4</R>; ǁעֵת רָעָהǁ <R>Amo.5:13; Jer.2:27, 28 + 5 times</R>; † ǁראה ברעהǁ <R>Num.11:15 (JE) Obad.13; Est.8:6</R>; † ǁראה רעהǁ <R>Jer.44:17; Psa.90:15; Pro.22:3 = 27:12</R>; † ǁיפול ברעהǁ 17:20; 28:14; † ǁבְּרָעָהǁ <R>Jer.44:29 (J) Pro.14:32; 24:16; Neh.1:3; 1Ch.7:23; Psa.107:26</R>; ǁברעותיכםǁ 141:5; ǁנִחַם עַל רָעָהǁ <R>Exo.32:12, 14 (J) Jer.8:6 + 6 times</R>; with ǁאֶלǁ  <R>2Sa.24:16; Jer.26:3, 13, 19; 42:10</R> .  %%
+¬¬2.	 <M>evil, injury, wrong:</M> † ǁעשׂה רעהǁ <R>2Sa.12:18; Jer.26:19; 41:11</R>; with ǁעִםǁ  <R>Gen.26:29 (J) Jdg.15:3; 2Sa.13:16</R>; with ǁאתǁ <R>Jdg.11:27</R>; with ǁלǁ <R>1Sa.6:9; 1Ki.2:44 + 4 times</R>; with ǁאֶלǁ  <R>Jer.44:7</R>;  %%
+	 <G>object</G> of verbs ǁחשׁבǁ <R>Gen.50:20 (E) Jer.36:3; 48:2 + 7 times</R>; † ǁחרשׁǁ <R>1Sa.23:9; Pro.3:29</R>; ǁהֵשִׁיבǁ <R>Gen.50:15 (E) Jdg.9:56, 57 + 4 times</R>; † ǁגמלǁ <R>Gen.50:17 (E) 1Sa.24:18 (17) Isa.3:9; Pro.3:30</R>; ǁבקשׁǁ <R>Num.35:23 (P) 1Sa.24:10</R> (9); 25:26 + 4 times; † ǁשׁלּםǁ <R>Gen.44:4 (J) Jer.18:20; 51:24; Psa.35:12; 38:21</R>; ǁלְרָעָהǁ <M>for harm</M> <R>Gen.31:52; Exo.23:2 (E) Deu.29:20; Jdg.2:15; 2Sa.18:32; Jer.21:10 + 8 timesJe, Amo.9:4; Zec.1:15; Pro.6:18; Ecc.5:12</R>; ǁבְּרָעָתֶ֑ךָǁ <R>2Sa.16:8</R> <M>in thy mischief;</M> ǁבְּרָעָהǁ <R>Exo.32:12 (J) </R> <M>for mischief;</M> ǁרָעָה רַבָּהǁ <R>Ecc.2:21</R>; ǁרָעָה חוֹלָהǁ <R>Ecc.5:12, 15</R>.  %%
+¬¬3.	 ethical <M>evil</M>, <R>1Sa.12:17, 19; 24:12; 26:18; Isa.47:10; Jer.2:19 + 13 times</R>Je, + 18 times, + following: ǁעָשָׂה (הָ)רָעָהǁ <R>Gen.39:9; Deu.31:18 (J) + 5 times + Jer.18:10</R> (Ketiv, but Qere ǁרעǁ ); ǁמַעֲשֵׂה רעהǁ <R>Ecc.8:11</R>; ǁאהב רעהǁ <R>Mic.3:2</R> (Ketiv); ǁשׁוּב מרעהǁ <R>Jer.18:8; 23:14; 44:5</R>; ǁבִּעֵר רעה מ׳ǁ <R>Jdg.20:13</R> (see: ǁרַע_IIǁ   <b>3</b>6); ǁמִפְּנֵי רָעָהǁ <R>Jer.7:12; 44:3</R>; ǁמפני רָעַת רעתכםǁ <R>Hos.10:15</R>; ǁבגלל ר׳ǁ <R>Jer.11:17</R>; ǁעל כל ר׳ǁ 1:16; 32:32; 33:5; ǁמֵר׳ǁ <R>Psa.107:34; Jer.12:4</R>; ǁאַנְשֵׁי רָעָהǁ <R>Pro.24:1</R>.  %%
+~
+Summ@Word=t.dq.af=<H7489a-רָעַע=to be evil=H:V>=<H4827=מֵרַע=mischief=H:N-M>=[ ǁרָעַעǁ     ] 98 «vb. denom.» “be evil”, “bad”%%
+	@stem=Qal%%
+	1) “be displeasing”%%
+	2) “be sad”%%
+	3) “be injurious”, “evil”%%
+	4) “be evil”, “wicked”, ethically%%
+		%%
+	@stem=Niph. “suffer hurt”%%
+	@stem=Hiph. 70%%
+	1) “do an injury”, “hurt”%%
+	2) “do evil”, “wickedly”%%
+		%%
+$======== %%
+£Full@Word=	@Strong= : H7489a, H4827=	@OS= ǁרָעַעǁ  <רָעַע>   	@Full=  ǁרָעַעǁ  <רָעַע> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7489a=]ǁרָעַעǁ (_) <G>verb denominative </G><M1> be evil, bad</M1>;— %%
+¬Qal 	 <G> Perfect 3rd masculine singular</G> ǁרַעǁ <R>Num.22:34 + 3 times,</R> ǁרָ֑עǁ 11:10;  %%
+	 <G>3rd feminine singular</G> ǁרָעָהǁ  <R>Deu.15:9 (Exo.21:8</R> see ǁרַע_Iǁ   );  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיֵרַעǁ <Bib>(Ges : 67 p)</Bib> <R>Gen.21:12 +</R> ;  %%
+	 <G>3rd feminine singular</G> ǁתֵּרַעǁ <R>Deu.28:54, 56</R>;  %%
+	 <G>3rd masculine plural</G> ǁיֵרְעוּǁ <R>Neh.2:3</R>;—  %%
+¬¬1.	 <M>be displeasing:</M> ǁרַע בְּעֵינֵיǁ <R>Num.11:10; 22:34 (J) , Jos.24:15 (E) , Jer.40:4; Pro.24:18</R> ( with ǁוְǁ <G>consecutive</G>) <G>imperfect</G> ǁיֵרַע בְּעֵינֵיǁ <R>Gen.21:11, 12 (E) , 48:17 (J), 1Sa.8:6; 18:8; 2Sa.11:25</R>; later, ǁוַיֵּרַע אֶלǁ <R>Jon.4:1</R> or ǁוירע לְǁ <R>Neh.2:10</R> (intensified by ǁרָעָה גְדוֹלָהǁ ), ǁוַיֵּרַע לִי מְאֹדǁ 13:8.  %%
+¬¬2.	 <M>be sad:</M> ǁירע לבבǁ <R>Deu.15:10; 1Sa.1:8</R>; ǁיֵֽרְעוּ פָנַיǁ <R>Neh.2:3</R>.  %%
+¬¬3.	 <M>be injurious, evil:</M> ǁוַיֵּרַע לְǁ <R>Psa.106:32</R> <M>it went ill with</M> Moses, <G>personal subject</G> <R>2Sa.20:6</R>;  %%
+	 ǁרַעָה עַיִןǁ <M>be grudging</M>, with ǁבǁ <G>personal</G>, <R>Deu.15:9; 28:54, 56</R>.  %%
+¬¬4.	 <M>be evil, wicked</M>, ethically: ǁוַיֵּרַע בְּעֵינֵי י׳ǁ <R>Gen.38:10 (J) 2Sa.11:27; Isa.59:15</R>; ǁבְּעֵינֵי אֱלֹהִיםǁ <R>1Ch.21:7</R>.  %%
+¬Niphal 	 <M>suffer hurt</M> <G>Imperfect 3rd masculine singular</G> ǁיֵרוֹעַǁ ( ǁרַעǁ ) <R>Pro.11:15; 13:20</R>.  %%
+¬Hiphil 	 below <G>Perfect 3rd masculine singular</G> ǁהֵרַעǁ <R>Exo.5:23 +</R> ;  %%
+	 <G>2nd masculine singular</G> ǁהֲרֵעוֹתָǁ <R>1Ki.17:20 , etc.; </R> %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיָרֵעַǁ <R>Zep.1:12</R>, ǁוַיָּ֫רַעǁ <R>1Ki.16:25</R>;  %%
+	 <G>2nd masculine singular</G> ǁתָּרַעǁ <R>Psa.44:3 +, etc. </R><G> infinitive absolute</G> ǁהָרֵעַǁ <R>1Sa.12:25; 1Ch.21:17</R>;  %%
+	 <G>construct</G> ǁהָרַעǁ <R>Gen.31:7 + 8 times,</R> ǁהָרֵ֑עַǁ <R>Isa.1:16 + 4 times</R>;  %%
+	 <G>Participle</G> ǁמֵרַעǁ <R>Isa.9:16; Pro.17:4</R>;  %%
+	 <G>plural</G> ǁמְרֵעִיםǁ <R>Isa.1:4 +</R> ;—  %%
+¬¬1.	 <M>do an injury, hurt:</M> <G>absolute</G> <R>Gen.44:5 (J) , Isa.11:9 = 65:25, Jer.31:28; Pro.4:16; 24:8</R>; opposite to ǁהיטיבǁ <R>Isa.41:23; Jer.10:5; Zep.1:12</R> (all in prov. phrase = do anything at all, compare ǁרָעǁ <b>2</b>); ǁהרע לǁ <R>Gen.19:9; 43:6; Exo.5:22, 23; Num.11:11 (J) 20:15 Jos.24:20 (E) + 5 times; </R> %%
+	 with <G>accusative of person</G> <R>Num.16:15 (J) + 4 times; </R>with ǁבְּǁ , <R>1Ch.16:22 = Psa.105:15</R> ( with ǁלǁ ), <R>Jer.25:29; Psa.74:3</R>; with ǁעִמָּדִיǁ <R>Gen.31:7 (E) </R>; with ǁעלǁ <R>1Ki.17:20</R>;  %%
+	 with ǁלǁ +<G> infinitive</G> <R>Jer.16:12</R>; swear ǁלְהָרַעǁ , = to one’s hurt, <R>Psa.15:4; Lev.5:4 (P) </R>;  %%
+̣̣¬[H4827=]	 <G>Participle</G> = <G>substantive</G> ǁלְבָבָם לְמֵרָעǁ <R>Dan.11:27</R> (shall be) <M>for mischief</M>.  %%
+¬¬2.	 <M>do evil, wickedly:</M> <G>absolute</G> <R>Gen.19:7 (J) 1Sa.12:25 + 6 times</R>; opposite to ǁהיטיבǁ <R>Jer.4:22; 13:23</R>; with ǁמִןǁ  <R> compare, 1Ki.14:9; 16:25; 2Ki.21:11; Jer.7:26; 16:12</R>;  %%
+	 with <G>accusative</G> ǁהֵרֵעוּ מַעַלְלֵיהֶםǁ <R>Mic.3:4, compare 1Sa.25:3</R>;  %%
+	 <G>Participle</G> ǁמֵרַעǁ <M>evil doer</M>, <R>Isa.9:16; Pro.17:4</R>;  %%
+	 <G>plural</G> <R>Jer.20:13; 23:14; Psa.27:2 + 7 times</R>; ǁזֶרַע מ׳ǁ <R>Isa.1:4; 14:20</R>; ǁבית מ׳ǁ 31:2; ǁעֲדַת מ׳ǁ <R>Psa.22:17</R>; ǁקְהַל מ׳ǁ 26:5; ǁסוֹד מ׳ǁ 64:3.  %%
+$=================== %%
+~
+Summ@Root=		 t.dr.aa=<H7489b=רָעַע=to shatter=H:V>=<H7465=רֹעָה=to shatter=H:V>=[ ǁרָעַע_IIǁ ] «vb.» “break”%%
+	@stem=Qal%%
+	1) trans. “can one break iron”, “iron out of the north” ?%%
+	2) intrans. “break” = “be broken”%%
+		%%
+	@stem=Hithpō‛. “the earth is broken asunder”%%
+ %%
+@RelatedLang=	Aram 7490%%
+$======== %%
+£Full@Word=	@Strong= : H7489b, H7465=	@OS= ǁרָעַע_IIǁ  <רָעַע_II>   	@Full=  ǁרָעַע_IIǁ  <רָעַע_II> ; @Root= ROOT@Lang= Heb@Equiv=	Aram H7490 @Entry=	 [H7489b=]ǁרָעַע_IIǁ   <G>verb</G><M1> break </M1>((Aramaic loan-word = Hebrew ǁרָצַץǁ  <LAbr>q.v.</LAbr>));— %%
+¬Qal 	 <G> Perfect</G> <G>3rd p. plural</G> ǁרָעוּǁ <R>Jer.11:16</R>;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיָרֹעַǁ <R>Jer.15:12</R> <Ref><R>Job.34:24, </R><Ref><G>2nd masculine singular</G>sf. ǁתְּרֹעֵםǁ <R>Psa.2:9</R> (but see: below);<G> infinitive absolute</G> ǁרֹ֫עָהǁ <R>Isa.24:19</R> (del. ǁהǁ as dittogr. and read ǁרֹעַǁ  , see: <b><G>Hithpoel</G></b>);  %%
+	 <G>Participle feminine</G> [H7465=]ǁרֹעָהǁ (? for ǁרֹעֲעָהǁ ) <R>Pro.25:19</R>:—  %%
+¬¬1.	 <G>transitive</G> ǁהֲיָרֹעַ כַּרְזֶל בַּרְזֶל וגו׳ǁ <R>Jer.15:12</R> <i>can one break iron, iron out of the north?</i> compare ǁיָרֹעַ כַּבִּירִיםǁ <R>Job.34:24</R>; ǁתְּרֹעֵם בְּשֵׁבֶט בַּרְזֶלǁ <R>Psa.2:9</R> (but read ǁתִּרְעֵםǁ , see ǁרעה_Iǁ  , LXX Peshitta Vulgate Hup-Now et al. ).  %%
+¬¬2.	 <G>intransitive</G> <M>break</M> = <M>be broken</M>, of branches <R>Jer.11:16</R> (in <G>figurative</G>; Gf Or et al.; less likely: Hi Gie <M>are in a sad state</M>, √ I. ǁרעעǁ ); ǁשֵׁן רֹעָהǁ <R>Pro.25:19</R> <M>a broken tooth</M> ( ǁר׳ǁ = ǁרֹעֲעָהǁ ?; Frankenb <G>Niphal Participle</G> ǁנְרָעָהǁ , compare Toy, but <G>Niphal</G> not elsewhere; Vrss ǁרָעָהǁ  <M>bad</M>).— ǁרֹ֫עוּǁ <R>Isa.8:9</R> read ǁדְּעוּǁ ( LXX Lo Che et al. , || ǁהַאֲזִינוּǁ ).  %%
+¬Hithpoel	 </b> <G>Perfect 3rd feminine singular</G> . <G>Qal </G><G> infinitive absolute</G> ( see: above) ǁרֹעַ הִתְרֹעֲעָה הָ֤א֚רץǁ <R>Isa.24:19</R> <M>the earth is broken asunder</M> (|| ǁפּוֹר הִתְפּוֹרְרָהǁ , ǁמוֹט הִתְמוֹטְטָהǁ );  %%
+	 also <G>infinitive construct</G> ǁלְהִתְרוֹעֵעַǁ <R>Pro.18:24</R> <M>will be broken in pieces</M> <Bib>(Ges : 114 i)</Bib>, <M>ruined</M>, De et al. , but more likely: read ǁלְהִתְרָעוֹתǁ Vrss Toy et al. , see ǁרעה_IIǁ  <G>Hithpael</G> (see, however, <Bib>Dr : Expos. Times xi (1899-1900), 230 f.)</Bib>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.ds.aa=<H7491=רָעַף=to drip=H:V>=[ ǁרָעַףǁ ] «vb.» “trickle”, “drip”%%
+	@stem=Qal of clouds%%
+	@stem=Hiph. “trickle”%%
+$======== %%
+£Full@Word=	@Strong= H7491=	@OS= ǁרָעַףǁ  <רָעַף>   	@Full=  ǁרָעַףǁ  <רָעַף> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7491=]ǁרָעַףǁ  <G>verb</G><M1> trickle, drip</M1>, synon. of ǁנזלǁ , II. ǁערףǁ ((compare Arabic <Arab>رَعَفَ</Arab> (<i><Trlit>ra˓afa</Trlit></i>) <M>flow</M> (of blood), <M>bleed</M> (of the nose)));— %%
+¬Qal 	 <G> Imperfect 3rd masculine plural</G> ǁיִרְעֲפוּǁ , of clouds <R>Job.36:28</R> ( with ǁעֲלֵיǁ <G>personal</G>; || ǁיִזְּלוּǁ ), with <G>accusative</G> mat. ǁטַלǁ  <R>Pro.3:20</R>;  %%
+	 <G>figurative</G> ǁמַעְגָּלֶיךָ יִרְעֲפוּן דָּ֑שֶׁןǁ <R>Psa.65:12</R> (i.e. fertilizing rain);  %%
+	 <G>subject</G> of moistened ground, ǁנְאוֹת מִדְבָּרǁ , v 13.  %%
+¬Hiphil 	 <G> Imperative masculine plural</G> ǁהַרְעִיפוּǁ <R>Isa.45:8</R> <M>trickle</M>, O heavens, from above (<G>figurative</G>: || ǁיִזְּלוּ צֶדֶקǁ ). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.dt.aa=<H7492=רָעַץ=to shatter=H:V>=[ ǁרָעַץǁ ] «vb.» “shatter”%%
+$======== %%
+£Full@Word=	@Strong= H7492=	@OS= ǁרָעַץǁ  <רָעַץ>   	@Full=  ǁרָעַץǁ  <רָעַץ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7492=]ǁרָעַץǁ  <G>verb</G><M1> shatter </M1>((Aramaic <Aram>רְעַץ</Aram> <M>smite, shatter;</M> compare perhaps TelAm. <i><Trlit>raḫâṣu</Trlit></i>, <Bib>Wkl : 128, 31; 137, 32)</Bib>).  %%
+¬Qal 	 <G> Imperfect 3rd feminine singular</G> ǁיְמִינְךָ י׳ תִּרְעַץ אוֹיֵבǁ <R>Exo.15:6</R>;  %%
+	 <G>3rd masculine plural</G> ǁוַיִּרְעֲצוּǁ <R>Jdg.10:8</R>, <G>accusative of person</G> (of men; || ǁוַיְרֹצְצוּǁ ). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.du.aa=<H7493=רָעַשׁ=to shake=H:V>=[ ǁרָעַשׁǁ ] «vb.» “quake”, “shake”%%
+	@stem=Qal “quake”, “shake”%%
+	@stem=Niph. “is made to quake”%%
+	@stem=Hiph.%%
+	1) “cause to quake”%%
+	2) “cause” (horse) “to spring”, “leap” (like locust)%%
+		 %%
+£Full@Word=	@Strong= H7493=	@OS= ǁרָעַשׁǁ  <רָעַשׁ>   	@Full=  ǁרָעַשׁǁ  <רָעַשׁ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7493=]ǁרָעַשׁǁ  <G>verb</G><M1> quake, shake</M1>, <G>intransitive</G> ((Late Hebrew = BH, so Aramaic <Syriac>ܪܥܰܫ</Syriac> (<i><Trlit>r˓aš</Trlit></i>) (rare), and (once) ǁרְעַשׁǁ <M>toss, rage</M> (of sea); Arabic <Arab>رَعَسَ</Arab> (<i><Trlit>ra˓asa</Trlit></i>), usually <Arab>رَعِشَ</Arab>, <Arab>رَعَشَ</Arab> (<i><Trlit>ra˓iša, ra˓aša</Trlit></i>) (loan-word?), <M>tremble, quiver, quake;</M> compare perhaps Assyrian <i><Trlit>rêŝu</Trlit></i> <M>exult</M>));— %%
+¬Qal 	 <G> Perfect 3rd feminine singular</G> ǁרָֽעֲשָׁהǁ <R>Jer.8:16; 49:21</R>, ǁרָעָ֑שָׁהǁ <R>Jdg.5:4; Psa.68:9</R>;  %%
+	 <G>3rd p. plural</G> ǁרָעֲשׁוּǁ <R>Joe.2:10 +, etc. </R><G>Imperfect 3rd masculine singular</G> ǁיִרְעַשׁǁ <R>Psa.72:16, 3</R> <G>feminine plural</G> ǁתִּרְעְשְׁנָהǁ <R>Eze.26:10 , etc.; </R> %%
+	 <G>Participle plural</G> ǁרֹעֲשִׁיםǁ <R>Jer.4:24</R>; —<M>quake, shake</M>, of earth <R>Jdg.5:4 = Psa.68:9, 2Sa.22:8</R> (|| ǁרגזǁ = <R>Psa.18:8</R> (|| <LAbr>id.</LAbr>), <R>Psa.77:19</R> ( + ǁרגזǁ ), also <R>Isa.13:13</R> ( with ǁעַל־כֵּןǁ , + ǁמִמְּקוֹמוֹǁ , pregn.; || ǁרָגַזǁ  ), <R>Jer.51:29</R>;  %%
+	 with ǁמִןǁ  <G>causative</G> <R>Jer.8:16; 10:10; 49:21</R>; of ǁמוֹסְדֵי אָ֑רֶץǁ <R>Isa.24:18</R>;  %%
+	 of heavens <R>Joe.2:10</R> ( ǁלִפְנֵיǁ <G>causative</G>; || ǁרָגַזǁ  ); heavens and earth 4:16; mts. <R>Jer.4:24; Nah.1:5</R> ( ǁמִןǁ  <G>personal causative</G>), <R>Psa.46:4</R> ( ǁבǁ <G>causative</G>); walls <R>Eze.26:10</R> ( ǁמִןǁ  <G>causative</G>); ǁאִיִּיםǁ v 15 (<LAbr>id.</LAbr>); ǁמִגְרשׁוֹתǁ 27:28 ( ǁלǁ <G>causative</G>); ǁהַסִּפִּיםǁ <R>Amo.9:1</R>; all living things <R>Eze.38:20</R> ( ǁמִפָּנַיǁ <G>causative</G>); of waving grain <R>Psa.72:16</R>.  %%
+¬Niphal 	 ǁנִרְעֲשָׁה הָאָרֶץǁ <R>Jer.50:46</R> <M>is made to quake</M> ( ǁמִקּוֹלǁ ).  %%
+¬Hiphil 	 <G> Perfect 2nd masculine singular</G> ǁהִרְעַשְׁתָּהǁ <R>Psa.60:4</R>;  %%
+	 <G>1st singular</G> ǁהִרְעַשְׁתִּיǁ 31:16; ǁוְהִר׳ǁ <G>consecutive</G> <R>Hag.2:7</R>;  %%
+	 <G>Imperfect 2nd masculine singular</G> suffix <G>3rd masculine singular</G> ǁ״(הֲ)תַרְעִישֶׁנּוּ״ǁ <R>Job.39:20</R>;  %%
+	 <G>Participle</G> ǁמַרְעִישׁǁ <R>Isa.14:16 + 2 times</R>;—  %%
+¬¬1.	 <M>cause to quake</M>, <G>subject</G> GOD , with <G>accusative</G> of heavens, earth, nations, etc., <R>Hag.2:6, 7, 21, compare Psa.60:4</R>; nations + ǁמִקּוֹלǁ <R>Eze.31:16</R>;  %%
+	 <G>subject</G> man, with <G>accusative</G> of kingdoms <R>Isa.14:16</R> (|| ǁמַרְגִּיזǁ ).  %%
+¬¬2.	 <M>cause</M> (horse) <M>to spring, leap</M> (like locust), man <G>subject</G>, <R>Job.39:20</R>. †(incl. all refs) %%
+~
+Summ@Word=t.du.ab=<H7494=רַ֫עַשׁ=quaking=H:N-M>= ǁרַ֫עַשׁǁ      «n.m.» “quaking”, “shaking”%%
+	1) specif. “earthquake”%%
+	2) “quaking”, “trembling”%%
+	3) “shaking”, “quivering”%%
+$======== %%
+%Full@Word=	@Strong= H7494=  	@OS= ǁרַ֫עַשׁǁ  <רַעַשׁ>       	@Full=  ǁרַ֫עַשׂǁ <רַעַשׂ>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7494=]ǁרַ֫עַשׂǁ <G>noun masculine</G> Jer.10, 22 <M1>quaking, shaking</M1>;  %%
+	— ǁר׳ǁ <G>absolute</G> <R>1Ki.19:11 +</R> , <G>construct</G> <R>Nah.3:2; Job.41:21</R>;—  %%
+¬¬1.	 specif. <M>earthquake</M>, <R>Amo.1:1; Zec.14:5; 1Ki.19:11 , 12</R>;  %%
+	 <G>figurative</G> of GOD ’s judgment <R>Isa.29:6; Eze.38:19</R>; compare (in vision) ǁקוֹל ר׳ גָּדוֹלǁ 3:12, 13; probably also 37:7 ( LXX Thes Co Krae; less likely: <M>rustling, rattling</M>, Hi-Sm Toy); hence hyperbol. of shaking of earth by tramping of warriors <R>Isa.9:4</R>, by war-chariots <R>Jer.47:3</R>, compare 10:22, or wheels <R>Nah.3:2</R>.  %%
+¬¬2.	 <M>quaking, trembling</M>, of <G>personal</G> <R>Eze.12:18</R>.  %%
+¬¬3.	 <M>shaking, quivering</M>, of horse eager to start <R>Job.39:24</R> ( + ǁרֹגֶזǁ  );  %%
+	 of dart <R>Job.41:21</R> ( et al. <M>rushing sound</M>).  %%
+' †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.dv.aa=<H7495=רָפָא=to heal=H:V>= ǁרָפָאǁ  «vb.» “heal”%%
+	@stem=Qal “heal”%%
+	@stem=Niph. “be healed”%%
+	@stem=Pi. “have healed”, “heal”%%
+	@stem=Hithp. “in order to get healed” %%
+£Full@Word=	@Strong= H7495=  	@OS= ǁרָפָאǁ  <רָפָא>   	@Full=  ǁרָפָאǁ  <רָפָא> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7495=]ǁרָפָאǁ  <G>verb</G><M1> heal </M1>((Late Hebrew in derivation; Phenician ǁרפאǁ , Syriac <Syriac>ܪܦܳܐ</Syriac> (<i><Trlit>rpo</Trlit></i>) <M>heal;</M> on Aramaic <G>proper noun</G> compounded with ǁרפאǁ see: <Bib>Nö : xl (1886), 723 Lzb : 369</Bib>;  %%
+	 Sabean <G>proper noun</G> ǁאלרפאǁ <Bib>Langer : 1, 1 DHM : xxxvii (1883), 326</Bib>; Arabic <Arab>رَفَأَ</Arab> (<i><Trlit>rafa˒a</Trlit></i>) (and <Arab>رَفَا</Arab> (<i><Trlit>rafā</Trlit></i>)) <M>darn, mend, repair, pacify;</M> Ethiopic <AbyssinicaSIL>ረፍአ</AbyssinicaSIL> (<i><Trlit>raf˒a</Trlit></i>) <M>stitch together, mend;</M> compare <Bib>Küchenmeister : ZWiss. . xxx (1887), 257 ff.)</Bib>);— %%
+¬Qal 	 <G> Perfect 3rd masculine singular consecutive</G> ǁוְר׳ǁ <R>Isa.6:10</R>, suffix ǁוּרְפָאָםǁ 19:22, <G>1st singular</G> suffix <G>consecutive</G> ǁוּרְפָאתִיוǁ 57:19, etc.;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיִרְפָּאǁ <R>2Ki.20:8 +</R> , suffix ǁיִרְפָּאֵנוּǁ <R>Hos.6:1, 1</R> S. ǁאֶרְפָּאǁ <R>Hos.14:5 +</R> , ǁאֶרְפָּהǁ <Bib>(Ges : 75 pp)</Bib> <R>Jer.3:22</R>;  %%
+	 <G>3rd feminine plural</G> ǁתִּרְפֶּינָהǁ <Bib>(Id. : ib. qq)</Bib> <R>Job.5:18 , etc.; </R> %%
+	 <G>Imperative masculine singular</G> ǁרְפָאǁ <R>Num.12:13</R>, ǁרְפָהǁ <Bib>(Id. : ib. pp)</Bib> <R>Psa.60:4</R>, ǁרְפָאָ֫הǁ 41:5, etc.;<G> infinitive absolute</G> ǁרָפוֹאǁ <R>Isa.19:22</R>;  %%
+	 <G>construct</G> ǁלִרְפֹּאǁ <R>Hos.5:13 , etc.; </R> %%
+	 <G>Participle</G> ǁרֹפֵאǁ ( ǁפֶǁ <Bib>K : 3)</Bib> <R>2Ki.20:5 +</R> ; —<M>heal:</M>  %%
+¬¬1.	 literally,  %%
+¬¬¬a.	 of God, with <G>accusative of person</G> <R>Gen.20:17 (E) , Psa.107:20</R> (suffix), with ǁלǁ <G>personal</G> <R>Num.12:13 (JE) 2Ki.20:5, 8</R>.  %%
+¬¬¬b.	 of men, <G>absolute</G> <R>Ecc.3:3</R> (opposite to ǁהרגǁ );  %%
+	 <G>participle</G> as <G>substantive</G> <M>healer, physician</M>, <R>Gen.50:2 (J) 2Ch.16:12</R>.  %%
+¬¬2.	 <G>figurative</G>, <M>heal</M> hurts of nation, involving GOD ’s (restored) favour (and, often, forgiveness):  %%
+¬¬¬a.	 <G>subject</G> GOD , with suffix <G>personal</G>, <R>Hos.6:1; 11:3</R> (yet compare We Now), <R>Exo.15:26 (J) , Isa.19:22b; 57:18, 19 Jer.33:6; Psa.30:3</R>, compare 6:3;  %%
+	 with <G>accusative</G> ǁעַםǁ  <R>2Ch.30:20</R>, with <G>accusative</G> ǁאֶרֶץǁ  <R>2Ch.7:14</R>; with ǁלǁ of nation <R>Hos.7:1</R>, and (<G>indefinite subject</G>) <R>Isa.6:10</R> (lest) <M>one heal them</M> ( = <G>passive</G>, <M>they be healed</M>);  %%
+	 with <G>accusative</G> of hurt, ǁמַחַץ מַכָּתוֹǁ 30:26, ǁשְׁבָרִיםǁ (of land) <R>Psa.60:4</R>, so ǁמְשׁוּבָהǁ  <R>Hos.14:5; Jer.3:22</R> (incl. the <M>consequences</M> of backsliding); with ǁלǁ of hurt <R>Psa.103:3</R>;  %%
+	 <G>accusative</G> nation (personification) + ǁמִןǁ  of hurt <R>Jer.30:17</R> <M>I will heal thee of thy wounds</M> (|| ǁאֶרְפָּאֵךְǁ );  %%
+	 <G>absolute</G> <R>Isa.19:22</R>a (opposite to ǁנגףǁ ), <R>Deu.32:39</R> (opposite to ǁמחץǁ );  %%
+	 <G>participle</G> as <G>substantive</G> <M>healer, physician</M> <R>Jer.8:22</R>.  %%
+¬¬¬b.	 human <G>subject</G>, with ǁלǁ of nation, <R>Hos.5:13, compare Lam.2:13</R>.  %%
+¬¬3.	  %%
+¬¬¬a.	 <G>figurative</G>, <M>heal</M> individ. distresses, with suffix <G>personal</G> <R>Jer.17:14</R>, with <G>accusative</G> ǁנַפְשִׁיǁ = <M>me</M> <R>Psa.41:5</R>, with ǁלǁ <G>personal</G>, ǁלִשְׁבוּרֵי לֵבǁ <R>Psa.147:3</R> (i.e. longing exiles,<R> compare Isa.61:3</R>);  %%
+	 <G>absolute</G> <R>Job.5:18</R> (opposite to ǁמחץǁ );  %%
+¬¬¬b.	 <G>participle</G> as subst <R>Job.13:4</R>.  %%
+¬Niphal 	 <G> Perfect 3rd masculine singular</G> ǁנִרְפָּאǁ <R>Lev.13:37 +</R> , <G>3rd feminine singular</G> ǁנִרְפָּ֑תָהǁ <Bib>(Ges : 75 qq)</Bib> <R>Jer.51:9</R>;  %%
+	 <G>3rd p. plural</G> ǁוְנִרְפּאוּǁ <G>consecutive</G> <R>Eze.47:8</R>;  %%
+	 <G>Imperfect 2nd masculine singular</G> ǁתֵּרָפֵאǁ <R>Jer.51:8</R>;  %%
+	 <G>3rd masculine plural</G> ǁיֵרָֽפְאוּǁ <R>Eze.47:9, 11</R>, ǁוַיֵּרָפוּǁ (Ges) <R>2Ki.2:22 , etc.; </R><G> infinitive construct</G> ǁהֵרָפֵאǁ <R>Jer.15:18 +</R> , ǁהֵרָפֵהǁ <Bib>(Id. : ib.)</Bib> <R>Jer.19:11</R>; —<M>be healed:</M>  %%
+¬¬1.	 literally, of <G>personal</G> <R>1Sa.6:3</R>;  %%
+	 + <G>accusative</G> of disease <R>Deu.28:27, 35</R>;  %%
+	 <G>subject</G> disease <R>Lev.13:18, 37; 14:3 , 48</R>; of (bad) water <R>2Ki.2:22</R>, salt waters (prediction), i.e. be made fresh, <R>Eze.47:8, 9, 11</R>;  %%
+	 of (broken) pottery, i.e. be made whole, <R>Jer.19:11</R> (in <G>simile</G>).  %%
+¬¬2.	 <G>figurative</G>, <M>be healed:</M>  %%
+¬¬¬a.	 of national hurts, <G>subject</G> city <R>Jer.51:8, 9</R>; involving forgiveness and GOD ’s blessing, impers. with ǁלǁ of people, ǁנִרְפָּא־לָנוּǁ <R>Isa.53:5</R> i.e. <M>healing has come to us</M>.  %%
+¬¬¬b.	 of personal distress, <G>subject personal</G> <R>Jer.17:14</R>, <G>subject</G> the distress 15:18.  %%
+¬Piel 	 <G> Perfect</G> 1 sing. ǁרִפִּאתִיǁ <R>2Ki.2:21</R>;  %%
+	 <G>2nd masculine plural</G> ǁרִפֵּאתֶםǁ <R>Eze.34:4</R>;  %%
+	 <G>1st p. plural</G> ǁרִפִּאנוּǁ <R>Jer.51:9</R>;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיְרַפֵּאǁ <R>Exo.21:19; Zec.11:16</R>, ǁוַיְרַפֵּאǁ <R>1Ki.18:30</R>;  %%
+	 <G>3rd masculine plural</G> ǁוַיְרַפְּאוּǁ <R>Jer.6:14</R>, ǁוַיְרַפּוּǁ <Bib>(Ges : 75 qq)</Bib> 8:11;<G> infinitive absolute</G> ǁרַפֹּאǁ <R>Exo.21:19</R>; —<M>have healed, heal</M>, usually human <G>subject</G>:  %%
+¬¬1.	 literally, ǁרַפֹּא יְרַפֵּאǁ <R>Exo.21:19</R> <M>he shall have (him) well healed;</M> with <G>accusative</G> of altar, = <M>repair</M>, <R>1Ki.18:30</R>;  %%
+	 with ǁלǁ of water (<G>subject</G> GOD ) <R>2Ki.2:21</R>.  %%
+¬¬2.	 <G>figurative</G> of healing national defects and hurts, <G>accusative of person</G>, <R>Eze.34:14; Zec.11:16</R>;  %%
+	 <M>work at healing, treat</M> (<G>accusative</G> of hurt) <R>Jer.6:14; 8:11</R> (both ǁעַל־נְקַלָּהǁ , see ǁקָלַלǁ  <G>Niphal</G><b> 2</b>), 51:9.  %%
+¬Hiphil 	 <G> infinitive construct</G> of purpose, ǁלְהִתְרַפֵּאǁ , literally, <M>in order to get healed</M>, + ǁמִןǁ  of wounds <R>2Ki.8:29 = 9:15</R>, so || <R>2Ch.22:6</R> (read with LXX ǁמִןǁ  for ǁכִּיǁ  , compare Be Kau Benz).—see ǁרָפָהǁ  <M>relax</M>. †(incl. all refs) %%
+~
+Summ@Word=t.dv.ab=<H7498=רָפָא=Rapha=N:N-PR-M>= ǁרָפָא_Iǁ      «n.pr.m.» in Benj.,  %%
+£Full@Word=	@Strong= H7498=  	@OS= ǁרָפָא_Iǁ  <רָפָא_I>   	@Full=  ǁרָפָא_Iǁ  <רָפָא_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7498=]ǁרָפָא_Iǁ   <G>proper name masculine</G> in Benj., <R>1Ch.8:2</R>, <Gk>Ραφη</Gk>α.—II. ǁרָפָאǁ  see ǁרפהǁ .— see: also ǁבֵּית ר׳ǁ †(incl. all refs) %%
+~
+Summ@Word=t.dv.ac= ǁרָפָא_IIǁ      v. t.dx.aa= ǁרפהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרָפָא_IIǁ  <רָפָא_II>   	@Full=  ǁרָפָא_IIǁ  @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרָפָא_IIǁ  see ǁרפהǁ  %%
+~
+Summ@Word=t.dv.ad= ǁרְפָאִים_I+IIǁ      v. t.dx.aa= ǁרפהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרְפָאִים_I+IIǁ  <רְפָאִים_I+II>   	@Full=  ǁרְפָאִים_Iǁ  <רְפָאִים_I> ; ǁרְפָאִים_IIǁ  <רְפָאִים_II> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרְפָאִים_Iǁ   , ǁרְפָאִים_IIǁ   , see: sub ǁרפהǁ .  %%
+~
+Summ@Word=t.dv.ae= ǁרָפָה_Iǁ       ǁרָפָאǁ  v. t.dv.ak= ǁרְפָיָהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרָפָה_Iǁ  <רָפָה_I>   	@Full=  ǁרָפָה_Iǁ <רָפָה_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁרָפָה_Iǁ  <G>proper name masculine</G> in Saul’s line <R>1Ch.8:37</R>, <Gk>Ραφαι(α)</Gk>, LXX L <Gk>Αραχα</Gk>; see ǁרְפָיָה_IIǁ  .—. ǁר׳ǁ see ǁרפהǁ . †(incl. all refs) %%
+~
+Summ@Word=t.dv.af= ǁרָפָה_IIǁ      v. t.dx.aa= ǁרפהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרָפָה_IIǁ  <רָפָה_II>   	@Full=  ǁרָפָה_IIǁ @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	ǁרָפָה_IIǁ  see ǁרפהǁ  %%
+~
+Summ@Word=t.dv.ag=<H7505=רָפוּא=Raphu=N:N-PR-M>= ǁרָפוּאǁ      «n.pr.m.» in Benj., , . %%
+£Full@Word=	@Strong= H7505=  	@OS= ǁרָפוּאǁ  <רָפוּא>   	@Full=  ǁרָפוּאǁ  <רָפוּא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7505=]ǁרָפוּאǁ  <G>proper name masculine</G> in Benj., <R>Num.13:9</R>, <Gk>Ραφου</Gk><Gk>αυ</Gk>. †(incl. all refs) %%
+~
+Summ@Word=t.dv.ah=<H7499=רְפֻאָה=remedy=H:N-F>=[ ǁרְפֻאָהǁ     ] «n.f.» “remedy”, “medicine” %%
+£Full@Word=	@Strong= H7499=	@OS= ǁרְפֻאָהǁ  <רְפֻאָה>   	@Full=  ǁרְפֻאָהǁ  <רְפֻאָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7499=]ǁרְפֻאָהǁ  <G>noun feminine</G><M1> remedy, medicine</M1>;  %%
+	—<G>plural absolute</G> ǁרְפֻאֹתǁ <R>Eze.30:21; Jer.30:21</R>, ǁ-וֹתǁ 46:11 (all <G>figurative</G>). †(incl. all refs)%%
+~
+Summ@Word=t.dv.ai=<H7500=רִפְאוּת=healing=H:N-F>= ǁרִפְאוּתǁ      «n.f.» “healing”;—abs.  (fig.). %%
+£Full@Word=	@Strong= H7500=  	@OS= ǁרִפְאוּתǁ  <רִפְאוּת>   	@Full=  ǁרִפְאוּתǁ  <רִפְאוּת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7500=]ǁרִפְאוּתǁ  <G>noun feminine</G><M1> healing;</M1>— ǁר׳ǁ <G>absolute</G> <R>Pro.3:8</R> (<G>figurative</G>). †(incl. all refs) %%
+~
+Summ@Word=t.dv.aj=<H7501=רְפָאֵל=Rephael=N:N-PR-M>= ǁרְפָאֵלǁ      «n.pr.m.» Levite,  %%
+£Full@Word=	@Strong= H7501=  	@OS= ǁרְפָאֵלǁ  <רְפָאֵל>   	@Full=  ǁרְפָאֵלǁ  <רְפָאֵל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7501=]ǁרְפָאֵלǁ  <G>proper name masculine</G> Levite, <R>1Ch.26:7</R>, <Gk>Ραφαηλ</Gk>. †(incl. all refs) %%
+~
+Summ@Word=t.dv.ak=<H7509=רְפָיָה=Rephaiah=N:N-PR-M>= ǁרְפָיָהǁ      «n.pr.m.»%%
+	1) in David’s family%%
+	2) in Simeon%%
+	3) in Issachar%%
+	4) descendant of Saul%%
+	5) post-ex. name %%
+£Full@Word=	@Strong= H7509=  	@OS= ǁרְפָיָהǁ  <רְפָיָה>   	@Full=  ǁרְפָיָהǁ  <רְפָיָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7509=]ǁרְפָיָהǁ  <G>proper name masculine</G>  %%
+¬¬1.	 in David’s family <R>1Ch.3:21</R>, <Gk>Ραφαλ</Gk>, A LXX L <Gk>Ραφαια</Gk>.  %%
+¬¬2.	 in Simeon, 4:42, <Gk>Ραφαια(ς).</Gk>  %%
+¬¬3.	 in Issachar, 7:2, <Gk>Ραφαρα</Gk>, A LXX L <Gk>Ραφαια</Gk>.  %%
+¬¬4.	 descendant of Saul 9:43, <Gk>Ραφαια</Gk>, LXX L <Gk>Αραχα</Gk> ( = ǁרָפָהǁ  8:37).  %%
+¬¬5.	 post-ex. name <R>Neh.3:9</R>, <Gk>Ραφαια(ς)</Gk>. †(incl. all refs) %%
+~
+Summ@Word=t.dv.al=<H3416=יִרְפְּאֵל=Irpeel=N:N-PR-L>= ǁיִרְפְּאֵלǁ      «n.pr.loc.» in Benj.,  %%
+£Full@Word=	@Strong= H3416=  	@OS= ǁיִרְפְּאֵלǁ  <יִרְפְּאֵל>   	@Full=  ǁיִרְפְּאֵלǁ  <יִרְפְּאֵל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3416=]ǁיִרְפְּאֵלǁ  <G>proper name of a place</G> in Benj., <R>Jos.18:27</R>, A LXX L <Gk>Ιερφ(α)ηλ</Gk>; unknown. †(incl. all refs) %%
+~
+Summ@Word=t.dv.am=<H4832=מַרְפֵּא=healing=H:N-M>= ǁמַרְפֵּאǁ     ,  ǁמַרְפֵּהǁ  «n.m.» “healing”, “cure”, “health” (usu. fig.)%%
+$======== %%
+£Full@Word=	@Strong= H4832=  	@OS= ǁמַרְפֵּאǁ  <מַרְפֵּא>   	@Full=  ǁמַרְפֵּאǁ  <מַרְפֵּא> ; ǁמַרְפֵּהǁ <מַרְפֵּה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4832=]ǁמַרְפֵּאǁ  , ǁמַרְפֵּהǁ <G>noun masculine</G> Ecc.10, 4 <M1>healing, cure, health</M1> (usually <G>figurative</G>);  %%
+	—<G>absolute</G> ǁמַרְפֵּאǁ  <R>Jer.14:19 +</R> , ǁמַרְפֵּהǁ 8:15;  %%
+	 <G>construct</G> ǁמַרְפֵּאǁ  <R>Pro.15:4</R>;—  %%
+¬¬1.	 <M>healing, cure</M>, of national woes, <R>Jer.8:15; 14:19</R>b (|| ǁשָׁלוֹםǁ  ), 33:6 ( + ǁאֲרֻכָהǁ ); especially ǁאֵין לָנוּ מ׳ǁ <R>Jer.14:19</R>a <M>there is no cure for us</M>, ǁעַד לְאֵין מ׳ǁ <R>2Ch.36:16</R>.  %%
+¬¬2.	 <G>figurative</G> of <G>personal</G>, <M>health, profit</M>, <R>Pro.4:22</R> (|| ǁחַיִּיםǁ  ), 12:18; 13:17; 16:24; with spiritual implic. <R>Mal.3:20</R>; ǁאֵין מ׳ǁ <R>Pro.6:15 = 29:1</R>;  %%
+	 ǁלֵב מ׳ǁ 14:30 <M>a mind of health</M> (healthy, composed, mind), compare ǁמ׳ǁ alone = <M>composure</M> <R>Ecc.10:4</R>; ǁמ׳ לְשׁוֹןǁ <R>Pro.15:4</R> <M>healing of the tongue</M>, = a soothing tongue (Toy).  %%
+¬¬3.	 literally, of disease, ǁלְאֵין מ׳ǁ <R>2Ch.21:18</R>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.dw.aa=<H7502=רָפַד=to spread=H:V>=[ ǁרָפַדǁ ] «vb.» “spread”%%
+	@stem=Qal “he” (the crocodile) “spreadeth a threshing-sledge upon the mud” (leaves marks upon it from his scales).%%
+	@stem=Pi. then (“spread out” any support, hence) “support me” with apples %%
+£Full@Word=	@Strong= H7502=	@OS= ǁרָפַדǁ  <רָפַד>   	@Full=  ǁרָפַדǁ  <רָפַד> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7502=]ǁרָפַדǁ  <G>verb</G><M1> spread </M1>((Assyrian <i><Trlit>rapâdu</Trlit></i>, <M>stretch oneself;</M> Arabic <Arab>رَفَدَ</Arab> (<i><Trlit>rafada</Trlit></i>) <M>prop up, support, aid, give</M>, compare <b><G>Piel</G></b> below;  %%
+	 Sabean ǁרפדתǁ <G>plural</G> <M>protection, guard</M>, <Bib>CIS : iv, no. 40, 3</Bib>, compare ǁארפדǁ <M>terraces</M> DHM));— %%
+¬Qal 	 <G> Imperfect 3rd masculine singular</G> ǁיִרְפַּדǁ <R>Job.41:22</R> <M>he</M> (the crocodile) 2 (leaves marks upon it from his scales).  %%
+¬Piel 	 <G> Perfect</G> 1 sing. of couch (<G>figurative</G>) ǁרִפַּדְתִּי יְצוּעָ֑יǁ <R>Job.17:13</R>;  %%
+	 then (<M>spread out</M> any support, hence) <G>Imperative masculine plural</G> suffix ǁרַפְּדוּנִיǁ <R>Son.2:5 </R><M>support me</M> with apples (|| ǁסַמְּכוּǁ ). †(incl. all refs)%%
+~
+Summ@Word=t.dw.ab=<H7507=רְפִידָה=back=H:N-F>=[ ǁרְפִידָהǁ     ] «n.f.» perh. “support”, i.e. back, or arm, of palanquin; sf.  %%
+£Full@Word=	@Strong= H7507=	@OS= ǁרְפִידָהǁ  <רְפִידָה>   	@Full=  ǁרְפִידָהǁ  <רְפִידָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7507=]ǁרְפִידָהǁ  <G>noun feminine</G> perhaps <M1>support</M1> (compare Arabic above), i.e. back, or arm, of palanquin; suffix ǁרְפִידָתוֹǁ <R>Son.3:10; </R> LXX <Gk>ἀνάκλιτον</Gk>, Vulgate <M>reclinatorium</M>. †(incl. all refs)%%
+~
+Summ@Word=t.dw.ac=<H7508=רְפִידִים=Rephidim=N:N-PR-L>= ǁרְפִידִיםǁ      «n.pr.loc.» station of Isr. at Exodus (in P)%%
+$======== %%
+£Full@Word=	@Strong= H7508=  	@OS= ǁרְפִידִיםǁ  <רְפִידִים>   	@Full=  ǁרְפִידִיםǁ  <רְפִידִים> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7508=]ǁרְפִידִיםǁ  <G>proper name of a place</G> station of Israel at Exodus (in P), <R>Exo.17:1; 19:2</R>; ǁרְפִידִםǁ 17:8 <R>Num.33:14, 15</R>; <Gk>Ραφιδειν</Gk>.— ǁאַרְפַּדǁ  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.dx.aa=<H7503=רָפָה=to slacken=H:V>= ǁרָפָהǁ  «vb.» “sink”, “relax”%%
+	@stem=Qal%%
+	1) “sink down”%%
+	2) “sink”, “drop”%%
+	3) “sink”, “relax”, “abate”%%
+	4) “relax”, “withdraw”%%
+		%%
+	@stem=Niph. “idle”%%
+	@stem=Pi. causat.: “let” wings “drop”%%
+	@stem=Hiph. causat.%%
+	1) “let drop”%%
+	2) “let go”%%
+	3) “refrain”%%
+		%%
+	@stem=Hithp. “hast shewn thyself slack” %%
+£Full@Word=	@Strong= H7503=  	@OS= ǁרָפָהǁ  <רָפָה>   	@Full=  ǁרָפָהǁ  <רָפָה> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7503=]ǁרָפָהǁ  <G>verb</G><M1> sink, relax </M1>((Late Hebrew <LAbr>id.</LAbr>, so Aramaic <Aram>רפא</Aram> (der. spec.), Zinj. ǁרפהǁ Aph., <Syriac>ܪܦܳܐ</Syriac> (<i><Trlit>rpo</Trlit></i>); Arabic <Arab>رَفَاهَة</Arab> (<i><Trlit>rafāhat</Trlit></i>) <M>an easy life</M> is perhaps akin));— %%
+¬Qal 	 <G> Perfect 3rd masculine singular</G> <R>Jdg.19:9</R> (yet see: below);  %%
+	 <G>3rd feminine singular</G> ǁרָֽפְתָהǁ <R>Jdg.8:3; Jer.49:24 , etc.; </R> %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיִרְפֶּהǁ <R>Isa.5:24</R>, ǁוַיִּ֫רֶףǁ <R>Exo.4:26</R> ( see: below), etc.;—  %%
+¬¬1.	 <M>sink down</M>, of hay in flame <R>Isa.5:24</R>;  %%
+	 <M>sink, decline</M>, of day <R>Jdg.19:9</R> (if the reading is correct; LXX L <Gk>κέκλικεν</Gk>, GFM ǁנָטָהǁ  [but how explanation the difficult ǁרפהǁ ?]). Usually  %%
+¬¬2.	 <M>sink, drop</M> (of wings, see: <b><G>Piel</G></b>), of hands, with ǁמִןǁ  <R>Neh.6:9</R> <M>their hands will drop from the work</M> (in fear);  %%
+	 elsewhere <G>absolute</G> <G>figurative</G> = <M>lose heart, energy</M>, <R>2Sa.4:1; Isa.13:7; Jer.6:24; 50:43; Eze.7:17; 21:12; Zep.3:16; 2Ch.15:7</R>; ǁיָדַיִםǁ om. <R>Jer.49:24</R>.  %%
+¬¬3.	 <M>relax, abate</M>, of temper <R>Jdg.8:3</R> ( + ǁמֵעַלǁ <G>personal</G>).  %%
+¬¬4.	 <M>relax, withdraw</M>, <G>subject</G> GOD , ǁמִןǁ  <G>personal</G> <R>Exo.4:26 (J) </R>, i.e. let one alone (but read perhaps ǁוַיֶּרֶףǁ , see: <G>Hiphil</G>).  %%
+¬Niphal 	 <G> Participle plural</G> ǁנִרְפִּיםǁ <M>idle</M> <R>Exo.5:18, 17 (J) </R>.  %%
+¬Piel 	 <G> Perfect 3rd masculine singular</G> ǁרִפָּהǁ <R>Job.12:21</R>;  %%
+	 <G>Imperfect 3rd feminine plural</G>; ǁתְּרַפֶּינָהǁ <R>Eze.1:24, 25</R>;  %%
+	 <G>Participle</G> ǁמְרַפֵּאǁ <Bib>(Ges : 75 rr)</Bib> <R>Jer.38:4</R>;  %%
+	 <G>plural</G> ǁמְרַפִּיםǁ <R>Ezr.4:4</R>;  %%
+	—causat.: <M>let</M> wings <M>drop</M> <R>Eze.1:24, 25</R> (read <G>Qal </G>, ǁכנפיהםǁ <G>subject</G>, LXX Co Toy Krae et al. , who del. in v 25);  %%
+	 loosen and <M>let drop</M>, girdle of mighty, <G>figurative</G> for <M>weaken</M> them <R>Job.12:21</R>;  %%
+	 with <G>accusative</G> hands, <G>figurative</G> for <M>enfeeble, dishearten</M> <R>Jer.38:4; Ezr.4:4</R>.  %%
+¬Hiphil 	 <G> Imperfect</G>, <G>3rd masculine singular</G> suffix ǁיַרְפְּךָǁ <R>Deu.4:31 +</R> ;  %%
+	 <G>jussive 2nd masculine singular</G> ǁתֶּ֫רֶףǁ <R>Jos.10:6 +, etc.; </R> %%
+	 <G>Imperative masculine singular</G> ǁהַרְפֵּהǁ <R>Jdg.11:37; 2Ki.4:27</R>; ǁהֶ֫רֶףǁ <R>Deu.9:14 +</R> ;  %%
+	 <G>masculine plural</G> ǁהַרְפּוּǁ <R>Psa.46:11</R>;—causat.,  %%
+¬¬1.	 <M>let drop</M>, the hand <R>2Sa.24:16 = 1Ch.21:15</R>;  %%
+	 <G>figurative</G>, + ǁמִןǁ  <G>personal</G>, = <M>abandon</M>, <R>Jos.10:6 (JE) </R>; perhaps also ( ǁיָדǁ  om.) = <M>relax, refrain</M> <R>Exo.4:26</R> (reading ǁוַיֶּרֶףǁ , see: <b><G>Qal </G></b>);  %%
+	 <G>accusative of thing</G> = <M>abandon, forsake</M>, <R>Neh.6:3</R>, so (<G>subject</G> GOD ) <R>Psa.138:8</R>;  %%
+	 <G>subject</G> GOD , with <G>accusative of person</G>, <R>Deu.4:31; 31:6, 8; Jos.1:5 (D) , 1Ch.28:20</R>.  %%
+¬¬2.	 <M>let go</M>, suffix <G>personal</G>, <R>Son.3:4 </R>(opposite to ǁאחזǁ );  %%
+	 <G>figurative</G>, <G>accusative</G> (om.) ǁמוּסָרǁ  , <R>Pro.4:13</R> (opposite to ǁהחזיקǁ ), ǁצְדָקָהǁ  <R>Job.27:6</R> (opposite to <LAbr>id.</LAbr>).  %%
+¬¬3.	 <M>refrain</M>, with ǁמִןǁ  <G>personal</G>, = <M>let</M> one <M>alone</M> <R>Jdg.11:37; Deu.9:14</R>, ǁמִןǁ  of anger <R>Psa.37:8</R>;  %%
+	 with ǁלǁ <G>personal</G> <R>1Sa.11:3; 2Ki.4:27</R>;  %%
+	 <G>accusative of person</G> <R>Job.7:19</R>;  %%
+	 <G>absolute</G> <M>let alone</M>, i.e. do nothing, be quiet, <R>1Sa.15:16; Psa.46:11</R> (compare Weir in Dr 18 15, 16).—<R>Jer.3:22; Job.5:18; Psa.60:4</R> see ǁרָפָאǁ  .  %%
+¬Hithpael 	 <G> Perfect 2nd masculine singular</G> ǁהִתְרַפִּיתǁ <R>Pro.24:10</R> <M>hast shewn thyself slack</M><G>Participle</G> ǁמִתְרַפֶּהǁ 18:9 <M>one shewing himself slack</M>, <G>plural</G> ǁמִתְרַפִּיםǁ <R>Jos.18:3</R>.— see: also ǁרָפָאǁ  <M>heal</M>. †(incl. all refs) %%
+~
+Summ@Word=t.dx.ab=<H7504=רָפֶה=weak=H:A>= ǁרָפֶהǁ      «adj.» “slack” %%
+£Full@Word=	@Strong= H7504=  	@OS= ǁרָפֶהǁ  <רָפֶה>   	@Full=  ǁרָפֶהǁ  <רָפֶה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7504=]ǁרָפֶהǁ  <G>adjective</G><M1> slack</M1>;  %%
+	—<G>absolute</G> ǁר׳ǁ , of people, <R>Num.13:18 (J) </R>;  %%
+	 <G>construct</G> ǁרְפֵה יָדַיִםǁ <R>2Sa.17:2</R>, i.e. weak (|| ǁיָגֵעַǁ  );  %%
+	 <G>feminine plural</G> ǁיָדַיִם רָפוֹתǁ <G>figurative</G> of discouragement and fear <R>Isa.35:3; Job.4:3</R>. <i>Cf.</i> √ <b><G>Qal </G></b> 2. †(incl. all refs)%%
+~
+Summ@Word=t.dx.ac=<H7510=רִפְיוֹן=feebleness=H:N-M>=[ ǁרִפָּיוֹןǁ     ,  ǁרִפְיוֹןǁ ] «n.[m.]» “sinking”;—cstr.  %%
+£Full@Word=	@Strong= H7510=	@OS= ǁרִפָּיוֹןǁ  <רִפָּיוֹן>   	@Full=  ǁרִפָּיוֹןǁ  <רִפָּיוֹן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7510=]ǁרִפָּיוֹןǁ  <Bib>Ges : 85 u</Bib>, or ǁרִפְיוֹןǁ <Bib>Sta : 296 d compare Kö : . 154</Bib> <G>noun masculine</G> <M1>sinking</M1>;  %%
+	—<G>construct</G> ǁרִפְיוֹן יָדַיִםǁ <R>Jer.47:3</R> <M>sinking of hands</M>, <G>figurative</G> of helpless terror. †(incl. all refs)%%
+~
+Summ@Word=t.dx.ad=<H7497a=רָפָה=giant=N:N-PR-G>= ǁרָפָה_IIǁ     ,  ǁרָפָאǁ  as «n.pr.m.» “Hā-Rāphā” %%
+£Full@Word=	@Strong= H7497a= 	@OS= ǁרָפָה_IIǁ  <רָפָה_II>   	@Full=  ǁרָפָה_IIǁ  <רָפָה_II> ; ǁרָפָאǁ  <רָפָא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7497a=]ǁרָפָה_IIǁ   , II. ǁרָפָאǁ  as <G>proper name masculine</G>, always with <G>article</G> <Trlit>Hā-Rāphā</Trlit> ((perhaps der. from <G>proper noun of a people</G> II. ǁרְפָאִיםǁ , <LAbr>q.v.</LAbr>));  %%
+	— ǁהָֽרָפָהǁ <R>2Sa.21:16, 18</R>, with <G>preposition</G> ǁלְהָ׳ǁ v 20:22 = ǁלְהָרָפָאǁ <R>1Ch.20:6, 8</R>;—only as parent, ǁבִּילִידֵי הָר׳ǁ <R>2Sa.21:16, 18</R> ( = ǁמִילִידֵי הָֽרְפָאִיםǁ <R>1Ch.20:4</R>); ǁיֻלַּד לְהָר׳ǁ v 20, 22 || <R>1Ch.20:6, 8</R>.—1. ǁרָפָהǁ  see: sub ǁרָפָאǁ  . †(incl. all refs) %%
+~
+Summ@Word=t.dx.ae=<H7496=רְפָאִים=shade=H:N-M>= ǁרְפָאִים_Iǁ      «n.m.» «pl.» “shades”, “ghosts” %%
+£Full@Word=	@Strong= H7496=  	@OS= ǁרְפָאִים_Iǁ  <רְפָאִים_I>   	@Full=  ǁרְפָאִים_Iǁ  <רְפָאִים_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7496=]ǁרְפָאִים_Iǁ   <G>noun masculine</G> <R>Job.26:5</R> <G>plural</G><M1> shades, ghosts </M1>((by most connected with above √, as <M>sunken, powerless, ones</M>, <Bib>Sta : . i. 420</Bib>; Phenician ǁרפאםǁ ));  %%
+	—Wisd. literally and late, name of dead in <i>Shĕ'ôl</i>, with <G>article</G> ǁהָר׳ǁ <R>Job.26:5</R>, elsewhere nearly = <G>proper noun</G>: ǁר׳ǁ <R>Isa.14:9</R> (in <i>Shĕ'ôl</i>), 26:14 (|| ǁמֵתִיםǁ ), <R>Psa.88:11</R> (|| <LAbr>id.</LAbr>), <R>Pro.2:18</R> (|| ǁמָוֶתǁ  ), 9:18 (in ǁעִמְקֵי שְׁאוֹלǁ ), ǁקְחַל רְפָאִיםǁ 21:16;  %%
+	 of righteous Israel <R>Isa.26:19</R> <M>earth shall cast forth</M> ǁר׳ǁ (|| ǁמֵתֶיךָǁ ). †(incl. all refs)%%
+~
+Summ@Word=t.dx.af=<H7497b=רְפָאִים=Rephaim=N:N-PR-G>= ǁרְפָאִים_IIǁ      «n.pr.gent.» old race of giants %%
+£Full@Word=	@Strong= H7497b= 	@OS= ǁרְפָאִים_IIǁ  <רְפָאִים_II>   	@Full=  ǁרְפָאִים_IIǁ  <רְפָאִים_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7497b=]ǁרְפָאִים_IIǁ   <G>proper name of a people</G> old race of giants ((perhaps = I. ǁר׳ǁ , as extinct and <M>powerless;</M> see: especially WRS in Dr <R>Deu.2:11</R>; or as shadowy, vaguely known, <Bib>SchwallyZAW : xviii (1896), 127 ff. see: also Sta</Bib>));—ancient inhab. of Canaan W of Jordan?, <R>Gen.15:20; Jos.17:15 (JE) , compare 1Ch.20:4</R> (see ǁרָפָה_IIǁ   above); hence ǁעֵמֶק ר׳ǁ , plain S. of Jerusalem <R>2Sa.5:18, 22; 23:13; 1Ch.11:15; 14:9; Isa.17:5; Jos.15:8; 18:16 (P) </R>; ǁר׳ǁ E. of Jordan <R>Deu.2:11</R> (|| ǁעֲנָקִיםǁ ; tall, compare v 10), v 20 (|| <LAbr>id.</LAbr>; tall; = Zamzummim); in Bashan, <R>Gen.14:5</R>, Og the last of them <R>Deu.3:11</R> (of huge size), <R>Jos.12:4; 13:12 (D) </R>; ǁאֶרֶץ ר׳ǁ <R>Deu.2:20; 3:13</R>. LXX <Gk>Ραφαειν</Gk>[μ.]; <Gk>οἱ γίγαντες</Gk> <R>Gen.14:5 + 4 times</R>; <Gk>τῶν Τιτάνων</Gk> <R>2Sa.5:18, 22 +</R>  ( LXX L) 23:13. †(incl. all refs) %%
+~
+Summ@Word=t.dx.ag= ǁרִפוֹתǁ      v. t.cn.ab= ǁרִיפָהǁ  sub. t.cn.aa= ǁריףǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרִפוֹתǁ  <רִפוֹת>   	@Full=  ǁרִפוֹתǁ <רִפוֹת> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרִפוֹתǁ see ǁרִיפָהǁ  sub ǁריףǁ .  %%
+~
+Summ@Word=t.dx.ah=<H7506=רֶ֫פַח=Rephah=N:N-PR-M>= ǁרֶ֫פַחǁ      «n.pr.m.» in Ephr.,  %%
+£Full@Word=	@Strong= H7506=  	@OS= ǁרֶ֫פַחǁ  <רֶפַח>   	@Full=  ǁרֶ֫פַחǁ  <רֶפַח> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 [H7506=]ǁרֶ֫פַחǁ  <G>proper name masculine</G> in Ephr., <R>1Ch.7:25</R>, <Gk>Ραφη[α]</Gk>. †(incl. all refs) %%
+~
+Summ@Word=t.dx.ai= ǁרְפָיָהǁ      v. t.dv.aa= ǁרפאǁ %%
+t.dx.aj= ǁרִפְיוֹןǁ  v. t.dx.aa= ǁרפהǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁרְפָיָהǁ  <רְפָיָה>   	@Full=  ǁרְפָיָהǁ  <רְפָיָה> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרְפָיָהǁ  <G>proper name masculine</G> see: sub ǁרפאǁ . ǁרִפְיוֹןǁ see: ǁרפהǁ .  %%
+$=================== %%
+~
+Summ@Root=		 t.dy.aa=<H7511-רָפַס=to stamp=H:V>=<H7515-רָפַשׂ=to foul=H:V>= ǁרָפַסǁ ,  ǁרָפַשׂǁ  «vb.» “stamp”, “tread”, “foul by stamping”, “treading”%%
+	@stem=Qal c. acc. rivers%%
+	@stem=Niph. “a fountain befouled”.%%
+	@stem=Hithp. (“stamp oneself down”, then fig.) “humble thyself” %%
+£Full@Word=	@Strong= : H7511, H7515=  	@OS= ǁרָפַסǁ  <רָפַס>   	@Full=  ǁרָפַסǁ  <רָפַס> ; ǁרָפַשׂǁ <רָפַשׂ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7511=]ǁרָפַסǁ  , [H7515=]ǁרָפַשׂǁ <G>verb</G><M1> stamp, tread, foul by stamping, treading </M1>((Late Hebrew ǁרָפַסǁ  <M>tread</M>, Syriac <Syriac>ܪܦܰܣ</Syriac> (<i><Trlit>rpas</Trlit></i>); compare Arabic <Arab>رَفَسَ</Arab> (<i><Trlit>rafasa</Trlit></i>) <M>kick</M>));— %%
+¬Qal 	 <G> Imperfect 2nd masculine singular</G> ǁוַתִּרְפֹּסǁ <R>Eze.32:2</R>, with <G>accusative</G> rivers;  %%
+	 <G>2nd masculine plural</G> ǁתִּרְפּשׁ֑וּןǁ 34:18.  %%
+¬Niphal 	 <G> Participle</G> ǁמַעְיָן נִרְפָּשׂǁ <R>Pro.25:26</R> <M>a fountain befouled</M>.  %%
+¬Hithpael 	 (<M>stamp oneself down</M>, then <G>figurative</G>), <G>Imperative masculine singular</G> ǁהִתְרַפֵּסǁ <R>Pro.6:3</R> <M>humble thyself</M>, become a suppliant (RVm Toy <M>bestir thyself</M>, as conject.);  %%
+	 <G>Participle</G> ǁמִתְרַפֵּס בְּרַצֵּי כָ֑סֶףǁ <R>Psa.68:31</R> <M>stamping, trampling, down pieces of silver</M> (?), obscure and probably crpt., see <G>conjunction</G> in Bae et al. and ǁפַּתְרֹסǁ above, near the end †(incl. all refs)%%
+~
+Summ@Word=t.dy.ab=<H4833=מַרְפֵּשׂ=mud=H:N-M>=[ ǁמַרְפֵּשׂǁ      ?] «n.[m.]» (water) “befouled” ( by trampling);—cstr. . %%
+£Full@Word=	@Strong= H4833=	@OS= ǁמַרְפֵּשׂǁ  <מַרְפֵּשׂ>   	@Full=  ǁמַרְפֵּשׂǁ  <מַרְפֵּשׂ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4833=]ǁמַרְפֵּשׂǁ  ? <G>noun masculine</G> (water) <M1>befouled</M1> (by trampling);  %%
+	—<G>construct</G> ǁמִרְפַּשׂ רַגְלֵיכֶםǁ <R>Eze.34:19</R>. †(incl. all refs)%%
+~
+Summ@Word=t.dy.ac=<H7513=רַפְסֹדָה=raft=H:N-F>=[ ǁרַפְסֹדָהǁ     ] «n.[f.]» “raft”;—pl. %%
+ %%
+@RelatedLang=	Aram 7512%%
+$======== %%
+£Full@Word=	@Strong= H7513=	@OS= ǁרַפְסֹדָהǁ  <רַפְסֹדָה>   	@Full=  ǁרַפְסֹדָהǁ  <רַפְסֹדָה> ; @Root= %@Lang= Heb@Equiv=	Aram H7512 @Entry=	 [H7513=]ǁרַפְסֹדָהǁ  <G>noun feminine</G> <M1>raft </M1>((<G>etymologically</G> doubtful; Late Hebrew once ǁרַפְסוּדוֹתǁ <M>bench</M> or <M>stool</M> on which feet rest));  %%
+	—<G>plural</G> ǁרַפְסֹדוֹתǁ <R>2Ch.2:16</R> (late || for ǁדֹּבְרוֹתǁ  <R>1Ki.5:23</R>). †(incl. all refs)%%
+$=================== %%
+~
+Summ@Root=		 t.dz.aa=<H7322=רָפַף=to tremble=H:V>=[ ǁרָפַףǁ ] «vb.» <stem>Pō‛</stem>. “shake”, “rock”;—.%%
+$======== %%
+£Full@Word=	@Strong= H7322=	@OS= ǁרָפַףǁ  <רָפַף>   	@Full=  ǁרָפַףǁ  <רָפַף> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7322=]ǁרָפַףǁ  <G>verb</G><b> <G>Poel</G> shake, rock </b>((Aramaic <Aram>רְפַף</Aram>, <Syriac>ܪܰܦ</Syriac> (<i><Trlit>rap</Trlit></i>) <M>move gently:</M> Arabic <Arab>رَفَّ</Arab> (<i><Trlit>raffa</Trlit></i>) <M>quiver, flash, throb;</M> also Late Hebrew ǁרִפְרֵףǁ <M>flutter</M>, Arabic <Arab>رَفْرَفَ</Arab> (<i><Trlit>rafrafa</Trlit></i>) <M>flutter, flap wings</M>));  %%
+	—<G>Imperfect 3rd masculine plural</G> ǁעַמּוּדֵי שָׁמַיִם יְרוֹפָ֑פוּǁ <R>Job.26:11</R>. †(incl. all refs)%%
+$=================== %%
+~
+Summ@Root=		 t.ea.aa=<H7514=רָפַק=to lean=H:V>=[ ǁרָפַקǁ ] «vb.» «Hithp.» “support oneself”, “lean”;— %%
+£Full@Word=	@Strong= H7514=	@OS= ǁרָפַקǁ  <רָפַק>   	@Full=  ǁרָפַקǁ  <רָפַק> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7514=]ǁרָפַקǁ  <G>verb</G><b> <G>Hithpael</G> support oneself, lean </b>((Ethiopic <AbyssinicaSIL>ረፈቀ</AbyssinicaSIL> (<i><Trlit>rafaqa</Trlit></i>) <LAbr>reclinare, accumbere</LAbr> ad mensam; compare Arabic <Arab>رَفَقَ</Arab> (<i><Trlit>rafaqa</Trlit></i>) <M>be gentle, bind camel’s arm to prevent going quickly</M>;  %%
+	 <Arab>مَرْفِقٌ</Arab> (<i><Trlit>marfiqun</Trlit></i>) Late Hebrew ǁמַרְפַּקǁ , J.Aram <Aram>מַרְפְּקָא</Aram>, <M>elbow</M>));  %%
+	—<G>Participle</G> f. ǁמִתְרַפֶּקֶתǁ Son.8:5 ( with ǁעַלǁ  pers.). †(incl. all refs)%%
+~
+Summ@Word=t.ea.ab= ǁרפשׂǁ      v. t.dy.aa= ǁרפסǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁרפשׂǁ  <רפשׂ>   	@Full=  ǁרפשׂǁ <רפשׂ> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרפשׂǁ see ǁרפסǁ .  %%
+$=================== %%
+~
+Summ@Root=		 t.eb.aa= ǁרפשׁǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרפשׁǁ  <רפשׁ>   	@Full=  ǁרפשׁǁ <רפשׁ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁרפשׁǁ ((√ of following; Late Hebrew ǁרֶפֶשׁǁ  = BH; <Bib>Schulthess : 71 f.</Bib> cp. Arabic <Arab>رَفَثَ</Arab> (<i><Trlit>rafaṯa</Trlit></i>) <M>talk</M> or <M>act obscenely</M>, and a Syriac <Syriac>ܪܶܦܬܶܐ</Syriac> (<i><Trlit>repte</Trlit></i>) <M>slay, refuse</M> (not in PS Brock et al. ))). %%
+~
+Summ@Word=t.eb.ab=<H7516=רֶ֫פֶשׁ=mire=H:N-M>= ǁרֶ֫פֶשׁǁ      «n.[m.]» “mire”;— %%
+£Full@Word=	@Strong= H7516=  	@OS= ǁרֶ֫פֶשׁǁ  <רֶפֶשׁ>   	@Full=  ǁרֶ֫פֶשׁǁ  <רֶפֶשׁ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7516=]ǁרֶ֫פֶשׁǁ  <G>noun masculine</G> <M1>mire</M1>;—<R>Isa.57:20</R> ( + ǁטִיטǁ  ). †(incl. all refs) %%
+~
+Summ@Word=t.eb.ac=<H7517=רֶ֫פֶת=stall=H:N-M>=[ ǁרֶ֫פֶתǁ     ] «n.[m.]» appar. “stable”, “stall”;—pl.  %%
+£Full@Word=	@Strong= H7517=	@OS= ǁרֶ֫פֶתǁ  <רֶפֶת>   	@Full=  ǁרֶ֫פֶתǁ  <רֶפֶת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7517=]ǁרֶ֫פֶתǁ  <G>noun masculine</G> apparently <M1>stable, stall </M1>((Late Hebrew <LAbr>id.</LAbr>; √ doubtful; Thes from ǁרפףǁ , compare Arabic <Arab>رَفٌّ</Arab> (<i><Trlit>raffun</Trlit></i>) <M>enclosure for sheep and goats</M>, but no satisfactory meaning of ǁרפףǁ known));  %%
+	—<G>plural</G> ǁרְפָתִיםǁ <R>Hab.3:17</R> (for cattle). †(incl. all refs)%%
+~
+Summ@Word=t.eb.ad= ǁרָץǁ      v. t.bq.aa= ǁרוץǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרָץǁ  <רָץ>   	@Full=  ǁרָץǁ <רָץ> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרָץǁ see ǁרוץǁ .  %%
+~
+Summ@Word=t.eb.ae=[ ǁרַץǁ     ] v. t.ej.aa= ǁרצץǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁרַץǁ  <רַץ>   	@Full=  ǁרַץǁ  <רַץ> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרַץǁ  see ǁרצץǁ .  %%
+$=================== %%
+~
+Summ@Root=		 t.ec.aa=<H7519=רָצָא=to run=H:V>=[ ǁרָצָאǁ ] «vb.» “run”, %%
+$======== %%
+£Full@Word=	@Strong= H7519=	@OS= ǁרָצָאǁ  <רָצָא>   	@Full=  ǁרָצָאǁ  <רָצָא> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7519=]ǁרָצָאǁ  <G>verb</G> if the reading is correct, || form of ǁרוּץǁ  <i>run,<G> infinitive</G> abs.</i> ǁרָצוֹאǁ <R>Eze.1:14</R>, but read ǁיָצוֹאǁ ( ǁיֵֽצְאוּǁ ) Hi-Sm Co Toy, compare Krae Berthol et al.; LXX om. verse and most mod. think interpol.— see: also ǁרצהǁ . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.ed.aa=<H7520=רָצַד=to watch with envy=H:V>=[ ǁרָצַדǁ ] «vb.» <stem>Pi</stem>. “watch” stealthily, or with envious hostility;—only %%
+$======== %%
+£Full@Word=	@Strong= H7520=	@OS= ǁרָצַדǁ  <רָצַד>   	@Full=  ǁרָצַדǁ  <רָצַד> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7520=]ǁרָצַדǁ  <G>verb</G><b> <G>Piel</G> watch</b> stealthily, or with envious hostility ((Arabic <Arab>رَصَدَ</Arab> (<i><Trlit>raṣada</Trlit></i>) <M>watch</M> or <M>wait</M> (often ǁ <M>for;</M> ǁירצדǁ Ecclus 14:22 <M>observe stealthily</M>, so once Aramaic <Aram>רְצַד</Aram> <Bib>Levy : iv. 464)</Bib>);  %%
+	—only <G>Imperfect 2nd masculine plural</G> ǁתְּרַצְּדוּןǁ <R>Psa.68:17</R> (<G>figurative</G> of mts., with acc.). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.ee.aa=<H7521=רָצָה=to accept=H:V>= ǁרָצָהǁ  «vb.» “be pleased with”, “accept favourably”%%
+	@stem=Qal%%
+	1) “be pleased with”, “favourable to”%%
+	2) “accept”%%
+	3) “be pleased”%%
+	4) “make acceptable”, “satisfy” (by paying off debt)%%
+		%%
+	@stem=Niph.%%
+	1) pass. of Qal 2, “be accepted”, of sacrifices%%
+	2) pass. of Qal 4: “her punishment is accepted” (as satisfactory)%%
+		%%
+	@stem=Pi. “seek the favour of the poor”%%
+	@stem=Hiph. “the land shall pay off her sabbaths”%%
+	@stem=Hithp. with what “shall he make himself acceptable unto” his lord ? %%
+£Full@Word=	@Strong= H7521=  	@OS= ǁרָצָהǁ  <רָצָה>   	@Full=  ǁרָצָהǁ  <רָצָה> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7521=]ǁרָצָהǁ  <G>verb</G><M1> be pleased with, accept favourably </M1>((Late Hebrew <LAbr>id.</LAbr>, <M>will, be willing;</M> Arabic <Arab>رَضِىَ</Arab> (<i><Trlit>raḍiya</Trlit></i>) (<G>originally</G> <Arab>و</Arab> (<i><Trlit>w</Trlit></i>)) <M>be well pleased with</M>, <Bib>Nö : liv (1900), 155</Bib>;  %%
+	 Sabean ǁרצֿוǁ <M>favour</M> <Bib>CIS : iv. no. 77, 9 , compare Hom : 123</Bib>, ǁרצֿיםǁ <M>good, acceptable</M>, <Bib>CIS : iv, no. 73, 9. </Bib>, of a coin, <M>good</M>, <Bib>Id. : ib. no. 21, 5</Bib>; Aramaic <Syriac>ܪܥܳܐ</Syriac> (<i><Trlit>r˓o</Trlit></i>) <Aram>רְעָא</Aram>, <Syriac>ܪܥܳܐ</Syriac> (<i><Trlit>r˓o</Trlit></i>) <M>have pleasure in</M>, compare II. ǁרָעָהǁ  above));— %%
+¬Qal 	 <G> Perfect 3rd masculine singular</G> ǁר׳ǁ <R>Ecc.9:7</R>; suffix ǁרָצָםǁ <R>Jer.14:10</R>; 1Sa. ǁוְרָצִאתִיǁ <R>Eze.43:27</R> <G>consecutive</G> (metaplastic <Bib>Ges : 75 rr ; Aramaism, Krae; but Co</Bib> ǁוְרָצִיתִיǁ ), etc.;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיִרְצֶהǁ <R>Psa.147:10 +</R> , suffix ǁיִרְצְךָǁ <R>Mal.1:8</R>;  %%
+	 <G>3rd feminine singular jussive</G> ǁתִּ֫רֶץǁ <R>Lev.26:43</R>;  %%
+	 <G>3rd feminine plural</G> ǁתִּרְצֶנָהǁ <R>Pro.23:26</R> Ketiv (more likely: Qere ǁתִּצֹּרְנָהǁ , √ ǁנצרǁ , compare Toy), etc.;  %%
+	 <G>Imperative</G> ǁרְצֵהǁ <R>Psa.40:14; 119:108</R>;<G> infinitive construct</G> ǁרְצוֹתǁ <R>Pro.16:7; Psa.77:8 , etc.; </R> %%
+	 <G>Participle</G> ǁרוֹצֶהǁ 147:11; 149:4, suffix ǁרֹצָםǁ <R>Jer.14:12</R>;  %%
+	 <G>passive</G> ǁרָצוּיǁ <R>Est.10:3</R>, <G>construct</G> ǁרְצוּיǁ <R>Deu.33:24</R>;—  %%
+¬¬1.	 <M>be pleased with, favourable to:</M>  %%
+¬¬¬a.	 of God, with <G>accusative of person</G> <R>Isa.42:1; Psa.44:4; 147:11; Job.33:26</R>;  %%
+	 with <G>accusative of a thing</G> <R>Psa.85:2; 1Ch.29:17; Pro.16:7; Ecc.9:7</R>;  %%
+	 with ǁבǁ <G>personal</G> <R>Psa.149:4</R>; ǁבǁ <G> of things</G> 147:10 <R>Hag.1:8</R>;  %%
+	 <G>absolute</G> <R>Psa.77:8</R>.  %%
+¬¬¬b.	 of men: with <G>accusative of person</G>, <G>subject</G> father <R>Mal.1:8</R>, || ǁאהבǁ <R>Pro.3:12</R>; of brother <R>Gen.33:10 (JE) </R>, monarch <R>2Ch.10:7</R>;  %%
+	 with <G>accusative of a thing</G> <R>Psa.62:5; 102:15; Job.14:6; Pro.23:26</R> (but see: above);  %%
+	 with ǁבְּǁ <G> of things</G> <R>1Ch.29:3; Psa.49:14</R>; ǁעִםǁ  <G>personal</G> <R>Job.34:9; Psa.50:18</R>;  %%
+	 <G>participle passive</G> ǁרָצוּיǁ <M>favoured, acceptable to</M> <R>Deu.33:24 (poem), Est.10:3</R>.  %%
+¬¬2.	 <M>accept:</M> of God, with <G>accusative of person</G>, sacrificing, <R>2Sa.24:23; Hos.8:13; Jer.14:10, 12; Eze.20:40, 41; 43:27</R>;  %%
+	 with <G>accusative</G> of sacrifice <R>Deu.33:11; Mal.1:10, 13; Psa.51:18; 119:108</R>; with ǁבְǁ of sacrifice <R>Mic.6:7</R>;  %%
+	 <G>absolute</G> <R>Amo.5:22</R>.  %%
+¬¬3.	 <M>be pleased:</M>  %%
+¬¬¬a.	 <M>determined</M>, with <G> infinitive</G> <R>Psa.40:14</R>.  %%
+¬¬¬b.	 with ǁבּǁ <G>personal</G> <R>1Ch.28:4</R>.  %%
+¬¬4.	 <M>make acceptable, satisfy</M> (by paying off debt), <G>subject</G> land, paying off its sabbaths (Di Dr et al. <M>accept</M>, be satisfied with [in payment]) <R>Lev.26:34, 43; 2Ch.36:21</R>, with <G>accusative</G> of guilt incurred ( ǁעָוֹןǁ  ) <R>Lev.26:41, 43</R> (more likely: point all these as <G>Hiphil</G>, so SS Gerber).  %%
+¬Niphal 	 <G> Perfect 3rd masculine singular</G> ǁנִרְצָהǁ <R>Lev.1:4; Isa.40:2</R>;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיֵרָצֶהǁ <R>Lev.7:18 +, etc.; </R>—  %%
+¬¬1.	 <G>passive</G> of <G>Qal </G><b> 2</b>, <M>be accepted</M>, of sacrifices, with ǁלǁ <G>personal</G>, <R>Lev.1:4; 22:25</R>; with ǁלǁ of sacrifice 22:23, 27;  %%
+	 <G>absolute</G> 7:18; 19:7.  %%
+¬¬2.	 <G>passive</G> of <G>Qal </G><b> 4</b>: ǁנִרְצָה עֲוֹנָהּǁ <R>Isa.40:2</R> <M>her punishment is accepted</M> (as satisfactory).  %%
+¬Piel 	 <G> Imperfect 3rd masculine plural</G> ǁיְרַצּוּǁ <R>Job.20:10</R>, with <G>accusative</G> ǁדַּלִּיםǁ <M>seek the favour of the poor</M> (but Bu SS Gerber from ǁרצץǁ ).  %%
+¬Hiphil 	 <G> Perfect 3rd feminine singular</G> ǁוְהִרְצָתǁ <Bib>(Ges : 75 m)</Bib> <G>consecutive</G> <R>Lev.26:34</R> <M>the land shall pay off her sabbaths</M> (<G>accusative</G>), compar. <G>Qal </G><b> 4</b>.  %%
+¬Hithpael 	 <G> Imperfect 3rd masculine singular</G> ǁיִתְרַצֶּהǁ <R>1Sa.29:4</R> with what <M>shall he make himself acceptable unto</M> ( ǁאֶלǁ  ) his lord? + <G>3rd masculine plural</G> ǁיִתְרַצּוּǁ <R>Hos.4:10</R> LXX We Now (for MT ǁיפרצוǁ ) <M>they shall</M> not <M>have delight</M>. †(incl. all refs) %%
+~
+Summ@Word=t.ee.ab=<H7522=רָצוֹן=acceptance=H:N-M>= ǁרָצוֹןǁ      «n.[m.]» “goodwill”, “favour”, “acceptance”, “will”%%
+	1) “goodwill”, “favour”%%
+	2) “acceptance”, of persons, offering sacrifice%%
+	3) “will”, “desire”, “pleasure” %%
+£Full@Word=	@Strong= H7522=  	@OS= ǁרָצוֹןǁ  <רָצוֹן>   	@Full=  ǁרָצוֹןǁ  <רָצוֹן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7522=]ǁרָצוֹןǁ  <G>noun masculine</G> <M1>goodwill, favour, acceptance, will</M1>;  %%
+	—<G>absolute</G> ǁר׳ǁ <R>Deu.33:23 +</R> ;  %%
+	 <G>construct</G> ǁרְצוֹןǁ <R>Psa.145:19 +</R> ; suffix ǁרְצוֹנִיǁ <R>Isa.60:10</R>, ǁרְצֹנוֹǁ <R>Dan.8:4 +, etc.; </R>—  %%
+¬¬1.	 <M>goodwill, favour:</M>  %%
+¬¬¬a.	 of God, <R>Deu.33:16; Isa.60:10; Psa.5:13; 30:6, 8; 51:20; 89:18; 106:4; Pro.8:35; 12:2; 18:22</R>; ǁעֵת ר׳ǁ <R>Isa.49:8; Psa.69:14</R>; ǁיוֹם ר׳ǁ <R>Isa.58:5</R>; ǁשְׁנַת־ר׳ǁ <R>Isa.61:2</R>; || ǁבְּרָכָהǁ <R>Deu.33:23</R>; opposite to ǁתּוֹעֵכָהǁ <R>Pro.11:1, 20; 12:22; 15:8</R>.  %%
+¬¬¬b.	 of men: in gen. <R>Pro.10:32; 11:27; 14:9</R>; of kings v 35 16:13, 15; 19:12.  %%
+¬¬2.	 <M>acceptance</M>, of persons, offering sacrifice, ǁלרצון לפני יהוהǁ <R>Exo.28:38 (P) </R>;  %%
+	 with ǁלǁ <G>personal</G> <M>for acceptance for him before</M> GOD ;  %%
+	 with suffix <G>personal</G> ǁלרצנוֹǁ <R>Lev.1:3</R>; abbreviation ǁלְרָצוֹן לָכֶםǁ 22:20, ǁלרצנכםǁ 19:5; 22:19, 29; 23:11, ǁלרצוןǁ 22:21 <R>Isa.56:7; Jer.6:20; Psa.19:15</R> (of words<R>; compare Hos.14:3</R>); ǁעל רצוןǁ <R>Isa.60:7</R> (read ǁלְǁ , so Codd., see: Gi, also Du), ǁרצוןǁ <R>Mal.2:13</R>.  %%
+¬¬3.	 <M>will, desire, pleasure:</M>  %%
+¬¬¬a.	 of God, ǁעשׂה ר׳ǁ <M>do</M> his <M>will</M> <R>Ezr.10:11; Psa.40:9; 103:21; 143:10</R>.  %%
+¬¬¬b.	 of man, ǁעשׂה כרצונוֹǁ <M>do according to his will</M>, exactly as he pleased, <R>Dan.8:4; 11:3, 16, 36; Neh.9:24; Est.1:8; 9:5, compare Neh.9:37</R>;  %%
+	 <M>desire</M> <R>Psa.145:16, 19; 2Ch.15:15</R>; = self-will <R>Gen.49:6</R> (poem). †(incl. all refs) %%
+~
+Summ@Word=t.ee.ac=<H8656=תִּרְצָה=Tirzah=N:N-PR-F + N:N-PR-L>= ǁתִּרְצָהǁ      «n.pr.f.» et «loc.» (“pleasure”, “beauty”)%%
+	1) «f.» daughter of Ṣelophehad of Gilead%%
+	2) «loc.» old Can. city%%
+$======== %%
+£Full@Word=	@Strong= H8656=  	@OS= ǁתִּרְצָהǁ  <תִּרְצָה>   	@Full=  ǁתִּרְצָהǁ  <תִּרְצָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H8656=]ǁתִּרְצָהǁ  <G>proper name feminine</G> et <G> of a place</G> ((<M>pleasure, beauty</M>));—<b>  %%
+¬¬1.	 <G>feminine</G></b> daughter of <Trlit>Ṣelophehad</Trlit> of Gilead <R>Num.26:33; 27:1; 36:11; Jos.17:3</R>; <Gk>Θερσα</Gk>.<b>  %%
+¬¬2.	 <G> of a place</G></b> old Can. city <R>Jos.12:24</R>, early cap. of N. Israel (until Omri) <R>1Ki.14:17</R> ( ǁתִּרְצָ֫תָהǁ ), 15:21, 23; 16:6, 8, 9 , 15, 17, 23, <Gk>Θαρσα</Gk>, usually <Gk>Θερσα</Gk>; Menahem’s base of operations <R>2Ki.15:14, 16</R> (<Gk>Θαρς(ε)ιλα</Gk>) v 14, <Bib>Euseb : Onom. 263, 62, ed. </Bib>cp. <Gk>Θαραιλα</Gk>, village of Samaritans in Batanea, and <Bib>Buhl : 247</Bib> conjectures <i><Trlit>Tesîl</Trlit></i>, 20 <G>masculine</G> E. of Lake Gennesaret, but this too remote);  %%
+	 in <G>simile</G> of beauty (om. LXX ) <R>Son.6:4 </R>(|| ǁיְרוּשָׁלַםǁ );—site not certain; conjectures are: <i><Trlit>Tallûza</Trlit></i>, just N. of Mt. Ebal <Bib>(Rob : iii. 302 f.)</Bib>, <i><Trlit>Tayaṣir</Trlit></i>, about 10 <G>miles</G> further NE., less likely: <i><Trlit>eṭ-Ṭîre</Trlit></i>, S. of Gerizim (see, on these, <Bib>GASm : 355 Buhl : 203 Aglen : s. see: )</Bib>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.ef.aa=<H7523=רָצַח=to murder=H:V>= ǁרָצַחǁ  «vb.» “murder”, “slay”%%
+	@stem=Qal “murder”, “slay”, with premeditation%%
+	@stem=Niph. “I shall be slain”%%
+	@stem=Pi. (intens.) “murder”, “assassinate”%%
+	@stem=Pu. “ye murder” %%
+£Full@Word=	@Strong= H7523=  	@OS= ǁרָצַחǁ  <רָצַח>   	@Full=  ǁרָצַחǁ  <רָצַח> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7523=]ǁרָצַחǁ  <G>verb</G><M1> murder, slay </M1>((Late Hebrew (rare, also in derivation) = BH; compare Arabic <Arab>رَضَحَ</Arab>, <Arab>رَضَخَ</Arab> (<i><Trlit>raḍaḥa, raḍaḫa</Trlit></i>) <M>break, bruise, crush</M>));— %%
+¬Qal 	 <G> Perfect 3rd masculine singular consecutive</G> ǁזְר׳ǁ <R>Num.35:27</R>, ǁוּרְצָחוֹǁ <R>Deu.22:26</R>;  %%
+	 <G>2nd masculine singular</G> ǁ״(הֲ)רָצַחְתָּ״ǁ <R>1Ki.21:19</R>;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיִרְצַחǁ <R>Num.35:30; Deu.4:42</R>;  %%
+	 <G>2nd masculine singular</G> ( ǁ-צַחǁ ) ǁתִּרְצָ֑חǁ <R>Exo.20:13 = Deu.5:17</R>;<G> infinitive absolute</G> ǁרָצֹחַǁ <R>Hos.4:2; Jer.7:9</R>;  %%
+	 <G>Participle active</G> ǁרֹצֵחַǁ <R>Deu.19:3 +</R> , ǁרוֹ׳ǁ 4:42 +; —<M>murder, slay</M>, with premeditation, <R>Exo.20:13 (E) = Deu.5:17, Hos.4:2; Jer.7:9; 1Ki.21:19</R> (all <G>absolute</G>);  %%
+	 with <G>accusative of person</G> <R>Deu.22:26</R>, unawares <R>Deu.4:42</R>;  %%
+	 <M>slay</M> as avenger <R>Num.35:27, 30</R> (P; || ǁהֵמִיתǁ v 19, 21);  %%
+	 especially <G>participle</G> as <G>substantive</G> = <M>slayer, manslayer</M>, without intent, <R>Deu.4:42; 19:3, 4, 6</R>; also in P: <R>Num.35:6, 11, 12, 25, 26, 27, 28; Jos.20:3, 5, 6; 21:13 , 21, 27, 32, 26</R> (van d. H., Baer, v 33 Gi; all P);  %%
+	 <M>murderer</M>, with intent, <R>Num.35:16 , 17 , 18 , 19, 21 , 30, 31</R>; also <R>Job.24:14</R>.  %%
+¬Niphal 	 <G> Imperfect</G> 1 sing. ǁאֵרָצֵחַǁ <R>Pro.22:13</R> <M>I shall be slain</M><G>Participle</G> <G>feminine singular</G> as <G>adjective</G> ǁאִשָּׁה הַנִּרְצָחָהǁ <R>Jdg.20:4</R> <M>the murdered woman</M>.  %%
+¬Piel 	 (intens.) <M>murder, assassinate:</M> <G>3rd masculine plural</G> ǁיְרַצְּחוּǁ <R>Hos.6:9</R> (<G>absolute</G>), ǁיְרַצֵּ֑חוּǁ <R>Psa.94:6</R> (<G>accusative of person</G>, || ǁהָרַגǁ  ); <R>Psa.62:4</R> see: below;  %%
+	 <G>Participle</G> ǁמְרַצֵּחַǁ , as <G>substantive</G> <R>2Ki.6:32</R> <M>murderer, assassin;</M> <G>plural</G> ǁמְרַצְּחִיםǁ <R>Isa.1:21</R> <M>assassins</M>.  %%
+¬Pual 	 <G> Imperfect</G>, <G>2nd masculine plural</G> ǁתְּרָצְּחוּǁ <R>Psa.62:4</R>, so Baer Gi, van d. H. ǁתְּרָצְהוּǁ , but Ben Napht. <G>Piel </G> ǁתְּרַצְּחוּǁ <Bib>(Baer : 143) , so Vrss Hup-Now De Che Baeet al.</Bib> <M>ye murder</M> (or <M>batter, shatter</M>). †(incl. all refs) %%
+~
+Summ@Word=t.ef.ab=<H7524=רֶ֫צַח=shattering=H:N-M>= ǁרֶ֫צַחǁ      «n.[m.]» “shattering” %%
+£Full@Word=	@Strong= H7524=  	@OS= ǁרֶ֫צַחǁ  <רֶצַח>   	@Full=  ǁרֶ֫צַחǁ  <רֶצַח> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7524=]ǁרֶ֫צַחǁ  <G>noun masculine</G> <M1>shattering</M1>;  %%
+	— ǁבְּר׳ בְּעַצְמוֹתַיǁ <R>Psa.42:11</R> <M>with a shattering in my bones</M>, <G>figurative</G> of effect of sneering words (Codd. ǁכְּר׳ǁ ; Ol Gr Che We ǁכְּרָקָבǁ );  %%
+	 apparently <M>slaughter</M> <R>Eze.21:27</R>, but LXX <Gk>βοῇ</Gk> (so || ǁתְּרוּעָהǁ  ), Co ǁרִנָּהǁ , Houb (in Rosenm) ǁצֶרַחǁ , so Berthol Toy Krae. †(incl. all refs)%%
+~
+Summ@Word=t.ef.ac=<H7525=רִצְיָא=Rizia=N:N-PR-M>= ǁרִצְיָאǁ      «n.pr.m.» in Asher  %%
+£Full@Word=	@Strong= H7525=  	@OS= ǁרִצְיָאǁ  <רִצְיָא>   	@Full=  ǁרִצְיָאǁ  <רִצְיָא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7525=]ǁרִצְיָאǁ  <G>proper name masculine</G> in Asher <R>1Ch.7:39</R>, <Gk>Ρας(ε)ια</Gk>. †(incl. all refs) %%
+~
+Summ@Word=t.ef.ad=<H7526=רְצִין=Rezin=N:N-PR-M>= ǁרְצִיןǁ      «n.pr.m.»%%
+	1) king of Aram, Ahaz's time%%
+	2) Ρα(α)σων%%
+$======== %%
+£Full@Word=	@Strong= H7526=  	@OS= ǁרְצִיןǁ  <רְצִין>   	@Full=  ǁרְצִיןǁ  <רְצִין> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7526=]ǁרְצִיןǁ  <G>proper name masculine</G>  %%
+¬¬1.	 king of Aram, Ahaz’s time: <R>2Ki.15:37; 16:5, 6, 9; Isa.7:1, 4, 8; 8:6; 9:10</R>; <Gk>Ρα(α)ς(ς)ων, Ρασειν</Gk>. Assyrian has <i><Trlit>Raṣunnu</Trlit></i>, hence read perhaps ǁרצוןǁ , compare <Bib>Wkl : , 135</Bib>.  %%
+¬¬2.	 <R>Ezr.2:48 = Neh.7:50</R>, <Gk>Ρα(α)σων</Gk>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.eg.aa=<H7527=רָצַע=to bore=H:V>= ǁרָצַעǁ  «vb.» “bore”, “pierce”;—<stem>Qal</stem>  (E) %%
+£Full@Word=	@Strong= H7527=  	@OS= ǁרָצַעǁ  <רָצַע>   	@Full=  ǁרָצַעǁ  <רָצַע> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7527=]ǁרָצַעǁ  <G>verb</G><M1> bore, pierce </M1>((Late Hebrew = BH; Arabic <Arab>رَصَعَ</Arab> (<i><Trlit>raṣa˓a</Trlit></i>) <M>stab violently</M>));— %%
+¬Qal 	 <G> Perfect 3rd masculine singular consecutive</G> ǁוְר׳ǁ <R>Exo.21:6 (E) </R> he <M>shall pierce</M> his ear (acc., ǁבǁ instr.). †(incl. all refs) %%
+~
+Summ@Word=t.eg.ab=<H4836=מַרְצֵעַ=awl=H:N-M>= ǁמַרְצֵעַǁ      «n.[m.]» “boring-instrument”, “awl”%%
+$======== %%
+£Full@Word=	@Strong= H4836=  	@OS= ǁמַרְצֵעַǁ  <מַרְצֵעַ>   	@Full=  ǁמַרְצֵעַǁ  <מַרְצֵעַ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4836=]ǁמַרְצֵעַǁ  <G>noun masculine</G> <M1>boring-instrument, awl</M1>;  %%
+	—<G>absolute</G> ǁמ׳ǁ <R>Exo.21:6 (E) , Deu.15:17</R>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.eh.aa=<H7528=רָצַף=to fit=H:V>=[ ǁרָצַף_Iǁ ] «vb.» “fit together”, “fit out”;—<stem>Qal</stem>  %%
+£Full@Word=	@Strong= H7528=	@OS= ǁרָצַף_Iǁ  <רָצַף_I>   	@Full=  ǁרָצַף_Iǁ  <רָצַף_I> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7528=]ǁרָצַף_Iǁ   <G>verb</G><M1> fit together, fit out</M1>, if the reading is correct ((Ecclus 43:8 d <LAbr>id.</LAbr> <G>Piel</G> <M>pave</M> (<G>figurative</G>; if the reading is correct); Assyrian <i><Trlit>raṣâpu</Trlit></i> <M>join together, build;</M> Arabic <Arab>رَصَفَ</Arab> (<i><Trlit>raṣafa</Trlit></i>) <M>join together</M>, compare <Bib>DHM : i. 30</Bib>, Sabean ǁרצףǁ , ǁרצפםǁ <Bib>Id. : ib. Hal : , 1872, Juin, 534</Bib>; Aramaic <Aram>רְצַף</Aram>, <Syriac>ܪܨܰܦ</Syriac> (<i><Trlit>rṣap</Trlit></i>) <M>arrange in a line;</M> compare Aramaic <Aram>רִצְפְּתָא</Aram>, <Syriac>ܪܨܳܦܳܐ</Syriac> (<i><Trlit>rṣopo</Trlit></i>), Late Hebrew ǁרִצְפָהǁ , all = <M>pavement</M>));— %%
+¬Qal 	 <G> Participle passive</G> ǁתּוֹכוֹ רָצוּף אַהֲבָהǁ <R>Son.3:10 </R><M>its interior fitted out(?) with love</M> (Gr et al. ǁהָבְנִיǁ  <M>ebony</M>). †(incl. all refs) %%
+~
+Summ@Word=t.eh.ab=<H7531a=רִצְפָּה=pavement=H:N-F>= ǁרִצְפָּהǁ      «n.f.» “pavement” %%
+%Full@Word=	@Strong= H7531a= 	@OS= ǁרִצְפָּהǁ  <רִצְפָּה>       	@Full=  ǁרִֽצְפָהǁ <רִצְפָה>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7531a=]ǁרִֽצְפָהǁ <G>noun feminine</G><M1> pavement</M1>;  %%
+	—<G>absolute</G> ǁר׳ǁ <R>Eze.40:17 +</R> , <G>construct</G> ǁרִֽצְפַתǁ <R>Est.1:6</R> (van d. H. ǁרִצְפָּהǁ  , ǁ-פַּתǁ ); —<M>pavement</M>, in Ezek.’s temple, <R>Eze.40:17 , 18; 42:3</R>; Sol.’s temple <R>2Ch.7:3</R>; in a palace <R>Est.1:6</R>. †(incl. all refs) %%
+~
+Summ@Word=t.eh.ac=<H4837=מַרְצֶ֫פֶת=pavement=H:N-F>= ǁמַרְצֶ֫פֶתǁ      «n.f.» id. t.eh.ab=[ ǁt.eh.abǁ ];—cstr. .%%
+$======== %%
+£Full@Word=	@Strong= H4837=  	@OS= ǁמַרְצֶ֫פֶתǁ  <מַרְצֶפֶת>   	@Full=  ǁמַרְצֶ֫פֶתǁ  <מַרְצֶפֶת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4837=]ǁמַרְצֶ֫פֶתǁ  <G>noun feminine</G> <LAbr>id.</LAbr>;  %%
+	—<G>construct</G> ǁמ׳ אֲבָנִיםǁ <R>2Ki.16:17</R>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.ei.aa= ǁרצף_IIǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרצף_IIǁ  <רצף_II>   	@Full=  ǁרצף_IIǁ <רצף_II> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁרצף_IIǁ  ((√ of following;  %%
+	 probably <M>glow</M>, compare Arabic <Arab>رَضْفٌ</Arab> (<i><Trlit>raḍfun</Trlit></i>) <M>heated stone</M>, <Arab>رَضَفَ</Arab> (<i><Trlit>raḍafa</Trlit></i>) <M>cauterize, roast;</M> Syriac <Syriac>ܪܰܥܦܳܐ</Syriac> (<i><Trlit>ra˓po</Trlit></i>) <M>bread baked in ashes</M> (coals), compare <Bib>Rob : i. 485, ii. 117, 262)</Bib>). %%
+~
+Summ@Word=t.ei.ab=<H7531b=רִצְפָּה=glowing stone=H:N-F>=<H7529=רֶצֶף=coal=H:N-M>= ǁרִצְפָּה_Iǁ      «n.f.» “glowing stone” (or “coal”) %%
+£Full@Word=	@Strong= : H7531b, H7529= 	@OS= ǁרִצְפָּה_Iǁ  <רִצְפָּה_I>   	@Full=  ǁרִצְפָּה_Iǁ  <רִצְפָּה_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7531b=]ǁרִצְפָּה_Iǁ   <G>noun feminine</G><M1> glowing stone</M1> (or <M1>coal</M1>) (<Bib>(We : Israel u. Jüd. (3) 83)</Bib>);  %%
+	— ǁר׳ǁ <G>absolute</G> <R>Isa.6:6</R>;  %%
+	 <G>plural</G> [H7529=]ǁעֻגַת רְצָפִיםǁ <R>1Ki.19:6</R> (compare Syriac above). †(incl. all refs)%%
+~
+Summ@Word=t.ei.ac=<H7530=רֶ֫צֶף=Rezeph=N:N-PR-L>= ǁרֶ֫צֶףǁ      «n.pr.loc.» conquered by Assyr. %%
+£Full@Word=	@Strong= H7530=  	@OS= ǁרֶ֫צֶףǁ  <רֶצֶף>   	@Full=  ǁרֶ֫צֶףǁ  <רֶצֶף> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7530=]ǁרֶ֫צֶףǁ  <G>proper name of a place</G> conquered by Assyrian ((Assyrian <i><Trlit>Raṣappa</Trlit></i>, COT <R>2Ki.19:12</R> <Bib>Schr : KGF 167 Dl : 297</Bib>; probably = <Gk>Ῥησάφα</Gk> <Bib>Ptol : 18)</Bib>);—<R>2Ki.19:12 = Isa.37:12</R>, <Gk>Ραφε(ι)ς, Ραφεθ</Gk>; modern <i><Trlit>Ruṣâfa</Trlit></i>, between Palmyra and the Euphrates <Bib>Dl Peters : Nippur i. 105</Bib>. †(incl. all refs) %%
+~
+Summ@Word=t.ei.ad=<H7532=רִצְפָּה=Rizpah=N:N-PR-F>= ǁרִצְפָּה_IIǁ      «n.pr.f.» concubine of Saul %%
+£Full@Word=	@Strong= H7532=  	@OS= ǁרִצְפָּה_IIǁ  <רִצְפָּה_II>   	@Full=  ǁרִצְפָּה_IIǁ  <רִצְפָּה_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7532=]ǁרִצְפָּה_IIǁ   <G>proper name feminine</G> concubine of Saul, <R>2Sa.3:7; 21:8, 10, 11</R>, <Gk>Ρεσφα</Gk>. †(incl. all refs) %%
+~
+Summ@Word=t.ei.ae= ǁרְצָפִיםǁ      v. t.ei.ab= ǁרִצְפָּה_Iǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁרְצָפִיםǁ  <רְצָפִים>   	@Full=  ǁרְצָפִיםǁ <רְצָפִים> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרְצָפִיםǁ see ǁרִצְפָּה_Iǁ   .  %%
+$=================== %%
+~
+Summ@Root=		 t.ej.aa=<H7533=רָצַץ=to crush=H:V>=[ ǁרָצַץǁ ] «vb.» “crush”%%
+	@stem=Qal “crush”%%
+	@stem=Niph. “be crushed”, “broken”%%
+	@stem=Pi. “crush in pieces”%%
+	@stem=Pō‛ēl acc. pers.%%
+	@stem=Hiph. “she crushed his skull”%%
+	@stem=Hithpō‛. recipr., “the children crushed” (thrust, struck) “one another within her”. %%
+£Full@Word=	@Strong= H7533=	@OS= ǁרָצַץǁ  <רָצַץ>   	@Full=  ǁרָצַץǁ  <רָצַץ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7533=]ǁרָצַץǁ  <G>verb</G><M1> crush </M1>((Late Hebrew = BH; Arabic <Arab>رَضَّ</Arab> (<i><Trlit>raḍḍa</Trlit></i>) <M>bruise, bray, crush;</M> Aramaic <Aram>רְעַע</Aram>, <Syriac>ܪܰܥ</Syriac> (<i><Trlit>ra˓</Trlit></i>) <M>crush, shatter</M>));— %%
+¬Qal 	 <G> Perfect 2nd masculine singular</G> suffix ǁרַצּוֹתָנוּǁ <R>1Sa.12:4</R>; 1Sa. ǁרַצּוֹתִיǁ v 3;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיָרוּץǁ <Bib>(Ges : 67 q)</Bib> <R>Isa.42:4</R> (Cod. Bab. ǁיֵרוֹץǁ , <G>Niphal</G>, so SS here and <R>Ecc.12:6</R> a), <G>3rd feminine singular</G> ǁתָּרוּץǁ <R>Ecc.12:</R> 6 a, 1Sa. ǁאָרֻץǁ <R>Psa.18:30</R> = ǁאָרוּץǁ <R>2Sa.22:30</R> (see ǁרוּץǁ  );  %%
+	 <G>Participle active feminine plural</G> ǁרֹצְצוֹתǁ <R>Amo.4:1</R>;  %%
+	 <G>passive</G> ǁרָצוּץǁ <R>Isa.42:3 +</R> , <G>construct</G> ǁרְצוּץǁ <R>Hos.5:11</R>;  %%
+	 <G>plural</G> ǁרְצוּצִיםǁ <R>Isa.58:6</R>; —<M>crush:</M>  %%
+¬¬1.	 literally,  %%
+¬¬¬a.	 <G>participle passive</G> in ǁ״(הַ)קָּנֶה (ָה)רָצוּץ״ǁ <R>2Ki.18:21</R>; = <R>Isa.36:6, Isa.42:3</R> (all metaphorical of weak <G>personal</G>).  %%
+¬¬¬b.	 <G>imperfect intransitive</G> <M>get crushed</M> (read ǁתֵּרוֹץǁ ?), of bowl <R>Ecc.12:6</R> a (in metaphorical).  %%
+¬¬2.	 </b><G>figurative</G> <M>crush, oppress</M>, <G>accusative of person</G> <R>1Sa.12:3, 4; Amo.4:1</R>;  %%
+	 <G>participle passive</G> <R>Deu.28:33</R>, as <G>substantive</G> <M>the oppressed</M> <R>Isa.58:6</R>; ǁרְצוּץ מִשְׁפָּטǁ <R>Hos.5:11</R> (We Now ǁרֹצֵץǁ , i.e. <M>suppressing judgment</M>, but doubtful);  %%
+	 <G>intransitive</G> <M>get crushed</M> (read ǁיֵרוֹץǁ ?), of servant of GOD , under <G>figurative</G> of wick, <R>Isa.42:4</R> ( + ǁיִכְהֶהǁ ) he shall not grow dim or <M>be crushed out</M>.  %%
+¬Niphal 	 <M>be crushed, broken:</M> <G>Perfect 3rd masculine singular consecutive</G> ǁוְנָרֹץǁ <Bib>(Ges : 67 t)</Bib> <R>Ecc.12:6</R> b (of wheel at cistern);  %%
+	 <G>Imperfect 2nd masculine singular</G> ǁתֵּרוֹץǁ <R>Eze.29:7</R> (of Pharaoh as reed, compare <b><G>Qal</G></b> 1 a); <R>Job.20:10</R> read perhaps ǁיֵרֹצּוּǁ (for ǁיְרַצּוּǁ , see ǁרצהǁ <G>Piel</G>), <M>are crushed</M> (as) poor men, Bu, compare Hoffm SS Gerber—<R>Isa.42:4 (Ecc.12:6</R> a see: <b><G>Qal </G> <G>Piel</G></b> <M>crush in pieces:</M>  %%
+¬¬1.	 literally (in metaphorical) <G>Perfect 2nd masculine singular</G> ǁרִצַּצְתָּǁ <R>Psa.74:14</R> with <G>accusative of a thing</G>  %%
+¬¬2.	 <G>figurative</G> = <M>grievously oppress</M>, <G>3rd masculine singular</G> ǁרִצַּץǁ <R>Job.20:19</R>;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁוַיְרַצֵּץ מִן הָעָםǁ <R>2Ch.16:10</R>. <b><Trlit>Poelēl</Trlit></b> <G>Imperfect 3rd masculine plural</G> ǁוַיְרֹצְצוּǁ <R>Jdg.10:8</R>, <G>accusative of person</G> ( = <G>Piel</G><b> 2</b>; || ǁרעץǁ ; ǁרצץǁ here perhaps doublet, so GFM, compare Bu Now).  %%
+¬Hiphil 	 <G> Imperfect 3rd feminine singular</G> ǁוַתָּ֫רִץǁ <Bib>(Kö : . 352 ; Ba : xliii (1889), 181</Bib> think. <G>Qal </G>) <R>Jdg.9:53</R> <M>she crushed his skull</M>.  %%
+¬Hithpoel	 </b> <G>reciprocal</G>, <G>Imperfect 3rd masculine plural</G> ǁוַיִּתְרֹצֲצוּ הַבָּנִים בְּקִרְבָּהּǁ ( ǁץְǁ Gi) <R>Gen.25:22 (J) </R> <M>the children crushed one another within her</M>. †(incl. all refs) %%
+~
+Summ@Word=t.ej.ab=<H7518=רַץ=piece=H:N-M>=[ ǁרַץǁ     ] «n.[m.]» usu. “piece”, “bar” (?),  %%
+£Full@Word=	@Strong= H7518=	@OS= ǁרַץǁ  <רַץ>   	@Full=  ǁרַץǁ  <רַץ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7518=]ǁרַץǁ  <G>noun masculine</G> usually <M1>piece, bar</M1> (?), in phrase ǁמִתְרַפֵּס בְּרַצֵּי כָ֑סֶףǁ <R>Psa.68:31</R>, but very obscure and doubtful;  %%
+	 Aq Vulgate <M>wheels;</M> LXX Symm ǁצְרֻפֵיǁ ; Che ǁבְּבִצְרֵי כסףǁ , or ǁבְּבֶצַע כ׳ǁ , or <Bib>(JBL : xi (1892), 125)</Bib> ǁבְּרֹצֵי כ׳ǁ (i.e. mercenaries); Pott We ǁבְּרֹצֵי כָזָבǁ ; Du ǁבְּרֹצֵי סִפְּךָǁ . †(incl. all refs) %%
+~
+Summ@Word=t.ej.ac=<H4835=מְרוּצָה=oppression=H:N-F>= ǁמְרוּצָה_IIǁ      «n.f.» “crushing”, “oppression”;— %%
+£Full@Word=	@Strong= H4835=  	@OS= ǁמְרוּצָה_IIǁ  <מְרוּצָה_II>   	@Full=  ǁמְרוּצָה_IIǁ  <מְרוּצָה_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4835=]ǁמְרוּצָה_IIǁ   <G>noun feminine</G><M1> crushing, oppression</M1>;—<R>Jer.22:17</R> ( + ǁהָעשֶׁקǁ ). †(incl. all refs) %%
+~
+Summ@Word=t.ej.ad= ǁרַקǁ      v. t.ep.aa= ǁרקק_Iǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרַקǁ  <רַק>   	@Full=  ǁרַקǁ  <רַק> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרַקǁ  see ǁרקק_Iǁ  ;  %%
+~
+Summ@Word=t.ej.ae= ǁרֵקǁ      v. t.co.ab= ǁרֵיקǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרֵקǁ  <רֵק>   	@Full=  ǁרֵקǁ <רֵק> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרֵקǁ see ǁרֵיקǁ  ;  %%
+~
+Summ@Word=t.ej.af= ǁרֹקǁ      v. t.ep.aa= ǁרקק_IIǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁרֹקǁ  <רֹק>   	@Full=  ǁרֹקǁ  <רֹק> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁרֹקǁ  see ǁרקק_IIǁ  .  %%
+$=================== %%
+~
+Summ@Root=		 t.ek.aa=<H7537=רָקֵב=to rot=H:V>=[ ǁרָקֵבǁ ] «vb.» “rot” %%
+£Full@Word=	@Strong= H7537=	@OS= ǁרָקֵבǁ  <רָקֵב>   	@Full=  ǁרָקֵבǁ  <רָקֵב> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7537=]ǁרָקֵבǁ  <G>verb</G><M1> rot </M1>((Late Hebrew <i><LAbr>id.</LAbr>;</i> Aramaic <Aram>רקב</Aram> in derivation));— %%
+¬Qal 	 <G> Imperfect 3rd masculine singular</G> ǁיִרְקַבǁ <R>Isa.40:20</R> (of tree);  %%
+	 <G>figurative</G> ǁשֵׁם רְשָׁעִים יִרְקָ֑בǁ <R>Pro.10:7</R> (Krochm et al. ǁיוּקָ֑בǁ <M>be cursed</M>, √ ǁקבבǁ , compare Toy). %%
+~
+Summ@Word=t.ek.ab=<H7538=רָקָב=rottenness=H:N-M>= ǁרָקָבǁ      «n.[m.]» “rottenness”, “decay” %%
+£Full@Word=	@Strong= H7538=  	@OS= ǁרָקָבǁ  <רָקָב>   	@Full=  ǁרָקָבǁ  <רָקָב> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7538=]ǁרָקָבǁ  <G>noun masculine</G> <M1>rottenness, decay</M1> (always <G>figurative</G>);  %%
+	— ǁר׳ǁ <G>absolute</G>; apparently of ravages of worm, in ǁבֵּית יְהוּדָהǁ , in <G>figurative</G> <R>Hos.5:12</R> (|| ǁעָשׁǁ ),<R> compare Job.13:28</R> (|| <LAbr>id.</LAbr>);  %%
+	 elsewhere of decay of bones, <M>caries</M> (in <G>figurative</G>), ǁר׳ בְּעַצְמ׳ǁ <R>Hab.3:16; Pro.12:4</R>, <G>construct</G> ǁרְקַב עַצְמ׳ǁ 14:30. †(incl. all refs)%%
+~
+Summ@Word=t.ek.ac=<H7539=רִקָּבוֹן=rottenness=H:N-M>= ǁרִקָּבוֹןǁ      «n.[m.]» id. t.ek.ab=[ ǁt.ek.abǁ ];—%%
+$======== %%
+£Full@Word=	@Strong= H7539=  	@OS= ǁרִקָּבוֹןǁ  <רִקָּבוֹן>   	@Full=  ǁרִקָּבוֹןǁ  <רִקָּבוֹן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H7539=]ǁרִקָּבוֹןǁ  <G>noun masculine</G> <LAbr>id.</LAbr>;  %%
+	— ǁעֵץ ר׳ǁ <R>Job.41:19</R> <M>wood of rottenness</M>, = <M>rotten wood</M> (in <G>figurative</G>). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 t.el.aa=<H7540=רָקַד=to skip about=H:V>= ǁרָקַדǁ  «vb.» “skip about”%%
+	@stem=Qal “skip about”%%
+	@stem=Pi. “dance”, “leap”%%
+	@stem=Hiph. “he” ( GOD ) “made them skip” like calves %%
+£Full@Word=	@Strong= H7540=  	@OS= ǁרָקַדǁ  <רָקַד>   	@Full=  ǁרָקַדǁ  <רָקַד> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H7540=]ǁרָקַדǁ  <G>verb</G><M1> skip about </M1>((Late Hebrew <G>Piel Hiphil</G> = BH; so Aramaic <Aram>רְקַד</Aram> <G>Pael</G>, <Syriac>ܪܩܰܕ</Syriac> (<i><Trlit>rqad</Trlit></i>) <G>Pael</G>; Assyrian <i><Trlit>raḳâdu</Trlit></i>, <M>skip, dance;</M> Arabic <Arab>رَقَدَ</Arab> (<i><Trlit>raqada</Trlit></i>) <num>IX.</num> <M>run with leaps and bounds</M>, <Arab>رَقَدَانٌ</Arab> (<i><Trlit>raqadānun</Trlit></i>) <M>leaping up briskly</M>));— %%
+¬Qal 	 <G> </G> <M>skip about,</M> <G>Perfect 3rd masculine plural</G> ǁרָֽקְדוּǁ <R>Psa.114:4</R> (of mts., ǁכְּאֵילִיםǁ );  %%
+	 <G>Imperfect 2nd masculine plural</G> ǁתִּרְקְדוּǁ v 6 (<LAbr>id.</LAbr>; both of Sinai quaking at law-giving);  %%
+	 <G>Infinitive construct</G> ǁעֵת רְקוֹדǁ <R>Ecc.3:4</R> a time to mourn ( ǁסְפֹדǁ ), and <M>a time to skip about</M> (gaily).  %%
+¬Piel 	 <M>dance, leap:</M> <G>Imperfect 3rd masculine plural</G> ǁיְרַקְּדוּǁ <R>Isa.13:21</R> (of ǁשְׂעִירִיםǁ  ); ǁיְרַקֵּד֑וּןǁ <R>Job.21:11</R> (of children; merrily), <R>Joe.2:5</R> (of locusts);  %%
+	 <G>Participle</G> ǁמְרַקֵּדǁ <R>1Ch.15:29</R> (of David; = ǁמְכַרְכֵּרǁ , ǁמְפַזֵּזǁ , in || <R>2Sa.6:14, 16</R>);  %%
+	 <G>feminine singular</G> ǁמְרַקֵּדָהǁ <R>Nah.3:2</R> (of jolting chariots); in <R>2Sa.6:21</R>a ins. ǁאֲרַקֵּדǁ <M>I will dance</M>, after ǁלִפְנֵי י׳ǁ , LXX Th We Dr Bu HPS ( ǁמְרַקֵּדǁ ).  %%
+¬Hiphil 	 <G> Imperfect 3rd masculine singular</G> suffix ǁוַיַּרְקִידֵםǁ <R>Psa.29:6</R> <M>he</M> ( GOD ) <M>made them skip</M> like calves (trees, by lightning). †(incl. all refs) %%
+~

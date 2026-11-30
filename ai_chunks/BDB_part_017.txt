@@ -1,0 +1,760 @@
+Summ@Word=c.dj.ac=<H1653=גֶּ֫שֶׁם=rain=H:N-M>= ǁגֶּ֫שֶׁם_IIǁ      «n.m.» “rain”, “shower” %%
+£Full@Word=	@Strong= H1653=  	@OS= ǁגֶּ֫שֶׁם_IIǁ  <גֶּשֶׁם_II>   	@Full=  ǁגֶּ֫שֶׁם_IIǁ  <גֶּשֶׁם_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1653=]ǁגֶּ֫שֶׁם_IIǁ   <G>noun masculine</G> <R>Gen.7:12</R> <M1>rain, shower </M1>((Late Hebrew <LAbr>id.</LAbr>, conn. with above √ doubtful))—<G>absolute</G> ǁג׳ǁ <R>Gen.7:12 +</R> ; ǁגָּ֑שֶׁםǁ <R>1Ki.18:41 +</R> ;  %%
+	 <G>construct</G> ǁגֶּשֶׁםǁ <R>Job.37:6 +</R> ;  %%
+	 <G>plural</G> ǁגְּשָׁמִיםǁ <R>Ezr.10:9, 13</R>;  %%
+	 <G>construct</G> ǁגִּשְׁמֵיǁ <R>Eze.34:26</R>; suffix ǁגִּשְׁמֵיכֶםǁ <R>Lev.26:4</R>; ǁגִּשְׁמֵיהֶםǁ <R>Psa.105:32</R>; —<M>rain, shower</M> <R>Gen.7:12; 8:2</R> (both J) <R>Lev.26:4 (H) Hos.6:3; Amo.4:7; Jer.5:24; 14:4; Isa.44:14; 55:10; Eze.1:28; Joe.2:23</R> (|| ǁמוֹרֶהǁ , ǁמַלְקוֹשׁǁ  ); <R>1Ki.17:7, 14; 18:45</R> ( ǁג׳ גדולǁ ) <R>2Ki.3:17; Pro.25:14, 23; Ecc.11:3; Son.2:11 ; Psa.105:32</R> ǁוּמֵהַגּ׳ǁ <R>Ezr.10:9</R> <M>and because of the rains</M>, compare v 13; ǁקוֹל הֲמוֹן הַגּ׳ǁ <R>1Ki.18:41 compare v 44 Zec.14:17; Ecc.12:2</R>; ǁגֶּשֶׁם מָטָ֑ר וְג׳ מִטְרוֹת עֻזּוֹǁ <R>Job.37:6</R>; ǁמְטַר־גֶּשֶׁםǁ <R>Zec.10:1</R>; compare ǁג׳ נְדָבוֹתǁ <R>Psa.68:10</R>;  %%
+	 <G>figurative</G> of blessing <R>Eze.34:26</R>, ǁג׳ בְּרָכָהǁ v 26; of destruction ǁג׳ שֹׁטֵףǁ <R>Eze.13:11, 13</R> compare 38:22. †(incl. all refs) %%
+~
+Summ@Word=c.dj.ad=<H1652=גָּשַׁם=to rain=H:V>= ǁגשׁםǁ      «vb. denom.»%%
+	@stem=Pu. “be rained upon”%%
+	@stem=Hiph. “cause” or “send rain” %%
+£Full@Word=	@Strong= H1652=  	@OS= ǁגשׁםǁ  <גשׁם>   	@Full=  ǁגשׁםǁ  <גשׁם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1652=]ǁגשׁםǁ  <G>verb denominative </G> ((compare Late Hebre.  %%
+¬Qal 	 <G> </G> <G>Participle passive</G> &amp; <G>Hophal</G>))— %%
+¬Pual 	 <G> Perfect 3rd feminine singular</G> ǁגֻּשְׁמָ֯הǁ <R>Eze.22:24</R> <M>be rained upon</M> ( ǁגֻּשְׁמָהּǁ Baer, but see: Ke Sm).  %%
+¬Hiphil 	 <M>cause</M> or <M>send rain</M>, <G>Participle</G> ǁמַגְשִׁמִיםǁ <R>Jer.14:22</R>. †(incl. all refs) %%
+~
+Summ@Word=c.dj.ae=<H1656=גֹּ֫שֶׁם=rain=H:N-M>=[ ǁגֹּ֫שֶׁםǁ     ] «n.[m.]»  acc. to punct.; but cf. sub c.dj.ad= ǁגשׁםǁ  «vb.» %%
+£Full@Word=	@Strong= H1656=	@OS= ǁגֹּ֫שֶׁםǁ  <גֹּשֶׁם>   	@Full=  ǁגֹּ֫שֶׁםǁ  <גֹּשֶׁם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1656=]ǁגֹּ֫שֶׁםǁ  <G>noun masculine</G> ǁגֻּשְֿׁמָהּǁ <R>Eze.22:24</R> (or ǁגִּשְׁמָהּǁ from ǁגֶּשֶׁםǁ ?) according to punctuation;  %%
+	 but compare sub ǁגשׁםǁ  <G>verb</G> †(incl. all refs)%%
+~
+Summ@Word=c.dj.af= ǁגַּשְׁמוּǁ      v. c.dj.ab= ǁגֶּשֶׁם_Iǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁגַּשְׁמוּǁ  <גַּשְׁמוּ>   	@Full=  ǁגַּשְׁמוּǁ <גַּשְׁמוּ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁגַּשְׁמוּǁ <G>proper name</G>, see: ǁגֶּשֶׁם_Iǁ   .  %%
+~
+Summ@Word=c.dj.ag=<H1657=גֹּ֫שֶׁן=Goshen=N:N-PR-L>= ǁגֹּ֫שֶׁןǁ      «n.pr.loc.»%%
+	1) district in Egypt E. of lower Nile%%
+	2) a city—not clearly located, but on southern border of Judah. %%
+£Full@Word=	@Strong= H1657=  	@OS= ǁגֹּ֫שֶׁןǁ  <גֹּשֶׁן>   	@Full=  ǁגֹּ֫שֶׁןǁ  <גֹּשֶׁן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1657=]ǁגֹּ֫שֶׁןǁ  <G>proper name of a place</G> ((on <G>etymologically</G> compare Di <R>Gen.45:10</R>))—  %%
+¬¬1.	 district in Egypt E. of lower Nile, see: <Bib>Eb : 500 ff.; Naville : Goshen, 1887</Bib>, who reads hierogl. <i><Trlit>Kesem</Trlit></i>, but compare <Bib>Groff : xiv. 527</Bib> (( LXX <Gk>Γεσεμ (Ἀραβιας)</Gk>))— ǁאֶרֶץ גֹּשֶׁןǁ <R>Gen.45:10 (JE) 46:34; 47:1, 4, 6, 27; 50:8 Exo.8:18; 9:26</R> (all J); ǁאַ֫רְצָה גֹּשֶׁןǁ <R>Gen.46:28 (J) </R>; ǁגֹּ֑שְׁנָהǁ v 28, 29 (both J), in both LXX <Gk>καθʼ Ἡρώων πόλιν</Gk> compare Di (P has land ǁרעמססǁ 47:11 etc., compare Di <R>Gen.45:10</R>).  %%
+¬¬2.	 ǁארץ הַגֹּשֶׁןǁ <R>Jos.11:16 (D) </R>, ǁאֶרֶץ גֹּשֶׁןǁ <R>Jos.10:41 (D) </R>, ǁגֹּשֶׁןǁ  <R>Jos.15:51 (P) </R> (( LXX in all <Gk>Γοσομ</Gk>)) a city named with ǁחֹלֹןǁ &amp; ǁגִּלהֹǁ compare Di.—not clearly located, but on southern border of Judah. †(incl. all refs) %%
+~
+Summ@Word=c.dj.ah=<H1658=גִּשְׁפָּא=Gishpa=N:N-PR-M>= ǁגִּשְׁפָּאǁ      «n.pr.m.» named after  ǁצִיחָאǁ  as an officer of Nethinim %%
+$======== %%
+£Full@Word=	@Strong= H1658=  	@OS= ǁגִּשְׁפָּאǁ  <גִּשְׁפָּא>   	@Full=  ǁגִּשְׁפָּאǁ  <גִּשְׁפָּא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1658=]ǁגִּשְׁפָּאǁ  <G>proper name masculine</G> named after ǁצִיחָאǁ  as an officer of Nethinim <R>Neh.11:21</R>; see: om. B; LXX L &amp; Codd. <Gk>Γεσφα</Gk>, name not elsewhere in OT, not even || 1Ch.9; possibly corrupted from ǁחֲשֻׂפָאǁ <R>Neh.7:46</R> (following ǁצִחָאǁ ; in || <R>Ezr.2:43</R> ǁחֲשׁוּפָאǁ , ǁצִיחָאǁ  ), LXX <Gk>Ἁσφα</Gk> (B; Codd. <Gk>Ασειφα</Gk>, etc.); compare BeRy. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 c.dk.aa= ǁגשׁרǁ  (√ of foll. Cf. As. , “strengthen, make firm” Lotz TPRegister; Ar.  “be bold”, also “arch a bridge”, cf. ,  “bridge”, NH  ǁגֶּשֶׁרǁ  <em>id.</em>, Aram.  ǁגִּישְׁרָאǁ , , ). %%
+£Full@Word=	@Strong=  	@OS= ǁגשׁרǁ  <גשׁר>   	@Full=  ǁגשׁרǁ <גשׁר> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁגשׁרǁ ((√ of following <i>Cf.</i> Assyrian <i><Trlit>gašâru</Trlit></i>, <M>strengthen, make firm</M> <Bib>Lotz : Register</Bib>; Arabic <Arab>جَسَرَ</Arab> (<i><Trlit>jasara</Trlit></i>) <M>be bold</M>, also <M>arch a bridge</M>, compare <Arab>جِسْرٌ</Arab>, <Arab>جَسْرٌ</Arab> (<i><Trlit>jisrun, jasrun</Trlit></i>) <M>bridge</M>, Late Hebrew ǁגֶּשֶׁרǁ <LAbr>id.</LAbr>, Aramaic <Aram>גִּישְׁרָא</Aram>, <Syriac>ܓܺܝܫܪܳܐ</Syriac>, <Syriac>ܓܶܫܪܳܐ</Syriac> (<i><Trlit>gišro, gešro</Trlit></i>))). %%
+~
+Summ@Word=c.dk.ab=<H1650=גְּשׁוּר=Geshur=N:N-PR-M>= ǁגְּשׁוּרǁ      «n.pr.m.» (“bridge”? or “land of bridges”?).%%
+	1) of people%%
+	2) of land %%
+£Full@Word=	@Strong= H1650=  	@OS= ǁגְּשׁוּרǁ  <גְּשׁוּר>   	@Full=  ǁגְּשׁוּרǁ  <גְּשׁוּר> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1650=]ǁגְּשׁוּרǁ  <G>proper name masculine</G> ((<M>bridge</M>? or <M>land of bridges</M>? compare <Bib>Wetzst : Haurgran, 82)</Bib>).  %%
+¬¬1.	 of people, = ǁהַגְּשׁוּרִיǁ <R>Jos.13:13 compare 1Ch.2:23</R>.  %%
+¬¬2.	 of land ǁמֶלֶךְ גְּשׁוּרǁ <R>2Sa.3:3; 13:37</R> compare v 38 (but text in disorder compare LXX We Dr) 14:32; 15:8 ǁבִּגְּ׳ בַּאֲרָםǁ <R>1Ch.3:2</R>, ǁגְּשׁוּרָהǁ <R>2Sa.14:23</R>; a territory E. of the upper Jordan, exact limits unknown; according to <Bib>Guthe : xii. 1889, 232 f.</Bib> between Gilead and Hermon, in <i>Jaulân;</i> according to <Bib>Furrer : ib. xiii. 1890, 198</Bib> = the <M>Ledjah</M>, district E. of Jaulân, with town <M>Jisre;</M> against him <Bib>Guthe : ib. 285 f.</Bib> †(incl. all refs)%%
+~
+Summ@Word=c.dk.ac=<H1651=גְּשׁוּרִי=Geshurite=N:N-PR-G>= ǁגְּשׁוּרִיǁ      «adj.gent.»%%
+	1) people dwelling in Geshûr%%
+	2) a tribe of, or near, the Philistines%%
+$======== %%
+£Full@Word=	@Strong= H1651=  	@OS= ǁגְּשׁוּרִיǁ  <גְּשׁוּרִי>   	@Full=  ǁגְּשׁוּרִיǁ  <גְּשׁוּרִי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1651=]ǁגְּשׁוּרִיǁ  <G>adjective of a people</G> = <G>substantive</G> ǁהַגּ׳ǁ ;  %%
+¬¬1.	 people dwelling in Geshûr (above) <R>Deu.3:14; Jos.12:5; 13:11, 13</R>.  %%
+¬¬2.	 a tribe of, or near, the Philistines <R>Jos.13:2</R>, read probably ǁהַגִּזְרִיǁ We and Dr (on <R>1Sa.27:8</R>), <Bib>Mey : i. 126 n GFM</Bib> <R>Jdg.1:29</R> n. also <R>1Sa.27:8</R>, but del LXX (not LXX L) compare We Dr; read possibly ǁאשׁוריǁ <Bib>Hom : i. (1892), 9</Bib>; <R>2Sa.2:9</R> read ǁהגּ׳ǁ for ǁהאשׁוריǁ . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 c.dl.aa=<H1659=גָּשַׁשׁ=to grope=H:V>=[ ǁגשׁשׁǁ ] «vb.» “feel with the hand”, “feel”, “stroke”%%
+	@stem=Pi.  “grope”, “grope for” %%
+£Full@Word=	@Strong= H1659=	@OS= ǁגשׁשׁǁ  <גשׁשׁ>   	@Full=  ǁגשׁשׁǁ  <גשׁשׁ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1659=]ǁגשׁשׁǁ  <G>verb</G><M1> feel with the hand, feel, stroke </M1>((Late Hebrew <LAbr>id.</LAbr>, Arabic <Arab>جَسَّ</Arab> (<i><Trlit>jassa</Trlit></i>), Aramaic <Aram>גְּשַׁשׁ</Aram> <G>Pael</G>, <Syriac>ܓܰܫ</Syriac> (<i><Trlit>gaš</Trlit></i>); Ethiopic <AbyssinicaSIL>ገሰሰ</AbyssinicaSIL> (<i><Trlit>gasasa</Trlit></i>) or <AbyssinicaSIL>ገሠሠ</AbyssinicaSIL> (<i><Trlit>gašaša</Trlit></i>) <M>stroke, touch</M>))— %%
+¬Piel 	 <G> Imperfect</G> <G>1st p. plural</G> coh. ǁנְגַשֲׁשָׁהǁ <R>Isa.59:10</R>, ǁנְגַשּׁ֑שָׁהǁ <M>ib., grope, grope for</M> compare Che. †(incl. all refs) %%
+~
+Summ@Word=c.dl.ab= ǁגַּתǁ       ǁגַּתǁ   ǁגִּתִּיǁ   ǁגִּתַּיִםǁ   ǁגִּתִּיתǁ  v. j.an.aa= ǁיגןǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁגַּתǁ  <גַּת>   	@Full=  ǁגַּתǁ <גַּת> ; ǁגַּתǁ <גַּת> ; ǁגִּתִּיǁ  <גִּתִּי> ; ǁגִּתַּיִםǁ <גִּתַּיִם> ;  ǁגִּתִּיתǁ   <גִּתִּית>  @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁגַּתǁ <M1>wine-press</M1>;  ǁגַּתǁ <G>proper name</G>;  ǁגִּתִּיǁ  <G>adjective of a people</G>; ǁגִּתַּיִםǁ <G>proper name of a place</G>;   ǁגִּתִּיתǁ     - see  . ǁיגןǁ   %%
+~
+Summ@Word=c.dl.ac=<H1666=גֶּ֫תֶר=Gether=N:N-PR-M>= ǁגֶּ֫תֶרǁ      «n.pr.m.» a son of Aram%%
+$======== %%
+£Full@Word=	@Strong= H1666=  	@OS= ǁגֶּ֫תֶרǁ  <גֶּתֶר>   	@Full=  ǁגֶּ֫תֶרǁ  <גֶּתֶר> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1666=]ǁגֶּ֫תֶרǁ  <G>proper name masculine</G> ((√ unknown)) a son of Aram <R>Gen.10:23 = 1Ch.1:17</R>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.aa.aa= ǁדǁ ,  ǁדּǁ  “Dā̌leth”, fourth letter; in modern Heb. = numeral 4;  ǁד̈ǁ  = 4000; no evidence of this usage in OT times.%%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁדǁ  <ד>   	@Full=  ǁדǁ <ד> ; ǁדּǁ <דּ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁדǁ , ǁדּǁ , <i><Trlit>Dā̌leth</Trlit></i>, fourth letter; in modern Hebrew = numeral 4; ǁדǁ <i><Trlit>̈</Trlit></i> = 4000; no evidence of this usage in OT times.  %%
+$=================== %%
+~
+Summ@Root=		 d.ab.aa=<H1669=דָּאֵב=to languish=H:V>=[ ǁדָּאֵבǁ ] «vb.» “become faint”, “languish” %%
+£Full@Word=	@Strong= H1669=	@OS= ǁדָּאֵבǁ  <דָּאֵב>   	@Full=  ǁדָּאֵבǁ  <דָּאֵב> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1669=]ǁדָּאֵבǁ  <G>verb</G><M1> become faint, languish </M1>((Late Hebrew <LAbr>id.</LAbr> <G>Hiphil</G>; compare Arabic <Arab>دَأَبَ</Arab> (<i><Trlit>da˒aba</Trlit></i>) <M>toil, weary oneself;</M> see: also ǁדְּאָבָהǁ  , ǁדְּאָבוֹןǁ  &amp; compare ǁדובǁ ))— %%
+¬Qal 	 <G> Perfect 3rd feminine singular</G> ǁדָּֽאֲבָהǁ <R>Psa.88:10</R> (<G>subject</G> ǁעַיִןǁ  );  %%
+	 <G>Infinitive</G> ǁלְדַאֲבָהǁ <R>Jer.31:12</R> ǁלֹא יוֹסִיפוּ לְד׳ǁ (<G>subject</G> ransomed Israel);  %%
+	—<R>Jer.31:25</R> has ǁנֶפֶשׁ דָּֽאֲבָהǁ , of hunger (|| ǁנֶפֶשׁ עֲיֵפָ֑הǁ ), where <G>adjective</G> or <G>participle</G> seems needed; Hi Gf ǁדְּאֵבָהǁ or ǁדֹּאֲבָהǁ (the punctuators had, according to them, the Aramaic participle in mind); Thes makes relative clause. †(incl. all refs) %%
+~
+Summ@Word=d.ab.ab=<H1670=דְּאָבָה=dismay=H:N-F>= ǁדְּאָבָהǁ      «n.f.» “faintness”, “failure of mental energy”, “dismay”  “and before him” (i.e. the crocodile) “danceth dismay”. %%
+£Full@Word=	@Strong= H1670=  	@OS= ǁדְּאָבָהǁ  <דְּאָבָה>   	@Full=  ǁדְּאָבָהǁ  <דְּאָבָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1670=]ǁדְּאָבָהǁ  <G>noun feminine</G><M1> faintness, failure</M1> of mental energy, <M1>dismay</M1> <R>Job.41:14</R> ǁוּלְפָנָיו תָּדוּץ דְּאָבָהǁ <M>and before him</M> (i.e. the crocodile) <M>danceth dismay</M>. †(incl. all refs) %%
+~
+Summ@Word=d.ab.ac=<H1671=דְּאָבוֹן=sorrow=H:N-M>=[ ǁדְּאָבוֹןǁ     ] «n.[m.]» “faintness”, “languishing”, %%
+$======== %%
+£Full@Word=	@Strong= H1671=	@OS= ǁדְּאָבוֹןǁ  <דְּאָבוֹן>   	@Full=  ǁדְּאָבוֹןǁ  <דְּאָבוֹן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1671=]ǁדְּאָבוֹןǁ  <G>noun masculine</G> <M1>faintness, languishing</M1>, <G>construct</G> ǁוְכִלְיוֹן עֵינַיִם וְדַאֲבוֹן נָפֶ֑שׁǁ <R>Deu.28:65 (compare Lev.26:16</R> &amp; Syriac <Syriac>ܕܽܘܝܳܒܳܐ ܕܢܰܦܫܳܐ</Syriac> (<i><Trlit>duyobo dnapšo</Trlit></i>) see ǁדובǁ ). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.ac.aa=<H1672=דָּאַג=to be anxious=H:V>= ǁדָּאַגǁ  «vb.» “be anxious”, “concerned”, “fear” %%
+£Full@Word=	@Strong= H1672=  	@OS= ǁדָּאַגǁ  <דָּאַג>   	@Full=  ǁדָּאַגǁ  <דָּאַג> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1672=]ǁדָּאַגǁ  <G>verb</G><M1> be anxious, concerned, fear </M1>((Talmud ǁדְּאֵיגǁ , ǁדְּאִגǁ <LAbr>id.</LAbr>))— %%
+¬Qal 	 <G> Perfect 3rd masculine singular</G> ǁוְדָאַגǁ <G>consecutive</G> <R>1Sa.9:5; 10:2</R>;  %%
+	 <G>2nd feminine singular</G> ǁדָּאַגְתְּǁ <R>Isa.57:11</R>;  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיִדְאָ֑גǁ <R>Jer.17:8</R>; ǁאֶדְאַגǁ <R>Psa.38:19</R>;  %%
+	 <G>Participle</G> ǁדֹּאֵגǁ  <R>Jer.38:19</R>, ǁדֹּאֲגִיםǁ <R>Jer.42:16</R>;—  %%
+¬¬1.	 <M>be anxious, concerned</M>, with reference to, in behalf of, with ǁלְǁ <R>1Sa.9:5; 10:2</R>; <LAbr>id.</LAbr> with ǁמִןǁ  <R>Jer.42:16</R> (famine personification); followed by ǁמֵחַטָּאתִיǁ <R>Psa.38:19</R>;  %%
+	 <M>be anxious</M>, <G>absolute</G> <R>Jer.17:8</R> (|| ǁיָרֵאǁ  ).  %%
+¬¬2.	 <M1>fear, dread</M1>, followed by <G>accusative</G> of <G>personal</G> feared <R>Isa.57:11</R> (|| ǁיָרֵאǁ  ) <R>Jer.38:19</R> (where also followed by cl. with ǁפֶּןǁ ). †(incl. all refs) %%
+~
+Summ@Word=d.ac.ab=<H1673=דֹּאֵג=Doeg=N:N-PR-M>= ǁדֹּאֵגǁ      «n.pr.m.» an Edomite, servant of Saul %%
+£Full@Word=	@Strong= H1673=  	@OS= ǁדֹּאֵגǁ  <דֹּאֵג>   	@Full=  ǁדֹּאֵגǁ  <דֹּאֵג> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1673=]ǁדֹּאֵגǁ  <G>proper name masculine</G> an Edomite, servant of Saul <R>1Sa.21:8; 22:9, 18 , 22</R> (v 18 , 22 Ketiv ǁדויגǁ compare Dr) ǁדּוֹאֵגǁ <R>Psa.52:2</R> (title). †(incl. all refs) %%
+~
+Summ@Word=d.ac.ac=<H1674=דְּאָגָה=anxiety=H:N-F>= ǁדְּאָגָהǁ      «n.f.» “anxiety”, “anxious care” %%
+£Full@Word=	@Strong= H1674=  	@OS= ǁדְּאָגָהǁ  <דְּאָגָה>   	@Full=  ǁדְּאָגָהǁ  <דְּאָגָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1674=]ǁדְּאָגָהǁ  <G>noun feminine</G><M1> anxiety, anxious care</M1>— ǁדְּאָגָהǁ  <R>Jos.22:24 + 5 times</R>;  %%
+	 <M>anxiety</M> for = for fear of, with ǁמִןǁ  <R>Jos.22:24</R>;  %%
+	 <M>anxiety</M> <R>Pro.12:25</R> (where with verb. <G>masculine</G> compare Now), <R>Jer.49:23</R> ǁבַּיָּם ד׳ǁ ;  %%
+	 <M>anxious care</M> <R>Eze.4:16; 12:19</R> (in both || ǁשִׁמָּמוֹןǁ  ), 12:18 (|| ǁרַעַשׁǁ  and ǁרָגְזָהǁ  ). †(incl. all refs)%%
+~
+Summ@Word=d.ac.ad= ǁדָּאגǁ      v. d.ak.ab= ǁדָּגǁ  sub. d.ak.aa= ǁדגהǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁדָּאגǁ  <דָּאג>   	@Full=  ǁדָּאגǁ <דָּאג> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁדָּאגǁ <M>fish</M>, compare ǁדָּגǁ  sub ǁדגהǁ .  %%
+$=================== %%
+~
+Summ@Root=		 d.ad.aa=<H1675=דָּאָה=to fly=H:V>=[ ǁדָּאָהǁ ] «vb.» “fly swiftly”, “dart through” %%
+£Full@Word=	@Strong= H1675=	@OS= ǁדָּאָהǁ  <דָּאָה>   	@Full=  ǁדָּאָהǁ  <דָּאָה> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1675=]ǁדָּאָהǁ  <G>verb</G><M1> fly swiftly, dart through the air </M1>((compare perhaps Arabic <Arab>دَأْدَأ</Arab> (<i><Trlit>da˒da˒</Trlit></i>) <M>run vehemently</M> (of camel)))— %%
+¬Qal 	 <G> Imperfect</G> ǁיִדְאֶהǁ <R>Deu.28:49 + 2 times</R>; ǁוַיֵּ֫דֶאǁ <R>Psa.18:11</R> (less likely: || <R>2Sa.22:11</R> ǁוַיֵּרָאǁ );  %%
+	 <M>fly swiftly, dart</M>, of eagle <R>Deu.28:49</R>, in simile of swift army; of Chaldaeans compare with eagle, in judgment against Moab &amp; Edom <R>Jer.48:40; 49:22</R> (in both || ǁפרשׂ כנפיוǁ ); of GOD in theoph <R>Psa.18:11 (compare 2Sa.22:11</R>) ǁוַיֵּדֶא על־כנפי רוחǁ (|| ǁוַיִּרְכַּב עַל־כְּרוּב וַיָּעֹףǁ ). †(incl. all refs) %%
+~
+Summ@Word=d.ad.ab=<H1676-דָּאָה=kite=H:N-F>= ǁדָּאָהǁ      «n.f.» a bird of prey, possibly “kite” %%
+£Full@Word=	@Strong= : H1676=  	@OS= ǁדָּאָהǁ  <דָּאָה>   	@Full=  ǁדָּאָהǁ  <דָּאָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1676=]ǁדָּאָהǁ  <G>noun feminine</G> a bird of prey, possibly <M1>kite </M1>(( Vulgate Saad <Bib>Bo : ii. 191 Di</Bib> <R>Lev.11:14</R>; Aramaic <Aram>דַּיְתָא</Aram>, <Syriac>ܕܰܝܬܳܐ</Syriac> (<i><Trlit>dayto</Trlit></i>); Late Hebrew ǁדַּיָּהǁ  of diff. birds of prey; name probably from flying, swooping)), <R>Lev.11:14</R> forbidden as food; compare also <R>Deu.14:13</R> ǁוְהָרָאָת ואת־הָאַיָּה והַדַּיָּהǁ , where for ǁהראהǁ read ǁהַדָּאָהǁ &amp; del. ǁהַדַּיָּהǁ ; so Sam LXX; compare Di <LAbr>l.c.</LAbr> †(incl. all refs) %%
+~
+Summ@Word=d.ad.ac=<H1772=דַּיָּה=hawk=H:N-F>=<H7201=רָאָה=glede=H:N-F>=[ ǁדַּיָּהǁ     ] «n.f.» id. d.ad.ab=[ ǁדָּאָהǁ ]—frequenting ruins  %%
+£Full@Word=	@Strong= H1772, H7201=	@OS= ǁדַּיָּהǁ  <דַּיָּה>   	@Full=  ǁדַּיָּהǁ  <דַּיָּה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1772=]ǁדַּיָּהǁ  <G>noun feminine</G> <LAbr>id.</LAbr>—frequenting ruins, compare Di <LAbr>l.c.</LAbr> ǁדַּיּוֹתǁ <R>Isa.34:15</R> (on [H7201=]ǁהַדַּיָּהǁ <R>Deu.14:13</R> compare foregoing). †(incl. all refs) %%
+~
+Summ@Word=d.ad.ad= ǁדֹּארǁ      v. d.az.ad= ǁדור_IIǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁדֹּארǁ  <דֹּאר>   	@Full=  ǁדֹּארǁ <דֹּאר> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁדֹּארǁ <G>proper name</G> see ǁדור_Iǁ  .  %%
+~
+Summ@Word=d.ad.ae= ǁדֹּבǁ       ǁדּוֹבǁ  v. d.af.aa= ǁדבבǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁדֹּבǁ  <דֹּב>   	@Full=  ǁדֹּבǁ  <דֹּב> ; ǁדּוֹבǁ <דּוֹב> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁדֹּבǁ  , ǁדּוֹבǁ see ǁדבבǁ .  %%
+$=================== %%
+~
+Summ@Root=		 d.ae.aa= ǁדבאǁ  (√ of foll.; existence & mng. dub.) %%
+£Full@Word=	@Strong=  	@OS= ǁדבאǁ  <דבא>   	@Full=  ǁדבאǁ <דבא> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁדבאǁ ((? √ of foll.; existence &amp; meaning doubtful))  %%
+~
+Summ@Word=d.ae.ab=<H1679=דֹּ֫בֶא=rest=H:N-M>=[ ǁדֹּ֫בֶאǁ     ] «n.[m.]» perh. “rest”, but sense very doubtful .%%
+$======== %%
+£Full@Word=	@Strong= H1679=	@OS= ǁדֹּ֫בֶאǁ  <דֹּבֶא>   	@Full=  ǁדֹּ֫בֶאǁ  <דֹּבֶא> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1679=]ǁדֹּ֫בֶאǁ  <G>noun masculine</G> perhaps <M1>rest</M1>, but sense very doubtful ((? Arabic <Arab>دَبَأَ</Arab> (<i><Trlit>daba˒a</Trlit></i>) <M>rest</M>, <i><Trlit>Ḳamus</Trlit></i>;  %%
+	 LXX Peshitta Targum Onk <M>strength</M>, reading perhaps ǁרבאךǁ compare Samaritan ǁרביךǁ , <LAbr> see </LAbr> Di)) ǁוּכְיָמֶיךָ דָּבְאֶֽךָ׃ǁ <R>Deu.33:25</R>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.af.aa=<H1680=דָּבַב=to glide=H:V>=[ ǁדָּבַבǁ ] «vb.» “move gently”, “glide”, “glide over”  %%
+£Full@Word=	@Strong= H1680=	@OS= ǁדָּבַבǁ  <דָּבַב>   	@Full=  ǁדָּבַבǁ  <דָּבַב> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1680=]ǁדָּבַבǁ  <G>verb</G><M1> move gently, glide, glide over </M1>((Late Hebrew ǁדָּבַבǁ  <M>flow slowly, drop;</M> Arabic <Arab>دَبَّ</Arab> (<i><Trlit>dabba</Trlit></i>) <M>walk leisurely, gently</M>, <Arab>دَابَّةٌ</Arab> (<i><Trlit>dābbatun</Trlit></i>) <M>any animal that walks</M> or <M>creeps</M>, compare ǁדֹּבǁ  ; Assyrian <i><Trlit>dabâbu</Trlit></i>, <M>plot, plan</M>, COT, compare ǁדִּבָּהǁ ))—only:  %%
+¬Qal 	 <G> Participle</G> ǁדּוֹבֵב שִׂפְתֵי יְשֵׁנִיםǁ <R>Son.7:10,</R> of wine <M>gliding over the lips of sleepers;</M> ( ǁד׳ שְׂפָתַי וְשִׁנָּי֑ǁ i.e. <M>my lips and teeth</M> LXX Peshitta Aq <Bib>Gei : 405)</Bib>. †(incl. all refs) %%
+~
+Summ@Word=d.af.ab=<H1677=דֹּב=bear=H:N>= ǁדֹּבǁ      «n.m.», «f.» “bear” (from soft or gliding motion) %%
+£Full@Word=	@Strong= H1677=  	@OS= ǁדֹּבǁ  <דֹּב>   	@Full=  ǁדֹּבǁ  <דֹּב> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1677=]ǁדֹּבǁ  <G>noun masculine</G> <R>Pro.28:15</R>, <G>feminine</G> <R>2Ki.2:24</R> (seldom) <M1>bear </M1>((from soft or gliding motion, Late Hebrew <LAbr>id.</LAbr>, Ethiopic <AbyssinicaSIL>ድብ</AbyssinicaSIL> (<i><Trlit>dəbb</Trlit></i>) Assyrian <i><Trlit>dabû</Trlit></i>(?) <Bib>Dl : 55</Bib>; Aramaic <Aram>דּוּבָּא</Aram>, <Syriac>ܕܶܒܳܐ</Syriac> (<i><Trlit>debo</Trlit></i>); Arabic <Arab>دُبٌّ</Arab>, <Arab>دُبَّةٌ</Arab> (<i><Trlit>dubbun, dubbatun</Trlit></i>), is however a loan-word compare <Bib>Hom : 301 f.)</Bib>);  %%
+	—<G>absolute</G> ǁדֹּבǁ  <R>Amo.5:19 + 5 times</R>; ǁדּוֹבǁ <R>1Sa.17:34 + 2 times</R>;  %%
+	 <G>plural</G> ǁדֻּבִּיםǁ <R>2Ki.2:24; Isa.59:11</R>; —<M>bear</M>, female <R>2Ki.2:24; 2Sa.17:8; Pro.17:12; Hos.13:8 compare Isa.11:7</R>; undetermined <R>1Sa.17:34, 36, 37; Amo.5:19; Pro.28:15; Isa.59:11; Lam.3:10</R> (on <G>article</G> <R>1Sa.17:34; Amo.5:19</R> compare <Bib>RS : i 119 )</Bib> †(incl. all refs)%%
+~
+Summ@Word=d.af.ac=<H1681=דִּבָּה=slander=H:N-F>= ǁדִּבָהǁ      «n.f.» “whispering”, “defamation”, “evil report” (? as that which glides stealthily) %%
+%Full@Word=	@Strong= H1681=  	@OS= ǁדִּבָהǁ  <דִּבָה>       	@Full=  ǁדִּבָּהǁ <דִּבָּה>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1681=]ǁדִּבָּהǁ <G>noun feminine</G><M1> whispering, defamation, evil report </M1>((? as that which glides stealthily))—<G>absolute</G> ǁד׳ǁ <R>Num.14:36; Pro.10:18</R>;  %%
+	 <G>construct</G> ǁדִּבַּתǁ <R>Jer.20:10 + 4 times</R>; suffix ǁדִּבָּֽתְךָǁ <R>Pro.25:10</R> ǁדִּבָּתָםǁ <R>Gen.37:2</R>;—  %%
+¬¬1.	 <M>whispering</M> <R>Psa.31:14; Jer.20:10</R> <Bib>(Hi Hup De Gf VB; yet compare Che Psa.) </Bib>  %%
+¬¬2.	 <M>defamation</M> <R>Pro.10:18</R> ( with ǁהוציאǁ ).  %%
+¬¬3.	 <M>evil report</M>, specif. a (true) report of evil doing <R>Gen.37:2 (P) </R> ǁוַיָּבֵא אֶת־דִּבָּתָם רָעָהǁ ; compare also <R>Pro.25:10 &amp; Eze.36:3</R> ǁוַתֵּֽעֲלוּ עַל־שְׂפֵת לָשׁוֹן וְדִבַּת־עָ֑םǁ . unfavourable report of spies <R>Num.13:32; 14:36, 37</R> (all P &amp; all with ǁתוֹצִיאǁ ; <G>adjective</G> ǁרעהǁ only 14:37). †(incl. all refs)%%
+~
+Summ@Word=d.af.ad=<H1686-דִּבְיוֹנִים=dove dung=H:N-M>=<H2755=חֲרֵי־יוֹנִים=guano=H:N-M>= ǁדִּבְיוֹנִיםǁ      «n.[m.]» so Qr; =  ǁדב יוניםǁ  “dove’s dung” (?)  for Kt d.af.ad= ǁחרייוניםǁ ; ݔ  (Klo gives conject. emend.)%%
+$======== %%
+£Full@Word=	@Strong= : H1686, H2755=  	@OS= ǁדִּבְיוֹנִיםǁ  <דִּבְיוֹנִים>   	@Full=  ǁדִּבְיוֹנִיםǁ  <דִּבְיוֹנִים> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1686=]ǁדִּבְיוֹנִיםǁ  <G>noun masculine</G> so Qere;  %%
+	 = ǁדב יוניםǁ <M>dove’s dung</M> (?) <R>2Ki.6:25</R> for Ketiv [H2755=]ǁחרייוניםǁ ; LXX <Gk>κόπρου περιστερῶν</Gk> (Klo gives conject. emend.) †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.ag.aa= ǁדבלǁ  (Ar.  “collect”, also “make into lumps, gobbets” (Lane); Eth. & cogn. in deriv.) %%
+£Full@Word=	@Strong=  	@OS= ǁדבלǁ  <דבל>   	@Full=  ǁדבלǁ <דבל> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁדבלǁ ((Arabic)) <Arab>دَبَلَ</Arab> (<i><Trlit>dabala</Trlit></i>) <M>collect</M>, also <M>make into lumps, gobbets</M> (Lane); Ethiopic &amp; cogn. in deriv.  %%
+~
+Summ@Word=d.ag.ab=<H1690=דְּבֵלָה=fig cake=H:N-F>= ǁדְּבֵלָהǁ      «n.f.» “lump” of pressed figs, “pressed (fig-) cake” %%
+£Full@Word=	@Strong= H1690=  	@OS= ǁדְּבֵלָהǁ  <דְּבֵלָה>   	@Full=  ǁדְּבֵלָהǁ  <דְּבֵלָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1690=]ǁדְּבֵלָהǁ  <G>noun feminine</G><M1> lump</M1> of pressed figs, <M1>pressed (fig-) cake </M1>((Late Hebrew ǁדְּבֵילָהǁ , Aramaic <LAbr>id.</LAbr>, <Syriac>ܕܒܶܠܬܳܐ</Syriac> (<i><Trlit>dbelto</Trlit></i>), = Greek <Gk>παλάθη</Gk>; Arabic <Arab>دُبْلَةٌ</Arab> (<i><Trlit>dublatun</Trlit></i>) <M>lump, large gobbet</M> or <M>mouthful</M>; compare Assyrian <i><Trlit>dublu</Trlit></i>, <M>foundation</M>, &amp; Hebrew synon. ǁאֲשִׁישָׁהǁ  <Bib>Dl : 58)</Bib>)— ǁדְּבֵלָהǁ  <R>1Sa.30:12</R>;  %%
+	 <G>construct</G> ǁדְּבֶלֶתǁ <R>2Ki.20:7 = Isa.38:21</R>;  %%
+	 <G>plural</G> ǁדְּבֵלִיםǁ <R>1Sa.25:18; 1Ch.12:41</R>;—used as food <R>1Sa.25:18; 30:12; 1Ch.12:41</R> ǁדְּבֶלֶת תְּאֵנִיםǁ , as application to boil, or eruption <R>2Ki.20:7 = Isa.38:21</R>. †(incl. all refs) %%
+~
+Summ@Word=d.ag.ac=<H1689=דִּבְלָה=Diblah=N:N-PR-L>=[ ǁדִּבְלָהǁ     ] «n.pr.loc.» only c.  %%
+£Full@Word=	@Strong= H1689=	@OS= ǁדִּבְלָהǁ  <דִּבְלָה>   	@Full=  ǁדִּבְלָהǁ  <דִּבְלָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1689=]ǁדִּבְלָהǁ  <G>proper name of a place</G> only with ǁהǁ <G>of a place</G> ǁדִּבְלָ֫תָהǁ <R>Eze.6:14</R> but read ǁרִבְלָתָהǁ JDMich Hi Sm Co Da. †(incl. all refs) %%
+~
+Summ@Word=d.ag.ad=<H1691=דִּבְלַ֫יִם=Diblaim=N:N-PR-M>=[ ǁדִּבְלַ֫יִםǁ     ] «n.pr.m.» father of Gomer wife of Hosea . %%
+£Full@Word=	@Strong= H1691=	@OS= ǁדִּבְלַ֫יִםǁ  <דִּבְלַיִם>   	@Full=  ǁדִּבְלַ֫יִםǁ  <דִּבְלַיִם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1691=]ǁדִּבְלַ֫יִםǁ  <G>proper name masculine</G> father of Gomer wife of Hosea ǁדִּבְלָ֑יִםǁ <R>Hos.1:3</R>. †(incl. all refs) %%
+~
+Summ@Word=d.ag.ae= ǁדִּבְלָתַ֫יִםǁ       ǁבֵּית דִּבְלָתַיִםǁ  v. b.bp.ao= ǁבית ד׳ǁ  v. p.cx.ad= ǁאלמן ד׳ǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁדִּבְלָתַ֫יִםǁ  <דִּבְלָתַיִם>   	@Full=  ǁדִּבְלָתַ֫יִםǁ <דִּבְלָתַיִם> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁדִּבְלָתַ֫יִםǁ in <G>proper name of a place</G> see ǁבית ד׳ǁ , ǁעלמן ד׳ǁ ((possibly from √ ǁדבלǁ in sense of <M>collect, assemble</M>, Ethiopic <AbyssinicaSIL>ተዳበለ</AbyssinicaSIL> (<i><Trlit>tadābala</Trlit></i>) <num>III.</num> 3 <i><Trlit>se colligere</Trlit></i>, <AbyssinicaSIL>መድበል</AbyssinicaSIL> (<i><Trlit>madbal</Trlit></i>) <LAbr>coetus, chorus, conventus, concilium</LAbr>))—<R>Jer.48:22</R>; ǁדִּבְלָתָ֑יְמָהǁ <R>Num.33:46, 47</R>.  %%
+$=================== %%
+~
+Summ@Root=		 d.ah.aa=<H1692=דָּבַק=to cleave=H:V>= ǁדָּבַקǁ ,  ǁדָּבֵקǁ  «vb.» “cling”, “cleave”, “keep close”%%
+	@stem=Qal%%
+	1) “cling”, “cleave to”%%
+	2) “cling”, “cleave to”%%
+		%%
+	@stem=Pu. of crocodile’s scales, “they are joined together”%%
+	@stem=Hiph.%%
+	1) “cause to cling” or “cleave” to%%
+	2) “pursue closely”%%
+	3) “overtake”%%
+		%%
+	@stem=Hoph. “and my tongue is made to cleave” (to) “my gums” %%
+£Full@Word=	@Strong= H1692=  	@OS= ǁדָּבַקǁ  <דָּבַק>   	@Full=  ǁדָּבַקǁ  <דָּבַק> ; ǁדָּבֵקǁ  <דָּבֵק> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1692=]ǁדָּבַקǁ  , ǁדָּבֵקǁ  <G>verb</G><M1> cling, cleave, keep close </M1>((Late Hebrew <LAbr>id.</LAbr>, Arabic <Arab>دَبِقَ</Arab> (<i><Trlit>dabiqa</Trlit></i>), Aramaic <Aram>דְּבֵק</Aram>, <Aram>דְּבַק</Aram>, <Syriac>ܕܒܶܩ</Syriac>, <Syriac>ܕܒܰܩ</Syriac> (<i><Trlit>dbeq, dbaq</Trlit></i>)))— %%
+¬Qal 	 <G> Perfect</G> ǁדָּבַקǁ  <R>1Ki.11:2 + 2 times</R>; ǁוְדָבַקǁ <G>consecutive</G> <R>Gen.2:24</R>; ǁדָּבֵ֑קǁ  <R>2Ki.3:3</R>;  %%
+	 <G>3rd feminine singular</G> ǁדָּֽבְקָהǁ <R>Rut.1:14 + 5 times</R>; ǁדָּבֵ֑קָהǁ Job 29:10;  %%
+	 <G>1st singular</G> ǁדָּבַקְתִּיǁ <R>Psa.119:31</R>;  %%
+	 <G>3rd p. plural</G> ǁדָּֽבְקוּǁ <R>2Sa.20:2</R>; ǁוְדָֽבְקוּǁ <G>consecutive</G> <R>Deu.28:60</R>; ǁדָּבֵ֑קוּǁ <R>Job.41:15</R>;  %%
+	 ǁוּדְבַקְתֶּםǁ <G>consecutive</G> <R>Jos.23:12</R>;  %%
+	 <G>Imperfect</G> ǁיִדְבַּקǁ <R>Deu.13:18 + 3 times</R>;  %%
+	 <G>3rd feminine singular</G> ǁתִּדְבַּקǁ <R>2Ki.5:27; Psa.137:6</R>; ǁוַתִּדְבַּקǁ <R>Gen.34:3 + 2 times</R>; suffix ǁתִּדְבָּקַנִיǁ <R>Gen.19:19</R>;  %%
+	 <G>2nd masculine singular</G> ǁתִּדְבָּ֑קǁ <R>Deu.10:20; Eze.29:4</R> <Bib>(del. B Co)</Bib>;  %%
+	 <G>2nd feminine singular</G> ǁתִּדְבָּקִיןǁ <R>Rut.2:8, 21</R>;  %%
+	 <G>3rd p. plural</G> ǁיִדְבְּקוּǁ <R>Num.36:7, 9</R>;  %%
+	 <G>2nd masculine plural</G> ǁתִּדְבָּ֑קוּǁ <R>Jos.23:8</R>; ǁתִּדְבָּקוּ֑ןǁ <R>Deu.13:5</R>;  %%
+	 <G>Infinitive construct</G> ǁוּלְדָבְקָה־בּוֹǁ <R>Deu.11:22 + 2 times</R>;—in Hexateuch only JD, except <R>Num.36:7, 9 (P) </R>;—  %%
+¬¬1.	 <M>cling, cleave to</M>,  %%
+¬¬¬a.	 literally followed by ǁבְּǁ <R>Job.19:20</R> (bone to skin), so followed by ǁלְǁ <R>Psa.102:6</R>; followed by ǁאֶלǁ  <R>2Sa.23:10</R> (hand to sword; accidentally om. with other words <R>1Ch.11:13</R> compare Dr <R>2Sa.23:11), Jer.13:11</R> (girdle to loins), <R>Lam.4:4</R> (tongue to roof of mouth, in thirst), so followed by ǁלְǁ <R>Job.29:10; Psa.137:6</R> (as a judgment); so also in metaphorical <R>Psa.44:26</R> ǁדָּֽבְקָה לָאָרֶץ בִּטְנֵנוּǁ <M>our belly cleaveth to the earth</M> (|| ǁשָׁחָה לֶעָכָּר נַפְשֵׁנוּǁ ), 119:25 ǁדָּֽבְקָה לֶעָפָר נַפְשִׁיǁ ; fish to scales of crocodile (<G>figurative</G> of Pharach), followed by ǁבְּǁ <R>Eze.29:4</R> (but compare above);  %%
+	 <G>absolute</G> (<G>reciprocal</G>) of folds of crocodile’s belly <R>Job.41:15</R>; further of the ǁחֵרֶםǁ remaining in (<M>sticking to</M>) the hand followed by ǁבְּǁ <R>Deu.13:18</R>; so of spot, stain <R>Job.31:7</R>.  %%
+¬¬¬b.	 so also of abiding on the land of one’s tribe <R>Num.36:7, 9</R> (followed by ǁבְּǁ ).  %%
+¬¬¬c.	 = <M>remain with, close to</M> followed by ǁעִםǁ  <R>Rut.2:8, 21</R> followed by ǁבְּǁ v 23.  %%
+¬¬2.	 <M>cling, cleave to</M>,  %%
+¬¬¬a.	 <G>figurative</G> of loyalty, affection etc., sometimes with idea of physical proximity retained, followed by ǁבְּǁ <R>Gen.2:24</R> (J; man to wife) compare 34:3 (J) <R>1Ki.11:2; Jos.23:12 (D) </R>; further <R>Rut.1:14</R> (Ruth to Naomi); <R>2Sa.20:2</R> (people to king); especially (followed by ǁבְּǁ ) of cleaving to GOD <R>Deu.11:22</R> (|| ǁאָהֵבǁ  , ǁהָלַךְ בְּכָל־דְּרָכָיוǁ ) 30:20 (|| ǁאָהֵבǁ  , ǁשָׁמַע בְּקֹלוֹǁ ), <R>Jos.22:5</R> (|| ǁאָהֵבǁ  , ǁהָלַךְ וגו׳ǁ , ǁשָׁמַר מִצְוֹתָיוǁ ); compare further <R>Deu.10:20; 13:5; Jos.23:8</R> (all D), <R>2Ki.18:6; Psa.63:9</R> (followed by ǁאַחֲרֵיǁ ) &amp; <R>Psa.119:31</R> ǁדָּבַקְתּי בְעֵֽדְוֹתֶ֑יךָǁ ; so  %%
+¬¬¬b.	 of the opposite ǁבְּחַטֹּאות יָֽרָבְעָם … דָּבֵ֑קǁ <R>2Ki.3:3</R>;  %%
+	 with <G>subject</G> disease, calamity, followed by ǁבְּǁ <G>personal</G> <R>Deu.28:60; 2Ki.5:27</R>; followed by ǁאַחֲרֵיǁ <R>Jer.42:16</R>;  %%
+	 followed by <G>accusative</G> <R>Gen.19:19 (J) </R>;  %%
+	 <G>subject</G> sin <R>Psa.101:3</R> (followed by ǁבְּǁ <G>personal</G>) <G>Pual Imperfect 3rd masculine plural</G> ǁיְדֻבָּ֑קוּǁ <G>passive</G> of <G>Hiphil</G> <b>1.</b> followed by ǁבְּǁ , of crocodile’s scales, <M>they are joined together</M> <R>Job.41:9</R> (|| ǁיִתְלַכְּדוּǁ );  %%
+	 <G>absolute</G> of earth-clods <R>Job.38:38</R>.  %%
+¬Hiphil 	 <G> Perfect 3rd feminine singular</G> suffix ǁהִדְבִּיקָ֑תְהוּǁ <R>Jdg.20:42</R>;  %%
+	 <G>3rd p. plural</G> suffix ǁהִדְבִּיקֻהוּǁ <R>2Sa.1:6</R>;  %%
+	 <G>1st singular</G> ǁהִדְבַּקְתִּיǁ <R>Jer.13:11</R>; ǁוְהִדְבַּקְתִּיǁ <R>Eze.29:4</R>;  %%
+	 <G>Imperfect jussive</G> ǁיַדְבֵּקǁ <R>Deu.28:21</R>; ǁוַיַּדְבֵּקǁ <R>Gen.31:23</R>; ǁאַדְבִּיקǁ <R>Eze.3:26</R>; ǁוַיַּדְבִּיקוּǁ <R>Jdg.18:22; 20:45</R>; ǁוַיַּדְבְּקוּǁ <R>1Sa.14:22 + 2 times</R>(compare <Bib>Ges : 53 R 4 Kö : 210)</Bib>.  %%
+¬¬1.	 <M>cause to cling</M> or <M>cleave</M> to, followed by <G>accusative</G> + ǁאֶלǁ  , literally ǁוּלְשׁוֹנְךָ אַדְבִּיק אֶל־חִכֶּ֑ךָǁ <R>Eze.3:26</R>;  %%
+	 see: also 29:4 (followed by <G>accusative</G> + ǁבְּǁ ; literally, but in metaphorical);  %%
+	 <G>figurative</G> of causing to cleave to GOD <R>Jer.13:11</R> (followed by <G>accusative</G> + ǁאֶלǁ  ); compare further <R>Deu.28:21</R> (<G>subject</G> GOD , followed by <G>accusative</G> of disease + ǁבְּǁ ).  %%
+¬¬2.	 <M>pursue closely</M>, followed by ǁאַחֲרִיǁ <R>Jdg.20:45; 1Sa.14:22; 1Ch.10:2 = 1Sa.31:2</R> (followed by <G>accusative</G>); so also <R>2Sa.1:6</R> (followed by <G>accusative</G>)  %%
+¬¬3.	 <M>overtake</M>, followed by <G>accusative</G> <R>Gen.31:23 (E) , Jdg.18:22</R>;  %%
+	 compare 20:42 (<G>subject</G> ǁהַמִּלְחָמָהǁ ).  %%
+¬Hophal 	 <G> Participle</G> ǁוּלְשׁוֹנִי מֻדְבָּק מַלְקוֹחָ֑יǁ <R>Psa.22:16</R> <M>and my tongue is made to cleave</M> (<M>to</M>) <M>my gums;</M> compare sub <b><G>Qal</G> 1.</b>  %%
+~
+Summ@Word=d.ah.ab=<H1695=דָּבֵק=cleaving=H:A>= ǁדָּבֵקǁ      «adj.» “clinging”, “cleaving” (to) %%
+£Full@Word=	@Strong= H1695=  	@OS= ǁדָּבֵקǁ  <דָּבֵק>   	@Full=  ǁדָּבֵקǁ  <דָּבֵק> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1695=]ǁדָּבֵקǁ  <G>adjective</G><M1> clinging, cleaving</M1> (to), ǁדּ׳ǁ <G>absolute</G> ǁוְיֵשׁ אֹהֵב דָּבֵק מֵאָחǁ <R>Pro.18:24</R>; ǁדְּבֵקָה לְǁ <R>2Ch.3:12</R> (of cherub’s wing); of cleaving to ǁהַדְּבֵקִים בְּ י׳ǁ <R>Deu.4:4</R>. †(incl. all refs) %%
+~
+Summ@Word=d.ah.ac=<H1694=דֶּ֫בֶק=joint=H:N-M>= ǁדֶּ֫בֶקǁ      «n.m.» “joining”, “soldering”, “appendage”%%
+$======== %%
+£Full@Word=	@Strong= H1694=  	@OS= ǁדֶּ֫בֶקǁ  <דֶּבֶק>   	@Full=  ǁדֶּ֫בֶקǁ  <דֶּבֶק> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1694=]ǁדֶּ֫בֶקǁ  <G>noun masculine</G> <R>Isa.41:7</R> <M1>joining, soldering, appendage</M1>—  %%
+¬¬1.	 ǁדּ׳ǁ <M>joining, soldering</M> <R>Isa.41:7</R>.  %%
+¬¬2.	 pl. ǁהַדְּבָקִיםǁ <M>appendages</M> of breastplate (?) <R>1Ki.22:34 = 2Ch.18:33</R> ǁבֵּין הַדּ׳ ובין הַשִּׁרְיָןǁ . (The Be et al. compare VB: the jointed <M>attachment</M> or <M>appendage</M> to the rigid breat-armour, which covered the abdomen; less likely: Klo proposes appendage of helmet; Thes suggests armpits, literally <M>joints</M> (compare ǁמַדְבְּקֵי יָדǁ <R>Jer.38:12</R> Targum );  %%
+	 Ew the soft muscles etc. <M>connecting</M> the chest with the bottom of the back.) †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.ai.aa=<H1696=דָבַר=to speak=H:V>=[ ǁדָבַרǁ ] 1142 «vb.» “speak” (original mng. dub.)%%
+	@stem=Qal “speak”%%
+	@stem=Niph. reciprocal sense, “speak with one another”, “talk”%%
+	@stem=Pi. “speak”%%
+	@stem=Pu. “in the day when she may be spoken for”%%
+	@stem=Hithp. “speaking this word”%%
+	@stem=Hiph. either “leads” subject, or “puts to flight”, fig. for “subdues” %%
+%Full@Word=	@Strong= H1696=	@OS= ǁדָבַרǁ  <דָבַר>       	@Full=  ǁדָּבַרǁ <דָּבַר>   ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1696=]ǁדָּבַרǁ (_) <G>verb</G><M1> speak </M1>((original meaning doubtful; %%
+	 <M>range in order</M> Thes is conjectural and not comprehensive enough; %%
+	 <M>treiben</M> MV does not explain Arabic or Hebrew usage, but only Aramaic A meaning <M>go away</M>, sustained by Arabic <Arab>دَبَرَ بِهِ</Arab> (<i><Trlit>dabara bihi</Trlit></i>) <M>go away with it</M>, would best explain the four branches of usage:— %%
+¬¬¬¬(1)	 Arabic <Arab>دَبَرَ</Arab> (<i><Trlit>dabara</Trlit></i>) <M>depart, perish</M>, <num>IV.</num> <M>retreat</M>, <G>figurative</G> <M>retrograde, decline;</M> <Arab>دَبْرٌ</Arab> (<i><Trlit>dabrun</Trlit></i>) <M>passing away, death;</M> Assyrian <i><Trlit>dabâru</Trlit></i>, <G>Piel</G> <M>drive away</M>, <Bib>Bez : Orient. Diplom. Vocab.</Bib> <M>Dibbara</M>, pest-god, <Bib>Hpt in KAT : 500</Bib>, ǁדֶּבֶרǁ  <M>pestilence</M>.  %%
+¬¬¬¬(2)	 Arabic <Arab>دَبَرَ</Arab> (<i><Trlit>dabara</Trlit></i>) <M>follow behind</M>, in time, place, or station; %%
+	 <Arab>دَبْرٌ</Arab> (<i><Trlit>dabrun</Trlit></i>) <M>part behind</M>, <Arab>دُبُرٌ</Arab> (<i><Trlit>duburun</Trlit></i>) <M>back</M>, ǁדְּבִירǁ <M>hindmost chamber of temple</M>.  %%
+¬¬¬¬(3)	 Syriac <Syriac>ܕܒܰܪ</Syriac> (<i><Trlit>dbar</Trlit></i>) <M>lead, guide</M>, cattle, sheep, government, <M>take</M> a wife, = Aramaic <Aram>דְּבר</Aram>; Syriac <Syriac>ܕܳܒܽܘܪܳܐ</Syriac> (<i><Trlit>doburo</Trlit></i>), Aramaic <Aram>דַּבָּר</Aram> <M>leader;</M> Syriac <Syriac>ܕܽܘܒܳܪܳܐ</Syriac> (<i><Trlit>duboro</Trlit></i>), Aramaic <Aram>דַּבָּרָא</Aram> <M>guidance;</M> Syriac <Syriac>ܕܰܒܪܳܐ</Syriac> (<i><Trlit>dabro</Trlit></i>) Aramaic <Aram>דַּבְרָא</Aram>, Hebrew ǁדֹּבֶרǁ  ; Syriac <Syriac>ܡܰܕܒܰܪ</Syriac> (<i><Trlit>madbar</Trlit></i>), Aramaic <Aram>מַדְבְּרָא</Aram>, Hebrew ǁמִדְבָּרǁ <M>pasture, wilderness;</M> Arabic <Arab>دِبْرٌ</Arab> (<i><Trlit>dibrun</Trlit></i>), Syriac <Syriac>ܕܶܒܽܘܪܺܝܬܳܐ</Syriac> (<i><Trlit>deburito</Trlit></i>), Aramaic ǁדַּבַּרְתָּאǁ , Hebrew ǁדְּבוֹרָהǁ <M>swarm of bees</M>, may be in this line, as led by their queen, so Thes  %%
+¬¬¬¬(4)	 Arabic <Arab>دَبَّرَ</Arab> (<i><Trlit>dabbara</Trlit></i>) <M>consider the end</M> or <M>issure</M> (of an affair), <M>relate</M> (a story or tradition); %%
+	 <Arab>دَبَّرَ فِى</Arab> (<i><Trlit>dabbara fī</Trlit></i>) <M>consider</M>, <Arab>دَبَّرَ عَلَى</Arab> (<i><Trlit>dabbara ˓alā</Trlit></i>) <M>plan against;</M> Phenician ǁדברǁ <M>speak;</M> Hebrew ǁדִּבֶּרǁ etc. Syn. of ǁאָמַרǁ  <M>say</M>, as Aramaic <Aram>מַלֵּל</Aram> with ǁאֲמַרǁ  ; Greek <Gk>λαλεῖν, λέγειν</Gk>; Lat. <i><LAbr>loqui, dicere</LAbr>;</i> <G>German</G> <M>reden, sagen</M>))— %%
+¬Qal 	 <G> </G> below only <G>infinitive</G> (once?) &amp; <G>participle</G>: <G>Infinitive</G> suffix ǁבְּדָרְרֶ֑ךָǁ (by attraction to ǁבְּשָׁפְטֶ֑ךָǁ for usual <G>Piel</G>) <R>Psa.51:6</R>; %%
+	 <G>Participle</G> ǁדֹּבֵרǁ <R>Exo.6:29 + 30 times</R>; %%
+	 <G>plural</G> ǁדֹּבְרִיםǁ <R>Num.36:5; Psa.109:20</R>; %%
+	 <G>construct</G> ǁדֹּבְרֵיǁ <R>Psa.5:7 + 3 times</R>; %%
+	 <G>feminine</G> ǁדֹּבְרוֹתǁ  <R>Num.27:7; Psa.31:19</R>; %%
+	 <G>passive</G> ǁדָּבֻרǁ <R>Pro.25:11</R>; —<M>speak</M>, <G>absolute</G> <R>Num.27:7; 32:27; 36:5 (P) Psa.51:6</R> (?); %%
+	 ǁדָּבָר דָּבֻרǁ <M>word spoken</M> <R>Pro.25:11</R>; %%
+	 with <G>accusative of thing</G> ǁדֹּבֵר דָּבָרǁ <M>speaking a word</M> <R>Job.2:13</R>; ǁאמתǁ <R>Psa.15:2</R>, ǁתמיםǁ <R>Amo.5:10</R>, ǁ״(ם)ישׁרים״ǁ <R>Pro.16:13; Isa.33:15</R>, ǁצדקǁ <R>Isa.45:19</R>, ǁשׁלוםǁ <R>Est.10:3; Psa.28:3</R>, ǁ״שׁקר(ים)״ǁ <R>Psa.63:12; 101:7; Jer.40:16</R>, ǁכזבǁ <R>Psa.5:7; 58:4</R>, ǁרעǁ <R>Psa.109:20</R>, ǁנבלהǁ <R>Isa.9:16</R>, ǁהַוַּת נפשׁוǁ <R>Mic.7:3</R>; %%
+	 with ǁאֶלǁ  of <M>person, unto</M> <R>Gen.16:13 (J) Exo.6:29 (P) Jer.38:20; 40:16; Dan.10:11; Jon.3:2</R>; %%
+	 ǁבְּאָזְנֵיǁ <M>in the ears of</M> <R>Deu.5:1; Jer.28:7</R>; %%
+	 ǁעַלǁ  <M>concerning, about</M> <R>Psa.31:19; 109:20; Jer.32:42</R> (sometimes rendered <M>against</M>, but doubtful); %%
+	 ǁעִםǁ  <M>with</M> <R>Psa.28:3</R>;  %%
+	 ǁהַמַּלְאָךְ הַדֹּבֵר בִּיǁ <M>the angel that spake with me</M> (as a prophet, an instrument of communicating with Israel) <R>Zec.1:9, 13, 14; 2:2 , 7; 4:1, 4, 5; 5:5, 10</R>; 6:4 (<LAbr> see </LAbr> <G>preposition</G> ǁבְּǁ <b>III. 2</b> <Bib>Ew : 217 f. (3))</Bib>.  %%
+¬Niphal 	 below <G>Perfect</G> ǁנִדְבְּרוּǁ <R>Mal.3:16</R>, ǁנִדְבָּ֑רוּǁ <R>Psa.119:23</R>, ǁנִדְבַּרְנוּǁ <R>Mal.3:13</R>;  %%
+	 <G>Participle</G> ǁהַנִּדְבָּרִיםǁ <R>Eze.33:30</R>;  %%
+	 reciprocal sense, <M>speak with one another, talk</M>, <G>absolute</G> <R>Mal.3:16</R>;  %%
+	 with ǁבְּǁ , <M>against</M> <R>Psa.119:23; Eze.33:30</R>;  %%
+	 with ǁעלǁ , <M>concerning, about</M> <R>Mal.3:13</R> (RV <M>against</M>, <LAbr> see </LAbr> <Bib>Ew : 217 i.)</Bib> <G>Piel</G> below <G>Perfect</G> ǁדִּבֶּרǁ <R>Gen.12:4 +</R> , ǁדִּבֵּ֑רǁ  <R>Gen.21:1 +</R>  (on ǁדִּבֶּ֑רǁ <R>Exo.12:25; Deu.26:19</R> see: <Bib>Bö : 1021 d (1) Kö : 188)</Bib>;  %%
+	 <G>Imperfect</G> ǁיְדַבֵּרǁ <R>Gen.44:7 +</R> , ǁיְדַבֶּר־ǁ <R>Gen.44:18 +</R> ; ǁתְּדַבְּרוּןǁ <R>Gen.32:20</R>, ǁתְּדַבֵּר֑וּןǁ <R>Psa.58:2</R>;  %%
+	 <G>Imperative</G> ǁדַּבֵּרǁ <R>Gen.24:38 +</R> , ǁדַּבֶּר־ǁ <R>Exo.11:2 +</R> ;  %%
+	 <G>Infinitive</G> ǁדַּבֵּרǁ <R>Gen.24:50 +</R> , ǁדַּבֶּר־ǁ <R>Isa.59:13 +</R> ;  %%
+	 <G>Participle</G> ǁמְדַבֵּרǁ <R>Gen.27:6 +</R> ;  %%
+	 <G>feminine</G> ǁמְדַבֶּרֶתǁ <R>1Sa.1:13 +</R> ;  %%
+	—( ǁהַדִּבֵּרǁ <R>Jer.5:13</R>,<G> infinitive</G> <Bib>Ki : 48 , probably Ol : 182 e Kö : 23 (5) , perhaps MV</Bib>; but more probably a noun, as <Bib>Ges : 52 (2), Anm. 3 Ew : 156 a , dubious perfect as Sta : 222</Bib>; ǁבְּיוֹם דִּבֶּרǁ <R>Exo.6:28; Num.3:1; Deu.4:15</R>; ǁתְּחִלַּת דִּבֶּר־ǁ <R>Hos.1:2</R>,<G> infinitive</G> <Bib>Ki : 48 Bö : 987 (7) Kö : 23 (5)</Bib>; but more probably perfect, as <Bib>Ges : 52 (2), Anm. 3)</Bib>; —<M>speak</M>,  %%
+¬¬1.	 abs. <R>Deu.18:17 +</R>  (throughout the literature) usually with ǁלֵאמֹרǁ , less freq. ǁוַיֹּאמֶרǁ : <R>2Ki.18:28 +</R> , compare the phrases † ǁדברתיǁ ( GOD ) ǁאניǁ <R>Eze.5:13 + 18 times</R>Ez; † ǁכי י׳ דברǁ <R>Isa.1:2; 21:17; 22:25; 24:3; 25:8; Jer.13:15; Joe.4:8; Obad.18</R>; † ǁכי פי י׳ דברǁ <R>Isa.1:20; 40:5; 58:14; Mic.4:4</R>; † ǁפי ידברǁ <R>Psa.49:4</R>; † ǁ״(י)דבר פי״ǁ <R>Psa.66:14; 145:21</R>; † ǁהשׁכם ודברǁ <R>Jer.17:13; 25:3; 35:14</R>; † ǁעוד זה מדברǁ <R>Job.1:16, 17, 18</R>.  %%
+¬¬2.	 with <G>accusative of thing</G> very frequently, ǁאת הדברים האלה ד׳ǁ <R>Exo.20:1; Deu.5:19 +</R> ; ǁלָמָּה תְּדַבֵּר עוֹד דְּבָרֶיךָǁ <i>why speakest thou any more of they affairs?</i> <R>2Sa.19:30</R>; ǁעַד אִם־דִּבַּרְתִּי דְּבָרָ֑יǁ <M>until I have told my errand</M> <R>Gen.24:33</R>;  %%
+	 seldom followed by ǁדָּבָרǁ  <G>indefinite</G>; as ǁד׳ דָּבָרǁ <R>Isa.58:13</R> <M>speak a</M> (mere, empty) <M>word;</M> so probably also ǁד׳ דְּבָרִיםǁ <R>Hos.10:4</R>;  %%
+	 with other nouns, e.g. ǁדבר קשׁותǁ <M>spake rough words</M> <R>Gen.42:7, 30 (E) </R>;  %%
+	 ǁד׳ גבההǁ <M>proud words</M> <R>1Sa.2:3</R>;  %%
+	 ǁטבותǁ <M>friendly words</M> <R>Jer.12:6</R>; ǁטובǁ <R>1Sa.19:4; 1Ki.22:13; Est.7:9</R>; ǁשׁקרǁ <R>Isa.59:3 +</R> , ǁכזבǁ <R>Dan.11:27</R>, ǁאמתǁ <R>Jer.9:4 +</R> , ǁשׁואǁ <R>Psa.12:3 +</R> ;  %%
+	 ǁדבר שׁירǁ <M>utter, sing a song</M> <R>Jdg.5:12</R>; ǁמשׁלǁ <R>1Ki.5:12</R>;  %%
+	 ǁיְהוּדִיתǁ <M>the Jewish language</M> <R>Neh.13:24</R>;  %%
+	 † ǁסרהǁ <M>rebellion</M> <R>Deu.13:6; Jer.28:16; 29:32</R>.  %%
+¬¬3.	 <M>with persons:</M>  %%
+¬¬¬a.	 rarely <G>accusative</G> ǁיָֽכְלוּ דַבְּרוֹ לְשָׁלֹםǁ <M>they could</M> [<M>not</M>] <M>speak unto him peaceably</M> <R>Gen.37:4</R> (J; but <Bib>Ew : 282 a</Bib> <M>about him</M>); ǁוַיְדַבֵּר … אֹתָםǁ <R>Num.26:3</R> (P, but text corrupt <LAbr> see </LAbr> Di; no satisfactory explanation yet given, possibly read ǁאִתָּםǁ <LAbr> see </LAbr> <b>d</b>).  %%
+¬¬¬b.	 most frequently with ǁאֶלǁ  throughout the literature: <R>Gen.8:15 +</R> ; compare phrases ǁוַיְדַבֵּר י׳ אֶל משֶׁה לֵאמֹרǁ <R>Exo.6:10 + 87 times (P) </R> but † ǁוידבּר י׳ אל משׁה לךǁ <R>Exo.32:7; 33:1 (JE) </R>; ǁדבּר אל אהרןǁ <R>Lev.6:18 + 8 times (P) </R>; ǁדבר אל בני ישׂראלǁ <R>Exo.6:9 + 38 times (P) </R>; elsewhere, <R>Exo.19:6 (E) Deu.1:3; 4:45 (D) </R> ǁד׳ אל (כל) העדהǁ <R>Exo.12:3; Lev.19:2; Num.16:24, 26 (P) </R>; ǁד׳ אל לבǁ <M>speak unto one’s heart</M> <R>Gen.24:45</R>, i.e. to oneself, compare also ǁד׳ על לִבָּהּǁ <R>1Sa.1:13</R>, see: 5 below; ǁאלǁ is used inexactly for ǁעלǁ <R>1Sa.3:12; 1Ki.16:12; Isa.16:13; Jer.27:13; 30:4; 33:14; 36:7, 31; 40:2; 50:1</R>; 51:12, 62 where it is rendered <M>concerning</M> or <M>against</M>.  %%
+¬¬¬c.	 with ǁלְǁ , <M>speak to</M> <R>1Ki.2:19; Eze.32:21; Dan.2:4</R>;  %%
+	 ǁליהוהǁ <M>speak, sing to Yahweh</M> words of a song <R>Jos.10:12 (D) 2Sa.22:1 ( = Psa.18:1</R> title);  %%
+	 in D, ǁדבר לǁ <M>promise to</M>, in phrases † ǁכאשׁר דבר(י׳) לǁ <R>Deu.1:11, 21; 6:3; 9:3; 10:9; 11:25; 12:20; 15:6; 18:2; 26:18; 27:3; 29:12; Jos.13:14, 33; 22:4; 23:5, 10</R> (all D); ǁאשׁר דבר לǁ <R>Deu.9:28; 1Ki.8:24, 25, 26 ( = 2Ch.6:15, 16, 17</R>).— ǁדבר לǁ <R>Gen.24:7; 28:15; 49:28; Exo.32:34 (J) Jos. 9;21 (P) Jdg.14:7; 2Sa.23:3; Isa.30:10; Zec.9:10</R> usually rendered <M>speak to</M>, but often rather <M>promise to</M>. ǁהֲיֵשׁ לְדַבֶּר־לָךְ אֶל־הַמֶּלֶךְǁ <i>is it possible to speak for thee unto the king?</i> <R>2Ki.4:13</R> (by attraction to ǁלַעֲשׂוֹת לָךְǁ ).  %%
+¬¬¬d.	 with † ǁאֵתǁ <M>speak with</M> <R>Gen.17:3, 22, 23; 21:2; 23:8; 34:6, 8; 35:13, 15; Exo.25:22; 31:18; 34:29, 33, 34, 35; Num.3:1; 7:89; Jos.22:15, 21</R> (all P) <R>Gen.35:14; 41:9; 42:7; 45:15; Jos.17:14</R> (all E) <R>Deu.5:21</R>; sources of S K Ch <R>2Sa.3:27; 7:7 = 1Ch.17:6; 1Ki.8:15 = 2Ch.6:4; 1Ki.22:24 = 2Ch.18:23; 2Ch.10:10</R> ( = ǁאלǁ <R>1Ki.12:10) Jer.5:5; 7:22; 9:7; 35:2; 38:25; Eze.2:1; 3:22, 24, 27; 14:4; 20:3; 44:5; Dan.1:19; Zec.8:16</R>; compare phrases † ǁדבר חד את אחדǁ <M>speak one with another</M> <R>Eze.33:30</R>; † ǁדבר משׁפטים אתǁ <M>speak judgments with</M>, usually = <M>give judgment against</M>, (not <R>Jer.12:1), Jer.1:16; 4:12; 12:1; 39:5; 52:9 ( = 2Ki.25:6</R>);  %%
+	 ǁדבר טבות אתǁ <M>speak kindly with</M> <R>2Ki.25:28 = Jer.52:32</R>.  %%
+¬¬¬e.	 with † ǁעִםǁ  <M>speak with</M>, (not P), <R>Gen.29:9; 31:24, 29; Exo.19:9; 20:19 , 22</R>; 33:9 <R>Num.11:17; 22:19; Jos.24:27</R> (all JE) <R>Deu.5:4; 9:10; Jdg.6:17; 1Sa.9:25</R> ( LXX Th We Dr ǁוַיִּרְבְּדוּ לְǁ <M>spread a couch for</M>) 17:23 <R>2Sa.13:22; 1Ki.1:14, 22; 2Ki.6:33; 18:26; 2Ch.9:1</R> ( = ǁאֶלǁ  <R>1Ki.10:2) Neh.9:13; Est.6:14; Jer.32:4; Dan.8:18; 9:22; 10:11, 15, 17, 19; Hos.12:5</R>;  %%
+	 ǁדִּבַּרְתִּי אֲנִי עִם לִבִּיǁ <M>I Spake, communed with my heart</M> <R>Ecc.1:16</R>.  %%
+¬¬¬f.	 † ǁלִפְנֵיǁ <M>before, in the presence of</M> <R>Exo.6:12; Num.36:1 (P) Jdg.11:11; 1Ki.3:22; Est.8:3</R>.  %%
+¬¬4.	 with ǁבְּǁ :  %%
+¬¬¬a.	 <M>instrumental</M>, ǁדבר בְּǁ <M>speak with, by</M>, or <M>by means of a person</M> (<LAbr> see </LAbr> above <b><G>Qal</G></b> near the end) <R>Num.12:2 , 6, 8 (E) 2Sa.23:2</R> <Bib>(compare Dr)</Bib>, <R>1Ki.22:28 = 2Ch.18:27, Hab.2:1</R>; † ǁדִּבֶּר בְּשֵׁםǁ <M>speak in the name of</M> <R>Exo.5:23 (J) Deu.18:19, 20 , 22; 1Ch.21:19; Jer.20:9; 26:16; 29:23; 44:16; Dan.9:6; Zec.13:3</R>;  %%
+	 † ǁבידǁ <M>by the hand of</M> <R>Num.17:5; 27:23; Jos.20:2 (P) 1Sa.28:17; 1Ki.8:53 + 13 timesK, 2Ch.10:15 ( = 1Ki.12:15) Isa.20:2; Jer.37:2; 50:1; Eze.38:17</R>.  %%
+¬¬¬b.	 <M>local</M> (<G>figurative</G>), ǁבְּאָזְנֵיǁ <M>in the ears of</M> <R>Gen.20:8 (E) Exo.11:2; Deu.32:44 (J) Gen.23:16; Num.14:28; Jos.20:4 (P) Deu.31:28, 30; Jdg.9:2, 3; 1Sa.8:21; 11:4; 25:24; 2Sa.3:19; Jer.26:15; Pro.23:9</R>;  %%
+	 † ǁדבר בלבǁ <M>speak in the heart</M> <R>Ecc.2:15</R>.  %%
+¬¬¬c.	 <M>of the object, speak of, about</M> (<G>preposition</G> ǁבְּǁ <M1>IV. e</M1> <Bib>Ew : 217 f. (2))</Bib> <R>Deu.6:7; 11:19; 1Sa.19:3, 4; Psa.119:46; 122:8</R>;  %%
+	 <M>propose for</M> (a wife) <R>1Sa.25:39 compare Son.8:8</R>).  %%
+¬¬¬d.	 <M>of hostility, against</M> <Bib>(Ew : 217 f. (1))</Bib> <R>Num.12:1, 8; 21:5 , 7 (E) Job.19:18; Psa.50:20; 78:19</R>.  %%
+¬¬¬e.	 <M>of price</M>, ǁבְּנַפְשׁוֹǁ <M>at the cost of his life</M> <R>1Ki.2:23</R> (<LAbr> see </LAbr> ǁבְּǁ <b>III. 3</b>).  %%
+¬¬5.	 with † ǁעַלǁ  , of the object <M>concerning</M> or <M>about which</M> one speaks <R>Gen.18:19; Num.10:29 (J) Jos.23:14 (D) Jdg.9:3; 1Sa.25:30; 1Ki.2:4, 27; 5:13</R>; 14:2, 22:23 ( = <R>2Ch.18:22), 2Ki.10:10, 19:21 = Isa.37:22, 1Ch.22:11; 2Ch.23:3; Jer.1:16; 18:7, 8, 9; 42:19</R> . It may have this sense in most if not all of the following, where RV renders <R>1Ki.2:18, 19; Est.7:9; Jer.18:20</R> <M>for;</M> <R>2Ch.32:16; Neh.6:12; Jer.11:17; 16:10; 25:13; 26:13, 19; 35:17; Eze.36:5; Dan.9:12; 11:36; Hos.7:13; Amo.3:1</R> <M>against;</M> and <R>1Ki.9:5; 2Ki.22:19; Jer.10:1; 19:15</R> <M>unto</M> ( ǁעלǁ is used for ǁאלǁ <M>unto</M> <R>2Ch.32:19; Jer.6:10; 25:2; 26:2; Hos.12:11</R>); compare the phrase † ǁדבר על לבǁ <M>speak upon the heart, speak kindly, comfort</M> <R>Gen.34:3; 50:21 (E) Jdg.19:3; Rut.2:13, 1Sa.1:13</R> (seemingly from context ǁעלǁ for ǁאלǁ , <M>to her heart, to herself</M>, <LAbr> see </LAbr> Dr), <R>2Sa.19:8; 2Ch.30:22; 32:6; Isa.40:2; Hos.2:16</R>.  %%
+¬¬6.	 with infin. † ǁדבר לעשׂותǁ <M>promise to do</M> <R>Exo.32:14 (J) Deu.1:14; Eze.6:10; Jon.3:10</R>;  %%
+	 † ǁדבר לתתǁ <M>promise to give</M> <R>Deu.19:8</R>;  %%
+	 † ǁדבר למחותǁ <M>threaten to blot out</M> <R>2Ki.14:27</R>; compare † ǁדבר להזהירǁ i.e. so as to warn <R>Eze.3:18; 33:8</R>.  %%
+¬Note.	— ǁוַתָּקָם וַתְּדַבֵּר אֶת־כַּל־זֶרַע הַמַּמְלָכָהǁ <R>2Ch.22:10</R> LXX <Gk>ἀπώλεσε</Gk>, Vulgate <LAbr>interfecit</LAbr>, scribal error for ǁוַתְּאַבֵּדǁ <R>2Ki.11:1</R>. Other explanations: <M>plot against, waylay</M> (Arabic <Arab>دَبَّرَ</Arab> (<i><Trlit>dabbara</Trlit></i>)) Thes MV;  %%
+	 <M>pronounce sentence</M>, ellipt. ǁוַתְּדַבֵּר מִשְׁפָּטִיםǁ <Bib>Ges : Hdw Rob; but compare VB</Bib>— %%
+¬Pual 	 <G> Imperfect</G> ǁבַּיּוֹם שֶׁיְּדֻבַּר־בָּהּǁ <M>in the day when she may be spoken for</M> <R>Son.8:8 </R>(<LAbr> see </LAbr> <b><G>Piel</G> 4 c</b>);  %%
+	 <G>Participle</G> ǁנִכְבָּדוֹת מְדֻבָּר בָּךְǁ <M>glorious things are being spoken in thee</M> (RV Pe MV <M>of thee</M>) <R>Psa.87:3</R>.  %%
+¬Hithpael 	 <G> Participle</G> ǁמִדַּבֵּרǁ = ǁמִתְדַּבֵּרǁ with <G>accusative</G> ǁמִדַּבֵּר הַדָּבָר הַזֶּהǁ <M>speaking this word</M> <R>2Sa.14:13</R>;  %%
+	 ǁשָׁמַע (אֵת הַקּוֹל) מִדַּבֵּר אֶל׳ǁ <M>heard</M> (<M>the voice</M>, or) <M>one speaking unto</M> <R>Num.7:89 (P) Eze.2:2; 43:6 (Di Num.7:89</R> would read ǁמְדַבֵּרǁ after LXX; the meaning not appreciably different from <G>Piel</G>; the <G>Hithpael</G> difficult to reconcile with ǁאֶלǁ  ).  %%
+¬Hiphil 	 <G> Imperfect</G> ǁוַיַּדְבֵּר עַמִּים תַּחְתָּיǁ <R>Psa.18:48 (2Sa.22:48</R> has ǁוּמֹרִידǁ for rare ǁוַיַּדְבֵּרǁ ), ǁיַדְבֵּר עַמִּים תַּחְתֵּינוּǁ 47:4; either (compare Aramaic <Aram>דַּבַּר</Aram>) <M>leads</M> subject (so Ges <LAbr>coegit</LAbr>, De Now), or (compare Arabic <Arab>أَدْبَرَ</Arab> (<i><Trlit>˒adbara</Trlit></i>) <M>turn the back, retreat</M>) <M>puts to flight</M>, <G>figurative</G> for <M>subdues</M> <Bib>(so Hi)</Bib>. %%
+~
+Summ@Word=d.ai.ab=<H1697=דָּבָר=word=H:N-M>= ǁדָּבָרǁ      «n.m.» “speech”, “word”%%
+	I) sg. “speech”, “discourse”, “saying”, “word”, as the sum of that which is spoken%%
+	II) sg. “saying”, “utterance”, “sentence”, as a section of a discourse%%
+	III) sg. “a word”, “words”%%
+	IV) sg. “matter”, “affair”, thing about which one speaks %%
+£Full@Word=	@Strong= H1697=  	@OS= ǁדָּבָרǁ  <דָּבָר>   	@Full=  ǁדָּבָרǁ  <דָּבָר> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1697=]ǁדָּבָרǁ (_) <G>noun masculine</G><M1> speech, word</M1>—<R>Gen.18:14 + 446 times</R>; %%
+	 <G>construct</G> ǁדְּבַרǁ <R>Gen.12:17 + 361 times</R>; suffix ǁדְּבָרִיǁ <R>Num.11:23 + (sfs. 66 times) </R>; %%
+	 <G>singular</G> in all 875 times; %%
+	 <G>plural</G> ǁדְּבָרִיםǁ <R>Exo.4:10 + 182 times</R>; %%
+	 <G>construct</G> ǁדִּבְרֵיǁ <R>Gen.24:30 + 253 times</R>; suffix ǁדְּבָרָיוǁ <R>Gen.37:8 (sfs. 127 times) </R>; %%
+	 <G>plural</G> in all 564 times;— %%
+¬I.	 <G>singular</G> <M>speech, discourse, saying, word</M>, as the sum of that which is spoken:  %%
+¬¬1.	 <M>of men</M>,  %%
+¬¬¬a.	 ǁנְבוֹן דָּבָרǁ <M>discreet in speech</M> <R>1Sa.16:18</R>; %%
+	 ǁד׳ שְׂפָתַיִםǁ <M>speech of lips</M> <R>Psa.59:13</R>, <M>mere talk</M> <R>Isa.36:5 ( = 2Ki.18:20) Pro.14:23 (compare Psa.17:4</R> speech of God’s lips); %%
+	 ǁדָּבָר מָרǁ <M>bitter speech</M> <R>Psa.64:4</R>; %%
+	 ǁד׳ כָּזָבǁ <M>lying speech</M> <R>Pro.30:8</R>; %%
+	 ǁטוֹב דְּבָֽרְךָǁ <M>thy saying is good</M> <R>1Sa.9:10</R>; %%
+	 ǁוּדְבַר אַבְנֵר הָיָה עִםǁ <M>and the speech of Abner had been with</M> the elders of Israel <R>2Sa.3:17 (compare 1Ki.1:7</R>); † ǁאמר הדבר הזהǁ <M>say this saying</M> <R>Jer.23:38; 31:23</R> compare 13:12; 14:17 (of God), <R>1Sa.8:10</R> ( ǁדִּבְרֵי י׳ǁ ).  %%
+¬¬¬b.	 <M>word of command</M>, ǁד׳ (הַ)מֶּלֶךְǁ <R>1Ch.21:4, 6; Est.1:12 + 6 timesEst, Ecc.8:4 compare 2Ch.30:5; 31:5; Dan.9:23, 25</R>; %%
+	 † ǁד׳ מַלְכוּתǁ <M>royal edict</M> <R>Est.1:19</R>; %%
+	 ǁעשׂה כדברǁ <M>do according to the command of</M> <R>Gen.44:2; 47:30; Exo.8:9, 27; 12:35; 32:28 (J) Lev.10:7 (P) Jdg.11:10; Ezr.10:5; Neh.5:12, 13</R>; <R> compare 2Sa.17:6</R> (word of counsel), <R>1Ki.3:12</R> (request), <R>1Ki.17:13</R> (proposal; on these meanings see: below) with <M>message, report, tidings</M>, ǁוַיִּשְׁמַע הָעָם אֶת־הַדָּבָר הָרָע הַזֶּהǁ <M>and the people heard this evil report</M> <R>Exo.33:4 (JE) compare 1Ki.20:12</R>; %%
+	 ǁאמת (היה) הדברǁ <M>the report was true</M> <R>1Ki.10:6 = 2Ch.9:5</R>; %%
+	 ǁעַד בּוֹא דָבָר מֵעִמָּכֶםǁ <M>until word come from you</M> <R>2Sa.15:28</R>; ǁויגע הדבר אל מלך נינוהǁ <R>Jon.3:6</R>; † ǁהֵשִׁיב דָּבָרǁ <M>return</M> or <M>bring word, report</M> <R>Gen.37:14; Num.13:26; 22:8 (J) Deu.1:22, 25; Jos.14:7; 22:32 (D) 1Ki.2:30; 20:9; 2Ki.22:9, 20 ( = 2Ch.34:16, 28</R>), but <M>answer</M> <R>1Sa.17:30; 2Sa.3:11; 24:13 ( = 1Ch.21:12), 1Ki.12:6, 9 ( = 2Ch.10:6, 9), 12:16; Neh.2:20; Pro.18:13; 27:11; Isa.41:28; Eze.9:11</R> <Bib>(Dr : p. 190</Bib> explains the phrase as <M>turn back with a word</M>); compare ǁענהǁ ( ǁלאǁ ) ǁדברǁ <M>answer something</M> or <M>nothing</M> <R>1Ki.18:21; 2Ki.18:36; Psa.119:42; Isa.36:21; Jer.44:20</R> <LAbr> see </LAbr> <b>IV. 6</b>; %%
+	 ǁהשׁיב דבריםǁ <M>return words</M> <R>Exo.19:8 (E) Pro.24:26</R> <LAbr> see </LAbr> <b>III. 1. d.</b> <M>advice, counsel</M>, ǁבדבר בלעםǁ <M>by advice of Balaam</M> <R>Num.31:16 (P) , compare Jdg.20:7; 2Sa.19:44; Est.5:5</R>.  %%
+¬¬¬e.	 <M>request</M>, ǁאמתוǁ of <M>his maid</M>, ǁעבדוǁ of <M>his servant</M> <R>2Sa.14:15, 22</R>.  %%
+¬¬¬f.	 <M>promise</M>, ǁלא יחל דברוǁ <M>he shall not break his word</M> <R>Num.30:3 (P) </R>, compare ǁהקים דברǁ <M>perform a promise</M> <R>Neh.5:13</R>, <LAbr> see </LAbr> also <b>2 b. g.</b> <M>charge, complaint</M>, ǁאם אמת היה הדבר הזהǁ <M>if this charge be true</M> <R>Deu.22:20</R> compare 13:15; 17:4, ǁשׂים דבר בְּǁ <R>1Sa.22:15</R>, ǁשׂים עלילות דברים לְǁ <R>Deu.22:14, 17</R>.  %%
+¬¬¬h.	 <M>decision, sentence</M>, ǁדְּבַר דַמִּשְׁפָּטǁ <M>the sentence of judgment</M> <R>Deu.17:9</R> compare v 10, 11.  %%
+¬¬¬i.	 <M>theme, story</M>, ǁרָחַשׁ לִבִּי דָּבָר טוֹבǁ my heart swells with a <M>good theme</M> <R>Psa.45:2</R>; %%
+	 ǁדְּבַר גְּבוּרוֹתǁ <M>the story of his great might</M> <R>Job.41:4</R>.  %%
+¬¬2.	 <M>word of God</M>, as a divine communication in the form of commandments, prophecy, and words of help to his people, used 394 times. This word is communicated in several ways:  %%
+¬¬¬a.	 ǁויהי דבר י׳ אלǁ <M>then the word of Yahweh came unto</M> <R>1Sa.15:10; 2Sa.7:4</R> (compare ǁאלהיםǁ <R>1Ch.17:3), 1Ki.6:11; 13:20; 16:1; 17:2, 8; 21:17 , 28; 2Ch.11:2</R> (compare ǁהאלהיםǁ <R>1Ki.12:22); compare1Ch.22:8</R> ( ǁעלǁ by confusion), <R>Isa.38:4; Jer.1:4 + 20 timesJe, Eze.3:16 + 41 timesEz, Jon.1:1; 3:1; Hag.2:20; Zec.4:8; 6:9; 7:4, 8; 8:1</R> (without ǁאלǁ ) v 18; † ǁהיה ד׳ י׳ אלǁ <R>Gen.15:1; 2Ch.12:7; Jer.25:3 + 4 timesJe, Eze.1:3 + 7 timesEz, Dan.9:2; Zec.1:1, 7; 7:1</R>; † ǁהנה ד׳ י׳ אלǁ <R>Gen.15:4; 1Ki.19:9</R>; † ǁד׳ י׳ היה אלǁ <R>2Sa.24:11; 1Ki.16:7; 18:1; 2Ki.20:4; Eze.24:20</R>; † ǁהיה ד׳ י׳ בידǁ <R>Hag.1:1; 2:1, 10</R>; † ǁויהי ד׳ י׳ בידǁ <R>Hag.1:3</R>; † ǁד׳ י׳ אשׁר היה אלǁ <R>Hos.1:1; Joe.1:1; Mic.1:1; Zep.1:1</R>; † ǁאשׁר היה ד׳ י׳ אליוǁ <R>1Ki.18:31; Jer.1:2</R>; † ǁאשׁר היה ד׳ י׳ אל יר׳ǁ <R>Jer.14:1; 46:1; 47:1; 49:34</R> (<LAbr> see </LAbr> ǁאשׁרǁ <b>6 a</b>; ǁהדבר אשׁר היה אלǁ <R>Jer.7:1 + 11 times</R>Je; † ǁאת ד׳ י׳ǁ <R>2Ki.3:12; Jer.23:28; 27:18</R>; compare ǁאֵלַי דָּבָר יְגֻנָּבǁ <M>unto me a word was brought by stealth</M> <R>Job.4:12</R>, compare ǁוְטֶרֶם יִגָּלֶה אֵלָיו דְּבַר י׳ǁ <M>and the word of Yahweh was not yet revealed unto him</M> <R>1Sa.3:7</R>. Yahweh also sends his word ǁשׁלחǁ <R>Psa.107:20; 147:18; Isa.9:7; Jer.42:5</R> (compare <G>plural</G> <R>Zec.7:12</R>) and makes it an object of vision ǁראהǁ <R>Jer.2:31; 38:21</R> (compare <G>plural</G> <R>Eze.11:25</R>), ǁחזהǁ <R>Isa.2:1</R>; it is also commanded ǁצוהǁ <R>Exo.16:16, 32; 35:4; Lev.8:5; 9:6; 17:2; Num.30:2; 36:6 (P) Deu.4:2; 13:1; 15:15; Jos.1:13; 4:10 (D) 1Ch.16:15 ( = Psa.105:8) Neh.1:8; Jer.7:23</R>, compare ǁהדברים אשׁר צוהǁ <R>Exo.35:1; Lev.8:36 (P) Exo.19:7 (E) Deu.6:6</R>.  %%
+¬¬¬b.	 Yahweh confirms his word of promise <R>Deu.9:5; 1Sa.1:23</R> (where read ǁדְּבָרֵךְǁ <M>thy word</M> according to LXX Peshitta &amp; Dr), <R>1Ki.2:4; 6:12; 8:20; Jer.29:10; 33:14</R>, and his word of warning <R>1Ki.12:15; Dan.9:12</R>; his word stands for ever <R>Isa.40:8</R>; it is settled for ever in heaven <R>Psa.119:89</R>; %%
+	 he remembers his <M>holy word</M> ǁדבר קדשׁוǁ <R>Psa.105:42</R> (compare ǁדִּבְרֵי קָדְשׁוֹǁ <R>Jer.23:9</R>); he himself <R>Joe.2:11</R>, the angels <R>Psa.103:20</R>, and forces of nature <R>Psa.148:8</R> ǁעשׂה דברוǁ do his word of command; by his word the heavens were made <R>Psa.33:6</R>; it is near his people, in their mouth and heart <R>Deu.30:14</R>; a lamp to their feet <R>Psa.119:105</R>.  %%
+¬II.	 <M>saying, utterance, sentence</M>, as a section of a discourse:—  %%
+¬¬1.	 <M>of men</M>,  %%
+¬¬¬a.	 ǁדָּבָר בְּעִתּוֹǁ <M>a word in due season</M> <R>Pro.15:23 compare Job.4:2; Pro.12:25</R>; commonly in plural, † ǁ״דִּבְרֵי (הַ)שִּׁירָ(ה)״ǁ <M>words of the song</M> (i.e. its lines of poetry) <R>Deu.31:30; 32:44; Psa.18·1 ( = 2Sa.22:1) 137:3</R>;  %%
+	 ǁהלל בדברי דוידǁ <M>to sing praises with the words of David</M> (his psalms) <R>2Ch.29:30</R>;  %%
+	 ǁדִּבְרֵי חֲכָמִיםǁ <M>sentences of the wise</M> <R>Pro.1:6; 22:17; Ecc.9:17; 12:11</R>;  %%
+	 these sayings are commonly <M>written</M>, compare ǁדברי האגרתǁ <M>words of the letter</M> <R>Est.9:26</R>;  %%
+	 ǁהדברים עתיקיםǁ <M>the records are ancient</M> <R>1Ch.4:22</R>; ǁדִּבְרֵי (ה)סֵפֶרǁ <R>Isa.29:11, 18; Jer.29:1</R>.  %%
+¬¬¬b.	 <M>title of writings:</M> ǁדִּבְרֵי קֹהֶלֶתǁ <R>Ecc.1:1</R>, ǁד׳ אגורǁ <R>Pro.30:1</R>, ǁד׳ למואלǁ <R>Pro.31:1</R>, ǁד׳ ירמיהוǁ <R>Jer.1:1, so Amo.1:1; Neh.1:1</R>; compare in appended phrase or clause, <R>Jer.51:64</R>, ǁד׳ איובǁ <R>Job.31:40</R>.  %%
+¬¬¬c.	 in Ch <M>name of a work:</M> ǁד׳ החזיםǁ <R>2Ch.33:18, 19</R>, ǁבד׳ שׁמעיהǁ <R>2Ch.12:15</R>, ǁבד׳ יהואǁ <R>2Ch.20:34</R>, ǁעל ד׳ שׁמואלǁ <R>1Ch.29:29</R>; ǁעל ד׳ נתןǁ <R>1Ch.29:29; 2Ch.9:29</R>, ǁעל ד׳ גדǁ <R>1Ch.29:29</R>. (It is not certain whether writings of prophets or histories about them are referred to; in the latter case they are <M>acts</M>, <b>IV. 2,</b> <LAbr> see </LAbr> <Bib>Dr : 497</Bib>.)  %%
+¬¬2.	 <M>of God:</M> ǁעֲשֶׂרֶת הַדְּבָרִיםǁ <M>the ten words</M> (sentences in the tables) <R>Exo.34:28 (JE) Deu.4:13; 10:4</R>, referred to as ǁהדבריםǁ <R>Exo.34:1 (JE) Deu.4:10, 36; 5:19; 9:10; 10:2</R>; of commands of covenant code <R>Exo.24:3, 4, 8</R> compare 34:27 (JE); of Deuteronomic code <R>Deu.17:19 ( + 16 timesD) 2Ki.22:11; 23:3-24 (compare 2Ch.34:19-31) Jer.11:2-8; 34:18</R>; the lawbook of joshua <R>Jos.24:26 (E) </R>; of the code of Ezra <R>Ezr.7:11; 9:4; Neh.8:9, 13</R>; the words of Yahweh written by Jeremiah <R>Jer.25:13; 36:4-32; 51:61</R>; the words of the book of Daniel <R>Dan.12:4</R>; 9 commands in general <R>1Sa.15:11; Psa.50:17; 119:57, 130, 139</R>; promises <R>2Sa.7:28; Neh.9:8, compare 1Ch.25:5; 2Ch.36:16</R>.  %%
+¬III.	 <M>a word, words:</M>—  %%
+¬¬1.	 <M>of men:</M> ǁשָׂפָה אֶחָ֑ת וּדְבָרִים אֲחָדִיםǁ <M>one lip, and one and the same words</M> <R>Gen.11:1 (J) </R>;  %%
+	 ǁאֵין אֹמֶר וְאֵין דְּבָרִיםǁ <M>no speech and no words</M> <R>Psa.19:4</R>;  %%
+	 ǁאִישׁ דְּבָרִיםǁ <M>man of words</M>, ready in speech, <R>Exo.4:10 (J) </R>;  %%
+	 ǁרב דבריםǁ <M>multitude of words</M> <R>Job.11:2; Pro.10:19; Ecc.5:2</R>;  %%
+	 ǁקְחוּ עִמָּכֶם דְּבָרִיםǁ <M>take with you words</M> <R>Hos.14:3</R>;  %%
+	 ǁדבר(י) (ה)שׁקרǁ <M>lying word(s)</M> <R>Exo.5:9; 23:7 (E) Pro.13:5; 29:12; Isa.59:13; Jer.7:4, 8</R>;  %%
+	 ǁדִּבְרֵי רוּחֵǁ <M>words of wind</M>, vain words <R>Job.16:3</R>;  %%
+	 ǁוּמַה־שֶּׁמֶץ דָּבָר נִשְׁמַע־בּוֹǁ <M>and what a whisper of a word we hear of him!</M> <R>Job.26:14</R>.  %%
+¬¬2.	 <M>of God</M>. It is difficult to determine how many of the following should come under <b>II. 2.</b> The <G>plural</G> for <M>words of God</M> is relatively seldom: <R>Gen.20:8; Exo.19:6; Num.12:6; Jos.3:9 (E) Exo.4:28, 30; Num.11:24 (J) Deu.18:19; Jos.23:14 (D) 1Sa.3:18; 8:10; 15:1; 2Ch.11:4; Job.42:7; Pro.30:6; Isa.31:2; Dan.10:11; Amo.8:11; Mic.2:7</R>, apart from <R>Jer.3:12 + 30 timesJe, Eze.2:7 + 4 timesEz, Zec.1:6 + 4 times</R>Zc.  %%
+¬IV.	 <M>matter, affair</M>, thing about which one speaks:—  %%
+¬¬1.	 <M>business, occupation:</M> ǁדְּבַר הַמֶּלֶךְǁ <M>king’s business</M> <R>1Sa.21:9</R>;  %%
+	 ǁלְכָל־דְּבַרǁ <M>for every matter of</M> <R>1Ch.26:32; 27:1; 2Ch.19:11</R>;  %%
+	 ǁלְכָל־דְּבָרֶיךָǁ <M>for all thine affairs</M> <R>1Ch.28:21</R>; ǁדבר המזבחǁ <R>Num.18:7</R>;  %%
+	 ǁדָּבָר אֵין־לָהֶם עִםǁ <M>they had no dealings with</M> <R>Jdg.18:7, 28</R>; † ǁדְּבַר־יוֹם בְּיוֹמוֹǁ <M>the task or portion of a day in its day, daily duty or due</M> <R>Exo.5:13, 19 (E) 16:4 (J) Lev.23:37 (P) 1Ki.8:59; 2Ki.25:30; 1Ch.16:37; 2Ch.8:13</R> ( ǁביוםǁ ) v 14 31:16 <R>Ezr.3:4; Neh.11:23; 12:47; Jer.52:34; Dan.1:5</R>; † ǁדבר שׁנה בשׁנהǁ <R>1Ki.10:25; 2Ch.9:24</R>.  %%
+¬¬2.	 pl. <M>acts</M> <G>construct</G> ǁדִּבְרֵיǁ <R>1Ki.11:41; 1Ch.29:29; 2Ch.12:15; 16:11</R>;  %%
+	 † ǁדְּבָרָיוǁ <M>his acts</M> <R>2Ch.13:22; 35:27</R>; especially in phrases, ǁוְיֶתֶר דִּבְרֵי … עַל־סֵפֶר דִּבְרֵי הַיָּמִיםǁ <i>and the rest of the acts of … in the book of the chronicles</i> (<M>daily record of events</M>) <M>of</M> <R>1Ki.14:29 + 32: times</R>K.; ǁוְיֶתֶר דִּבְרֵיǁ <R>2Ch.13:22 + 8 times</R>Ch, ǁוְיֶתֶר דְּבָרָיוǁ <R>2Ch.28:26</R>, ǁשְׁאָר דִּבְרֵיǁ <R>2Ch.9:29</R> are referred to various sources; compare also ǁבמספר דברי הימיםǁ <R>1Ch.27:24</R>, ǁבדברי דוידǁ <R>1Ch.23:27</R>, ǁעל־דברי מלכי ישׂראלǁ <R>2Ch.33:18</R>: ǁדברים טוביםǁ <M>good deeds</M> <R>2Ch.12:12; 19:3</R>;  %%
+	 ǁדִּבְרֵי עֲוֹנֹתǁ <M>acts of iniquity</M> <R>Psa.65:4</R> (De <i>Fälle von Missethaten</i>);  %%
+	 ǁדִּבְרֵי־רָעǁ <M>evil deeds</M> <R>Jer.5:28</R>. It is used of God, only in ǁכל דבריו לא יענהǁ <R>Job.33:13</R>, ǁד׳ אֹתוֹתָיוǁ <R>Psa.105:27</R>, ǁד׳ נִפְלְאֹתֶיךָǁ <R>Psa.145:5</R>.  %%
+¬¬3.	 <M>matter, affair:</M> ǁדבר אוריהǁ <M>affair of Uriah</M> <R>1Ki.15:5</R>;  %%
+	 ǁשׁרשׁ דברǁ <M>root of the matter</M> <R>Job.19:28</R>;  %%
+	 ǁמה היה הדברǁ <M>how went the matter?</M> <R>1Sa.4:16; 2Sa.1:4 compare Rut.3:18</R>;  %%
+	 ǁסבב את פני הדברǁ <M>change the face of the matter</M> <R>2Sa.14:20</R>;  %%
+	 ǁדִּבְרֵי הָאֲתֹנוֹתǁ <M>the matter of the asses</M> <R>1Sa.10:2</R>;  %%
+	 ǁזה דבר הרצחǁ <M>this is the case of the slayer</M> <R>Deu.19:4</R>; ǁלְכָל־דְּבָרָיוǁ <R>1Ki.6:38</R> <M>as to all its particulars;</M> <R>Pro.13:13; 16:20</R>.  %%
+¬¬4.	 <M>events, things:</M> † ǁאחר הדברים האלהǁ <M>after these things</M> (events in time) <R>Gen.15:1; 22:1; 40:1 (E) 39:7 (J) 1Ki.17:17; 21:1; Ezr.7:1; Est.2:1; 3:1</R>; † ǁאחרי הדברים האלהǁ <R>Gen.48:1; Jos.24:29 (E) Gen.22:20 (J) 2Ch.32:1</R>.  %%
+¬¬5.	 <M>cause, case</M> for judicial investigation: ǁכִּי־יִהְיֶה לָהֶם דָּבָרǁ <M>if they have a case</M> <R>Exo.18:16</R> compare 18:22; 22:8;  %%
+	 ǁבעל דבריםǁ <M>one having a case</M> <R>Exo.24:14</R>, compare ǁבדבר משׁפטǁ <R>2Ch.19:6</R>;  %%
+	 ǁדְּבָרֶיךָ טוֹבִים וּנְכֹחִיםǁ <M>pleas, good and right</M> <R>2Sa.15:3 compare Jos.20:4</R>.  %%
+¬¬6.	 <M>something, anything</M> (indefinite): ǁעשׂה דברǁ <M>do a thing</M> <R>Gen.22:16 +</R>  (frequent); ǁעשׂה דבריםǁ <R>Isa.42:16 +</R>  (less frequent); ǁהיפלא מי׳ דברǁ <R>Gen.18:14 compare Jer.32:17, 27</R>;  %%
+	 ǁלא … דברǁ <M>nothing</M> <R>1Ki.5:7; 10:3; Isa.39:2; Jer.42:4 +</R>  (frequent), ǁאין דברǁ <R>Exo.5:11 (E) Num.20:19; 1Sa.20:21</R>;  %%
+	 ǁלא דבר מ׳ǁ <M>nothing of</M> <R>Exo.9:4 (J) Jos.8:35; 11:15; 21:45; 23:14 (D) </R>;  %%
+	 ǁכל דברǁ <M>anything</M> <R>Num.31:23; Deu.23:20 +</R> ; ǁדבר רעǁ <R>Psa.141:4 +</R> ; ǁד׳ טובǁ <R>1Ki.14:13 +</R> ;  %%
+	 ǁדְּבַר־מָהǁ <M>whatsoever</M> <R>Num.23:3 (E) </R>; ǁעֶרְוַת דברǁ <R>Deu.23:15</R> <M>nakedness of a thing</M>, i.e. unclean or unseemly thing (indecency in camp); so of a wife 24:1.  %%
+¬¬7.	 <M>way, manner:</M> ǁזֶה דְּבַר הַשְּׁמִטָּהǁ <M>this is the manner of the release</M> <R>Deu.15:2</R> (compare <Bib>SI : 1)</Bib>;  %%
+	 ǁכֵּן דְּבַר הַמֶּלֶךְǁ <M>so was the way of the king</M> <R>Est.1:13</R>;  %%
+	 ǁכדבר הזהǁ <M>after this manner, thus</M> <R>Gen.18:25; 32:20; 44:7 (JE) 2Sa.15:6; Ezr.10:5; Neh.5:12, 13</R> with ( ǁעשׂהǁ ), <R>1Sa.9:21; 2Sa.14:3; 17:6</R> ( ǁדברǁ ), <R>1Sa.17:27, 30; Isa.8:20</R> ( ǁאמרǁ ), <R>Neh.6:4, 5</R> ( ǁשׁלחǁ ), <R>Neh.6:4</R> ( ǁהשׁיבǁ )<R> compare 1Sa.17:30, 2Ki.7:19</R> ( ǁהיהǁ ); (peculiar to D, ǁכדבר הרע הזהǁ <M>such a wicked deed as this</M> <R>Deu.13:12; 19:20</R>, ǁכדבר הגדול הזהǁ <R>Deu.4:32</R>);  %%
+	 ǁכדברים האלה עשׂהǁ <M>thus and thus did he</M> <R>Gen.39:19 (J) 1Sa.2:23</R> (but usually the <G>plural</G> = <M>these words</M>).  %%
+¬¬8.	 <M>reason, cause:</M> ǁזֶה דְבַר־הַמַּםǁ <R>1Ki.9:15</R>;  %%
+	 ǁזה הדבר אשׁרǁ <M>this is the reason why</M> <R>Jos.5:4 (D) 1Ki.11:27</R>; so <R>1Sa.17:29</R> AV RV, <M>was it not</M> but <i>a word?</i> Th Ke RVm VB Dr;  %%
+	 ǁעַל דְּבַר …ǁ , ǁעַל־דִּבְרֵיǁ <M>for the sake of, in reference to</M>, see: <Bib>Kö : Expositor, Aug. 1902, 142-148</Bib>; and add for ǁעַל־דְּבַרǁ <R>Num.25:18</R>; 31:16 <R>2Sa.18:5</R>, and for ǁעַל־דִּבְרֵיǁ <R>Jer.7:22; 2Ki.22:13 = 2Ch.34:21</R>a, and perhaps <R>Psa.7:1</R>. <M>because of, for the sake of</M> <R>Gen.20:11, 18 (E) 12:17; 43:18 Exo.8:8 (J) Num.17:14 (P) Psa.45:5; 79:9</R>, ǁעַל דִּבְרֵיǁ <R>Jer.14:1</R>;  %%
+	 ǁעַל־דִּבְרֵיכֶםǁ <M>for your sakes</M> <R>Deu.4:21</R>, ǁעַל דְּבַר אשׁרǁ <R>Deu.22:24</R>; 23:5 <R>2Sa.13:22</R>.. Oldest tradition (Jerome) seems to waver between ǁדָּגǁ  <M>fish</M> and ǁדָגָןǁ <M>grain</M>, as explan. of ǁדָּגוֹןǁ  , see ǁבית ד׳ǁ . %%
+~
+Summ@Word=d.ai.ac=<H1698=דֶּ֫בֶר=pestilence=H:N-M>= ǁדֶּ֫בֶרǁ      «n.m.» “pestilence”%%
+	1) “plague”, “pestilence”, in general%%
+	2) “cattle-plague”, “murrain” %%
+£Full@Word=	@Strong= H1698=  	@OS= ǁדֶּ֫בֶרǁ  <דֶּבֶר>   	@Full=  ǁדֶּ֫בֶרǁ  <דֶּבֶר> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1698=]ǁדֶּ֫בֶרǁ (_) <G>noun masculine</G><M1> pestilence </M1>((compare Arabic <Arab>دَبْرٌ</Arab>, <Arab>إِدْبَارٌ</Arab> (<i><Trlit>dabrun, ˒idbārun</Trlit></i>), <M>departure, death</M>))—<R>Exo.9:3 +</R> ; ǁדָּ֑בֶרǁ <R>Hab.3:5</R>; suffix ǁדְּבָרֶיךָǁ <R>Hos.13:14</R>;—  %%
+¬¬1.	 <M>plague, pestilence</M>, in general <R>Exo.5:3; 9:15; Num.14:12 (J) Lev.26:25 (H) Deu.28:21, 2Sa.24:13, 15</R> ( + v 15 a LXX We Dr) = <R>1Ch.21:12, 14, 1Ki.8:37 = 2Ch.6:28, 2Ch.7:13; 20:9; Psa.91:3, 6; Jer.14:12 + 16 timesJe, Eze.5:12 + 11 timesEz, Hos.13:14; Amo.4:10; Hab.3:5</R>. Read ǁוּבַדָּ֑בֶרǁ , or the like, <R>1Sa.4:8</R>, for MT ǁבַּמִּדְבָּרǁ , We Klo Dr.  %%
+¬¬2.	 <M>cattle-plague, murrain</M> <R>Exo.9:3 (J) = Psa.78:50</R>.  %%
+~
+Summ@Word=d.ai.ad=<H1699a=דֹּ֫בֶר=pasture=H:N-M>=[ ǁדֹּ֫בֶרǁ     ] «n.[m.]» “pasture” %%
+£Full@Word=	@Strong= H1699a=	@OS= ǁדֹּ֫בֶרǁ  <דֹּבֶר>   	@Full=  ǁדֹּ֫בֶרǁ  <דֹּבֶר> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1699a=]ǁדֹּ֫בֶרǁ  <G>noun masculine</G> <M1>pasture </M1>((compare Aramaic <Aram>דַּבְרָא</Aram>, Syriac <Syriac>ܕܰܒܪܳܐ</Syriac> (<i><Trlit>dabro</Trlit></i>)))—suffix ǁכְּעֵדֶר בְּתוֹךְ הַדָּֽבְרוֹǁ <M>as a flock in the midst of its pasture</M> <R>Mic.2:12</R> (<G>article</G> with suffix, compare <Bib>Ges : 127, 4 b</Bib>, who attaches ǁוǁ as conjectures to following word);  %%
+	 ǁוְרָעוּ כְבָשִׂים כְּדָבְרָםǁ <M>and lambs shall feed as</M> (<M>in</M>) <M>their pasture</M> <R>Isa.5:17</R>. †(incl. all refs)%%
+~
+Summ@Word=d.ai.ae=<H1702=דֹּבְרוֹת=raft=H:N-F>= ǁדֹּבְרוֹתǁ      «n.f.pl.» “floats”, “rafts” . %%
+£Full@Word=	@Strong= H1702=  	@OS= ǁדֹּבְרוֹתǁ  <דֹּבְרוֹת>   	@Full=  ǁדֹּבְרוֹתǁ  <דֹּבְרוֹת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1702=]ǁדֹּבְרוֹתǁ  <G>noun feminine plural</G><M1> floats, rafts</M1> <R>1Ki.5:23</R>. †(incl. all refs) %%
+~
+Summ@Word=d.ai.af=<H1700=דִּבְרָה=cause=H:N-M>=[ ǁדִּבְרָהǁ     ] «n.f.» “cause”, “reason”, “manner” %%
+£Full@Word=	@Strong= H1700=	@OS= ǁדִּבְרָהǁ  <דִּבְרָה>   	@Full=  ǁדִּבְרָהǁ  <דִּבְרָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1700=]ǁדִּבְרָהǁ  <G>noun feminine</G><M1> cause, reason, manner</M1>—<G>construct</G> ǁעַל דִּבְרַתǁ <M>because of, for the sake of</M> <R>Ecc.3:18; 7:14; 8:2</R>;  %%
+	 ǁעַל־דִּבְרָתִי מַלְכִּי־צֶדֶקǁ <M>after the order, or manner, of Melchizedek</M> <R>Psa.110:4</R> ( ǁיǁ ancient genit. ending, to soften transition in poetry, <Bib>Ges : 90 (3) a)</Bib>; suffix ǁדִּבְרָתִיǁ <M>my cause, suit</M> <R>Job.5:8</R>. †(incl. all refs)%%
+~
+Summ@Word=d.ai.ag=<H1682=דְּבוֹרָה=bee=H:N-F>= ǁדְּבוֹרָה_Iǁ      «n.f.» “bee” (“swarm of bees”) %%
+£Full@Word=	@Strong= H1682=  	@OS= ǁדְּבוֹרָה_Iǁ  <דְּבוֹרָה_I>   	@Full=  ǁדְּבוֹרָה_Iǁ  <דְּבוֹרָה_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1682=]ǁדְּבוֹרָה_Iǁ   <G>noun feminine</G><M1> bee </M1>((compare Arabic <Arab>دِبْرٌ</Arab> (<i><Trlit>dibrun</Trlit></i>), <M>swarm of bees</M>, Aramaic <Aram>דַּבַּרְתָּא</Aram>, Syriac <Syriac>ܕܶܒܽܘܪܺܝܬܳܐ</Syriac> (<i><Trlit>deburito</Trlit></i>))) <R>Isa.7:18</R>;  %%
+	 <G>plural</G> ǁדְּבֹרִיםǁ <R>Deu.1:44; Jdg.14:8; Psa.118:12</R>. Read also ǁדְּבֹרוֹǁ <M>its bees</M> <R>1Sa.14:26</R> for MT ǁדְּבַשׁǁ compare LXX We Dr. †(incl. all refs)%%
+~
+Summ@Word=d.ai.ah=<H1683=דְּבוֹרָה=Deborah=N:N-PR-F>= ǁדְּבוֹרָה_IIǁ      «n.pr.f.» (“bee”)%%
+	1) the nurse of Rebekah%%
+	2) the prophetess %%
+£Full@Word=	@Strong= H1683=  	@OS= ǁדְּבוֹרָה_IIǁ  <דְּבוֹרָה_II>   	@Full=  ǁדְּבוֹרָה_IIǁ  <דְּבוֹרָה_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1683=]ǁדְּבוֹרָה_IIǁ   <G>proper name feminine</G> ((<M>bee</M>))—  %%
+¬¬1.	 the nurse of Rebekah <R>Gen.35:8</R>.  %%
+¬¬2.	 the prophetess <R>Jdg.4:4, 5, 9, 10, 14; 5:1 , 7, 12, 15</R>. †(incl. all refs) %%
+~
+Summ@Word=d.ai.ai=<H1705=דָּֽבְרַת=Daberath=N:N-PR-L>= ǁדָּֽבְרַתǁ      «n.pr.loc.» Levitical city in Issachar %%
+£Full@Word=	@Strong= H1705=  	@OS= ǁדָּֽבְרַתǁ  <דָּבְרַת>   	@Full=  ǁדָּֽבְרַתǁ  <דָּבְרַת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1705=]ǁדָּֽבְרַתǁ  <G>proper name of a place</G> Levitical city in Issachar, the present <i><Trlit>Debûrije</Trlit></i> at the foot of Mt. Tabor <Bib>(Rob : iii. 210 Bd : 249)</Bib> <R>Jos.19:12</R> ( ǁהַדָּֽבְרַתǁ ) 21:28 <R>1Ch.6:57</R>. †(incl. all refs) %%
+~
+Summ@Word=d.ai.aj=<H1687=דְּבִיר=oracle=H:N-M>= ǁדְּבִיר_Iǁ      «n.m.» “hindmost chamber”, “innermost room of the temple of Solomon” %%
+£Full@Word=	@Strong= H1687=  	@OS= ǁדְּבִיר_Iǁ  <דְּבִיר_I>   	@Full=  ǁדְּבִיר_Iǁ  <דְּבִיר_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1687=]ǁדְּבִיר_Iǁ   <G>noun masculine</G> ((compare Arabic <Arab>دُبُرٌ</Arab> (<i><Trlit>duburun</Trlit></i>) <M>back</M>, <Arab>دَبْرٌ</Arab> (<i><Trlit>dabrun</Trlit></i>) <M>part behind</M>)) <M>hindmost chamber, innermost room of the temple of Solomon</M> = ǁקדשׁ הקדשׁיםǁ <M>holy of holies, most holy place</M>, the place of the ark and the cherubic images, the throne-room of Yahweh <R>1Ki.6:5, 16, 19, 20, 21, 22, 23, 31; 7:49 ( = 2Ch.4:20) 8:6, 8 ( = 2Ch.5:7, 9) 2Ch.3:16; Psa.28:2</R>. Probably read ǁדְּבִירǁ <R>2Ki.10:25</R> also, for MT ǁעִירǁ  ; so Klo after LXX L. (It is translated <M>oracle</M> in AV RV after Aq Sym <Gk>χρηματιστήριον</Gk>, Vulgate <M>oraculum</M>, on the incorrect theory that it was derived from ǁדִּבֶּרǁ <M>speak</M>.) †(incl. all refs)%%
+~
+Summ@Word=d.ai.ak=H1688a%%
+	1)= ǁדְּבִיר_IIǁ      «n. pr. m.» king of Eglon%%
+	2) «n. pr. loc.»%%
+	a) N. border of Judah%%
+	b) town of the Gadites%%
+	c) a royal city of Canaanites%%
+	  %%
+£Full@Word=	@Strong= H1688a= 	1)= 	@OS= ǁדְּבִיר_IIǁ  <דְּבִיר_II>   	@Full=  ǁדְּבִיר_IIǁ  <דְּבִיר_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1688a=]ǁדְּבִיר_IIǁ   <b>  %%
+¬¬1.	 <G>proper name masculine</G></b> king of Eglon <R>Jos.10:3</R>.<b>  %%
+¬¬2.	 <G>proper name of a place</G> a.</b> ǁדְּבִ֫רָהǁ with ǁהָ<G>of a place</G>, N. border Judah <R>Jos.15:7</R> (<M>westward</M> Hup <R>Psa.28:2</R>).  %%
+¬¬¬b.	 ǁלִדְבִרָǁ town of the Gadites <R>Jos.13:26</R>, perhaps <i><Trlit>Lôdebâr</Trlit></i> <R>2Sa.9:4</R> <LAbr> see </LAbr> ǁלֹא דְבָרǁ  Di MV.  %%
+¬¬¬c.	 ǁדְּבִירǁ <R>Jdg.1:11; 1Ch.6:43</R>, ǁדְּבִרָהǁ <R>Jos.10:38, 39</R>, elsewhere ǁדְּבִרǁ <R>Jos.15:15 +</R> , a royal city of Canaanites anciently called ǁקִרְיַת סֵפֶרǁ <R>Jos.15:15; Jdg.1:11</R>, ǁקִרְיַת סַנָּהǁ <R>Jos.15:49</R>; on the mountains of Judah, in region of Hebron <R>Jos.11:21; 15:49</R>, assigned to the Aaronite priests <R>Jos.21:15</R> as a city of refuge <R>1Ch.6:43</R>; modern <i><Trlit>Dhoherîye</Trlit></i>, 5 hours SW. from Hebron, according to <Bib>Kn, so Survey : iii. 402 ; other conject. in Di</Bib> <R>Jos.10:39</R> <Bib>Ri : 265</Bib>. †(incl. all refs) %%
+~
+Summ@Word=d.ai.al=<H1699b=דִּבֵּר=statement=H:N-M>= ǁדִּבֵּרǁ      «n.[m.]» “speaking”  %%
+£Full@Word=	@Strong= H1699b= 	@OS= ǁדִּבֵּרǁ  <דִּבֵּר>   	@Full=  ǁדִּבֵּרǁ  <דִּבֵּר> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1699b=]ǁדִּבֵּרǁ  <G>noun masculine</G> <M1>speaking</M1> (so <Bib>Ew : 156)</Bib> <R>Jer.5:13</R> ǁוְהַדִּבֵּר אֵין בָּהֶםǁ ;  %%
+	 according to Hi Gf Kings (less probably) verb with <G>article</G> for relat. (<LAbr> see </LAbr> ǁדָּבַרǁ <G>Piel</G>): but read rather ǁהַדָּבָרǁ , <M>and the word is not in them</M>. †(incl. all refs)%%
+~
+Summ@Word=d.ai.am=<H1703=דַּבֶּ֫רֶת=word=H:N-F>=[ ǁדַּבֶּ֫רֶתǁ     ] «n.f.» “word”—“he receiveth of thy words”  (poem). %%
+£Full@Word=	@Strong= H1703=	@OS= ǁדַּבֶּ֫רֶתǁ  <דַּבֶּרֶת>   	@Full=  ǁדַּבֶּ֫רֶתǁ  <דַּבֶּרֶת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1703=]ǁדַּבֶּ֫רֶתǁ  <G>noun feminine</G><M1> word</M1>— ǁיִשָּׂא מִדַּבְּרֹתֶיךָǁ <M>he receiveth of thy words</M> <R>Deu.33:3</R> (poem). †(incl. all refs) %%
+~
+Summ@Word=d.ai.an=<H1704=דִּבְרִי=Dibri=N:N-PR-M>= ǁדִּבְרִיǁ      «n.pr.m.» a Danite . %%
+£Full@Word=	@Strong= H1704=  	@OS= ǁדִּבְרִיǁ  <דִּבְרִי>   	@Full=  ǁדִּבְרִיǁ  <דִּבְרִי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1704=]ǁדִּבְרִיǁ  <G>proper name masculine</G> a Danite <R>Lev.24:11</R>. †(incl. all refs) %%
+~
+Summ@Word=d.ai.ao=<H4057a=מִדְבָּר=mouth=H:N-M>=[ ǁמִדְבָּר_Iǁ     ] «n.m.» “mouth”, as organ of speech,  %%
+£Full@Word=	@Strong= H4057a=	@OS= ǁמִדְבָּר_Iǁ  <מִדְבָּר_I>   	@Full=  ǁמִדְבָּר_Iǁ  <מִדְבָּר_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4057a=]ǁמִדְבָּר_Iǁ   <G>noun masculine</G><M1> mouth</M1>, as organ of speech,— ǁמִדְבָּרֵךְ נָאוֶהǁ <M>thy mouth is lovely</M> <R>Son.4:3 </R>|| ǁשִׂפְתוֹתַיִךְǁ , LXX <Gk>λαλιά</Gk>, Jer <LAbr>eloquium</LAbr>. †(incl. all refs) %%
+~
+Summ@Word=d.ai.ap=<H4057b=מִדְבָּר=wilderness=H:N-M>= ǁמִדְבָר_IIǁ      «n.m.» “wilderness”%%
+	1) tracts of land, used for the pasturage of flocks and herds%%
+	2) “uninhabited land”%%
+	3) “large tracts” of such land bearing various names, in certain districts of which there might be towns and cities%%
+	4) fig.%%
+$======== %%
+%Full@Word=	@Strong= H4057b= 	@OS= ǁמִדְבָר_IIǁ  <מִדְבָר_II>       	@Full=  ǁמִדְבָּר_IIǁ <מִדְבָּר_II>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4057b=]ǁמִדְבָּר_IIǁ (_) <G>noun masculine</G><M1> wilderness</M1>—<R>Deu.32:10 +</R> ;  %%
+	 with ǁהǁ <G>of a place</G> ǁמִדְבָּ֫רָהǁ <R>Jos.18:12 + 15 times</R>;  %%
+	 <G>construct</G> <R>Exo.15:22 +</R> ; ǁמִדְבַּ֫רָהǁ <R>1Ki.19:15</R>; suffix ǁמִדְבָּרָהּǁ <R>Isa.51:3</R>;—  %%
+¬¬1.	 tracts of land, used for the pasturage of flocks and herds, ǁדָּֽשְׁאוּ נְאוֹת מִדְבָּרǁ <M>the pastures of the wilderness put forth green grass</M> <R>Joe.2:22</R>;  %%
+	 ǁיִרְעֲפוּ נ׳ מ׳ǁ <M>the pastures of the wilderness drop</M> (fertility) <R>Psa.65:13</R>;  %%
+	 ǁיָֽבְשׁוּ נ׳ מ׳ǁ <M>are dried up</M> <R>Jer.23:10, compare Jer.9:9; Joe.1:19, 20</R>.  %%
+¬¬2.	 <M>uninhabited land</M>, ǁמִדְבָּר לֹא־אָדָם בּוֹǁ <M>wilderness in which is no man</M> <R>Job.38:26</R>; the abode of pelicans <R>Psa.102:7</R>; wild asses <R>Job.24:5; Jer.2:24</R>; jackals <R>Mal.1:3</R>; ostriches Lam 4:3;  %%
+	 ǁמִי־יִתְּנֵנִי בַמִּדְבָּר מְלוֹן אֹרְחִים וְאֶֽעֶזְבָה אֶת־עַמִּיǁ <M>O that I had in the wilderness a lodging place of wayfarers, that I might leave my people</M> <R>Jer.9:1</R>;  %%
+	 ǁטוֹב שֶׁבֶת בְּאֶרֶץ מִדְבָּרǁ <M>better to dwell in a desert land</M>, than with a contentious woman <R>Pro.21:19</R>;  %%
+	 ǁבְּאֶרֶץ מִדְבָּר וּבְתֹהוּ יְלֵל יְשִׁמֹןǁ <M>in a desert land, and in a waste howling wilderness</M> <R>Deu.32:10</R>.  %%
+¬¬3.	 <M>large tracts</M> of such land bearing various names, in certain districts of which there might be towns and cities: ǁיִשְׂאוּ מִדְבָּר וְעָרָיו חֲצֵרִים תֵּשֵׁב קֵדָרǁ <M>let the wilderness and its cities lift up</M> (their voice), <M>the villages that Kedar doth inhabit</M> <R>Isa.42:11</R>. There were six cities in the wilderness of Judah <R>Jos.15:61, 62</R>; ǁהַמִּדְבָּרǁ usually = wilderness of the wanderings <R>Gen.14:6; Num.14:16, 29, 32, 33 +</R> , or the great Arabian desert <R>Jdg.11:22 +</R> ; but may also refer to any other <R>Son.3:6; 8:5</R>. Special tracts— %%
+¬¬¬¬¬(a)	 of the wilderness of the wanderings were ǁמ׳ שׁוּרǁ <R>Exo.15:22</R>, ǁסיןǁ <R>Exo.16:1 +</R> , ǁסיניǁ <R>Exo.19:1 +</R> , ǁפארןǁ <R>Num.13:26 +</R> , ǁצןǁ <R>Num.20:1 +</R> , ǁקדשׁǁ <R>Psa.29:8</R>, ǁאתםǁ <R>Num.33:8</R>;  %%
+¬¬¬¬¬(b)	 in W. Palmyrene ǁמ׳ יהודהǁ <R>Jdg.1:16; Psa.63:1 compare Jos.15:61</R>, ǁמָעוֹןǁ <R>1Sa.23:24, 25</R>, ǁזיףǁ <R>1Sa.23:15; 26:2</R>, ǁבאר שׁבעǁ <R>Gen.21:14</R>, ǁעין גדיǁ <R>1Sa.24:2</R>, ǁתקועǁ <R>2Ch.20:20</R>, ǁירואלǁ <R>2Ch.20:16</R>, ǁגבעוןǁ <R>2Sa.2:24</R>;  %%
+¬¬¬¬¬(c)	 in East. Palestine ǁמואבǁ <R>Deu.2:8</R>, ǁאדוםǁ <R>2Ki.3:8</R>, ǁקדמותǁ <R>Deu.2:26</R>.  %%
+¬¬4.	 <G>figurative</G> ǁוְשַׂמְתִּיהָ כַמִּדְבָּר וְשַׁתִּהָ כְּאֶרֶץ צִיָּהǁ <M>and (lest I) make her as a wilderness and set her like a dry land</M> <R>Hos.2:5</R>;  %%
+	 ǁהֲמִדְבָּר הָיִיתִי לְיִשְׂרָאֵלǁ <M>have I been a wilderness to Israel</M>? <R>Jer.2:31</R>.  %%
+$=================== %%
+~
+Summ@Root=		 d.aj.aa= ǁדבשׁǁ  (√ of foll.; cf. Ar.  IX. “become black” or “brown”, of a colour between black and red; vid. deriv.; so Fl v. infr.; yet vb. in this mng. perh. denom. fr.  i.e. having the colour of “dibs”). %%
+£Full@Word=	@Strong=  	@OS= ǁדבשׁǁ  <דבשׁ>   	@Full=  ǁדבשׁǁ <דבשׁ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁדבשׁǁ ((√ of following; compare Arabic <Arab>ادبسّ</Arab> (<i><Trlit>˒dbss</Trlit></i>) <num>IX.</num> <M>become black</M> or <M>brown</M>, of a colour between black and red; <LAbr> see </LAbr> derivation; so Fl see: below; yet verb in this meaning perhaps denominative from <Arab>دِبْسُ</Arab> (<i><Trlit>dibsu</Trlit></i>) i.e. having the colour of <M>dibs</M>)). %%
+~
+Summ@Word=d.aj.ab=<H1706=דְּבַשׁ=honey=H:N-M>= ǁדְּבַשǁ      «n.m.» “honey” %%
+%Full@Word=	@Strong= H1706=  	@OS= ǁדְּבַשǁ  <דְּבַש>       	@Full=  ǁדְּבַשׁǁ <דְּבַשׁ>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1706=]ǁדְּבַשׁǁ (_) <G>noun masculine</G> <R>1Sa.14:29</R> <M1>honey </M1>((named from colour according to <Bib>Fl NHWB : i. 439</Bib>; Arabic <Arab>دِبْسٌ</Arab> (<Arab>دُبْسٌ</Arab>, <Arab>دِبِسٌ</Arab>) (<i><Trlit>dibsun (dubsun, dibisun)</Trlit></i>) <M>date-honey;</M> Late Hebrew ǁדְּבַשׁǁ , Aramaic <Aram>דּובשא</Aram>, <Syriac>ܕܒܰܫ</Syriac>, <Syriac>ܕܶܒܫܳܐ</Syriac> (<i><Trlit>dbaš, debšo</Trlit></i>), <M>honey</M> both of fruits and of bees; compare also Assyrian <i><Trlit>dišpu</Trlit></i> COT <Bib>Zim : 84 Dl : 70)</Bib>)—<G>absolute</G> ǁד׳ǁ <R>Gen.43:11 + 33 times</R>; ǁדְּבָ֑שׁǁ <R>Exo.3:8 + 18 times</R>; suffix ǁדִּבְשִׁיǁ <R>Son.5:1;</R>—<M>honey</M>, product of bees, used as food <R>Jdg.14:8, 9, 18</R> (in lion’s carcass); found in (clefts of) rock <R>Deu.32:13</R> ( ǁד׳ מִסֶּלַעǁ , in song, JE), <R>Psa.81:17</R> ( ǁמִצּוּר ד׳ǁ ); in forest, on ground <R>1Sa.14:25</R> ( ǁעל־פני השׂדהǁ ) v 26 ( ǁהֵלֶךְ ד׳ǁ ; but read rather ǁהָלַךְ דְּבֹרוֹǁ <M>its bees had departed</M>, We Dr after LXX ) v 29, 43; transported in jar or bottle ǁבַּקְבֻּק ד׳ǁ <R>1Ki.14:3</R>; contrib. to priests and Levites <R>2Ch.31:5</R>; || ǁחֶמְאָהǁ  <R>2Sa.17:29; Isa.7:15, 22</R> (in last two the being limited to such food is apparently token of destitution); kept in store <R>Jer.41:8</R>; a choice gift <R>Gen.43:11 (J) </R>; article of trade <R>Eze.27:17</R> (in these two perhaps = <M>grape syrup</M>, modern <i><Trlit>dibs</Trlit></i>, compare Di <R>Gen.43:11</R> see: <Bib>Rob : ii. 81)</Bib>; forbidden as burnt offering <R>Lev.2:11</R> (|| ǁשְׂאֹרǁ  );  %%
+	 <M>honey comb</M> = ǁיַעְרַת הַדּ׳ǁ <R>1Sa.14:27</R> (compare ǁיַעְרִיǁ <R>Son.5:1</R>); also ǁצוּף ד׳ǁ <R>Pro.16:24</R> (compare ǁנֹפֶת צופיםǁ <R>Psa.19:11</R>); most often in phrase describing abundance in land of Canaan ǁאֶרֶץ זָבַת חָלָב וּד׳ǁ <R>Exo.3:8, 17; 13:5; 33:3</R> (all JE) <R>Lev.20:24 (H) Num.13:27; 14:8; 16:14</R> (all JE) <R>Deu.6:3; 11:9; 26:9, 15; 27:3; 31:20</R> (all D) <R>Jos.5:6 (D) Jer.11:5; 32:22; Eze.20:6, 15; compare Deu.8:8; 2Ki.18:32</R> (of land of captivity), of Egypt <R>Num.16:13 (JE) </R>; see: also <R>Eze.16:13, 19; Job.20:17</R> ǁנַחֲלֵי ד׳ וְחֶמְאָהǁ ;  %%
+	 <M>honey</M>, used to illustrate moral teachings <R>Pro.24:13</R> (|| ǁנֹפֶתǁ  ), 25:16, 27 (danger of surfeit);  %%
+	 <G>simile</G> of sweetness of taste <R>Eze.3:3</R> (the roll), compare ǁכְּצַפִּיחִת בִּד׳ǁ <R>Exo.16:31</R> (P; description of manna); of sweetness of the law <R>Psa.19:11</R> (|| ǁנֹפֶת צוּפִיםǁ ) compare 119:103; (of pleasant words <R>Pro.16:24</R> compare above); sweetness of lips ǁד׳ וְחָלָבǁ <R>Son.4:11</R>;  %%
+	 <G>figurative</G> of love ǁדִּבְשִׁיǁ Son.5:1 (|| ǁיַעְרִיǁ , ǁיֵינִיǁ , ǁחֲלָבִיǁ ). †(incl. all refs)%%
+~
+Summ@Word=d.aj.ac=<H1707-דַּבֶּ֫שֶׁת=hump=H:N-F>=H1708%%
+	1)=[ ǁדַּבֶ֫שֶׁתǁ     ] «n. f.» “hump” (of camel)%%
+	2) «n. pr. loc.» on border of Zebulun %%
+%Full@Word=	@Strong= : H1707, H1708= 	@OS= ǁדַּבֶ֫שֶׁתǁ  <דַּבֶשֶׁת>       	@Full=  ǁדַּבֶּ֫שֶׁתǁ <דַּבֶּשֶׁת>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1707=]ǁדַּבֶּ֫שֶׁתǁ <b>  %%
+¬¬1.	 <G>noun feminine</G> hump</b> (of camel) ((etymology?)) <G>construct</G> <R>Isa.30:6</R> ǁעל־דַּבֶּשֶׁת גְּמַלִּיםǁ .<b>  %%
+¬¬2. [H1708=]	 <G>proper name of a place</G></b> on border of Zebulun <R>Jos.19:11</R> ǁדַּבָּ֑שֶׁתǁ . †(incl. all refs) %%
+~
+Summ@Word=d.aj.ad=<H3031=יִדְבָּשׁ=Idbash=N:N-PR-M>= ǁיִדְבָּשׁǁ      «n.pr.m.» a son of Etam ? %%
+$======== %%
+£Full@Word=	@Strong= H3031=  	@OS= ǁיִדְבָּשׁǁ  <יִדְבָּשׁ>   	@Full=  ǁיִדְבָּשׁǁ  <יִדְבָּשׁ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H3031=]ǁיִדְבָּשׁǁ  <G>proper name masculine</G> a son of Etam? <R>1Ch.4:3</R>; MT has ǁוְאֵלֶּה אֲבִי עֵיטָם יִזְרְעֶאל … וְיִדְבָּ֑שׁǁ LXX <Gk>οὗτοι υἱοὶ Αἰτάν</Gk>, compare Vulgate; = ǁוְאֵלֶּה בְנֵי ע׳ǁ compare Be Öt (more likely: ǁאלה בני אביע׳ǁ , as some MSS.) On real significance of names compare ǁעֵיטָםǁ  . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.ak.aa=<H1711=דָּגָה=to multiply=H:V>=[ ǁדָּגָהǁ ] «vb.» “multiply”, “increase” (intr.);  (E). %%
+£Full@Word=	@Strong= H1711=	@OS= ǁדָּגָהǁ  <דָּגָה>   	@Full=  ǁדָּגָהǁ  <דָּגָה> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1711=]ǁדָּגָהǁ  <G>verb</G><M1> multiply, increase</M1> (<G>intransitive</G>);— %%
+¬Qal 	 <G> Imperfect 3rd masculine plural</G> ǁוְיִדְגּוּ לָרֹב בקרב הארץǁ <R>Gen.48:16 (E) </R>. †(incl. all refs) %%
+~
+Summ@Word=d.ak.ab=<H1709=דָּג=fish=H:N-M>= ǁדָּגǁ      «n.m.» “fish” %%
+£Full@Word=	@Strong= H1709=  	@OS= ǁדָּגǁ  <דָּג>   	@Full=  ǁדָּגǁ  <דָּג> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1709=]ǁדָּגǁ  <G>noun masculine</G> <R>Jon.2:1</R> <M1>fish </M1>((Late Hebrew <LAbr>id.</LAbr>))— ǁדָּגǁ  <R>Jon.2:1 , 11 + Neh.13:16</R> Qere (Ketiv ǁדָּאגǁ ); ǁדָּגִיםǁ <R>1Ki.5:13 + 6 times</R>; ǁדְּגֵיǁ <R>Gen.9:2 + 7 times</R>; —<M>fish of sea</M> <R>Jon.2:1 , 11</R> (in v 1 ǁד׳ גָּדוֹלǁ ); <R>Neh.13:16</R> ( ǁדָּאגǁ Ketiv ǁדָּגǁ  article of Tyrian trade; only here <G>collective</G>, read perhaps ǁדָּגָהǁ  ; or regard as late usage, compare converse ǁדָּגָהǁ  of individual <R>Jon.2:2</R>);  %%
+	—elsewhere always <G>plural</G>: as <G>subject</G> of Solomon’s utterance <R>1Ki.5:13</R>; fish-spear ǁצִלְצַל דגיםǁ <R>Job.40:31</R>; most often ǁדְּגֵי הַיָּםǁ <R>Gen.9:2 (P) , Psa.8:9; Hos.4:3; Zep.1:3; Eze.38:20; Job.12:8</R> (in all opposite to to beasts &amp; birds, &amp; apparently used with them, + ǁרֶמֶשׂǁ  Ez. compare verb ǁרמשׂǁ Gen, for animal creation in general; also <R>Hab.1:14 compare below); Num.11:22 (JE) </R> of fish (with beasts) as food<R> (compare Gen.9:2</R>f.) in simile of men ensnared, like fish taken in net ( ǁמְצוֹדָהǁ ) <R>Ecc.9:12 compare Hab.1:14</R> ( ǁדְּגֵי הַיָּםǁ ); 4 times ǁשַׁעַר הַדָּגִיםǁ <M>fish-gate</M> <R>2Ch.33:14; Zep.1:10; Neh.3:3; 12:39</R> (on situation compare ǁשַׁעַרǁ  ). †(incl. all refs)%%
+~
+Summ@Word=d.ak.ac=<H1710=דָּגָה=fish=H:N-F>= ǁדָּגָהǁ      «n.f.» “fish” %%
+£Full@Word=	@Strong= H1710=  	@OS= ǁדָּגָהǁ  <דָּגָה>   	@Full=  ǁדָּגָהǁ  <דָּגָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1710=]ǁדָּגָהǁ  <G>noun feminine</G><M1> fish </M1>((Late Hebrew <LAbr>id.</LAbr>))— ǁדָּגָהǁ  <R>Num.11:5 + 5 times</R>;  %%
+	 <G>construct</G> ǁדְּגַתǁ <R>Gen.1:26 + 4 times +Eze.29:4</R>b <Bib>(del. B Co)</Bib>; suffix ǁדְּגָתוֹǁ <R>Eze.47:10</R> LXX Vulgate Co; (MT ǁדגתםǁ ), ǁדְּגָתָםǁ <R>Isa.50:2; Psa.105:29 + Eze.47:10</R> MT compare above—<M>fish</M>, almost always <G>collective</G>; fish of sea ǁדְּגַת הַיָּםǁ <R>Gen.1:26, 28 (P) Eze.47:10</R> (in <G>simile</G>); in Nile ( ǁיְאֹרǁ  ) <R>Exo.7:18, 21 (E) compare Psa.105:29</R>, ǁדְּגַת יְאֹרֶיךָǁ <R>Eze.29:4</R> (compare above) v 5; in sea and rivers <R>Isa.50:2; Eze.47:9, 10</R>; food in Egypt <R>Num.11:5 (JE) </R>; image of fish forbidden in worship, as of beasts and birds <R>Deu.4:18</R> (on sacredness of fish, and use in sacrifice compare <Bib>Selden : Diis Syris, ii. 3; RS : i. 274)</Bib>; of single fish only <R>Jon.2:2</R> (2:1 , 11 ǁדָּגǁ  ) by late usage;  %%
+	 compare conversely ǁדָּאגǁ = ǁדָּגָהǁ  <G>collective</G><R>Neh.13:16</R>. †(incl. all refs)%%
+~
+Summ@Word=d.ak.ad=<H1770=דִּיג=to fish=H:V>=[ ǁדוגǁ     ,  ǁדִּיגǁ ] «vb. denom.» “fish for”, “catch”  %%
+£Full@Word=	@Strong= H1770=	@OS= ǁדוגǁ  <דוג>   	@Full=  ǁדוגǁ  <דוג> ; ǁדִּיגǁ <דִּיג> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1770=]ǁדוגǁ  , ǁדִּיגǁ <G>verb</G><b> <G>denominative </G> fish for, catch</b>— %%
+¬Qal 	 <G> Perfect 3rd masculine plural</G> suffix ǁוְדִיגוּםǁ <G>consecutive</G> <R>Jer.16:16</R> (but a. <G>Qal </G> dubious <Bib>Ges : 73. 2 ; Sta : 160 b. 2</Bib> regards as <G>Hiphil</G> (abbreviation), <Bib>Nö : . 1883, 540</Bib> conjectures <G>Piel</G>) †(incl. all refs)%%
+~
+Summ@Word=d.ak.ae=<H1771-דַּיָּג=fisher=H:N-M>=<H1728-דַּוָּג=fisher=H:N-M>=ǁדַּוָּגǁ , [ ǁדַּיָּגǁ     ] «n.m.»  “fisher”, “fisherman” %%
+Full@Word=	@Strong= : H1771, H1728=	@OS= ǁדַּיָּגǁ  <דַּיָּג>  ǁ<דיג>ǁ     	@Full=  ǁדַּוָּגǁ <דַּוָּג>  ǁ<דוג>ǁ ; ǁדַּיָּגǁ  <דַּיָּג> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1728=]ǁדַּוָּגǁ , [H1771=]ǁדַּיָּגǁ  <G>noun masculine</G> <R>Eze.47:10</R> <M1>fisher, fisherman</M1>, only <G>plural</G> ǁדַּיָּגִיםǁ <R>Isa.19:8</R>, ǁדַּיָּגִיםǁ Qere <R>Jer.16:16</R> (Ketiv ǁדוגיםǁ ). ǁדַּוָּגִיםǁ <R>Eze.47:10</R> &amp; Ketiv <R>Jer.16:16</R>. †(incl. all refs) %%
+~
+Summ@Word=d.ak.af=<H1729=דּוּגָה=fishhook=H:N-F>= ǁדּוּגָהǁ      «n.f.» “fishing”, “fishery” %%
+£Full@Word=	@Strong= H1729=  	@OS= ǁדּוּגָהǁ  <דּוּגָה>   	@Full=  ǁדּוּגָהǁ  <דּוּגָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1729=]ǁדּוּגָהǁ  <G>noun feminine</G><M1> fishing, fishery</M1>, only in ǁוְנִשָּׂא בְּסִירוֹת דּוּגָהǁ <R>Amo.4:2</R> (|| ǁבְּצִנּוֹתǁ ) of GOD , metaphorical for dragging Israel captive (compare for practice referred to, in case of fish, <R>Eze.29:4 &amp; Job.40:26</R> scornful summons to do it with crocodile, if possible! see: <Bib>Herod. : ii. 70</Bib> on mode of capturing crocodiles). †(incl. all refs) %%
+~
+Summ@Word=d.ak.ag=<H1712=דָּגוֹן=Dagon=N:N-PR-T>= ǁדָּגוֹןǁ      «n.pr.m.» god & idol of Philistines%%
+$======== %%
+£Full@Word=	@Strong= H1712=  	@OS= ǁדָּגוֹןǁ  <דָּגוֹן>   	@Full=  ǁדָּגוֹןǁ  <דָּגוֹן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1712=]ǁדָּגוֹןǁ  <G>proper name masculine</G> <R>1Sa.5:4</R> god &amp; idol of Philistines ((compare Assyrian <i><Trlit>Dagan, Dakan</Trlit></i>(<i><Trlit>nu</Trlit></i>), name perhaps non-Shemitic COT <R>Jdg.16:23</R> <Bib>Dl : 139 Sayce : 188 f. but see: Jen</Bib> below))—god of Ashdod, except <R>Jdg.16:23 (Gaza) &amp; 1Ch.10:10</R> (but compare below);  %%
+	— ǁדגון אֱלֹהֵיהֶםǁ <R>Jdg.16:23</R> compare ǁדגון אֱלֹהֵינוּǁ <R>1Sa.5:7</R>, ǁבֵּית ד׳ǁ <R>1Sa.5:2, 5; 1Ch.10:10</R> (here hardly <G>originally</G> compare || <R>1Sa.31:10</R> &amp; We Dr); ǁכֹּהֲנֵי ד׳ǁ <R>1Sa.5:5</R>, ǁמִפְתַּן ד׳ǁ v 5; as name of image ǁד׳ǁ ( ǁאֵצֶלǁ ) v 2, 3, 4, ǁדגון נֹפֵלǁ v 3, 4, ǁרַק ד׳ נִשְׁאַר עָלָיוǁ v 4 (but sense difficult; We proposes ǁדָּגוֹǁ <M>only his fish</M>, i.e. fishy part, <M>was left upon him</M>, see: also Dr;—but was Dagon a fish-god? <i>Cf.</i> works cited above &amp; <Bib>Scholz : Götzendienst 238 ff. , Baud in PRE : 2 iii. 460 ff. , especially Jen : Kosmol. 449 ff.)</Bib>. see: ǁבֵּית דָּגוֹןǁ †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.al.aa=<H1713a=דָּגַל=to look=H:V>=[ ǁדָּגַל_Iǁ ] «vb.» “look”, “behold”  %%
+£Full@Word=	@Strong= H1713a=	@OS= ǁדָּגַל_Iǁ  <דָּגַל_I>   	@Full=  ǁדָּגַל_Iǁ <דָּגַל_I> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1713a=]ǁדָּגַל_Iǁ  <G>verb</G><M1> look, behold </M1>((Assyrian <i><Trlit>dagâlu</Trlit></i>, <Bib>Lotz : 131 ; Thes RobGes MV SS De</Bib> make ǁדָּגוּלǁ a denominative from ǁדֶּגֶלǁ  = <M>lifted up like a banner</M>, or <M>furnished with a banner</M>, i.e. <M>exalted, distinguished</M>, AV RV <M>chiefest</M>));  %%
+	—<i>Pt.</i> <G>passive</G> ǁדָּגוּל מֵרְבָבָהǁ <R>Son.5:10 </R><M>looked at, conspicuous</M>, according to <Bib>Dl : 40</Bib>. †(incl. all refs)%%
+~
+Summ@Word=d.al.ab=<H1714=דֶּ֫גֶל=standard=H:N-M>=[ ǁדֶּ֫גֶלǁ     ] «n.m.» “standard”, “banner” %%
+£Full@Word=	@Strong= H1714=	@OS= ǁדֶּ֫גֶלǁ  <דֶּגֶל>   	@Full=  ǁדֶּ֫גֶלǁ  <דֶּגֶל> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1714=]ǁדֶּ֫גֶלǁ  <G>noun masculine</G> <R>Num.10:14</R> <M1>standard, banner </M1>((Assyrian <i><Trlit>diglu</Trlit></i> <Bib>Dl : 40 58 ; compare also Di</Bib> <R>Num.2:2</R>));  %%
+	 <G>construct</G> ǁדֶּגֶלǁ  <R>Num.2:3 + 7 times</R>; suffix ǁדִּגְלוֹǁ <R>Num.1:52 + 2 times</R>;  %%
+	 <G>plural</G> suffix ǁדִּגְלֵיהֶםǁ <R>Num.2:17, 31, 34</R>; —<M>standard</M>,particularly of separate tribes of Israel ǁד׳ מחנה יהודהǁ etc. <R>Num.2:3, 10, 18, 25; 10:14 , 18, 22, 25</R>; compare also 1:52; 2:2 (|| ǁאֹתֹתǁ ) v 17, 31, 34 (all P);  %%
+	 <G>figurative</G> Son.2:4 ǁודגלו עלי אהבהǁ . †(incl. all refs)%%
+~
+Summ@Word=d.al.ac=<H1713b=דָּגַל=to set a banner=H:V>=[ ǁדָּגַל_IIǁ     ] «vb. denom.» “carry”, or “set up standard”, “banner”%%
+	@stem=Qal “set up standard” in battle%%
+	@stem=Niph. “bannered”, “supplied with standards”%%
+$======== %%
+£Full@Word=	@Strong= H1713b=	@OS= ǁדָּגַל_IIǁ  <דָּגַל_II>   	@Full=  ǁדָּגַל_IIǁ <דָּגַל_II> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1713b=]ǁדָּגַל_IIǁ  <G>verb denominative </G><M1> carry</M1>, or <M1>set up standard, banner</M1>— %%
+¬Qal 	 <G> Imperfect</G> <G>1st p. plural</G> ǁנִדְגֹּלǁ <R>Psa.20:6</R> (Gr Che ǁנָגִילǁ ; Bi ǁנְגַדֵּלǁ , after LXX Peshitta; Now ǁנִגְדַּלǁ ; possible ǁנַגְדִּלǁ ?) <M>set up standard</M> in battle, compare <Bib>Dl : 61</Bib>.  %%
+¬Niphal 	 <G> Participle feminine plural</G> ǁנִדְגָּלוֹתǁ <R>Son.6:4, 10 </R><M>bannered, supplied with standards</M>, <G>participle</G> as <G>substantive</G> , of <M>bannered hosts</M>, compare De. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.am.aa= ǁדגןǁ  (√ of foll. mng. dub.; NH  ǁדְּגֵּןǁ  Pa. “heap up” etc. seems to he denom.; Ol §215b. 4 der.  ǁדָּגָןǁ  fr.  ǁדָּגָהǁ , cf. MV; WeSkizzen III. 170 inclines to regard  ǁדָּגָןǁ  as der. fro n. pv. divin.  ǁדגןǁ  (cf.  ǁדָּגוֹןǁ ), as “cereal” fr. <em>Ceres</em>). %%
+£Full@Word=	@Strong=  	@OS= ǁדגןǁ  <דגן>   	@Full=  ǁדגןǁ <דגן> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁדגןǁ ((√ of following meaning doubtful;  %%
+	 Late Hebrew ǁדַּגֵּןǁ <G>Pael</G> <M>heap up</M> etc. seems to be denominative ; <Bib>Ol : 215 b. 4</Bib> der. ǁדָּגָןǁ  from ǁדָּגָהǁ  , compare MV; <Bib>We : iii. 170</Bib> inclines to regard ǁדָּגָןǁ  as der. from <G>proper noun</G> divin. ǁדגןǁ (compare ǁדָּגוֹןǁ  ), as <M>cereal</M> from <M>Ceres</M>)). %%
+~
+Summ@Word=d.am.ab=<H1715=דָּגָן=grain=H:N-M>= ǁדָּגָןǁ      «n.m.» “corn”, “grain” (of cereals)%%
+$======== %%
+£Full@Word=	@Strong= H1715=  	@OS= ǁדָּגָןǁ  <דָּגָן>   	@Full=  ǁדָּגָןǁ  <דָּגָן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1715=]ǁדָּגָןǁ  <G>noun masculine</G><M1> corn, grain</M1> (of cereals) ((Late Hebrew <LAbr>id.</LAbr>, Samaritan <Aram>דגנ#</Aram> (<i><Trlit>dg</Trlit>ן</i>) see: Thes; compare Phenician ǁארצת דגןǁ ))— ǁדָּגָןǁ  <R>Gen.27:28 + 29 times</R>;  %%
+	 <G>construct</G> ǁדְּגַןǁ <R>Psa.78:24</R>; suffix ǁדְּגָנִיǁ <R>Hos.2:11</R>, ǁדְּגָֽנְךָǁ <R>Deu.7:13; 12:17; 14:23; 18:4</R>, ǁדְּגָנֶ֑ךָǁ <R>Deu.11:14</R>, ǁדְּגָנֵךְǁ <R>Isa.62:8</R>, ǁדְּגָנָםǁ <R>Psa.4:8; 65:10</R>—<M>corn</M>, with ǁתִּירוֹשׁǁ  <M>must</M>, <LAbr>q.v.</LAbr>, <R>Gen.27:28, 37</R> (both J) <R>Psa.4:8; Isa.62:8; Hos.2:11; 7:14; 9:1; Zec.9:17; compare also Num.18:27</R> (P; here, for ǁתירושׁǁ , ǁמְלֵאָה מִן־הַיָּ֑קֶבǁ ), <R>Lam.2:12</R> (where ǁיַיִןǁ  ), <R>Hos.14:8</R> (where ǁגֶּפֶןǁ  &amp; ǁיֵין לְבָנוֹןǁ ); ǁארץ דגן ותירושׁǁ of land of Canaan <R>Deu.33:28</R>; of land of captiv. (words of the Rabshak) <R>2Ki.18:32 = Isa.36:17</R> (other products, also, named in both); usually with ǁתירושׁǁ &amp; ǁיצהרǁ <R>Num.18:12; Deu.7:13; 11:14; 12:17; 14:23; 18:4; 28:51; 2Ch.31:5</R> ( + ǁדבשׁǁ ) 32:28 <R>Neh.5:11; 10:40; 13:5, 12; Jer.31:12; Hos.2:10, 24; Joe.1:10; 2:19; Hag.1:11</R>; also <R>Joe.1:17 Me; (compare 2Ki.18:32; Isa.36:17</R> above); alone, rare and late <R>Neh.5:2, 3, 10; Psa.65:10; Eze.36:29</R>; ǁדְּגַן־שָׁמַיִםǁ <R>Psa.78:24</R>;—of the above the following refer to firstfruits offered to the priests <R>Num.18:12 (compare v 27) Deu.18:4; 2Ch.31:5</R>; to tithe <R>Deu.12:17; 14:23; Neh.13:5, 12</R>; to both generally <R>Neh.10:40</R>; to loaning on usury <R>Neh.5:10, 11</R>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.an.aa=<H1716=דָּגַר=to gather=H:V>=[ ǁדָּגַרǁ ] «vb.» “gather together as a brood” %%
+£Full@Word=	@Strong= H1716=	@OS= ǁדָּגַרǁ  <דָּגַר>   	@Full=  ǁדָּגַרǁ  <דָּגַר> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1716=]ǁדָּגַרǁ  <G>verb</G><M1> gather together as a brood </M1>((compare Aramaic <Aram>דְּגַר</Aram> <M>heap together;</M> so <Syriac>ܕܓܰܪ</Syriac> (<i><Trlit>dgar</Trlit></i>) Nasar.))— %%
+¬Qal 	 <G> Perfect 3rd masculine singular</G> ǁדָּגָרǁ <R>Jer.17:11</R>;  %%
+	 <G>3rd feminine singular</G> ǁדָּֽגְרָהǁ <R>Isa.34:15</R>—<M>gather together</M> into its shadow <R>Isa.34:15</R> (of ǁקִפֹּזǁ , <LAbr>q.v.</LAbr>), ǁדָּגָר וְלֹא יָלָ֑דǁ <R>Jer.17:11</R> (of partiridge; <G>simile</G> of one getting riches unjustly). †(incl. all refs)%%
+~
+Summ@Word=d.an.ab=<H1717=דַּד=breast=H:N-M>=[ ǁדַּדǁ     ] «n.m.» “breast”, better “teat”, “nipple” %%
+£Full@Word=	@Strong= H1717=	@OS= ǁדַּדǁ  <דַּד>   	@Full=  ǁדַּדǁ  <דַּד> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1717=]ǁדַּדǁ  <G>noun masculine</G> <R>Pro.5:19</R> <M1>breast</M1>, better <M1>teat, nipple </M1>((<Gk>τιτθοί</Gk> Aq <R>Pro.5:19 Symm Eze.23:3, 21</R>; Late Hebrew &amp; Aramaic <Aram>דַּד</Aram>; primit. caressing word; according to <Bib>Fl in NHWB : i. 439) )—Du</Bib> <G>construct</G> ǁדַּדֵּיǁ <R>Eze.23:3, 8</R> (both del. LXX Peshitta Co); suffix ǁדַּדַּיִךְǁ <R>Eze.23:21</R> (read ǁבתוליךǁ Peshitta Co); ǁדַּדֶּיהָǁ <R>Pro.5:19</R>;  %%
+	—of breasts of woman <R>Pro.5:19</R> (Hi Bi read ǁדֹּדֶיהָǁ <M>her love</M> compare 7:18); of Samaria &amp; Jerusalem under <G>figurative</G> of young women <R>Eze.23:3</R> ( ǁדַּדֵּי בְּתוּלֵיהֶןǁ ) compare v 8; ǁדַּדַּיִךְǁ v 21; but probably del. ǁד׳ǁ in Eze.compare above &amp; <Bib>Gei : 397</Bib>.— see: also ǁשַׁדǁ  sub ǁשׁדהǁ . †(incl. all refs) %%
+~
+Summ@Word=d.an.ac= ǁדֹּדǁ       ǁדֹּדָהǁ  v. d.as.aa= ǁדודǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁדֹּדǁ  <דֹּד>   	@Full=  ǁדֹּדǁ <דֹּד> ; ǁדֹּדָהǁ  <דֹּדָה> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁדֹּדǁ , ǁדֹּדָהǁ  see: sub ǁדודǁ .  %%
+$=================== %%
+~
+Summ@Root=		 d.ao.aa=<H1718=דָּדָה=to go slowly=H:V>=[ ǁדָּדָהǁ ] «vb.» [“move slowly”]%%
+	@stem=Pi. “lead slowly”%%
+	@stem=Hithp. “walk deliberately”, at ease, or as in procession %%
+£Full@Word=	@Strong= H1718=	@OS= ǁדָּדָהǁ  <דָּדָה>   	@Full=  ǁדָּדָהǁ  <דָּדָה> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1718=]ǁדָּדָהǁ  <G>verb</G> <M1>move slowly</M1> ((Late Hebrew <G>Piel</G> ǁדִּדָּהǁ <M>lead slowly</M>, <G>Hithpael</G> ǁהִדַּדָּהǁ ; Aramaic <Aram>דַּדִּי</Aram>, <Aram>אִידַּדִּי</Aram>; Arabic <Arab>دأدأ</Arab> (<i><Trlit>d˒d˒</Trlit></i>) is <M>run quickly</M> (of a camel): on form, compare <Bib>Kö : 587 ; SS</Bib> der. from ǁדאהǁ compare <Bib>Sta : 112 a, 150 a, 129 b, 581 d)</Bib>)— %%
+¬Piel 	 <G> Imperfect 1st singular</G> suffix ǁאֲדַדֵּםǁ (so read for MT ǁאֶדַּדֵּםǁ Dy Bi &amp; Che, compare his crit. note) <M>lead slowly</M> (in procession) <R>Psa.42:5</R>.  %%
+¬Hithpael 	 <G> Imperfect 1st singular</G> ǁאֶדַּדֶּהǁ <R>Isa.38:15</R>; also suffix ǁאֶדַּדֵּםǁ <R>Psa.42:5</R> MT but compare above; —<M>walk deliberately</M>, at ease <Bib>(De Che Di), or as in procession (Ew)</Bib>), <R>Isa.38:15</R> (compare Che Di VB). †(incl. all refs)%%
+~
+Summ@Word=d.ao.ab= ǁדדיǁ      v. d.as.ad= ǁדּוֹדוֹǁ  sub. d.as.aa= ǁדודǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁדדיǁ  <דדי>   	@Full=  ǁדדיǁ <דדי> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁדדיǁ Ketiv see ǁדּוֹדוֹǁ  sub ǁדודǁ .  %%
+~
+Summ@Word=d.ao.ac=<H1719a=דְּדָן=Dedan=N:N-PR-M + N:N-PR-L>= ǁדְּדָןǁ      «n.pr.loc.» & «gent.»%%
+	1) under fig. of son of  ǁרַעֲמָהǁ  and grandson of  ǁכּוּשׁǁ %%
+	2) as son of  ǁיָקְשָׁןǁ , father of  ǁאַשּׁוּרִםǁ  etc. %%
+£Full@Word=	@Strong= H1719a= 	@OS= ǁדְּדָןǁ  <דְּדָן>   	@Full=  ǁדְּדָןǁ  <דְּדָן> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1719a=]ǁדְּדָןǁ  <G>proper name of a place</G> &amp; <G> of a people</G>;  %%
+	— ǁד׳ǁ <R>Gen.10:7 + 8 times +Eze.27:20</R> (but see: below) with ǁהǁ <G>of a place</G> ǁדְּדָ֫נֶהǁ <R>Eze.25:13</R> compare <Bib>Ges : 90, 2 ad </Bib>;—  %%
+¬¬1.	 under <G>figurative</G> of son of ǁרַעֲמָהǁ and grandson of ǁכּוּשׁǁ ( see: these arts.) <R>Gen.10:7</R> (brother of ǁשְׁבָאǁ  ) = <R>1Ch.1:9; Eze.27:20</R>; compare ǁבְּנֵי ד׳ǁ v 15 (but read here perhaps ǁרדןǁ LXX <Gk>υἱοὶ Ῥοδίων</Gk>, compare <Bib>Sta : Pop. Javan. 11</Bib>, also Peshitta <Syriac>ܕܪܢ</Syriac> (<i><Trlit>drn</Trlit></i>), Co; see: sub ǁדֹּדָנִיםǁ (_)) compare also <R>Eze.38:13</R>, ǁשְׁבָא וּד׳ǁ ; also <R>Jer.25:23</R>; transfer to <b>2</b>. south-Arabian tribe on Persian Gulf, = Sabean ǁבנו דדןǁ according to <Bib>DHM : 1876, 122; Denkm. 28 (dubit. Mordt); but in NW . of Arabian peninsula, Glaser : ii. 391 ff.</Bib>;  %%
+	 perhaps <G>originally</G> further south compare Di <R>Gen.10:7</R>.  %%
+¬¬2.	 as son of ǁיָקְשָׁןǁ  , father of ǁאַשּׁוּרִםǁ  etc., <R>Gen.25:3</R> (here also brother of ǁשְׁבָאǁ  ) = <R>1Ch.1:32; Jer.49:8</R> ǁישְׁבֵי ד׳ǁ . This is apparently a northern branch of <b>1</b>, compare Di <R>Gen.25:3</R>.—On ǁדדןǁ in <Bib>MI : 31, 31 compare Sm &amp; So : p. 29 Nö : Jan. 8, 1887 ClGann : . Jan. 1887, 107</Bib>. †(incl. all refs) %%
+~
+Summ@Word=d.ao.ad= ǁדְּדָ֫נֶהǁ      v. d.ao.ac= ǁדְּדָןǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁדְּדָ֫נֶהǁ  <דְּדָנֶה>   	@Full=  ǁדְּדָ֫נֶהǁ <דְּדָנֶה> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁדְּדָ֫נֶהǁ see ǁדְּדָןǁ  .  %%
+~
+Summ@Word=d.ao.ae=<H1720=דְּדָנִי=Dedanite=N:N-PR-G>=[ ǁדְּדָנִיǁ     ] «adj.gent.» only pl. as subst. . %%
+£Full@Word=	@Strong= H1720=	@OS= ǁדְּדָנִיǁ  <דְּדָנִי>   	@Full=  ǁדְּדָנִיǁ  <דְּדָנִי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1720=]ǁדְּדָנִיǁ  <G>adjective of a people</G> only <G>plural</G> as <G>substantive</G> ǁאֹרְחוֹת דְּדָנִיםǁ <R>Isa.21:13</R>. †(incl. all refs) %%
+~
+Summ@Word=d.ao.af= ǁדֹּדָנִיםǁ       ǁרֹדָנִיםǁ  v. t.bb.ad= ǁרוֹדָנִיםǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁדֹּדָנִיםǁ  <דֹּדָנִים>   	@Full=  ǁדֹּדָנִיםǁ <דֹּדָנִים> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 ǁדֹּדָנִיםǁ <G>proper name of a people plural</G> <R>Gen.10:4</R>; but = ǁרוֹדָנִיםǁ  <R>1Ch.1:7</R>; read here ǁרדניםǁ , so LXX <Bib>Sam Di Sta : Pop. Javan. 11</Bib><R>; compare Eze.27:15</R> above sub ǁדְּדָןǁ  . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.ap.aa=<H1724=דָּהַם=to astonish=H:V>=[ ǁדָּהַםǁ ] «vb.» “astonish”, “astound”%%
+	@stem=Niph.  “like a man astounded”%%
+$======== %%
+£Full@Word=	@Strong= H1724=	@OS= ǁדָּהַםǁ  <דָּהַם>   	@Full=  ǁדָּהַםǁ  <דָּהַם> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1724=]ǁדָּהַםǁ  <G>verb</G><M1> astonish, astound </M1>((Arabic <Arab>دَهِمَ</Arab>, <Arab>دَهَمَ</Arab> (<i><Trlit>dahima, dahama</Trlit></i>)))— %%
+¬Niphal 	 <G> Participle</G> ǁכְּאִישׁ נִדְהָםǁ <R>Jer.14:9</R> <M>like a man astounded</M> (|| ǁכְּגִבּוֹר לֹא יוכל להושׁיעǁ ); LXX <Gk>ὑπνῶν</Gk> = ǁנִרְדָּםǁ . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.aq.aa=<H1725=דָּהַר=to rush=H:V>=[ ǁדָּהַרǁ ] «vb.» “rush”, “dash”, of horse%%
+	@stem=Qal . %%
+£Full@Word=	@Strong= H1725=	@OS= ǁדָּהַרǁ  <דָּהַר>   	@Full=  ǁדָּהַרǁ  <דָּהַר> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1725=]ǁדָּהַרǁ  <G>verb</G><M1> rush, dash</M1>, of horse ((onomat.? perhaps compare Arabic <Arab>دَهَرَ</Arab> (<i><Trlit>dahara</Trlit></i>) <M>befall, fall upon, overcome, conquer</M>))— %%
+¬Qal 	 <G> Participle</G> ǁסוּס דֹּהֵרǁ <R>Nah.3:2</R>. †(incl. all refs) %%
+~
+Summ@Word=d.aq.ab=<H1726=דַּהֲרָה=rushing=H:N-F>=[ ǁדַּהֲרָהǁ     ] «n.f.» “rushing”, “dashing”, of riders  %%
+£Full@Word=	@Strong= H1726=	@OS= ǁדַּהֲרָהǁ  <דַּהֲרָה>   	@Full=  ǁדַּהֲרָהǁ  <דַּהֲרָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1726=]ǁדַּהֲרָהǁ  <G>noun feminine</G><M1> rushing, dashing</M1>, of riders—<G>plural construct</G> ǁדַּהֲרוֹת דַּהֲרוֹת אַבִּירָיוǁ <R>Jdg.5:22</R>;  %%
+	 repetition for intensity, <M>furious dashing</M>. †(incl. all refs)%%
+~
+Summ@Word=d.aq.ac=<H8410=תִּדְהָר=elm=H:N-M>= ǁתִּדְהָרǁ      «n.[m.]» name of a tree, prob. “elm”%%
+$======== %%
+£Full@Word=	@Strong= H8410=  	@OS= ǁתִּדְהָרǁ  <תִּדְהָר>   	@Full=  ǁתִּדְהָרǁ  <תִּדְהָר> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H8410=]ǁתִּדְהָרǁ  <G>noun masculine</G> name of a tree, probably <M1>elm </M1>((Syriac <Syriac>ܕܰܕܳܪ</Syriac> (<i><Trlit>dador</Trlit></i>) (or <Syriac>ܕܶܕܳܪ</Syriac> (<i><Trlit>dedor</Trlit></i>) PS) <Bib>Lag : 130 Löw : 71</Bib>; Arabic <Arab>دَرْدَارٌ</Arab> (<i><Trlit>dardārun</Trlit></i>) <Bib>Lane : 864 Dozy : i. 432</Bib> (also <M>ash</M>, see: <Bib>Dozy : ib.)</Bib>; so Symm &amp; Vulgate <R>Isa.41:19</R>; compare Di, where also other views, e.g. <M>plane-tree</M> (Rabb. Che), or <M>pine;</M>—√ doubtful; Ges <R>Isa.41:19</R> Thes der. from ǁדהרǁ <M>endure</M> inferred from Arabic <Arab>دَهْرٌ</Arab> (<i><Trlit>dahrun</Trlit></i>) <M>time</M>, but this questionable; perhaps a loan-word)), ǁבְּרוֹשׁ תִּדְהָר וּתְאַשּׁוּר יַחְדָּוǁ <R>Isa.41:19 = 60:13</R>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.ar.aa=<H1727=דּוּב=to pine=H:V>=[ ǁדּוּבǁ ] «vb.» “pine away” %%
+£Full@Word=	@Strong= H1727=	@OS= ǁדּוּבǁ  <דּוּב>   	@Full=  ǁדּוּבǁ  <דּוּב> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1727=]ǁדּוּבǁ  <G>verb</G><M1> pine away </M1>((compare ǁדאבǁ , ǁדאבוןǁ ))— %%
+¬Hiphil 	 <G> Participle feminine plural</G> ǁמְדִיבֹת נפשׁǁ <R>Lev.26:16</R> (diseases) <M>causing to pine away the soul</M> (life), compare Di; in <R>1Sa.2:33</R> read probably <G>Infinitive</G> ǁלְהָדִיב את נפשׁךǁ (for MT ǁלַאֲדִיבǁ ) so Dr;  %%
+	 <G>transitive</G> <M>to cause thy</M> ( et al. <M>his</M>) <M>soul to pine away</M> (compare VB). †(incl. all refs)%%
+~
+Summ@Word=d.ar.ab= ǁדּוֹבǁ      v. d.af.aa= ǁדבבǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁדּוֹבǁ  <דּוֹב>   	@Full=  ǁדּוֹבǁ <דּוֹב> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁדּוֹבǁ <M>bear</M>, see: sub ǁדבבǁ .  %%
+~
+Summ@Word=d.ar.ac= ǁדוגǁ       ǁדַּוָּגǁ   ǁדּוּגָהǁ  v. d.ak.ae= ǁדגהǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁדוגǁ  <דוג>   	@Full=  ǁדוגǁ  <דוג> ; ǁדּוּגָהǁ  <דּוּגָה> ; ǁדַּוָּגǁ <דַּוָּג> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁדוגǁ  , ǁדַּוָּגǁ , ǁדּוּגָהǁ  see: sub ǁדגהǁ .  %%
+$=================== %%
+~
+Summ@Root=		 d.as.aa= ǁדודǁ  (√ assumed for foll., wh. however perh. primitive caressing word, Fl NH WB i. 439 “swing, rock, dandle, fondle, love”; > Thes Dietr Sem. Wortforsch. 277 MV, who connect with  ǁדּוּדǁ  (cf. infr.) cf. Syr.  “disturb”). %%
+£Full@Word=	@Strong=  	@OS= ǁדודǁ  <דוד>   	@Full=  ǁדודǁ <דוד> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁדודǁ ((√ assumed for following, wh. however perhaps primitive caressing word, <Bib>Fl NHWB : i. 439</Bib> <M>swing, rock, dandle, fondle, love;</M> less likely: Thes <Bib>Dietr : Sem. Wortforsch. 277 MV</Bib>, who connect with ǁדּוּדǁ  (compare below) compare Syriac <Syriac>ܕܰܘܶܕ</Syriac> (<i><Trlit>dawed</Trlit></i>) <M>disturb</M>)).  %%
+~
+Summ@Word=d.as.ab=<H1730=דּוֹד=beloved=H:N-M>= ǁדּוֹדǁ      «n.m.» “beloved”, “love” (pl.), “uncle” %%
+£Full@Word=	@Strong= H1730=  	@OS= ǁדּוֹדǁ  <דּוֹד>   	@Full=  ǁדּוֹדǁ  <דּוֹד> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1730=]ǁדּוֹדǁ  <G>noun masculine</G> <R>Son.1:2 </R><M1>beloved, love</M1> (<G>plural</G>), <M1>uncle </M1>((Late Hebrew <LAbr>id.</LAbr>, Syriac <Syriac>ܕܳܕ</Syriac>, <Syriac>ܕܳܕܳܐ</Syriac> (<i><Trlit>dod, dodo</Trlit></i>); Assyrian <i><Trlit>dâdu</Trlit></i> <Bib>Dl : 19)</Bib>)—<G>absolute</G> ǁדּוֹדǁ  <R>Son.5:9; </R><G>construct</G> ǁדּוֹדǁ  <R>1Sa.10:14 + 3 times</R>; ǁדֹּדǁ <R>Lev.10:4; Est.2:15</R>; suffix ǁדּוֹדִיǁ <R>Isa.5:1</R> (but compare below) + 26 times all Ct; ǁדֹּדִיǁ <R>Jer.32:8 + 2 times</R>; ǁדֹּדְךָǁ <R>Jer.32:7</R>; ǁדּוֹדֵךְǁ <R>Son.5:9 + 2 times</R>; ǁדּוֹדוֹǁ  <R>Amo.6:10; 1Sa.10:16</R>, ǁדֹּדוֹǁ <R>Lev.20:20 + 4 times</R>; ǁדּוֹדָהּǁ <R>Son.8:5; </R><G>plural</G> ǁדּוֹדִיםǁ <R>Son.5:1; </R> ǁדֹּדִיםǁ <R>Pro.7:18; Eze.16:8; 23:17</R>;  %%
+	 <G>plural</G> suffix ǁדֹּדַיǁ Son.7:13; ǁדֹּדֶיךָǁ <R>Son.1:2, 4</R>; ǁדֹּדַיִךְǁ <R>Son.4:10; </R> ǁדֹּדֵיהֶןǁ <R>Num.36:11</R>—  %%
+¬¬1.	 most often <M>loved one, beloved</M> (lover, betrothed) <R>Son.1:13, 14, 16; 2:3, 8, 9, 10, 16, 17; 4:16; 5:2, 4, 5, 6 , 8, 9 , 10, 16; 6:1 , 2, 3; 7:10, 11, 12, 14; 8:5, 14; </R><M>beloved one, friend</M>, ǁשִׁירַת דּוֹדִיǁ <R>Isa.5:1</R> (where Lo Che ǁשׁ׳ דודיםǁ <M>love-song</M>, see: <b>3</b> below)  %%
+¬¬2.	 specif. <M>uncle</M>, <R>Lev.10:4</R> (father’s brother, <LAbr>patruus;</LAbr> Syriac = also <LAbr>avunculus</LAbr>) <R>Num.36:11; 1Sa.14:50; 2Ki.24:17; Lev.20:20; 25:49; 1Sa.10:14, 15, 16; Est.2:7, 15; Jer.32:7, 8, 9, 12</R>; perhaps also <R>1Ch.27:32</R> Jonathan, David’s ǁדּוֹדǁ  , so AV RV; = kinsman <Bib>(?, so St RVm)</Bib> <R>Amo.6:10</R>.  %%
+¬¬3.	 pl. <G>abstract</G> <M>love</M> <R>Pro.7:18; Son.1:2, 4; 4:10 5:1 </R>(5:1 et al. <G>concrete</G> <M>beloved ones</M>, so AV RV, LXX <Gk>ἀδελφοί</Gk>); so ǁעֵת דדיםǁ <R>Eze.16:8</R>; ǁמִשְׁכַּב דדיםǁ <R>Eze.23:17</R>. †(incl. all refs) %%
+~
+Summ@Word=d.as.ac=<H1733=דֹּדָה=aunt=H:N-F>=[ ǁדֹּדָהǁ     ] «n.f.» “aunt” %%
+£Full@Word=	@Strong= H1733=	@OS= ǁדֹּדָהǁ  <דֹּדָה>   	@Full=  ǁדֹּדָהǁ  <דֹּדָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1733=]ǁדֹּדָהǁ  <G>noun feminine</G><M1> aunt</M1>—only suffix ǁדֹּדָֽתְךָǁ <R>Lev.18:14</R> father’s brother’s wife; ǁדֹּדָתוֹǁ <R>Lev.20:20; Exo.6:20</R> father’s sister [<R>compare Num.26:59</R>]. †(incl. all refs) %%
+~
+Summ@Word=d.as.ad=<H1734=דּוֹדוֹ=Dodo=N:N-PR-M>= ǁדּוֹדוֹǁ      «n.pr.m.» (“his beloved”)%%
+	1) man of tribe of Issachar%%
+	2) Kt%%
+	3) father of  ǁאֶלְחָנָןǁ  %%
+£Full@Word=	@Strong= H1734=  	@OS= ǁדּוֹדוֹǁ  <דּוֹדוֹ>   	@Full=  ǁדּוֹדוֹǁ  <דּוֹדוֹ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1734=]ǁדּוֹדוֹǁ  <G>proper name masculine</G> ((<M>his beloved</M>, compare ǁדודוהוǁ ; or compare ǁדודהǁ proper name of a divinity <Bib>MI : 12</Bib>, compare ǁדָּוִדǁ  <LAbr>infra</LAbr>))—  %%
+¬¬1.	 man of tribe of Issachar <R>Jdg.10:1</R>.  %%
+¬¬2.	 ǁדדיǁ Ketiv <R>2Sa.23:9</R> ( = ǁדּוֹדַיǁ  <R>1Ch.27:4</R>), ǁדּוֹדוֹǁ  Qere = ǁדּוֹדוֹǁ  <R>1Ch.11:12</R>.  %%
+¬¬3.	 father of ǁאֶלְחָנָןǁ  <R>2Sa.23:24</R> ǁדּוֹדוֹǁ  = <R>1Ch.11:26</R>. †(incl. all refs) %%
+~
+Summ@Word=d.as.ae=<H1737=דּוֹדַי=Dodai=N:N-PR-M>= ǁדּוֹדַיǁ      «n.pr.m.» = d.as.ad= ǁדּוֹדוֹǁ  (q.v.)  %%
+£Full@Word=	@Strong= H1737=  	@OS= ǁדּוֹדַיǁ  <דּוֹדַי>   	@Full=  ǁדּוֹדַיǁ  <דּוֹדַי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1737=]ǁדּוֹדַיǁ  <G>proper name masculine</G> = ǁדּוֹדוֹǁ  (<LAbr>q.v.</LAbr>) <R>1Ch.27:4</R> (compare ǁדדיǁ <R>2Sa.23:9</R> Ketiv). †(incl. all refs) %%
+~
+Summ@Word=d.as.af=<H1735=דּוֹדָוָהוּ=Dodavahu=N:N-PR-M>= ǁדּוֹדָוָהוּǁ      «n.pr.m.» father of Eliezer . %%
+£Full@Word=	@Strong= H1735=  	@OS= ǁדּוֹדָוָהוּǁ  <דּוֹדָוָהוּ>   	@Full=  ǁדּוֹדָוָהוּǁ  <דּוֹדָוָהוּ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1735=]ǁדּוֹדָוָהוּǁ  <G>proper name masculine</G> ((more likely: LXX <Gk>τοῦ Ὠδεια</Gk>, LXX L <Gk>Δουδιου</Gk>, i.e. ǁדּוֹדִיָּהוּǁ , <M>beloved of</M> GOD , compare <Bib>Nes : 70)</Bib>) father of Eliezer <R>2Ch.20:37</R>. †(incl. all refs) %%
+~
+Summ@Word=d.as.ag=<H1732=דָּוִד=David=N:N-PR-M>= ǁדָּוִדǁ     ,  ǁדָּוִידǁ  «n.pr.m.» “David” %%
+£Full@Word=	@Strong= H1732=  	@OS= ǁדָּוִדǁ  <דָּוִד>   	@Full=  ǁדָּוִדǁ  <דָּוִד> ; ǁדָּוִידǁ <דָּוִיד> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1732=]ǁדָּוִדǁ  , ǁדָּוִידǁ (_) <G>proper name masculine</G><M1> David</M1>, son of ǁיִשַׂיǁ , king of Israel, whose dynasty remained on the throne of Jerusalem till the Babylonian exile<R> (compare 2Sa.7:11-15 etc.) </R>((<M>beloved one</M>? compare <Bib>Ba : 189 ; according to Sayce : Mod. Rev. 1884, 158 ff. 53, 56 f.</Bib> <G>originally</G> <M>Dodo</M>, title of sun-god worshipped in Israel compare ǁדודהǁ n. divin. among E. Jordan Israelites <Bib>MI : 12)</Bib>)— ǁדָּוִדǁ  always Ruth Samuel Kings (except <R>1Ki.3:14; 11:4, 36</R>) Psa. Pro. Ec Isa.Je; also <R>1Ch.13:6; Eze.34:24; 37:24, 25</R> ( about 790 times); ǁדָּוִידǁ always Zech. Ch (except <R>1Ch.13:6</R>) Ezra Ne; also <R>Amo.6:5</R> (where gloss according to <Bib>Peters : Apr. 1886, p. 175)</Bib> 9:11 <R>Hos.3:5; Eze.34:23; 1Ki.3:14; 11:4, 36; Son.4:4 </R>( about 276 times);—first named <R>1Sa.16:13; compare also Rut.4:17, 22; 2Sa.1:1 +, 1Ki.1:1 +, 2:1 +, etc. </R>( see: above); in titles of <R>Psa.3—9, 11-32, 34-41, 51-65, 68-70, 86, 101, 103, 108-110, 122, 124, 131, 133, 138-145</R> (73 in all); also in <R>Psa.18:51 ( = 2Sa.22:51) 72:20; 89:36, 50; 122:5; 132:1, 11, 17</R>; ǁד׳ עַבְדִּיǁ ( GOD speaks) <R>2Sa.3:18; 7:5, 8 = 1Ch.17:4, 7 compare v 26 = 1Ch.17:24</R>, also <R>1Ki.8:24, 25, 26 = 2Ch.6:15, 16, 17, 42, 1Ki.11:13, 32, 34, 36, 38; 14:8; 2Ki.8:19; 19:34 = Isa.37:35, 2Ki.20:6; compare further Psa.18:1; 36:1</R> (both titles compare above) 78:70; 89:4, 21; 132:10; 144:10 <R>Jer.33:21, 22, 26</R>; so also as represented in coming (Messianic) ruler <R>Eze.34:23, 24; 37:24 , 25, compare Hos.3:5; Jer.30:9</R> (see ǁעֶבֶדǁ ). Phrases are:  %%
+¬¬¬a.	 ǁעִיר ד׳ǁ (according to <Bib>Sayce : Mod. Rev. </Bib><G>originally</G> <M>city of</M> god <M>Dod[o]</M>) = stronghold or citadel of Zion, <R>2Sa.5:7, 9 = 1Ch.11:5, 7, 2Sa.6:10, 12, 16 = 1Ch.13:13; 15:1, 29, compare Isa.22:9</R>; especially of burial of kings <R>1Ki.2:10; 3:1, 8:1 = 2Ch.5:2, 1Ki.9:24 = 2Ch.8:11, 1Ki.11:27 v 43 = 2Ch.9:31, 1Ki.14:31; 15:8 = 2Ch.12:16; 13:23, 1Ki.15:24 = 2Ch.16:14, 1Ki.22:50 = 2Ch.21:1, 2Ki.8:24 = 2Ch.21:20, 2Ki.9:28; 12:22 = 2Ch.24:25, 2Ki.14:20; 15:7, v 38 = 2Ch.27:9, 2Ki.16:20</R>; burial of Jehoiada <R>2Ch.24:16</R>; further <R>2Ch.32:5, 30; 33:14; Neh.12:37</R>; compare also ǁקִרְיַת חָנָה ד׳ǁ <R>Isa.29:1</R>.  %%
+¬¬¬b.	 ǁבֵּית ד׳ǁ <R>2Sa.3:1, 6 +</R>  (compare ǁבַּיִתǁ  <b>c</b>).  %%
+¬¬¬c.	 ǁאֹהֶל ד׳ǁ <R>Isa.16:5</R> (compare ǁאֹהֶלǁ  <b>2</b>).  %%
+¬¬¬d.	 ǁסֻכַּת ד׳ǁ <R>Amo.9:11</R> (compare ǁסֻכָּהǁ  sub ǁסכךǁ ).  %%
+¬¬¬e.	 ǁכִּסֵּא ד׳ǁ <R>2Sa.3:10 compare 1Ki.1:37; 2:12, 24, 45; Isa.9:6; Jer.17:25; 22:2, 30; 29:16; 36:30</R> compare 13:13; 22:4, (compare also ǁכִּסֵּאǁ  ).  %%
+¬¬¬f.	 ǁקִבְרֵי ד׳ǁ <R>Neh.3:16 compare 2Ch.32:33</R> ǁקִבְרֵי בְנֵי־ד׳ǁ (compare ǁקֶבֶרǁ  ).  %%
+¬¬¬g.	 ǁמִגְדַּל ד׳ǁ <R>Son.4:4</R>.  %%
+¬¬¬h.	 ǁכְּלְי־שִׁיר ד׳ אישׁ האלהיםǁ <R>Neh.12:36</R>.  %%
+¬¬¬i.	 ǁאֱלֹהֵי ד׳ǁ <R>2Ki.20:5 +</R>  (compare ǁאֱלֹהִיםǁ  <b>4 b</b>).  %%
+¬¬¬j.	 ǁחַסְדֵי ד׳ǁ <R>2Ch.6:42; Isa.55:3 (compare 2Sa.7:15; 1Ki.3:6; Psa.89:50; 2Ch.1:8 etc.). </R>—(On text note the following:— ǁדָּוִדǁ  <R>1Sa.30:20</R>a del. LXX Vulgate We Dr; <R>2Sa.3:5</R> read probably name of a former husband of Eglah We Dr; <R>2Sa.13:39</R> read ǁרוּחַǁ  <Bib>We : p. 223 Dr</Bib>; <R>2Sa.19:44</R> read ǁבְּכוֹרǁ  (for ǁבדודǁ ) LXX The We Dr; insert ǁדָּוִדǁ  <R>2Sa.9:11; 15:32</R> &amp; 24:15 LXX We Dr; in <R>1Ch.18:12; Psa.60:1</R> ǁאבשׁיǁ &amp; ǁיואבǁ are less <G>originally</G> than ǁדָּוִדǁ  <R>2Sa.8:13</R> We Dr). %%
+~
+Summ@Word=d.as.ah=<H1736=דּוּדַי=mandrake=H:N-M>=[ ǁדּוּדַיǁ     ] «n.m.» “mandrake”—On  ǁדּוּדָאֵיǁ  “vessels”, “baskets”, v. d.as.ai= ǁדּוּדǁ  %%
+£Full@Word=	@Strong= H1736=	@OS= ǁדּוּדַיǁ  <דּוּדַי>   	@Full=  ǁדּוּדַיǁ  <דּוּדַי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1736=]ǁדּוּדַיǁ  <G>noun masculine</G> <R>Gen.30:14</R> <M1>mandrake </M1>((as love-producing, compare Di <R>Gen.30:14</R>))—<G>plural</G> ǁדּוּדָאִיםǁ compare <Bib>Ew : 189 g Sta : § 301. 122)</Bib> <R>Gen.30:14; Son.7:14; </R><G>construct</G> ǁדּוּדָאֵיǁ <R>Gen.30:14 + 3 times</R>; —<M>mandrakes</M>, as exciting sexual desire, and favouring procreation <R>Gen.30:14 , 15 , 16 (J) </R>; also <R>Son.7:14</R> where odour referred to. On ǁדּוּדָאֵיǁ <R>Jer.24:1</R> <M>vessels, baskets</M>, see ǁדּוּדǁ  . †(incl. all refs)%%
+~
+Summ@Word=d.as.ai=<H1731=דּוּד=pot=H:N-M>= ǁדּוּדǁ      «n.m.» “pot”, “jar”%%
+	a) “pot”, “kettle”%%
+	b) receptacle for carrying, all Vrss “basket”%%
+$======== %%
+£Full@Word=	@Strong= H1731=  	@OS= ǁדּוּדǁ  <דּוּד>   	@Full=  ǁדּוּדǁ  <דּוּד> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1731=]ǁדּוּדǁ  <G>noun masculine</G> <R>Jer.24:2</R> <M1>pot, jar </M1>((Aramaic <Aram>דּוּדָא</Aram>, <Syriac>ܕܽܘܕܳܐ</Syriac> (<i><Trlit>dudo</Trlit></i>); perhaps compare Syriac <Syriac>ܕܰܘܶܕ</Syriac> (<i><Trlit>dawed</Trlit></i>) <M>disturb</M>, from the idea of boiling))—<G>absolute</G> ǁדּוּדǁ  <R>1Sa.2:14 + 4 times</R>;  %%
+	 <G>plural</G> ǁדּוּדִיםǁ <R>2Ki.10:7</R>, ǁדְּוָדִיםǁ <R>2Ch.35:13</R>;  %%
+	 <G>plural construct</G> ǁדּוּדָאֵיǁ <R>Jer.24:1</R>—  %%
+¬¬¬a.	 <M>pot, kettle</M> or cooking ( ǁבִּשֵּׁלǁ ) <R>1Sa.2:14</R> (|| ǁפָּרוּרǁ  , ǁקַלַּחַתǁ  , ǁכִּיּוֹרǁ ), <R>2Ch.35:13</R> (verb ǁבִּשֵּׁלǁ , || ǁצַלָּחוֹתǁ , ǁסִירוֹתǁ ),<R> compare Job.41:12</R>;  %%
+¬¬¬b.	 receptacle for carrying, all Vrss <M>basket</M>, <R>2Ki.10:7</R> (heads of king’s sons), <R>Jer.24:2</R> (figs) compare ǁדּוּדָאֵיǁ <R>Jer.24:1</R>, as if from a ǁדּוּדַי_IIǁ  ; <R>Psa.81:7</R> (clay or bricks, || ǁסֵבֶלǁ  ). †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.at.aa=<H1738=דָּוָה=to be sick=H:V>=[ ǁדָּוָהǁ ] «vb.» “be ill”, “unwell” . %%
+£Full@Word=	@Strong= H1738=	@OS= ǁדָּוָהǁ  <דָּוָה>   	@Full=  ǁדָּוָהǁ  <דָּוָה> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1738=]ǁדָּוָהǁ  <G>verb</G><M1> be ill, unwell </M1>((Late Hebrew ǁד׳ǁ <M>sorrowful, miserable</M>, not in physical sense; compare Arabic <Arab>دَوِىَ [دَآءَ]</Arab> (<i>dawiya [da˒ā˒a]</i>) <M>be ill;</M> Ethiopic <AbyssinicaSIL>ደወየ</AbyssinicaSIL> (<i><Trlit>dawaya</Trlit></i>) Assyrian perhaps derivation <i><Trlit>di˒û</Trlit></i>, <M>illness</M> <Bib>Zim : 96, 97</Bib>; Aramaic <Aram>דְּוִי</Aram>, <Aram>דְּוָא</Aram>, <Syriac>ܕܘܳܐ</Syriac>, <Syriac>ܕܘܺܝ</Syriac> (<i><Trlit>dwo, dwi</Trlit></i>) <M>be sad</M>))— %%
+¬Qal 	 <G> Infinitive construct</G> ǁאִשָּׁה … כִּימֵי נִדַּת דְּוֹתָהּǁ <R>Lev.12:2</R>. †(incl. all refs) %%
+~
+Summ@Word=d.at.ab=<H1741=דְּוַי=illness=H:N-M>= ǁדְּוַיǁ      «n.[m.]» “illness” %%
+£Full@Word=	@Strong= H1741=  	@OS= ǁדְּוַיǁ  <דְּוַי>   	@Full=  ǁדְּוַיǁ  <דְּוַי> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1741=]ǁדְּוַיǁ  <G>noun masculine</G> <M1>illness</M1>, ǁעֶרֶשׂ דְּוָי֑ǁ <R>Psa.41:4</R> <M>bed of languishing</M> (Che);  %%
+	 <G>singular construct</G> <Bib> (Ew De Di) </Bib> ǁהֵמָּה כִּדְוֵי לַחְמִיǁ <R>Job.6:7</R> <M>they</M> (i.e. my sufferings) <M>are like disease</M> (VB <M>loathsomeness</M>) <M>in my meat</M>, compare Di; but text dubious †(incl. all refs) %%
+~
+Summ@Word=d.at.ac=<H1739=דָּוֶה=sick=H:A>= ǁדָּוֶהǁ      «adj.» “faint”, “unwell” %%
+£Full@Word=	@Strong= H1739=  	@OS= ǁדָּוֶהǁ  <דָּוֶה>   	@Full=  ǁדָּוֶהǁ  <דָּוֶה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1739=]ǁדָּוֶהǁ  <G>adjective</G><M1> faint, unwell</M1>— ǁדָּוֶהǁ  <R>Lam.5:17</R>, <G>feminine</G> ǁדָּוָהǁ  <R>Lev.15:33</R> = 3 times;  %%
+¬¬1.	 <M>faint</M>, <R>Lam.1:13</R> (|| ǁשֹׁמֵמָהǁ ) 5:17.  %%
+¬¬2.	 <M>unwell, menstruous</M> <R>Lev.15:33; 20:18; Isa.30:22</R> ǁדָּוָהǁ  perhaps = ǁכְּלִי דָוָהǁ De. †(incl. all refs) %%
+~
+Summ@Word=d.at.ad=<H4064=מַדְוֶה=disease=H:N-M>=[ ǁמַדְוֶה_Iǁ ] «n.m.» “sickness” %%
+£Full@Word=	@Strong= H4064=	@OS=ǁמַדְוֶה_Iǁ <מַדְוֶה_I>   	@Full=  ǁמַדְוֶה_Iǁ <מַדְוֶה_I> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4064=]ǁמַדְוֶה_Iǁ  <G>noun masculine</G> <R>Deu.7:15</R> <M1>sickness</M1>—<G>construct singular</G> ǁמַדְוֵה מִצְרַיִםǁ <R>Deu.28:60</R> (read ǁמַדְוֵיǁ <G>plural</G>, as 7:15?);  %%
+	 <G>construct plural</G> ǁמַדְוֵי מִצְרַיִםǁ <R>Deu.7:15</R> (both || ǁחֳלִיǁ  ). %%
+~
+Summ@Word=d.at.ae=<H1742=דַּוָּי=faint=H:A>=[ ǁדַּוָּיǁ     ] «adj.» “faint” %%
+%Full@Word=	@Strong= H1742=	@OS= ǁדַּוָּיǁ  <דַּוָּי>       	@Full=  ǁדַּוַּיǁ <דַּוַּי>   ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1742=]ǁדַּוַּיǁ <G>adjective</G><M1> faint </M1>((on form compare <Bib>Ba : 487)</Bib>)— ǁדַּוָּי֑ǁ  <R>Isa.1:5 + 2 times </R>—<M>faint</M>, always of heart <R>Isa.1:5</R> (|| ǁלָחֳלִיǁ <G>figurative</G> of condition of people); <R>Jer.8:18; Lam.1:22</R> of sorrow and distress. †(incl. all refs) %%
+~
+Summ@Word=d.at.af=<H1773=דְּיוֹ=ink=H:N-M>= ǁדְּיוֹǁ      «n.m.» “ink” %%
+$======== %%
+£Full@Word=	@Strong= H1773=  	@OS= ǁדְּיוֹǁ  <דְּיוֹ>   	@Full=  ǁדְּיוֹǁ  <דְּיוֹ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1773=]ǁדְּיוֹǁ  <G>noun masculine</G><M1> ink </M1>((Late Hebrew <LAbr>id.</LAbr>, Aramaic <Aram>דְּיוּתָא</Aram>, <Syriac>ܕܝܽܘܬܳܐ</Syriac> (<i><Trlit>dyuto</Trlit></i>); Arabic <Arab>دَوَاةٌ</Arab> (<i><Trlit>dawātun</Trlit></i>) <i><Trlit>inkbottle, inkhorn;</Trlit></i> <Bib>Ges-Dietr Fl NHWB : i. 41</Bib> der. from √ ǁדוהǁ in assumed sense of <M>slowly flowing;</M> Fl compare Arabic <Arab>دُواية</Arab>, <Arab>دِواية</Arab> (<i><Trlit>duw˒yt, diw˒yt</Trlit></i>) <M>thin skin on surface of milk</M>, compare also <Bib>Ol : 173 g)</Bib>), ǁוַאֲנִי כֹּתֵב עַל־הַסֵּפֶר בַּדְּי֑וֹǁ <R>Jer.36:18</R>, compare <Bib>Lag : . Abh. 216</Bib>.—On erasible quality of Hebrew ink compare <Bib>RS, : 400 f. ed. 2, 71 ; see: further L . Löw : Graphische Requisiten etc. bei den Juden, 1870, i. 145 ff.</Bib> †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.au.aa=<H1740=דּוּחַ=to wash=H:V>=[ ǁדּוּחַǁ ,  ǁדִּיחַǁ ] «vb.» “rinse”, “cleanse away by rinsing”, “washing”%%
+	@stem=Hiph.%%
+	1) “rinse”, victims to be offered in sacrifice%%
+	2) fig. “cleanse” by washing%%
+		 %%
+£Full@Word=	@Strong= H1740=	@OS= ǁדּוּחַǁ  <דּוּחַ>   	@Full=  ǁדּוּחַǁ  <דּוּחַ> ; ǁדִּיחַǁ <דִּיחַ> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 [H1740=]ǁדּוּחַǁ  , ǁדִּיחַǁ <G>verb</G><M1> rinse, cleanse away by rinsing, washing </M1>((Late Hebrew <G>Hiphil</G>, Aramaic Aph. <LAbr>id.</LAbr>; compare Assyrian <i><Trlit>dîḫu</Trlit></i> <Bib>Dl : 177)</Bib>)— %%
+¬Hiphil 	 <G> Perfect</G> suffix ǁהדיחנוǁ Ketiv <R>Jer.51:34</R> Qere ǁהֱדִיחָ֑נִיǁ but read ǁהִדִּיחניǁ from ǁנדחǁ (Hi, compare 50:17);  %%
+	 <G>Imperfect 3rd masculine singular</G> ǁיָדִיחַǁ <R>Isa.4:4</R>;  %%
+	 <G>3rd masculine plural</G> ǁיָדִיחוּǁ <R>2Ch.4:6 + Eze.40:38</R> (Co conjectures ǁהַקָּדִיםǁ );—  %%
+¬¬1.	 <M>rinse</M>, victims to be offered in sacrifice <R>Eze.40:38, so 2Ch.4:6</R> (compare above)  %%
+¬¬2.	 <G>figurative</G> <M>cleanse</M> by washing <R>Isa.4:4</R>, of removing guilt. †(incl. all refs) %%
+~
+Summ@Word=d.au.ab= ǁדויגǁ      v. d.ac.ab= ǁדֹּאֵגǁ  sub. d.ac.aa= ǁדאגǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁדויגǁ  <דויג>   	@Full=  ǁדויגǁ <דויג> ; @Root= REDIRECT@Lang= Heb@Equiv=	@Entry=	 ǁדויגǁ Ketiv see ǁדֹּאֵגǁ  sub ǁדאגǁ .  %%
+~
+Summ@NotRoot=		 d.av.aa=<H1743=דּוּךְ=to beat=H:V>=[ ǁדּוּךְǁ ] «vb.» “pound”, “beat” (in mortar)  %%
+£Full@Word=	@Strong= H1743=	@OS= ǁדּוּךְǁ  <דּוּךְ>   	@Full=  ǁדּוּךְǁ  <דּוּךְ> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1743=]ǁדּוּךְǁ  <G>verb</G><M1> pound, beat</M1> (in mortar) ((Late Hebrew &amp; Aramaic <LAbr>id.</LAbr>, Arabic <Arab>دَاكَ</Arab> (<i><Trlit>dāka</Trlit></i>); compare also Assyrian <i><Trlit>dâku, kill</Trlit></i> COT)).— %%
+¬Qal 	 <G> Perfect</G> <G>3rd p. plural</G> ǁדָּכוּ֮ בַּמְּדֹכָהǁ (<Trlit>milra˓</Trlit>) <R>Num.11:8</R> (|| ǁטָֽחֲנוּ בָרֵחַיִםǁ ). †(incl. all refs) %%
+~
+Summ@Word=d.av.ab=<H4085=מְדֹכָה=mortar=H:N-F>= ǁמְדֹכָהǁ      «n.f.» “mortar”, . %%
+£Full@Word=	@Strong= H4085=  	@OS= ǁמְדֹכָהǁ  <מְדֹכָה>   	@Full=  ǁמְדֹכָהǁ  <מְדֹכָה> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H4085=]ǁמְדֹכָהǁ  <G>noun feminine</G><M1> mortar</M1>, <R>Num.11:8</R>. †(incl. all refs) %%
+~
+Summ@Word=d.av.ac=<H1744=דּוּכִיפַת=hoopoe=H:N-F>= ǁדּוּכִיפַתǁ      «n.f.» an unclean bird, perh. “hoopoe”%%
+$======== %%
+£Full@Word=	@Strong= H1744=  	@OS= ǁדּוּכִיפַתǁ  <דּוּכִיפַת>   	@Full=  ǁדּוּכִיפַתǁ  <דּוּכִיפַת> ; @Root= %@Lang= Heb@Equiv=	@Entry=	 [H1744=]ǁדּוּכִיפַתǁ  <G>noun feminine</G> an unclean bird, perhaps <M1>hoopoe</M1>, LXX Vulgate Saad et al. (compare Di Kn <R>Lev.11:19) Lev.11:19; Deu.14:18</R>. Name of bird: possible of Egypt. origin, <Bib>Bondi : 1 (1896), 292 (Arabic, Ol : 221 compare Kö : ix (1898), 476)</Bib>. †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 d.aw.aa= ǁדוםǁ  (NH  ǁדוםǁ  “spread slander”, perh. orig. “whisper”, cf.  ǁדמםǁ ,  ǁדממהǁ ). %%
+£Full@Word=	@Strong=  	@OS= ǁדוםǁ  <דום>   	@Full=  ǁדוםǁ <דום> ; @Root= ROOT@Lang= Heb@Equiv=	@Entry=	 ǁדוםǁ ((Late Hebrew ǁדוםǁ <M>spread slander</M>, perhaps <G>originally</G> <M>whisper</M>, compare ǁדמםǁ , ǁדממהǁ )).  %%
+~

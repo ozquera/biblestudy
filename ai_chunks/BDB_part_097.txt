@@ -1,0 +1,1104 @@
+Summ@Word=xn.aq.ab= ǁנְשֵׁיהוֹןǁ      v. xa.ba.ab= ǁנָשִׁיןǁ  sub. xa.ba.aa= ǁאנשׁ_IIǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁנְשֵׁיהוֹןǁ  <נְשֵׁיהוֹן>   	@Full=  ǁנְשֵׁיהוֹןǁ <נְשֵׁיהוֹן> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁנְשֵׁיהוֹןǁ see: ǁנְשִׁיןǁ  sub ǁאנשׁ_IIǁ  . %%
+~
+Summ@Word=xn.aq.ac=<H5396=נִשְׁמָא=breath=A:N-F>=[ ǁנִשְׁמָאǁ     ] «n.f.» “breath”;—sf.  %%
+Full@Word=	@Strong= H5396=	@OS= ǁנִשְׁמָאǁ  <נִשְׁמָא>  ǁ<נשמא>ǁ     	@Full=  ǁנִשְׁמָהǁ <נִשְׁמָה>  ǁ<נשמה>ǁ ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5396=]ǁנִשְׁמָהǁ <Strong=5396> <G>noun feminine</G> <M1> breath</M1> see: B H, √ ǁנשׁםǁ  ;  %%
+	—<G>suffix</G> ǁנִשְׁמְתָךְǁ <R> Dan.5:23</R> , i.e. breath of life.  †(incl. all refs)%%
+~
+Summ@Word=xn.aq.ad=<H5403=נְשַׁר=eagle=A:N-M>= ǁנְשַׁרǁ      «n.m.» “griffon-vulture” or “eagle” %%
+£Full@Word=	@Strong= H5403=  	@OS= ǁנְשַׁרǁ  <נְשַׁר>   	@Full=  ǁנְשַׁרǁ  <נְשַׁר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5403=]ǁנְשַׁרǁ  <Strong=5403> <G>noun masculine</G> <M1> griffon-vulture</M1> or <M1>eagle</M1> see: Biblical Hebrew ;—abs. ǁנ׳ǁ <R> Dan.7:4</R>; pl. abs. ǁנִשְׁרִיןǁ <R> 4:30</R>.  †(incl. all refs) %%
+~
+Summ@Word=xn.aq.ae=<H5407=נִשְׁתְּוָן=document=A:N-M>=[ ǁנִשְׁתְּוָןǁ     ] «n.m.» “letter” %%
+£Full@Word=	@Strong= H5407=	@OS= ǁנִשְׁתְּוָןǁ  <נִשְׁתְּוָן>   	@Full=  ǁנִשְׁתְּוָןǁ  <נִשְׁתְּוָן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5407=]ǁנִשְׁתְּוָןǁ  <Strong=5406, 5407> <G>noun masculine</G> <R> Ezr.4:18</R> <M1> letter</M1> prob. Persian; see: Biblical Hebrew ;—emph. ǁנִשְׁתְּוָנָאǁ <R> Ezr.4:18, 23; 5:5</R> .  †(incl. all refs) %%
+~
+Summ@Word=xn.aq.af=<H5412=נְתִין=temple servant=A:N-M>=[ ǁנְתִינִיןǁ     ] «n.m.pl.» “Nᵉthinîn”;—servants of sanctuary, emph. .%%
+$======== %%
+£Full@Word=	@Strong= H5412=	@OS= ǁנְתִינִיןǁ  <נְתִינִין>   	@Full=  ǁנְתִינִיןǁ  <נְתִינִין> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5412=]ǁנְתִינִיןǁ  n.m.pl.<span ID="textStyle38"> Nƒthinîn</span> prob. loan-word from Biblical Hebrew ǁנְתִינִיםǁ  , √ ǁנָתַןǁ  ;— servants of sanctuary, emph. ǁנְתִינַיָּאǁ <R> Ezr.7:24</R>.  †(incl. all refs) %%
+~
+Summ@Root=		 xn.ar.aa=<H5415=נְתַן=to give=A:V>=[ ǁנְתַןǁ ] «vb.» “give” %%
+£Full@Word=	@Strong= H5415=	@OS= ǁנְתַןǁ  <נְתַן>   	@Full=  ǁנְתַןǁ  <נְתַן> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5415=]ǁנְתַןǁ  <Strong=5415> <G>verb</G> <M1> give</M1> ( see: B H; Targum rare; Old Aramaic <span class="Hebrew16">נתן</span>, <G>Imperfect</G> <span class="Hebrew16">ינתן</span>, so Nab.; Zinj. Palm. ǁיתןǁ ;  %%
+	 Egyptian Aramaic <G>Imperfect</G> ǁאנתןǁ , ǁינתןǁ , etc., S-CPap.A 7 +, <G>plural suffix</G> ǁתנתנונהǁ ib.J 9, <G>Infinitive</G> ǁלמנתןǁ S-CC 6, 9 + ;— %%
+¬Peal 	 <G> Imperfect 3rd masculine singular</G> ǁיִנְתִּן־ǁ <Bib>Kautzsch: 42 </Bib> <R>Dan.2:16</R> , <G>suffix</G> ǁיִתְּנִנַּהּǁ <R> 4:14 +</R> ;  %%
+	 <G>2nd masculine singular</G> ǁתִּנְתֵּןǁ <R> Ezr.7:20; 3</R> <G>masculine plural</G> ǁיִנְתְּנוּןǁ <R> 4:13</R>;  %%
+	 <G> Infinitive</G> ǁלְמִנְתַּ֑ןǁ <R>7:20</R> ;—  %%
+¬¬1.	 <M>give</M> , <G>subject</G> God, with: <G>suffix of things</G> + ǁלǁ pers ., <R>Dan.4:14, 22, 29</R> .  %%
+¬¬2.	 of man, <M>give, allow</M> , <G>accusative</G> time, <R>2:16</R> .  %%
+¬¬3.	 <M>give, pay</M> , <G>accusative of a thing</G> , <R>Ezr.4:13; 7:20</R> ( + ǁמִןǁ  of source), abs. v <R> 20</R>.  †(incl. all refs) %%
+~
+Summ@Word=xn.ar.ab=<H4978=מַתְּנָא=gift=A:N-F>=[ ǁמַתְּנָאǁ     ] «n.f.» “gift” %%
+£Full@Word=	@Strong= H4978=	@OS= ǁמַתְּנָאǁ  <מַתְּנָא>   	@Full=  ǁמַתְּנָאǁ  <מַתְּנָא> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H4978=]ǁמַתְּנָאǁ  n.f.<M1> gift</M1> ;  %%
+	— <G>plural</G> abs. ǁמַתְּנָןǁ <R> Dan.2:6, 48</R>;  %%
+	 <G>suffix</G> ǁמַתְּנָתָךְǁ <R> 5:17</R>. %%
+~
+Summ@Word=xn.ar.ac=<H5426=נְתַר=to strip=A:V>=[ ǁנְתַרǁ     ] «vb.» <stem>Haph</stem>. “strip off”;—%%
+$======== %%
+%Full@Word=	@Strong= H5426=	@OS= ǁנְתַרǁ  <נְתַר>       	@Full=  [ ǁנְתַרǁ ] <נְתַר>   ; @Root= %@Lang= Aram@Equiv=	@Entry=	[ ǁנְתַרǁ ] <G>verb</G> %%
+¬Haphel 	 <M>strip off</M> ( <Trlit>ntar</Trlit> fall off ); Arabic <Arab>نَثَرَ</Arab> ( <Trlit>naṯara</Trlit> ) <M>scatter;</M> Assyrian <Trlit>našâru</Trlit> , <M>diminish, shorten</M> , NH ǁנָשַׁרǁ <M> fall off</M> ;  %%
+	—<G>Imperative masculine plural</G> ǁאַתַּ֫רוּǁ <Bib>Kautzsch: 42 b )</Bib> <R>Dan.4:11</R> (acc. of leaves).  †(incl. all refs)%%
+~
+TSumm@NotRoot=		 xo.ab.aa=<H5446=סְבַל=to bear=A:V>=[ ǁסְבַלǁ ] «vb.» “bear”, “carry” a load%%
+ %%
+@RelatedLang=	Heb 5445%%
+$======== %%
+£Full@Word=	@Strong= H5446=	@OS= ǁסְבַלǁ  <סְבַל>   	@Full=  ǁסְבַלǁ  <סְבַל> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5446=]ǁסְבַלǁ  <Strong=5446> <G>verb</G> si vera l. <M1> bear, carry</M1> a load ( see: Biblical Hebrew );— %%
+¬Poel 	 <G> Participle passive</G> ǁאֻשֹּׁ֫הִי מְסוֹבְלִיםǁ (K§ 36<Bib> Nö : , 1884, 1016)</Bib> <R>Ezr.6:3</R> <M> its foundations</M> (be) <M>raised</M>  †(incl. all refs) %%
+~
+Summ@Root=		 xo.aa.aa= ǁסַבְּכָאǁ  v. xu.aa.aa= ǁשַׂבְּכָאǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁסַבְּכָאǁ  <סַבְּכָא>   	@Full=  ǁסַבְּכָאǁ <סַבְּכָא> ; @Root= REDIRECT%@Lang= Aram@Equiv=	Heb H5445 @Entry=	 ǁסַבְּכָאǁ <Strong=5443> see: ǁשַׂבְּכָאǁ  . ( Thes <i>et al.</i>; <Bib>W : CG 203, 225) , very doubtful; Hpt Gu</Bib> ad loc. conjectures ǁאֶשֹּׁהִי מְס׳ǁ <M> his</M> (God’s) <M>fire- offerings they bring</M> (Assyrian <Trlit>zabâlu</Trlit> ), so (hesitantly) Berthol . %%
+~
+Summ@Root=		 xo.ac.aa=<H5452=סְבַר=to intend=A:V>=[ ǁסְבַרǁ ] «vb.» “think”, “intend”;—<stem>Pe</stem>.  %%
+£Full@Word=	@Strong= H5452=	@OS= ǁסְבַרǁ  <סְבַר>   	@Full=  ǁסְבַרǁ  <סְבַר> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5452=]ǁסְבַרǁ  <Strong=5452> <G>verb</G> <M1> think, intend</M1> (Targum Syriac; see: Biblical Hebrew ǁשׂבר_IIǁ  (late) ;  %%
+	— <G>Peal Imperfect 3rd masculine singular</G> ǁיִסְבַּרǁ <R> Dan.7:25</R>, followed by <G> infinitive</G>  †(incl. all refs)%%
+~
+Summ@Word=xo.ac.ab=<H5457=סְגִ֑ד=to do homage=A:V>= ǁסְגִ֑דǁ      «vb.» “do homage” %%
+£Full@Word=	@Strong= H5457=  	@OS= ǁסְגִ֑דǁ  <סְגִד>   	@Full=  ǁסְגִ֑דǁ  <סְגִד> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5457=]ǁסְגִ֑דǁ  <Strong=5457> <G>verb</G> <M1> do homage</M1> (by prostration) (( Targum Syriac; Biblical Hebrew (late) ;  %%
+	— <G>Peal Perfect 3rd masculine singular</G> ǁס׳ǁ <R> Dan.2:46</R>;  %%
+	 <G>Impf. 3rd masculine singular</G> ǁיִסְגֻּדǁ <R> Dan.3:6 +</R> , <G>3rd masculine plural</G> ǁיִסְגְּדוּןǁ <R> 3:2</R> 8, etc.;  %%
+	 <G>Participle</G> act. <G>plural</G> ǁסָֽגְדִיןǁ <R> 3:7 +</R> ;  %%
+	— <M>do homage</M> ǁלְצֶלֶםǁ <R> Dan.3:5, 7, 10, 12, 14, 15, 18</R> , ǁלǁ of false god v <R> 28</R>; ǁלְצ׳ǁ om., v<R> 6, 11, 15</R>; ǁלְדָנִיֵּאל ס׳ǁ <R> 2:46</R> (perhaps as representing God, compare v b, yet see: D r).  †(incl. all refs) %%
+~
+Summ@Word=xo.ac.ac=<H5460=סְגַן=prefect=A:N-M>=[ ǁסְגַןǁ     ] «n.m.» “prefect” %%
+£Full@Word=	@Strong= H5460=	@OS= ǁסְגַןǁ  <סְגַן>   	@Full=  ǁסְגַןǁ  <סְגַן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5460=]ǁסְגַןǁ  <Strong=5460> <G>noun masculine</G> <M1> prefect</M1> Targum (rare), Egyptian Aramaic S-C 13; see: Biblical Hebrew (late), Assyrian loan-word ;  %%
+	— <G>plural</G> abs. ǁסִגְנִיןǁ <R> Dan.2:4</R> 8; emph. ǁסִגְנַיָּאǁ <R> 3:2, 3, 27; 6:8</R> .  †(incl. all refs) %%
+~
+Summ@Word=xo.ac.ad=<H5463=סְגַר=to shut=A:V>= ǁסְגַרǁ      «vb.» “shut”;—<stem>Pe</stem>.  %%
+£Full@Word=	@Strong= H5463=  	@OS= ǁסְגַרǁ  <סְגַר>   	@Full=  ǁסְגַרǁ  <סְגַר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5463=]ǁסְגַרǁ  <Strong=5463> <G>verb</G> <M1> shut</M1> see: Biblical Hebrew ;— %%
+¬Peal 	 <G> Perfect 3rd masculine singular</G> ǁס׳ǁ <R> Dan.6:23</R> <M> shut</M> the lions’ mouth ( acc. ).  †(incl. all refs) %%
+~
+Summ@Word=xo.ac.ae=<H5481=סוּמְפּוֹנְיָה=bagpipe=A:N-F>= ǁסוּמְפּוֹנְיָהǁ      «n.f.» “bag-pipe”, or &lt; “double pipe” or “Pan’s pipe”%%
+$======== %%
+Full@Word=	@Strong= H5481=  	@OS= ǁסוּמְפּוֹנְיָהǁ  <סוּמְפּוֹנְיָה>  ǁ<סומפוניה>ǁ     	@Full=  ǁסוּמְפֹּנְיָהǁ <סוּמְפֹּנְיָה>  ǁ<סומפניה>ǁ ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5481=]ǁסוּמְפֹּנְיָהǁ <Strong=5481> <G>noun feminine</G> <M1> bag-pipe</M1> , or more likely: <M1> double pipe</M1> or <M1>Pan’s pipe</M1> ( see: <Bib>GFM : , 1905, 166 ff. ) (( NH Levy : NHWB iii. 492</Bib>; NH Aramaic ǁסִימְפּוֹןǁ is tube, especially <M>vein, artery</M> Id ib. 513; loan-word from (late) Greek <Gk>συμφωνία</Gk> , <Bib>Krauss : ii. 376, 390 Bev : 41 Dr</Bib> <R> Dan.3:5</R> <Bib> Nes : MM 37</Bib> (hence also later Lat. <M>symphonia</M> , Ital. <M>zampogna</M> ), Prince EB 3230 ;— abs. ǁס׳ǁ <R> Dan.3:5, 15</R> , = ǁסיפניהǁ Ketiv, ǁסוּפֹּנְיָהǁ Qere v <R> 10</R> (Syriac <Arab>˜˜˜˜˜˜˜˜</Arab> ( <Trlit>ṣpunyo</Trlit> ) <i>id.</i>; compare Palm. ǁספוןǁ = <Gk> σύμφωνος</Gk> , <M>in agreement</M> , <Bib>Lzb : 330 GACooke : Inscr. 338)</Bib>. <G>noun</G> <M>nomen</M> , noun. <G>masculine</G> masculine.  †(incl. all refs)%%
+~
+Summ@Root=		 xo.ad.aa=<H5487=סוּף=to be fulfilled=A:V>=[ ǁסוּףǁ ] «vb.» “be fulfilled” (prop. “ended”)%%
+	@stem=Pe.%%
+	@stem=Haph. “put an end to” %%
+£Full@Word=	@Strong= H5487=	@OS= ǁסוּףǁ  <סוּף>   	@Full=  ǁסוּףǁ  <סוּף> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5487=]ǁסוּףǁ  <Strong=5486, 5487, 5488, 5489> <G>verb</G> <M1> be fulfilled</M1> (proposes <M1>ended</M1> ) (( Targum Syriac (often); see: Biblical Hebrew ;  %%
+	— <G>Peal Perfect 3rd feminine singular</G> ǁמִלְּתָא סָ֫פַתǁ <R> Dan.4:30</R> ( compare Biblical Hebrew ǁכָּלָה_Iǁ   <span class="MainMeaning".  %%
+¬Qal 	 1 c</span> ).  %%
+¬Haphel 	 <M> put an end to: </M> <G>Imperfect 3rd feminine singular</G> ǁתָּסֵףǁ <R> Dan.2:44</R> (<G>accusative of things</G>).  †(incl. all refs) %%
+~
+Summ@Word=xo.ad.ab=<H5491=סוֹף=end=A:N-M>= ǁסוֹףǁ      «n.[m.]» “end” %%
+£Full@Word=	@Strong= H5491=  	@OS= ǁסוֹףǁ  <סוֹף>   	@Full=  ǁסוֹףǁ  <סוֹף> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5491=]ǁסוֹףǁ  <Strong=5490> <G>noun masculine</G> <M1>end</M1> ;  %%
+	— <G>construct</G> ǁס׳ǁ <M> end</M> of the earth <R>Dan.4:8: 19</R>; emph. ǁסוֹפָאǁ <R> 7:28</R> <M> end, conclusion</M> of the matter;  %%
+	 ǁעַד־ס׳ǁ = <M> for ever</M> <R> 6:27; 7:26</R> .  †(incl. all refs) %%
+~
+Summ@Word=xo.ad.ac= ǁסוּפֹּנְיָהǁ       ǁסיפניהǁ  v. xo.ac.ae= ǁסוּמְפֹּנְיָהǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁסוּפֹּנְיָהǁ  <סוּפֹּנְיָה>   	@Full=  ǁסוּפֹּנְיָהǁ <סוּפֹּנְיָה> ; ǁסיפניהǁ <סיפניה> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁסוּפֹּנְיָהǁ , ǁסיפניהǁ see: ǁסוּמְפֹּנְיָהǁ . %%
+~
+Summ@Root=		 xo.ae.aa=<H5559-סְלֵק=to ascend=A:V>=<H5267=נְסַק=to take up=A:V>=[ ǁסְלֵקǁ ] «vb.» “come up”%%
+	@stem=Pe. “come up”%%
+	@stem=Haph. “lift”, “take up”%%
+	@stem=Hoph. “be taken up”%%
+$======== %%
+£Full@Word=	@Strong= : H5559, H5267=	@OS= ǁסְלֵקǁ  <סְלֵק>   	@Full=  ǁסְלֵקǁ  <סְלֵק> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5559=]ǁסְלֵקǁ  <G>verb</G> <M1>come up</M1> Aramaic loan-word in Biblical Hebrew , q.v. );— %%
+¬Peal 	 <G> Perfect 3rd feminine singular</G> ǁסִלְקַתǁ <R>Dan.7:20</R> , ǁתǁ —(!) v<R> 8</R> <Bib>(K : 25 b))</Bib>;  %%
+	 <G>3rd masculine plural</G> ǁסְלִ֫קוּǁ <R> 2:29 Ezr.4:12</R>;  %%
+	 Pt. <G>feminine plural</G> ǁסָֽלְקָןǁ <R> Dan.7:3</R>;  %%
+	— <M>come up</M> , ǁמִןǁ  <G>personal</G> <R> Ezr.4:12</R>, ǁמִן־יַמָּאǁ <R> Dan.7:3</R>; abs. of horn in vision <R>7:8, 20</R>;  %%
+	 <G>figurative</G> of thoughts <R>2:29</R> .  %%
+¬Haphel 	 <M> lift, take up: </M> <G>Perfect 3rd masculine plural</G> ǁהַסִּ֫קוּǁ (as if from [H5267=]ǁנסקǁ ; K§ 44 b)) Dn <R>3:22</R>;  %%
+	 <G>Infinitive</G> [H5267]ǁלְהַנְסָקָהǁ (<Bib>Kl.c. Str : 3 h)</Bib> <R>6:24</R> ( ǁמִןǁ  loc .), both with: ǁלǁ <G>accusative person </G>
+¬Hophal 	 <Bib>(W : 225)</Bib> <M>be taken up: </M> <G>Perfect 3rd masculine singular</G> ǁהֻסַּקǁ <R> 6:24</R> ( ǁמִןǁ  loc .).  †(incl. all refs)%%
+~
+Summ@Root=		 xo.af.aa=<H5583=סְעַד=to support=A:V>=[ ǁסְעַדǁ ] «vb.» <stem>Pa</stem>. “support”, “sustain”;—.%%
+ %%
+@RelatedLang=	Heb 5582%%
+$======== %%
+£Full@Word=	@Strong= H5583=	@OS= ǁסְעַדǁ  <סְעַד>   	@Full=  ǁסְעַדǁ  <סְעַד> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H5582 @Entry=	 [H5583=]ǁסְעַדǁ  <Strong=5583> <G>verb Pael</G> <M1> support, sustain</M1> (T Zinj .; see: Biblical Hebrew );  %%
+	— <G>Participle</G> act. <G>plural</G> ǁמְסַעֲדִין לְהוֹןǁ <R> Ezr.5:2</R>.  †(incl. all refs)%%
+~
+Summ@NotRoot=		 xo.ag.aa=<H5609=סְפַר=book=A:N-M>= ǁסְפַרǁ  «n.m.» “book” %%
+£Full@Word=	@Strong= H5609=  	@OS= ǁסְפַרǁ  <סְפַר>   	@Full=  ǁסְפַרǁ  <סְפַר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5609=]ǁסְפַרǁ  <Strong=5609> <G>noun masculine</G> <R> Dan.7:10</R> <M1> book</M1> see: Biblical Hebrew ǁסֵ֫פֶדǁ ;  %%
+	—<G>construct</G> ǁס׳ דָּכְרָנַיָּאǁ <R> Ezr.4:15</R> ( ) , ǁס׳ משֶׁהǁ <R> 6:13</R>; pl. abs. ǁסִפְרִיןǁ <R> Dan.7:10</R> <M> books</M> (of records, see: D r); emph. ǁבֵּית סִפְדַיָּאǁ <R> Ezr.6:1</R> <M> house of records</M> .  †(incl. all refs)%%
+~
+Summ@Word=xo.ag.ab=<H5613=סָפִר=scribe=A:N-M>=[ ǁסָפִרǁ     ] «n.m.» “secretary”, “scribe” %%
+%Full@Word=	@Strong= H5613=	@OS= ǁסָפִרǁ  <סָפִר>       	@Full=  ǁסָפַרǁ  <סָפַר>   ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5613=]ǁסָפַרǁ  <Strong=5608, 5613> <G>noun masculine</G> <M1> secretary, scribe</M1> Targum Syriac; Biblical Hebrew ǁסֹפֵרǁ  ;  %%
+	—emph. ǁסָֽפְרָאǁ <M> the secretary</M> , Persian official, <R>Ezr.4:8, 9, 17, 23</R>;  %%
+	 <G>construct</G> ǁסָפַרǁ  <M> the scribe</M> <R> 7:12, 21</R> , of Ezra as learned in God’s law.  †(incl. all refs)%%
+~
+Summ@Word=xo.ag.ac=<H5622=סַרְבָּל=mantle=A:N-M>=[ ǁסַרְבָּלǁ     ] «n.[m.]» prob. “mantle” %%
+£Full@Word=	@Strong= H5622=	@OS= ǁסַרְבָּלǁ  <סַרְבָּל>   	@Full=  ǁסַרְבָּלǁ  <סַרְבָּל> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5622=]ǁסַרְבָּלǁ  <Strong=5622> <G>noun masculine</G> probably <M1>mantle</M1> see: especially <Bib>SAC : xxvi (1899), 307 f. , compare Andr : M 74</Bib>, with conjectures as to <G>originally</G> Persian form;  %%
+	 less likely: <M> trousers;</M> N H; J.Aram <i> id.</i> , with both meanings, also <M>shoes;</M> Arabic <Arab>سِرْبَالٌ</Arab> ( <Trlit>sirbālun</Trlit> ) <M>mantle</M> is loan- word <Bib>Frä : 47</Bib>; Egyptian Arabic <Arab>زربول</Arab> ( <Trlit>zrbwl</Trlit> ) <M>shoe</M> is Greek loan-word according to Vollers ZMG li (1897), 298 , compare <Bib> Krauss : ii. 412</Bib> ;  %%
+	— <G>plural suffix</G> ǁסַרְבָּלֵיהוֹןǁ <R> Dan.3:21, 27</R> .  †(incl. all refs)%%
+~
+Summ@Word=xo.ag.ad=<H5632=סָרֵךְ=chief=A:N-M>=[ ǁסָרֵךְǁ     ] «n.m.» “chief”, “overseer”%%
+$======== %%
+%Full@Word=	@Strong= H5632=	@OS= ǁסָרֵךְǁ  <סָרֵךְ>       	@Full=  ǁסָרַךְǁ <סָרַךְ>   ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5632=]ǁסָרַךְǁ <Strong=5632> <G>noun masculine</G> <M1> chief, overseer</M1> Targum<i> id.</i> ( = Biblical Hebrew ǁשֹׁטֵרǁ  );  %%
+	 <G>etymology</G> doubtful; probably with <Bib>Bev Dn Dr Dn Andr : M 75</Bib>, loan-word from. Persian <Trlit> sār</Trlit> (and <Trlit>sarak</Trlit> ?), <M>head, chief</M> ;  %%
+	— <G>plural</G> abs. ǁסָֽרְכִיןǁ <R> Dan.6</R>: 3, emph. ǁסָֽרְכַיָּאǁ v <R> 4, 5, 7</R> , <G>construct</G> ǁסָֽרְכֵיǁ v <R>8</R> .  †(incl. all refs)%%
+~
+Summ@Root=		 xo.ah.aa=<H5642a=סְתַר=to hide=A:V>=[ ǁסְתַר_Iǁ ] «vb.» <stem>Pa</stem>. “hide”;—%%
+ %%
+@RelatedLang=	Heb 5641%%
+$======== %%
+£Full@Word=	@Strong= H5642a=	@OS= ǁסְתַר_Iǁ  <סְתַר_I>   	@Full=  ǁסְתַר_Iǁ  <סְתַר_I> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H5641 @Entry=	 [H5642a=]ǁסְתַר_Iǁ   <Strong=5642> <G>verb Pael</G> <M1> hide</M1> see: Biblical Hebrew ;  %%
+	—<G>Participle passive feminine plural</G> emph. ǁמְסַתְּרָתָאǁ <R> Dan.2:22</R> <M> the hidden things</M> . %%
+~
+Summ@Root=		 xo.ai.aa=<H5642b=סְתַר=to destroy=A:V>=[ ǁסְתַר_IIǁ ] «vb.» “destroy”;—<stem>Pe</stem>. %%
+$======== %%
+£Full@Word=	@Strong= H5642b=	@OS= ǁסְתַר_IIǁ  <סְתַר_II>   	@Full=  ǁסְתַר_IIǁ  <סְתַר_II> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5642b=]ǁסְתַר_IIǁ   <Strong=5642> <G>verb</G> <M1> destroy</M1> Syriac <Arab>˜˜˜˜</Arab> (star); see: Biblical Hebrew ǁשׂתרǁ ;— %%
+¬Peal 	 <span class="Gram"> <G>Perfect 3rd masculine singular</G> sf.</span> ǁסַתְרֵהּǁ <R> Ezr.5:12</R> ( acc. of temple).  %%
+~
+Summ@Root=		 xp.aa.aa=<H5648=עֲבַד=to make=A:V>= ǁעֲבַדǁ  «vb.» “make”, “do”%%
+	@stem=Pe.%%
+	1) “make”%%
+	2) “do”%%
+	@stem=Hithpe.%%
+	1) “be made into”%%
+	2) “be done”, “wrought”%%
+		 %%
+£Full@Word=	@Strong= H5648=  	@OS= ǁעֲבַדǁ  <עֲבַד>   	@Full=  ǁעֲבַדǁ  <עֲבַד> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5648=]ǁעֲבַדǁ  <Strong=5648> <G>verb</G> <M1> make, do</M1> Targum Syriac Old Aramaic Nabataean Palmyrene Egyptian Aramaic ( S-C Pap.; compare ǁאַזְדָּאǁ  ); = Biblical Hebrew ǁעָבַדǁ  , q.v. , but in meaning || ǁעשׂהǁ ;— %%
+¬Peal 	 <G> Perfect 3rd masculine singular</G> ǁע׳ǁ <R> Dan.3:1 +</R> , <G>2nd masculine singular</G> ǁעֲבַ֑דְתְּǁ <Bib>Kautzsch: 13, 2 </Bib> <R>4:32</R>;  %%
+	 <G>1st singular</G> ǁעַבְדֵֿתǁ <R> 3:15; 6:23, 3</R> mpl. ǁעֲבַ֫דוּǁ <R> Ezr.6:13 +</R> ;  %%
+	 <G>Impf. 2nd masculine plural</G> ǁתַּעְבְּדוּןǁ (Baer K§ 38, 1. b); ǁתַּעַבְדוּןǁ Gi St r) <R>Ezr.6:8; 7:18</R>;  %%
+	 <G>Infinitive</G> ǁמֶעְבַּדǁ <Bib>Kautzsch: 15, a </Bib> 2) ) <R>4:22; 7:18</R> ( ǁמֶעְבַּ֑דǁ );  %%
+	 <G>Participle</G> act. ǁעָבֵדǁ <R>7:26 +</R> , <G>feminine singular</G> ǁעָבְדָאǁ <R> Dan.7:21</R>; mpl. ǁעָֽבְדִיןǁ <R> Ezr.4:15</R>;—  %%
+¬¬1.	 <M>make</M> , <G>accusative of a thing</G> <R> Dan.3:1, 15</R> and (of creation) <R>Jer.10:11</R>;  %%
+	 <M>make</M> a feast <R>Dan.5:1, war 7:21</R> ( ǁעִםǁ  pers .), ded. of temple <R>Ezr.6:16</R> .  %%
+¬¬2.	 <M>do</M> , <G>accusative</G> of deed, <R>Dan.4:32</R> (of God), <R>6:23 Ezr.4:15, 22</R>;  %%
+	 <M>do, act</M> , ǁכְּנֵמָאǁ  , <M>thus</M> , <R>Ezr.6:13</R> , ǁ‍כ‍ǁ , <M>according to</M> , <R>Dan.7:18and (of God) 4:32</R> , abs. <R> 6:11</R>;  %%
+	 acc. + ǁבǁ <G> of things</G> <R>Ezr.7:18</R> <M> do</M> something <M>with</M> , + ǁעִםǁ  <G>personal</G> <R> 6:8</R>;  %%
+	 <M>do, perform</M> , <G>accusative</G> of God’s law <R>7:26</R> , <G>accusative</G> of signs, etc. (<G>subject</G> God) <R>Dan.6:28</R> and ( + ǁעִםǁ  pers .) <R>3:32</R> .  %%
+¬Hithpeil 	 <span class="Gram"> <G>Imperfect 3rd masculine singular</G> </span> ǁיִתְעֲבֵדǁ <R> Ezr.6:11 +</R> , ǁדִ֑ǁ <R> 6:12; 7:21; 2</R> mpl. ǁתִּתְעַבְדוּןǁ <R> Dan.2:5</R>; Pt. ǁמִתְעֲבֵדǁ <R> Ezr 7:26</R> , ǁ-בֶד־ǁ <R> 4:19</R>, fs. ǁ-עַבְדָאǁ <R> 5:8</R>;—  %%
+¬¬1.	 <M>be made into</M> , with: n. pred., <R>Dan.2:5; 3:29 Ezr 6:11</R> .  %%
+¬¬2.	 <M>be done, wrought</M> , <R>4:19, 5:3</R> (<G>subject</G> ǁעֲבִידְתָּאǁ );  %%
+	 <M>be performed, executed</M> , of command <R>Ezr.6:12; 7:21, 23, judgment 7:26</R> .  %%
+~
+Summ@Word=xp.aa.ab=<H5649=עֲבַד=servant/slave=A:N-M>=[ ǁעֲבַדǁ     , or  ǁעֲבֵדǁ ] «n.m.» “slave”, “servant” %%
+£Full@Word=	@Strong= H5649=	@OS= ǁעֲבַדǁ  <עֲבַד>   	@Full=  ǁעֲבַדǁ  <עֲבַד> ; ǁעֲבֵדǁ <עֲבֵד> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5649=]ǁעֲבַדǁ  <Strong=5648> D , or ǁעֲבֵדǁ <Strong=5649> <Bib>Kautzsch: 54, 3, </Bib> γ ) <G>noun masculine</G> <M1>slave, servant</M1> Biblical Hebrew ǁעֶ֫בֶדǁ ;  %%
+	—<G>construct</G> ǁעֲבֵדǁ <R> Dan.6:21</R> <M> servant</M> of God;  %%
+	 <G>plural suffix</G> of king, ǁעבדיךǁ Ketiv <Bib>(K : 53 Anm. b)</Bib> ), ǁעַבְדָךְǁ Qere <R> Ezr.4:11</R>; ǁעַבְדָךְǁ Qere <R> Dan.2:4</R>; sf. of God, ǁעַבְד֫וֹהִיǁ , <R>Dan.3:26, 28 Ezr.5:1</R> 1, of king <R>Dan.2:7</R> .  †(incl. all refs) %%
+~
+Summ@Word=xp.aa.ac=<H5665=עֲבֵד נְגוֹ=Abed-nego=N:N-PR-M>= ǁעֲבֵד נְגוֹǁ      «n.pr.m.» comrade of Daniel %%
+£Full@Word=	@Strong= H5665=  	@OS= ǁעֲבֵד נְגוֹǁ  <עֲבֵד נְגוֹ>   	@Full=  ǁעֲבֵד נְגוֹǁ  <עֲבֵד נְגוֹ> ; @Root= %@Lang= Aram@Equiv=	Heb H5664@Entry=	 [H5665=]ǁעֲבֵד נְגוֹǁ  <Strong=5664> <G>noun pronoun masculine</G> <M1> comrade of Daniel</M1> BH<i> id.</i> ;— <R>Dan.2:49; 3:12+ 10 times 3</R> , + ǁעֲבֵד נְגוֹאǁ <R> 3:29</R>; = ǁעֲזַרְיָהǁ  <R> 2:17</R>.  †(incl. all refs) %%
+~
+Summ@Word=xp.aa.ad=<H5673=עֲבִידָה=work=A:N-F>=[ ǁעֲבִידָהǁ     ] «n.f.» “work”, “service” %%
+£Full@Word=	@Strong= H5673=	@OS= ǁעֲבִידָהǁ  <עֲבִידָה>   	@Full=  ǁעֲבִידָהǁ  <עֲבִידָה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5673=]ǁעֲבִידָהǁ  <Strong=5673> <G>noun feminine</G> <M1> work, service</M1> Biblical Hebrew ǁעֲבֹדָהǁ  ;—emph. ǁעֲבִידְתָּאǁ <R> Ezr.5:8 Dan.2:49</R>, cstr. ǁעֲבִידַתǁ <R> Ezr.4:24 +</R> ;—  %%
+¬¬1.	 <M>work</M> , of building temple, <R>Ezr.4:24; 5:8; 6:7</R>;  %%
+	 = <M> administration</M> <R> Dan.2:49; 3:12</R> .  %%
+¬¬2.	 <M>ritual, service</M> , of God <R>Ezr.6:18</R> .  †(incl. all refs) %%
+~
+Summ@Word=xp.aa.ae=<H4567=מַעֲבַד=work=A:N-M>=[ ǁמַעֲבַדǁ     ] «n.[m.]» “work”;—pl. sf.  %%
+£Full@Word=	@Strong= H4567=	@OS= ǁמַעֲבַדǁ  <מַעֲבַד>   	@Full=  ǁמַעֲבַדǁ  <מַעֲבַד> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H4567=]ǁמַעֲבַדǁ  <Bib>Kautzsch: 60, 3) b)</Bib> <G>noun masculine</G> <M1>work</M1> Biblical Hebrew ǁמַעְבָּדǁ  <R>Job.34:25</R>; Targum ib.; Syriac <Arab>˜˜˜˜˜˜</Arab> ( <Trlit>ma˓bod</Trlit> ) of magic <M>works</M> ;  %%
+	— <G>plural suffix</G> ǁמַעֲבָדוֹ֫הִיǁ <R> Dan.4:34</R> ( <G>suffix</G> of God).  †(incl. all refs)%%
+~
+Summ@Word=xp.aa.af=<H5675=עֲבַר=beyond=A:N-M>= ǁעֲבַרǁ      «n.m.» “region across”, “beyond” %%
+£Full@Word=	@Strong= H5675=  	@OS= ǁעֲבַרǁ  <עֲבַר>   	@Full=  ǁעֲבַרǁ  <עֲבַר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5675=]ǁעֲבַרǁ  <Strong=5675> <G>noun masculine</G> <M1> region across, beyond</M1> see: Biblical Hebrew ǁעֵ֫בֶר_Iǁ   , √ ǁעָבַרǁ  ;  %%
+	—<G>construct</G> in phr. ǁעֲבַר(־)נַהֲרָהǁ , i. e. Syria <Bib>(Scheft : 87)</Bib>: <R>Ezr.4:10, 11, 17, 20; 5:3, 6(×2); 6:6(×2), 8, 13; 7:21, 25</R> , ǁע׳ נהדאǁ <R> 4:16</R>. compare in Cilic. Aramaic, <Bib>Cooke : 346</Bib>.  †(incl. all refs) %%
+~
+Summ@Word=xp.aa.ag= ǁעַדǁ      v. xp.ab.aa= ǁעדהǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁעַדǁ  <עַד>   	@Full=  ǁעַדǁ  <עַד> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁעַדǁ  <Strong=5703, 5704, 5705, 5706> see: ǁעדהǁ . %%
+~
+Summ@Root=		 xp.ab.aa=<H5709=עֲדָה=to pass on/over/away=A:V>=[ ǁעֲדָהǁ ] «vb.» “pass on”, “away”%%
+	@stem=Pe.%%
+	1) “pass on”, “over”%%
+	2) “pass away”%%
+		%%
+	@stem=Haph. “take away”%%
+ %%
+@RelatedLang=	Heb 5710a%%
+$======== %%
+Full@Word=	@Strong= H5709=	@OS= ǁעֲדָהǁ  <עֲדָה>  ǁ<עדה>ǁ     	@Full=  ǁעֲדָאǁ <עֲדָא>  ǁ<עדא>ǁ ; ǁעֲדָהǁ  <עֲדָה> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H5710a @Entry=	 [H5709=]ǁעֲדָאǁ , ǁעֲדָהǁ  <Strong=5709> <G>verb</G> <M1> pass on, away</M1> (T for Hebrew <span class="Hebrew16">עָבַר</span>, Syriac; see: Biblical Hebrew ǁעָדָה_Iǁ   (rare late) ;— %%
+¬Peal 	 <G> Perfect 3rd feminine singular</G> ǁעֲדָתǁ <R> Dan.3:27; 4:28</R>;  %%
+	 <span class="Gram">Impf. <G>3rd masculine singular</G> </span> ǁיֶעְדֵּהǁ <R> 7:14, 3</R> <G>feminine singular</G> ǁתֶּעְדֵּאǁ <R> 6:9</R>;—  %%
+¬¬1.	 <M>pass on, over</M> , with: ǁבǁ <G>personal</G> <R> Dan.3:27</R>.  %%
+¬¬2.	 <M>pass away</M> , of kingdom <R>4:28</R> ( ǁמִןǁ  pers .), <R>7:14; of law 6:9, 13</R> .  %%
+¬Haphel 	 <M> take away</M> (so Egyptian Aramaic S-C G 35): <G>Perfect 3rd masculine plural</G> ǁהֶעְדִּיוǁ , <G>accusative of a thing</G> , <R>Dan.5:20</R> ( ǁמִןǁ  pers .), <R>7:12</R>;  %%
+	 <G>Impf. 3rd masculine plural</G> ǁיְהַעְדּוֹןǁ v <R> 26</R>; Pt. ǁמְהַעְדֵּהǁ <R> 2:21</R> <M> remove, depose</M> kings, of God.  †(incl. all refs)%%
+~
+Summ@Root=		 xp.ac.aa=<H5705=עַד=till=A:PRT>= ǁעַדǁ  «prep.» and «conj.» “even to”, “until” %%
+£Full@Word=	@Strong= H5705=  	@OS= ǁעַדǁ  <עַד>   	@Full=  ǁעַדǁ  <עַד> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5705=]ǁעַדǁ  <Strong=5703, 5704, 5705, 5706> <G> preposition</G> and <G>counjunction</G> <M1>even to, until</M1> Biblical Hebrew ǁעַד_IIIǁ   ; so Targum Syriac Old Aramaic Nabataean Palmyrene Egyptian Aramaic ( Lzb 336 S-C A 5 +) ;—  %%
+¬¬1.	 <span class="Meaning"<G>preposition</G>:</span>  %%
+¬¬¬a.	 of space, <M>even to</M> <R> Dan.7:13</R>; ǁעַד־כָּהǁ v <R> 28</R>.  %%
+¬¬¬b.	 of amount, <M>up to</M> <R> Ezr.7:22</R> (4 times) . c. of time, <M>until</M> <R> Dan.2:20; 6:15, 27; 7:18(×2), 26 Ezr.4:24; 5:16</R> ǁוְעַד־כְּעַןǁ ; = our against<R> 6:15</R> ( compare BH);  %%
+	 <M>to</M> (the end of) = <M> during</M> <R>Dan.6:8</R> ǁעַד יוֹמִין תְּלָתִיןǁ , v<R> 13; 7:12, 25</R> . On ǁעַד־אָֽחֳרֵיןǁ <R> Dan.4:5</R> see: ǁאָחֳרָןǁ ; and on ǁעַד־דִּבְרַת דִּיǁ <R> 4:14</R> see: ǁדִּבְרָהǁ  .  %%
+¬¬2.	 conjectures :  %%
+¬¬¬a.	 ǁעַד־בִּיǁ <M> until</M> , followed by perfect (of past time) <R>Dan.2:34; 4:50; 5:21; 7:4, 9, 11, 22</R>;  %%
+	 followed by <G>imperfect</G> (of fut.) <R>2:9; 4:20, 22, 29.— Dan.6:25</R> ǁעַד דִּי שְׁלִטוּ וג׳ǁ <Trlit> …</Trlit> ǁלָא מְטוֹǁ <M> up to the time that</M> …, i. e. <M>ere that</M> .  %%
+¬¬¬b.	 ǁעַדǁ  alone, <R>Ezr.4:21; 5:5</R> .  †(incl. all refs) %%
+~
+Summ@Word=xp.ac.ab=<H5732=עִדָּן=time=A:N-M>= ǁעִדָּןǁ      «n.m.» “time”%%
+$======== %%
+£Full@Word=	@Strong= H5732=  	@OS= ǁעִדָּןǁ  <עִדָּן>   	@Full=  ǁעִדָּןǁ  <עִדָּן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5732=]ǁעִדָּןǁ  <Strong=5732> <G>noun masculine</G> <R> Dan.2:9</R> <M1> time</M1> Targum<i> id.</i> , Syriac <Arab>˜˜˜˜˜˜˜</Arab> ( <Trlit>˓edono</Trlit> ), perhaps loan- wd. from Assyrian <Trlit>(ḫ)adon(n)u, edanu</Trlit> , <M>appointed</M> , or <M>definite, time;</M> Arabic <Arab>عدّان</Arab> ( <Trlit>˓dd˒n</Trlit> ) probably Aramaic loan- wd. , <Bib>Schwally : ZMG liii (1889),197</Bib> ;— abs. ǁע׳ǁ <R> Dan.7:12 +</R> ; emph. ǁעִדָּנָאǁ <R> 2:8 +</R> ;  %%
+	 <G>plural</G> abs. ǁעִדָּנִיןǁ <R> 4:13 +</R> , emph. ǁעִדָּנַיָּאǁ <R> 2:21</R>;—  %%
+¬¬1.	 in gen., <M>time</M> , as duration <R>Dan.2:8; 7:12; involving specif. conditions 2:9, 21</R>;  %%
+	 (point of) <M>time</M> <R> 3:5, 15</R> .  %%
+¬¬2.	 definite time, = <M> year</M> (as modern Greek <Gk>χρόνος</Gk> , see: EASophocles 1173): ǁשִׁבְעָה ע׳ǁ = <M> seven years</M> , <R>4:13, 20, 22, 29</R>; ǁעִדָּן וְעִדָּנִין וּפְלַג עִדָּןǁ <R> 7:25</R> (i. e. 3.5 years, see: D r;  %%
+	 perhaps read <G>dual</G> for <G>plural</G> , compare  †(incl. all refs)%%
+~
+Summ@Root=		 xp.ad.aa=<H5751=עוֹד=still=A:ADV>= ǁעוֹדǁ  «adv.» “still”,  %%
+£Full@Word=	@Strong= H5751=  	@OS= ǁעוֹדǁ  <עוֹד>   	@Full=  ǁעוֹדǁ  <עוֹד> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5751=]ǁעוֹדǁ  <Strong=5750> <G>adverb</G> <M1> still</M1> <Bib>(BH :; S-C 13 ; Targum O Jon.; Chr-Pal. Schulth : 143 f.</Bib> , <R>Dan.4:28</R> ǁעוֹד מִלְּתָא בְּפֻם מַלְכָּאǁ (compare Biblical Hebrew <b>1 a (a)</b> ).  †(incl. all refs) %%
+~
+Summ@Word=xp.ad.ab=<H5758=עֲוָיָה=iniquity=A:N-F>=[ ǁעֲוָיָהǁ     ] «n.f.» “iniquity”;—pl. sf. . %%
+£Full@Word=	@Strong= H5758=	@OS= ǁעֲוָיָהǁ  <עֲוָיָה>   	@Full=  ǁעֲוָיָהǁ  <עֲוָיָה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5758=]ǁעֲוָיָהǁ  <Strong=5758> <G>noun feminine</G> <M1> iniquity</M1> Biblical Hebrew ǁעוה_IIǁ  , ǁעָוֹןǁ  ; cf. Targum ǁעֲוָיָאǁ <span class="Gram">;  %%
+	—<G>plural suffix</G> </span> ǁעֲוָיָתָךְǁ <Bib>Kautzsch: 56 a </Bib> β) 2) <R>Dan.4:24</R>. †(incl. all refs)%%
+~
+Summ@Word=xp.ad.ac=<H5776=עוֹף=bird=A:N-M>= ǁעוֹףǁ      «n.[m.]» “fowl” %%
+£Full@Word=	@Strong= H5776=  	@OS= ǁעוֹףǁ  <עוֹף>   	@Full=  ǁעוֹףǁ  <עוֹף> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5776=]ǁעוֹףǁ  <Strong=5775> <G>noun masculine</G> <M1>fowl</M1> see: B H, √ ǁעוּף_Iǁ   ;  %%
+	— ǁע׳ǁ abs. <R> Dan.7:6</R> wings of <M>a fowl;</M> <G>construct</G> <R> 2:38</R> <G>collective</G> †(incl. all refs)%%
+~
+Summ@Word=xp.ad.ad=<H5784=עוּר=chaff=A:N-M>= ǁעוּרǁ      «n.[m.]» “chaff”;—abs.  %%
+£Full@Word=	@Strong= H5784=  	@OS= ǁעוּרǁ  <עוּר>   	@Full=  ǁעוּרǁ  <עוּר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5784=]ǁעוּרǁ  <Strong=5782, 5783, 5784> <G>noun masculine</G> <M1>chaff</M1> J.Aram (Talmud, rare), Syriac <Arab>˜˜˜˜˜˜</Arab> ( <Trlit>˓uro</Trlit> ); Arabic <Arab>عُوَّارٌ</Arab> , <Arab>عَاىِ˜رٌ</Arab> ( <Trlit>˓uwwārun,</Trlit> <Trlit>˓ā˒irun</Trlit> ) <M>mote</M> (in eye, tending to cause <M>blindness</M> ǁעִוֵּרǁ  ) according to Arabic Lexx., <Bib>Lane : 2195</Bib> ;  %%
+	— abs. ǁע׳ǁ <R> Dan.2:35</R> (in <G>simile</G> ).  †(incl. all refs)%%
+~
+Summ@Word=xp.ad.ae=[ ǁעֵזǁ     ]  ǁעִזּיןǁ  v. xp.ak.aa= ǁענזǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁעֵזǁ  <עֵז>   	@Full=  ǁעֵזǁ  <עֵז> ; ǁעִזִּיןǁ <עִזִּין> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁעֵזǁ  <Strong=5795, 5796> , ǁעִזִּיןǁ see: ǁענזǁ . %%
+~
+Summ@Word=xp.ad.af=<H5824=עִזְקָה=signet ring=A:N-F>=[ ǁעִזְקָהǁ     ] «n.f.» “signet-ring”;—sf.  %%
+£Full@Word=	@Strong= H5824=	@OS= ǁעִזְקָהǁ  <עִזְקָה>   	@Full=  ǁעִזְקָהǁ  <עִזְקָה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5824=]ǁעִזְקָהǁ  <Strong=5824> <G>noun feminine</G> <M1> signet-ring</M1> Targum Syriac;  %%
+	 √ ǁעזקǁ = <M> surround</M> , see: Biblical Hebrew ;  %%
+	— <G>suffix</G> ǁעִזְקְתֵהּǁ <R> Dan.6:18</R>;  %%
+	 pl. <G>construct</G> ǁ-קָתǁ v <R> 18</R>.  †(incl. all refs)%%
+~
+Summ@Word=xp.ad.ag=<H5831=עֶזְרָא=Ezra=N:N-PR-M>= ǁעֶזְרָאǁ      «n.pr.m.» “Ezra” (BH <em>id</em>.) %%
+£Full@Word=	@Strong= H5831=  	@OS= ǁעֶזְרָאǁ  <עֶזְרָא>   	@Full=  ǁעֶזְרָאǁ  <עֶזְרָא> ; @Root= %@Lang= Aram@Equiv=	Heb H5830 @Entry=	 [H5831=]ǁעֶזְרָאǁ  <Strong=5830, 5831> <G>noun pronoun masculine</G> <M1> Ezra</M1> BH<i> id.</i> ;— <R>Ezr.7:12, 21, 25</R> .  †(incl. all refs) %%
+~
+Summ@Word=xp.ad.ah=<H5839=עֲזַרְיָה=Azariah=N:N-PR-M>= ǁעֲזַרְיָהǁ      «n.pr.m.» comrade of Daniel %%
+£Full@Word=	@Strong= H5839=  	@OS= ǁעֲזַרְיָהǁ  <עֲזַרְיָה>   	@Full=  ǁעֲזַרְיָהǁ  <עֲזַרְיָה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5839=]ǁעֲזַרְיָהǁ  <Strong=5838, 5839> <G>noun pronoun masculine</G><span class="MainMeaning">[name]<span> comrade of Daniel (( Biblical Hebrew <i>id.</i>; <R> Dan.1:6+ ;—Dan.2:17</R> , = ǁעֲבֵד נְגוֹǁ  v <R> 49 +</R> .  †(incl. all refs) %%
+~
+Summ@Word=xp.ad.ai= ǁעֵטָאǁ      v. xj.ai.aa= ǁיעטǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁעֵטָאǁ  <עֵטָא>   	@Full=  ǁעֵטָאǁ  <עֵטָא> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁעֵטָאǁ  see: ǁיעטǁ . %%
+~
+Summ@Word=xp.ad.aj=<H5870=עַ֫יִן=eye=A:N-F>=[ ǁעַ֫יִןǁ     ] «n.f.» “eye” %%
+£Full@Word=	@Strong= H5870=	@OS= ǁעַ֫יִןǁ  <עַיִן>   	@Full=  ǁעַ֫יִןǁ  <עַיִן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5870=]ǁעַ֫יִןǁ  <Strong=5869, 5870, 5871, 5872, 5873, 5874, 5875, 5876, 5877, 5878, 5879, 5880, 5881, 5882, 5883, 5884, 5885, 5886, 5887</span> <G>noun feminine</G> <R> Ezr.5:5</R> <M1> eye</M1> see: Biblical Hebrew ǁע׳_Iǁ  ;  %%
+	— <G>construct</G> ǁעֵיןǁ <R> Ezr.5:5</R> (of God);  %%
+	 <G>plural</G> <Bib>(K : 51, 1)</Bib> of horn, ǁעַיְנִיןǁ <R> Dan.7:8, 20</R>;  %%
+	 of man, <G>dual construct</G> ǁעַיְנֵיǁ v <R> 8</R>, sf. ǁעַיְנַיǁ <R> 4:31</R>.  †(incl. all refs)%%
+~
+Summ@Word=xp.ad.ak=<H5894=עִיר=watcher=A:N-M>= ǁעִירǁ      «n.m.» “waking”, or “wakeful”, “one”, i.e. “angel” %%
+£Full@Word=	@Strong= H5894=  	@OS= ǁעִירǁ  <עִיר>   	@Full=  ǁעִירǁ  <עִיר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5894=]ǁעִירǁ  <Strong=5892, 5893, 5894, 5895> <G>noun masculine</G> <M1>waking</M1> , or <M1>wakeful, one</M1> , i.e. <M1>angel</M1> √ ǁעירǁ , compare Syriac <Arab>˜˜˜</Arab> (˓or) wake, <Arab>˜˜˜˜</Arab> ( <Trlit>˓ir</Trlit> ) <M>waking</M> <Bib>(PS : 2843)</Bib>, J.Aram ǁעִירǁ  , NH ǁעֵירǁ <G>adjective</G> <M> awake</M> ;—abs. ǁע׳ǁ <R>Dan.4:10, 20</R>;  %%
+	 <G>plural</G> abs. ǁעִירִיןǁ v <R> 14</R>; Aq Symm <Gk> ἐγρήγορος</Gk>; compare Charles Enoch i, 5; xxxix. 12; also Dr ad loc.; doubtful is the connex. with Phenician <Trlit> Zophesemim</Trlit> (Euseb. Praep. Evang. 10), i. e. ǁצפי שמיםǁ <M> watchers of heaven</M> , as <M>keeping watch over</M> or <M>spying out</M> <Bib>(Zim : . 629 Jerem : AT im Licht d. AO 63)</Bib>.  †(incl. all refs)%%
+~
+Summ@Word=xp.ad.al= ǁעַלǁ       ǁעֵלָּאǁ  v. xp.ae.aa= ǁעלהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁעַלǁ  <עַל>   	@Full=  ǁעַלǁ  <עַל> ; ǁעֵלָּאǁ  <עֵלָּא> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁעַלǁ  <Strong=5920, 5921, 5922> , ǁעֵלָּאǁ  <Strong=5924> see: ǁעלהǁ . %%
+~
+Summ@Word=xp.ad.am= ǁעִלָּהǁ      v. p.cv.aa= ǁעלל_Iǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁעִלָּהǁ  <עִלָּה>   	@Full=  ǁעִלָּהǁ  <עִלָּה> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁעִלָּהǁ  <Strong=5931> see: .  %%
+$=================== %%
+~
+Summ@Root=		 xp.ae.aa= ǁעלהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁעלהǁ  <עלה>   	@Full=  ǁעלהǁ <עלה> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁעלהǁ √ of foll.; see: Biblical Hebrew ǁעָלָהǁ  . %%
+~
+Summ@Word=xp.ae.ab=<H5928=עֲלָת=burnt offering=A:N-F>=[ ǁעֲלָתǁ     ] «n.f.» “burnt-offering”;—pl. abs. . %%
+£Full@Word=	@Strong= H5928=	@OS= ǁעֲלָתǁ  <עֲלָת>   	@Full=  ǁעֲלָתǁ  <עֲלָת> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5928=]ǁעֲלָתǁ  <Bib>Kautzsch: 56, a)</Bib> β ) 2 <G>noun feminine</G> <M1> burnt-offering</M1> Biblical Hebrew ǁעוֹלָהǁ ;  %%
+	 cf. Palm. ǁעלתאǁ <M> altar</M> , <Bib>SAC : 92 Lzb : 341</Bib> ;  %%
+	— <G>plural</G> abs. ǁעֲלָוָןǁ <R> Ezr.6:9</R>.  †(incl. all refs)%%
+~
+Summ@Word=xp.ae.ac=<H5943=עִלַּי=highest=A:A>=[ ǁעִלַּיǁ     ] «adj.» “highest” %%
+%Full@Word=	@Strong= H5943=	@OS= ǁעִלַּיǁ  <עִלַּי>       	@Full=  ǁעִלָּיǁ <עִלָּי>   ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5943=]ǁעִלָּיǁ <Strong=5943> <Bib>Kautzsch: 59 1) e)</Bib> <G>adjective</G> <M1> highest</M1> ;  %%
+	—always emph. ǁעליאǁ Ketiv, ǁעִלָּאָהǁ Qere, <M>the Most High</M> God: ǁאֱלָהָא ע׳ǁ <R> Dan.3:26, 32; 5:18, 21</R>;  %%
+	 ǁע׳ǁ alone, the <M>Most High</M> , <R>4:14, 21, 22, 29, 31; 7:25</R> compare Nabataean <G>proper noun</G> ǁעליאלǁ <Bib> Lzb : 341 SAC : 91</Bib> . †(incl. all refs)%%
+~
+Summ@Word=xp.ae.ad=<H5946=עֶלְיוֹן=Highest=A:A>=[ ǁעֶלְיוֹןǁ     ] «adj.» id. xp.ae.ac=[ ǁxp.ae.acǁ ] (BH <em>id</em>.);—pl. of God %%
+£Full@Word=	@Strong= H5946=	@OS= ǁעֶלְיוֹןǁ  <עֶלְיוֹן>   	@Full=  ǁעֶלְיוֹןǁ  <עֶלְיוֹן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5946=]ǁעֶלְיוֹןǁ  <Strong=5945> <G>adjective</G> <i> id.</i> BH<i> id.</i> ;  %%
+	—<G>plural</G> of God, ǁקַדִּישֵׁי עֶלְיוֹנִיןǁ (double <G>plural</G> , Buhl , as sometimes Biblical Hebrew , <Bib>Ges : 124 q Kö : . 1. 438 f)</Bib> <R>Dan.7:18, 22, 25, 27</R> .  †(incl. all refs)%%
+~
+Summ@Word=xp.ae.ae=<H5952=עֲלִי=roof=A:N-F>=[ ǁעֲלִיǁ     ] «n.f.» “roof-chamber”;—sf. .%%
+$======== %%
+%Full@Word=	@Strong= H5952=	@OS= ǁעֲלִיǁ  <עֲלִי>       	@Full=  ǁעִלִּיǁ  <עִלִּי>   ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5952=]ǁעִלִּיǁ  <Strong=5942, 5952> <G>noun feminine</G> <M1> roof-chamber</M1> cf. D r; Biblical Hebrew ǁעֲלִיָּהǁ  ;  %%
+	—<G>suffix</G> ǁעִלִּיתֵהּǁ <R> Dan.6:11</R>.  †(incl. all refs)%%
+~
+Summ@Root=		 xp.af.aa=<H5922=עַל=upon=A:PREP>= ǁעַלǁ  «prep.» “upon”, “over”, “on account of”, “above”, “to”, “against” %%
+£Full@Word=	@Strong= H5922=  	@OS= ǁעַלǁ  <עַל>   	@Full=  ǁעַלǁ  <עַל> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5922=]ǁעַלǁ  <Strong=5920, 5921, 5922> <G> preposition</G> ǁ Biblical Hebrew and general Aramaic <i>id.</i> ;  %%
+	— <G>suffix 1st singular</G> ǁעֲלַיǁ ;  %%
+	 <G>2nd masculine singular</G> ǁעליךǁ Ketiv (so Egyptian Aramaic, <Bib>Cooke : No. 77, A 5, 6, B 8, S-C : Pap.A 3, B 5 +)</Bib>, ǁעֲלָךְǁ , Qere (T ǁעֲלַךְǁ , <Bib>Dalm : § 47, 2)</Bib> <R>Dan.3:12 +</R>  6 times Dn, <R>Ezr.7:18; 3</R> <G>masculine singular</G> ǁעֲלוֹהִיǁ (so Nab. Palm .; Egyptian Aramaic ǁעלויǁ S-CA 6 +) <R>Dan.3:28 +</R> , ǁעֲלֹהִיǁ <R>Ezr.6:11; 3</R> <G>feminine singular</G> ǁעליהǁ Ketiv (so Egyptian Aramaic, S-C D 24), ǁעֲלַהּǁ Qere (so Targum ) <R>Dan.4:14; 5:21</R>;  %%
+	 <G>1st p. plural</G> ǁעֲלֵ֥ינָאǁ <R>Ezr.4:12</R>, ǁעֲלֶ֑ינָאǁ <R>4:18; 5:17</R> Baer ( Gi ǁעֲלֶ֑ינָאǁ );  %%
+	 <G>3rd masculine plural</G> ǁעֲלֵיהֹםǁ (so Nabataean, CIS ii. 226; Egyptian Aramaic, <Bib>S-C : Pap. F 5, 8 +)</Bib> <R>7:24</R> , ǁעֲלֵיהוֹןǁ <R>5:1, 3</R> ;—  %%
+¬¬1.	  %%
+¬¬¬a.	 <M> upon</M> , <R>Dan.2:10, 28, 46; 5:5, 7; 6:11+ often, 4:26</R> ǁעַל־הֵיכַל מַלְכוּתָאǁ ( <R>2Sa.11:2</R> ); to be established ǁעַל מַלְכוּתִיǁ <R> 4:33</R> ( compare <R> 2Ch.1:1</R>; Biblical Hebrew <span class="HebNum"> II. 1</span> ) to lay an impost <M>upon</M> , <R>Ezr.7:24</R>;  %%
+	 to trust <M>on</M> , <R>Dan.3:28</R>; after a verb of motion, ǁמְטָא עַלǁ to come <M>upon</M> , <R>Dan.4:21, 25</R>;  %%
+	 of times, to pass <M>over</M> , <R>4:13, 20, 22, 29; Ezr.5:1</R> ǁבְּשֻׁם אֱלָהּ יִשְׂרָאֵל עֲלֵיהוֹןǁ i.e. (named) <M>over</M> them.  %%
+¬¬¬b.	 idiom. (as in BH; see: <span class="HebNum"> II. 1 d</span> ) of the <G>personal</G> who is the <M>subj.</M> of an emotion or experience, <R>Dan.5:9</R> ǁוְזִיוֹהִי שָׁנַיִן עֲלוֹהִיǁ were changed <M>upon</M> him, <R>7:28; 6:19</R> ǁוְשִׁנְּתֵהּ נַדַּת עֲלוֹהִיǁ (compare<R> 2:1)</R>.  %%
+¬¬¬c.	 <M> on </M> <G>acc.</G> <M> of</M> ( Biblical Hebrew <b>1 f (b)</b> ), <R>Dan.3:16</R> ǁפִּתְגָּם עַל־דְּנָהǁ . So in ǁעַל־דְּנָהǁ <M> on this </M> <G>accusative</G> <R>Ezr.4:15, 22; 5:17</R> , ǁעַל־מָהǁ wherefore? <R>Dan.2:15</R>; and ǁעַל דִּבְרַת דִּיǁ (see: ǁדְּ׳ǁ ).  %%
+¬¬¬d.	 <M> on behalf of</M> ( <i>ib.</i> <b>1 f (c)</b> ), <R>Ezr.6:17</R> .  %%
+¬¬¬e.	 <M>regarding, concerning</M> ( <i>ib.</i> <b>1 f (g)</b> ), <R>Dan.2:18; 5:14, 29; 6:6, 13 Ezr.7:14 +</R>  often  %%
+¬¬2.	 <M>over</M> , with verbs of ruling appointing, etc., <R>Dan.2:48, 49; 3:12; 4:14 +</R> , <R>Ezr.4:20; 6:18</R> .  %%
+¬¬3.	 in a compar. sense, <M>above, beyond</M> , <R>Dan.3:19; 6:4</R> .  %%
+¬¬4.	 expressing <M>direction:</M>  %%
+¬¬¬a.	 <M> to</M> , of a person, after a verb of motion ( compare Biblical Hebrew <b>7 c (a)</b> <Gk> α</Gk> ), <R>Dan.2:24; 4:31, 33; 6:7, 16 Ezr.4:12, 23 +</R>  often;  %%
+	 after to <M>send</M> (a letter, etc.) <R>Ezr.4:11, 17, 18; 5:6 +</R> , <M>write</M> <R> 4:7</R>, <M>prophesy</M> <R> 5</R>: 1; of the direction of the mind ( <i>ib.</i> <b>7 c (c)</b> ), <R>Dan.3:12; 6:14(×2) 15</R>; compare <R> Ezr.5:5</R> ǁוְעֵין אֱל׳ הֲוַת עַלǁ (compare<R> Jer.40:4</R> and ǁאֶלǁ  <R>Psa.34:16 </R>).  %%
+¬¬¬b.	 <M> against</M> , <R>Dan.3:19, 29; 5:23; 6:5, 6 +</R> ; <R>Ezr 4:8; 7:23</R> .  %%
+¬¬5.	 in such phrases as ǁשְׁפַר עַלǁ , ǁטְאֵבǁ  (to be) good or acceptable <M>to</M> (as in Syriac and <M>late</M> Heb .: see: Biblical Hebrew <b>8.<\b> ), <R>Ezr.5:17</R> ǁאִם עַל מַלְכָּא טָבǁ <R>, 7:18(×2) Dan.4:24</R> ( ǁיִשְׁפַּרǁ ), 6:15 ( ǁבְּאֵשׁǁ  ), v<R> 24</R> ( ǁטְאֵבǁ  ).—Comp. the synopsis of meanings in <Bib>Lzb : 340</Bib> .  †(incl. all refs) %%
+~
+Summ@Word=xp.af.ab=<H5924=עֵ֫לָּא=above=A:ADV>= ǁעֵ֫לָּאǁ      «adv.» “above”;— %%
+£Full@Word=	@Strong= H5924=  	@OS= ǁעֵ֫לָּאǁ  <עֵלָּא>   	@Full=  ǁעֵ֫לָּאǁ  <עֵלָּא> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5924=]ǁעֵ֫לָּאǁ  <Strong=5924> <G>adverb</G> <M1> above</M1> from n. ǁעֵלǁ , with ǁ-אǁ of direction, <Bib>D : 44, 1n.</Bib>; Nabataean , Egyptian Aramaic, <i>id.</i> , <Bib>Lzb : 341 S-C A 5</Bib> +; Targum ǁעֵילǁ , ǁעֵילָאǁ ; Syriac <Arab>˜˜˜</Arab> ( <Trlit>˓el</Trlit> ) in <Arab>˜˜˜˜</Arab> ( <Trlit>l˓el</Trlit> ) <M>above</M> ;  %%
+	— <R>Dan.6:3</R> ǁעֵ֫לָּא מִנְּהוֹןǁ <M> above</M> ( <M>over</M> ) them ( compare <Bib>Cooke : 96:2</Bib>, <R>Deu.28:43</R> T).  †(incl. all refs)%%
+~
+Summ@Word=xp.af.ac=<H5931=עִלָּה=pretext=A:N-F>= ǁעִלָּהǁ      «n.f.» “matter”, “affair”, “occasion”%%
+$======== %%
+£Full@Word=	@Strong= H5931=  	@OS= ǁעִלָּהǁ  <עִלָּה>   	@Full=  ǁעִלָּהǁ  <עִלָּה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5931=]ǁעִלָּהǁ  <Strong=5931> <G>noun feminine</G> <M1> matter, affair, occasion</M1> Syriac <Arab>˜˜˜˜˜˜</Arab> ( <Trlit>˓elto</Trlit> ), see: Biblical Hebrew ǁעלל_Iǁ  ;—abs. ǁע׳ǁ <R> Dan.6:5</R> ( ) , <R>6</R> ( = ground of accusation).  †(incl. all refs) %%
+~
+Summ@Root=		 xp.ag.aa=<H5954=עֲלַל=to come=A:V>=[ ǁעֲלַלǁ ] «vb.» “go” or “come in”%%
+	@stem=Pe.%%
+	@stem=Haph. “bring in”%%
+	@stem=Hoph. “be brought” %%
+£Full@Word=	@Strong= H5954=	@OS= ǁעֲלַלǁ  <עֲלַל>   	@Full=  ǁעֲלַלǁ  <עֲלַל> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5954=]ǁעֲלַלǁ  <Strong=5954> <G>verb</G> <M1> go</M1> or <M1>come in</M1> (Targum Syriac; see: Biblical Hebrew ǁעלל_IIIǁ  );— %%
+¬Peal 	 <G> Perfect 3rd masculine singular</G> ǁעַלǁ  <R> Dan.2:16</R>;  %%
+	 with: ǁעַלǁ  <G>personal</G> v <R> 24</R>; with: ǁלְבַיְתֵהּǁ <R> 6:1</R> 1, so <G>3rd feminine singular</G> ǁעללתǁ Ketiv, ǁעַלַּתǁ Qere <R> 5:10</R>; Pt. ǁעלליןǁ Ketiv, ǁעָלִּיןǁ Qere, abs. <R> 4:4; 5:8</R> .  %%
+¬Haphel 	 <M> bring in</M> , with: ǁקֳדָםǁ  <G>personal</G> : <G>Perfect 3rd masculine singular</G> ǁהַנְעֵלǁ (K§ 11, 4. b; so Egyptian Aramaic, S-C G 6, 7, 24, 27 ǁהנעלתǁ ; compare <Bib>D : § 71. 7; Dial.-Proben, p. 4)</Bib>; <R>Dan.2:25</R> ( ǁלǁ <G>accusative</G> pers .), <R>6:19</R> ( <G>accusative of a thing</G> );  %%
+	 <G>Imperative masculine singular suffix</G> pers ., ǁהַעֵלְנִיǁ <R> 2:24</R>;  %%
+	 <G> Infinitive</G> ǁלְהַנְעָלָהǁ <R> 4:3</R> ( ǁלǁ acc. pers .); no ǁקֳדָםǁ  pers ., ǁלֶהֶעָלָהǁ <R> 5:7</R> ( <i>id.</i> ).  %%
+¬Hophel 	 <Bib>(W : CG 225)</Bib> <M>be brought</M> , <G>subjective person</G> + ǁקֳדָםǁ  pers .: <G>Perfect 3rd masculine singular</G> ǁהֻעַלǁ <R> Dan.5:13, 3</R> <G>masculine plural</G> ǁהֻעַ֫לּוּǁ v <R> 15</R>.  †(incl. all refs) %%
+~
+Summ@Word=xp.ag.ab=<H4606=מֶעָל=going down=A:N-M>=[ ǁמֶעָלǁ     ] «n.[m.]» “going in”;—pl. cstr.  %%
+£Full@Word=	@Strong= H4606=	@OS= ǁמֶעָלǁ  <מֶעָל>   	@Full=  ǁמֶעָלǁ  <מֶעָל> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H4606=]ǁמֶעָלǁ  <Strong=4606> <G>noun masculine</G> <M1>going in</M1> Syriac, TJ; TOnk, etc., ǁמַעֲלָנָאǁ ;  %%
+	— <G>plural construct</G> ǁמֶעָלֵי שִׁמְשָׁאǁ <R> Dan.6:15</R> i.e. <M>sunset</M> (so read <Bib>Nö : , 1884, 1020 Str M Bev</Bib> , compare Syriac <Arab>˜˜˜˜˜</Arab> , <Arab>˜˜˜˜˜˜˜</Arab> ( <Trlit>ma˓al, ma˓olay</Trlit> ); less likely: van d. H. Gi ǁמֵעָלֵיǁ , Baer ǁמַעֲלֵיǁ ; compare<Bib> K : 60, Beisp. b)</Bib> ).  †(incl. all refs) %%
+~
+Summ@Word=xp.ag.ac=<H5957=עָלַם=perpetuity=A:N-M>= ǁעָלַםǁ      «n.[m.]» “perpetuity”, “antiquity” %%
+£Full@Word=	@Strong= H5957=  	@OS= ǁעָלַםǁ  <עָלַם>   	@Full=  ǁעָלַםǁ  <עָלַם> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5957=]ǁעָלַםǁ  <Strong=5956, 5957> <G>noun masculine</G> <M1>perpetuity, antiquity</M1> see: Biblical Hebrew ǁעלם_IIIǁ  , ǁעוֹלָםǁ  ;  %%
+	— ǁע׳ǁ abs. <R> Dan.3:33 +</R> , <G>construct</G> <R> 7:1</R> 8; emph. ǁעָֽלְמָאǁ <R> 2:20 +</R> ;  %%
+	 <G>plural</G> ǁעָֽלְמִיןǁ <R> 2:4 +</R> , emph. ǁעָֽלְמַיָּאǁ <R> 2:44; 7:18</R> ;  %%
+	— <M>perpetuity</M> in the future: ǁמַלְכוּת ע׳ǁ <R> Dan.3:33; 7:27</R> , compare <R> 4:31; 7:14</R>;  %%
+	 ǁע׳ǁ as adv.<M> for ever</M> <R> 4:31</R>; ǁוְעַד־עָלַם עָֽלְמַיָּא עַד־עָֽלְמָאǁ <R> 7:18</R>;  %%
+	 pl. ǁלְע׳ǁ <M> for ever</M> <R> 2:4, 44</R> ( ); <R>3:9; 5:10; 6:7, 22, 27</R>;  %%
+	 <M>antiquity</M> , ǁמִן־יוֹמָת עָֽלְמָאǁ <R> Ezr.4:15, 19</R>; of limitless time both past and future: ǁמִן־ע׳ וְעַד־ע׳ǁ <R> Dan.2:20</R>.  †(incl. all refs) %%
+~
+Summ@Word=xp.ag.ad=<H5962=עֵלְמָיֵא=Elamite=N:N-PR-G>= ǁעֵלְמָיֵאǁ      «n.gent.pl.» “Elamites”;—. %%
+£Full@Word=	@Strong= H5962=  	@OS= ǁעֵלְמָיֵאǁ  <עֵלְמָיֵא>   	@Full=  ǁעֵלְמָיֵאǁ  <עֵלְמָיֵא> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5962=]ǁעֵלְמָיֵאǁ  <G>noun</G> <G>of a people</G> <G>plural</G> <M1> Elamites</M1> cf. Biblical Hebrew ǁעֵילָםǁ ;— <R>Ezr.4:9</R> .  †(incl. all refs) %%
+~
+Summ@Word=xp.ag.ae=<H5967=עֲלַע=rib=A:N-F>=[ ǁעֲלַעǁ     ] «n.f.» “rib”;—pl. abs. . %%
+£Full@Word=	@Strong= H5967=	@OS= ǁעֲלַעǁ  <עֲלַע>   	@Full=  ǁעֲלַעǁ  <עֲלַע> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5967=]ǁעֲלַעǁ  <Strong=5967> <G>noun feminine</G> <M1> rib</M1> Targum Syriac; see: Biblical Hebrew ǁצלע_Iǁ  , ǁצֵלָעǁ  <span class="Gram">;  %%
+	—<G>plural</G> abs. </span> ǁעִלְעִיןǁ <R> Dan.7:5</R>.  †(incl. all refs)%%
+~
+Summ@Word=xp.ag.af=[ ǁעֲלָתǁ     ] v. xp.ae.aa= ǁעלהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁעֲלָתǁ  <עֲלָת>   	@Full=  ǁעֲלָתǁ  <עֲלָת> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁעֲלָתǁ  see: ǁעלהǁ . %%
+~
+Summ@Word=xp.ag.ag=<H5972=עַם=people=A:N-M>= ǁעַםǁ      «n.m.» “people”%%
+$======== %%
+£Full@Word=	@Strong= H5972=  	@OS= ǁעַםǁ  <עַם>   	@Full=  ǁעַםǁ  <עַם> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5972=]ǁעַםǁ  <Strong=5971, 5972, 5993> <G>noun masculine</G> <R> Ezr.6:12</R> <M1> people</M1> see: Biblical Hebrew ǁעמם_Iǁ  , ǁעַםǁ  ;— ǁע׳ǁ abs. <R> Dan.2:44; 3:29 Ezr.6:12</R>, cstr. <R> Dan.7:2</R> 7; emph. ǁעַמָּהǁ <R> Ezr 5:12</R> , ǁעַמָּאǁ <R> 7:13, 16, 25</R>;  %%
+	 <G>plural</G> emph. ǁעַמְמַיָּאǁ (K § 15 d); 55, 5 a ) ) <R>Dan.3:4, 7</R> ( ) , <R>31; 5:19; 6:26; 7:14</R> .  †(incl. all refs) %%
+~
+Summ@Root=		 xp.ah.aa=<H5974=עִם=with=A:PREP>= ǁעִםǁ  «prep.» “with” %%
+£Full@Word=	@Strong= H5974=  	@OS= ǁעִםǁ  <עִם>   	@Full=  ǁעִםǁ  <עִם> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H5974=]ǁעִםǁ  <Strong=5973, 5974, 5978> <G> preposition</G> with (( Biblical Hebrew ǁעִםǁ  : so Targum Syriac ( <Arab>˜˜˜</Arab> ( <Trlit>˓am</Trlit> )) and general Aramaic ;  %%
+	— <G>suffix</G> ǁעִמִּיǁ <R>Dan.3:32</R>, ǁעִמָּךְǁ <R>Ezr.7:13</R>, ǁעִמֵּהּǁ <R>Dan.2:22</R> , ǁעִמְּהוֹןǁ <R>Ezr.5:2</R>;—  %%
+¬¬1.	  %%
+¬¬¬a.	 <M> together with</M> , <R>Dan.2:18, 43; 7:13</R> ǁעִם־עֲנָנֵי שְׁמַיָּאǁ , <R>Ezr.5:2  +</R> ; whose dwelling, portion, etc., is <M>with</M> <R> Dan.2:11, 22; 4:12; 5:21</R> .  %%
+¬¬¬b.	 to speak <M>with</M> <R> Dan.6:2</R> 2, to make war <M>with</M> <R> 7:2</R> 1;  %%
+	 to do <M>with</M> ( = <M> towards</M> ) <R>3:22</R> ǁדִּי עֲבַד עִמִּיǁ <R> (compare Psa.86:17 </R>), compare <R> Ezr.6:8</R>;  %%
+	 ǁשַׁוִּי עִםǁ to make like <M>to</M> <R> Dan.5:21</R>.  %%
+¬¬2.	 of time, <R>Dan.3:33</R> = <R> 4:31</R> ǁעִם־דָּר וְדָרǁ (co-exists) <M>with</M> all generations ( compare Biblical Hebrew <b>1 g</b> ); <R>7:2</R> ǁעִם־לֵילְיָאǁ <M> during</M> the night.  †(incl. all refs)%%
+~
+Summ@Word=xp.ah.ab=<H5994=עֲמִיק=deep=A:A>=[ ǁעֲמִיקǁ     ] «adj.» “deep”;—fpl. emph., as n.,  %%
+£Full@Word=	@Strong= H5994=	@OS= ǁעֲמִיקǁ  <עֲמִיק>   	@Full=  ǁעֲמִיקǁ  <עֲמִיק> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5994=]ǁעֲמִיקǁ  adj.<M1> deep</M1> see: Biblical Hebrew ǁעמקǁ ;  %%
+	—<G>feminine plural</G> emph., as <G>noun</G> , ǁעֲמִיקָתָאǁ <R> Dan.2:22</R> ǁ .  †(incl. all refs)%%
+~
+Summ@Word=xp.ah.ac=<H6015=עֲמַר=wool=A:N-M>= ǁעֲמַרǁ      «n.m.» “wool”;—abs. .%%
+$======== %%
+£Full@Word=	@Strong= H6015=  	@OS= ǁעֲמַרǁ  <עֲמַר>   	@Full=  ǁעֲמַרǁ  <עֲמַר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6015=]ǁעֲמַרǁ  <Strong=6015> <G>noun masculine</G> <M1> wool</M1> Targum Syriac; EgyptianAramaic ǁעמרǁ S-CG 7, 10, ǁקמרǁ <i> Id.</i> 5; compare Mand. ǁאקאמראǁ , NöM 72; see: Biblical Hebrew ǁצמרǁ ;—abs.<R> Dan.7:9</R>.  †(incl. all refs) %%
+~
+Summ@Root=		 xp.ai.aa=<H6032=עֲנָה=to answer=A:V>=[ ǁעֲנָה_Iǁ ] «vb.» “answer” %%
+£Full@Word=	@Strong= H6032=	@OS= ǁעֲנָה_Iǁ  <עֲנָה_I>   	@Full=  ǁעֲנָה_Iǁ  <עֲנָה_I> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6032=]ǁעֲנָה_Iǁ   <Strong=6032, 6034> <G>verb</G> <M1> answer</M1> see: Biblical Hebrew ǁעָנָה_Iǁ   ;— %%
+¬Peal 	 <G> Perfect 3rd feminine singular</G> ǁעֲנַתǁ <R> Dan.5:10; 3</R> <G>masculine plural</G> ǁעֲנוֹǁ <R> 2:7 +</R> ;  %%
+	 <G>Participle</G> act. ( ǁעֲנָהǁ  <Bib> Nö : , 1884, 1021)</Bib> ǁעָנֵהǁ <R> 2:5 +</R> , <G>plural</G> ǁעָנַיִןǁ <Bib>(K : § 47 Beisp. </Bib> ε ) ) <R>3:24</R> ;  %%
+	—always + ǁאמרǁ Pt ., <M>answered and said</M> ( ǁלǁ or ǁקֳדָםǁ  <G>personal</G> usually foll. ǁאמרǁ ; foll. ǁע׳ǁ <R> 2:10, 27, 47</R> ):—  %%
+¬¬1.	 <M>answer, make reply</M> , to something said: <R>Dan.2:5, 7, 8, 10, 27; 3:16, 24, 25; 4:16 b; 5:17; 6:13, 14</R> .  %%
+¬¬2.	 <M>respond</M> to occasion, speak in view of a situation: <R>2:15, 20, 26, 47; 3:9, 14, 19, 24, 26, 28; 4:16 a, 27; 5:7, 10, 13; 6:17, 21; 7:2</R> .  %%
+~
+Summ@Word=xp.ai.ab=<H3705=כְּעַן=now=A:ADV>= ǁכְּעַןǁ      «adv.» “now” %%
+£Full@Word=	@Strong= H3705=  	@OS= ǁכְּעַןǁ  <כְּעַן>   	@Full=  ǁכְּעַןǁ  <כְּעַן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H3705=]ǁכְּעַןǁ  <Strong=3705> <G>adverb</G> <M1> now</M1> so Egyptian Aramaic <Bib>(CIS : ii. 137 = Cooke : 73 RéS : 361 B S-C : Pap. C 5)</Bib>; Targum , e.g. <R>Num.22:4</R> : ǁעַןǁ prob. a <G>substantive</G> from ǁעָנָהǁ the √ of ǁעֵתǁ  , <M>time;</M> so ǁכְּעַןǁ  lit. at (this) time = Heb. ǁעַתָּהǁ  : K§ 67, 4 ;— <R>Dan.2:23</R> ǁוּכְעַן הוֹדַעְתַּנִיǁ <R>, 3:15; 4:34; 5:12, 15, 16; 6:9 Ezr.4:13, 14, 21; 5:17; 6:6</R>;  %%
+	 ǁעַד־כְּעַןǁ <M>until now</M> <R> Ezr.5:16</R> (so Targum <R> Gen.18:22 +</R> ).  †(incl. all refs)%%
+~
+Summ@Word=xp.ai.ac=<H3706=כְּעֶ֫נֶת=now=A:ADV>= ǁכְּעֶ֫נֶתǁ      and contr.  ǁכְּעֶתǁ  «adv.» “now”%%
+$======== %%
+£Full@Word=	@Strong= H3706=  	@OS= ǁכְּעֶ֫נֶתǁ  <כְּעֶנֶת>   	@Full=  ǁכְּעֶ֫נֶתǁ  <כְּעֶנֶת> ; ǁ כְּעֶתǁ < כְּעֶת> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H3706=]ǁכְּעֶ֫נֶתǁ  <Strong=3706> and ( <R>Ezr.4:17</R> ) contracted ǁ כְּעֶתǁ <G>adverb</G> <M1> now</M1> f. of ǁכְּעַןǁ  ; so first SS Torrey JBL 16 (1897), 166 ff.; now confirmed by Egyptian Aramaic ǁכענתǁ <Bib>Cowley : PSBA xxv. 264, 311, 312 ( = RéS : 492-4 = : S-C M, N, O)</Bib>; ǁוכ׳ǁ formerly taken to mean <M>and so forth</M> ;  %%
+	—always ǁוּכ׳ǁ , and always in a letter, introducing the business of the letter, and to be connected with what follows, not, as MT , with what precedes: <R>Ezr.4:10</R> ( del. , as introduced by error from end of v <R> 11), v 11</R> (joining to v <R> 12)</R> <M>and now</M> , let it be known, etc., v <R> 17</R> f. <M> and now</M> , the letter which, etc., <R>7:12</R> f. <M> and now</M> , I make a decree, etc. ( compare ǁוְעַתָּהǁ similarly in letters <R>2Ki.5:6; 10:2</R> , and <Gk>καὶ νῦν</Gk> <R> 2 Macc. 1:6</R> ).  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xp.aj.aa= ǁענה_IIǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁענה_IIǁ  <ענה_II>   	@Full=  ǁענה_IIǁ <ענה_II> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁענה_IIǁ  (( √ of foll.; see: Biblical Hebrew ǁענה_IIIǁ  , ǁעָנָוǁ  , ǁעָנִיǁ  . %%
+~
+Summ@Word=xp.aj.ab=<H6033=עֲנָי=poor=A:A>=[ ǁעֲנָיǁ     ] «adj.» “poor”, “needy”;—pl. abs., as n. %%
+ %%
+@RelatedLang=	Heb 6031b%%
+$======== %%
+£Full@Word=	@Strong= H6033=	@OS= ǁעֲנָיǁ  <עֲנָי>   	@Full=  ǁעֲנָיǁ  <עֲנָי> ; ǁעֲנֵאǁ <עֲנֵא> ; @Root= %@Lang= Aram@Equiv=	Heb H6031b @Entry=	 [H6033=]ǁעֲנָיǁ  <Bib>Kautzsch: 57 a) β ) Str</Bib>, or ǁעֲנֵאǁ compare Buh l, M <G>adjective</G> <M1> poor, needy</M1> ;  %%
+	— <G>plural</G> abs. ǁעֲנָיִ֑ןǁ (Baer Gi K <G>of a place</G>), or ǁעֲנָ֑יִןǁ <Bib>(van d. H. Buhl : M 77 ; compare D : 39, 1)</Bib> as <G>noun</G> <R> Dan.4:24</R> <M> the poor</M> . Or ǁעֲנֵהǁ ;  %%
+	 see: Pognon Inscr.<M> Sém</M> . 173 A 1.  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xp.ak.aa= ǁענזǁ  %%
+Full@Word=	@Strong=  	@OS= ǁענזǁ  <ענז>  ǁ<ענז>ǁ     	@Full=  ǁענןǁ <ענן>  ǁ<ענן>ǁ ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁענןǁ (( √ of following; see: Biblical Hebrew ǁענזǁ , ǁעֵזǁ  . %%
+~
+Summ@Word=xp.ak.ab=<H5796=עֵז=goat=A:N-F>=[ ǁעֵזǁ     ] «n.[f.]» (“she”-)“goat”;—pl. . %%
+£Full@Word=	@Strong= H5796=	@OS= ǁעֵזǁ  <עֵז>   	@Full=  ǁעֵזǁ  <עֵז> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H5796=]ǁעֵזǁ  <Strong=5795, 5796> <G>noun feminine</G> <M1>(she-)goat</M1> ;  %%
+	— <G>plural</G> ǁעִזִּיןǁ <R> Ezr.6:17</R>.  †(incl. all refs)%%
+~
+Summ@Word=xp.ak.ac=<H6050=עֲנָן=cloud=A:N-M>=[ ǁעֲנָןǁ     ] «n.[m.]» “cloud”;—pl. cstr. . %%
+£Full@Word=	@Strong= H6050=	@OS= ǁעֲנָןǁ  <עֲנָן>   	@Full=  ǁעֲנָןǁ  <עֲנָן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6050=]ǁעֲנָןǁ  <Strong=6050> <Bib>Kautzsch: 57 a)</Bib> α ) <G>noun masculine</G> <M1>cloud</M1> see: Biblical Hebrew ǁענן_Iǁ  <span class="Gram">;  %%
+	—<G>plural construct</G> </span> ǁעֲנָנֵי שְׁמַיָּאǁ <R> Dan.7:13</R>.  †(incl. all refs)%%
+~
+Summ@Word=xp.ak.ad=<H6056=עֲנַף=bough=A:N-M>=[ ǁעֲנַףǁ     ] «n.[m.]» “bough” %%
+£Full@Word=	@Strong= H6056=	@OS= ǁעֲנַףǁ  <עֲנַף>   	@Full=  ǁעֲנַףǁ  <עֲנַף> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6056=]ǁעֲנַףǁ  <Strong=6056> <G>noun masculine</G> <M1>bough</M1> see: Biblical Hebrew ǁענףǁ <span class="Gram">;  %%
+	—<G>plural suffix</G> </span> ǁעַנְפ֫וֹהִיǁ <R> Dan.4:9, 11(×2), 18</R> .  †(incl. all refs)%%
+~
+Summ@Word=xp.ak.ae=<H6065=עֲנָשׁ=confiscation=A:N-M>= ǁעֲנָשׁǁ      «n.[m.]» “amercing”, “confiscation”;—cstr. . %%
+£Full@Word=	@Strong= H6065=  	@OS= ǁעֲנָשׁǁ  <עֲנָשׁ>   	@Full=  ǁעֲנָשׁǁ  <עֲנָשׁ> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6065=]ǁעֲנָשׁǁ  <Strong=6065> <Bib>(Kautzsch: 57 a)</Bib> α ) ) <G>noun masculine</G> <M1>amercing, confiscation</M1> not Targum Syriac; see: Biblical Hebrew ;  %%
+	— <G>construct</G> ǁע׳ נִכְסִיןǁ <R> Ezr.7:26</R>.  †(incl. all refs)%%
+~
+Summ@Word=xp.ak.af= ǁעֶנֶתǁ      v. xp.ai.ac= ǁכְּעֶנֶתǁ  sub. xp.ai.aa= ǁעֲנָה_Iǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁעֶנֶתǁ  <עֶנֶת>   	@Full=  ǁעֶנֶתǁ <עֶנֶת> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁעֶנֶתǁ see: ǁכְּעֶנֶתǁ  sub ǁעֲנָה_Iǁ   . %%
+$=================== %%
+~
+Summ@Root=		 xp.al.aa= ǁעפאǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁעפאǁ  <עפא>   	@Full=  ǁעפאǁ <עפא> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁעפאǁ (( √ of foll.;  %%
+	 Targum ǁעֲפָאǁ <G>Pael</G>, Syriac <Arab>˜˜˜˜</Arab> (˓po) Pa., enwrap, ǁעֳפִיǁ  <M> foliage</M> , <Arab>˜˜˜˜˜˜˜</Arab> ( <Trlit>˓upyo</Trlit> ) <M>flower</M> , etc., Biblical Hebrew ǁעפניםǁ , ǁעֳפָיִםǁ as loan-word; compare perhaps Assyrian <Trlit>upû</Trlit> , <M>cloud</M> (-mass) . %%
+~
+Summ@Word=xp.al.ab=<H6074=עֳפִי=foliage=A:N-M>=[ ǁעֳפִיǁ     ] «n.m.» “leafage”, “foliage”%%
+ %%
+@RelatedLang=	Heb 6073%%
+$======== %%
+£Full@Word=	@Strong= H6074=	@OS= ǁעֳפִיǁ  <עֳפִי>   	@Full=  ǁעֳפִיǁ  <עֳפִי> ; @Root= %@Lang= Aram@Equiv=	Heb H6073 @Entry=	 [H6074=]ǁעֳפִיǁ  <Strong=6073, 6074> <G>noun masculine</G> <R> Dan.4:9</R> <M1> leafage, foliage</M1> ;  %%
+	— <G>suffix</G> ǁעָפְיֵהּǁ <R> Dan.4:9, 11, 18</R> .  †(incl. all refs)%%
+~
+Summ@Root=		 xp.am.aa=<H6088=עֲצַב=to pain=A:V>=[ ǁעֲצַבǁ ] «vb.» “pain”, “grieve”;—<stem>Pe</stem>. %%
+ %%
+@RelatedLang=	Heb 6087a%%
+$======== %%
+£Full@Word=	@Strong= H6088=	@OS= ǁעֲצַבǁ  <עֲצַב>   	@Full=  ǁעֲצַבǁ  <עֲצַב> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H6087a @Entry=	 [H6088=]ǁעֲצַבǁ  verb pain, <M1>grieve</M1> (Targum (rare); see: Biblical Hebrew ǁעצב_Iǁ  );  %%
+¬Peal 	 <G> Participle</G> pass</span> ., as <G>adjective</G> : ǁבְּקָל עֲצִיבǁ <R> Dan.6:21</R> <M> a pained voice</M> ( compare Targum <R> Est.4:1</R>, Targum <R> Exo.12:31)</R>. %%
+~
+Summ@NotRoot=		 xp.an.aa=<H6136=עִקַּר=root=A:N-M>= ǁעִקַּרǁ  «n.[m.]» “root”, “stock” %%
+£Full@Word=	@Strong= H6136=  	@OS= ǁעִקַּרǁ  <עִקַּר>   	@Full=  ǁעִקַּרǁ  <עִקַּר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6136=]ǁעִקַּרǁ  <Strong=6136> ( more likely: ǁרǁ —<Bib>Kautzsch: 59 c)</Bib> ) <G>noun masculine</G> <M1>root, stock</M1> √ ǁעקרǁ , see: B H, and, on meaning of √ , <Bib>Schwally : ZMG lii (1898), 140</Bib> ;  %%
+	— <G>construct</G> ǁע׳ שָׁרְשׁ֫וֹהִיǁ <R> Dan.4:12, 20, 23</R> .  †(incl. all refs)%%
+~
+Summ@Word=xp.an.ab=<H6132=עֲקַר=to be uprooted=A:V>=[ ǁעֲקַרǁ     ] «vb. denom.» <stem>Hithpe</stem>. “be rooted up”;—. %%
+£Full@Word=	@Strong= H6132=	@OS= ǁעֲקַרǁ  <עֲקַר>   	@Full=  ǁעֲקַרǁ  <עֲקַר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6132=]ǁעֲקַרǁ  <Strong=6132> <G>verb demonstrative </G>
+¬Hithpeel 	 <M1> be rooted up</M1> ;  %%
+	— <G>Perfect 3rd plural</G> ( <G>masculine</G> ? see: <Bib>K : § 23, 2)</Bib> ǁאִתְעֲקַ֫רוּǁ Ketiv, <G>feminine plural</G> ǁ-רָהǁ Qere, <R>Dan.7:8</R> .  †(incl. all refs)%%
+~
+Summ@Word=xp.an.ac=[ ǁעָרǁ     ]  ǁעריךǁ  v. xp.ap.aa= ǁעררǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁעָרǁ  <עָר>   	@Full=  ǁעָרǁ  <עָר> ; ǁעריךǁ <עריך> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁעָרǁ  <Strong=6144, 6145, 6146> , ǁעריךǁ see: ǁעררǁ . %%
+~
+Summ@Root=		 xp.ao.aa=<H6151=עֲרַב=to mix=A:V>=[ ǁעֲרַבǁ ] «vb.» “mix”%%
+	@stem=Pa. “mixed” with%%
+	@stem= Hithpa. <em>id</em>. %%
+£Full@Word=	@Strong= H6151=	@OS= ǁעֲרַבǁ  <עֲרַב>   	@Full=  ǁעֲרַבǁ  <עֲרַב> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6151=]ǁעֲרַבǁ  <Strong=6151, 6152> <G>verb</G> <M1> mix</M1> (Targum (often); Syriac (rare); see: Biblical Hebrew ǁערב_Iǁ  ;— %%
+¬Pael 	 <G> Participle passive</G> ǁמְעָרַבǁ <M> mixed</M> with ( ǁבǁ <R>Dan.2:41, 43</R> .  %%
+¬Hitpaal 	 <G> Participle</G> <i>id.</i>: ǁמִתְעָרַבǁ v <R> 43</R> ( ǁעִםǁ  ), <G>plural</G> ǁ-רֲבִיןǁ v <R> 43</R> ( ǁבǁ ). †(incl. all refs) %%
+~
+Summ@Word=xp.ao.ab=<H6167=עֲרָד=wild donkey=A:N-M>=[ ǁעֲרָדǁ     ] «n.m.» “wild ass”;—pl. emph. . %%
+£Full@Word=	@Strong= H6167=	@OS= ǁעֲרָדǁ  <עֲרָד>   	@Full=  ǁעֲרָדǁ  <עֲרָד> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6167=]ǁעֲרָדǁ  <Strong=6166, 6167> <Bib>Kautzsch: 57 a)</Bib> α ) <G>noun masculine</G> <M1> wild ass</M1> Targum Syriac; √ ǁערדǁ , perhaps = Arabic <Arab>غرد</Arab> (ğrd) <M>give a cry</M> <Bib> Nö : SBWAk. cxlii. II. 1900</Bib> , see: Biblical Hebrew ǁעָרוֹדǁ  as loan-word <Bib>(K : Aramaismen 72 , but doubtful Nö : ZMG lvii (1903), 413)</Bib> ;  %%
+	— <G>plural</G> emph. ǁעֲרָדַיָּאǁ <R> Dan.5:21</R> .  †(incl. all refs)%%
+~
+Summ@Word=xp.ao.ac=<H6173=עַרְוָה=dishonor=A:N-F>=[ ǁעַרְוָהǁ     ] «n.f.» “dishonour”;—cstr. .%%
+$======== %%
+£Full@Word=	@Strong= H6173=	@OS= ǁעַרְוָהǁ  <עַרְוָה>   	@Full=  ǁעַרְוָהǁ  <עַרְוָה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6173=]ǁעַרְוָהǁ  <Strong=6173> <G>noun feminine</G> <M1> dishonour</M1> √ ǁערהǁ , BH<M> be naked</M> ( q.v. ), ǁעֶרְוָהǁ  <M> nakedness</M> ;  %%
+	—<G>construct</G> ǁעַרְוַתǁ <R> Ezr.4:14</R>.  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xp.ap.aa= ǁעררǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁעררǁ  <ערר>   	@Full=  ǁעררǁ <ערר> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁעררǁ √ of following, compare Biblical Hebrew ǁצָרַר_IIǁ   , ǁצַר_IIIǁ   . %%
+~
+Summ@Word=xp.ap.ab=<H6146=עָר=foe=A:N-M>=[ ǁעָרǁ     ] «n.m.» “foe”;—pl. sf. . %%
+£Full@Word=	@Strong= H6146=	@OS= ǁעָרǁ  <עָר>   	@Full=  ǁעָרǁ  <עָר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6146=]ǁעָרǁ  <Strong=6144, 6145, 6146> M 77 <G>noun masculine</G> <M1> foe</M1> cf. J.Aram ǁעֲרָרǁ <M> objection;</M> on doubtful Biblical Hebrew ǁעָרǁ  see: <span class="Gram">;  %%
+	—<G>plural suffix</G> </span> ǁעריךǁ Ketiv <Bib>(K : 53 Anm. b)</Bib>, ǁעָרָךְǁ Qere <R> Dan.4:16</R>.  †(incl. all refs)%%
+~
+Summ@Word=xp.ap.ac=<H6211b=עֲשַׂב=grass=A:N>= ǁעֲשַׂבǁ      «n.[m.]» “herbage”, “grass”%%
+$======== %%
+£Full@Word=	@Strong= H6211b= 	@OS= ǁעֲשַׂבǁ  <עֲשַׂב>   	@Full=  ǁעֲשַׂבǁ  <עֲשַׂב> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6211b=]ǁעֲשַׂבǁ  <G>noun masculine</G> <M1>herbage, grass</M1> see: Biblical Hebrew ǁעשׂבǁ ;—emph. ǁעִשְׂבָּאǁ , as fodder: <R>Dan.4:12, 22, 29, 30; 5:21</R> .  †(incl. all refs) %%
+~
+Summ@Root=		 xp.aq.aa=<H6236=עֲשַׂר=ten=A:N>= ǁעֲשַׂרǁ ,  ǁעַשְׂרָהǁ  «n.m.» et «f.» “a ten” %%
+£Full@Word=	@Strong= H6236=  	@OS= ǁעֲשַׂרǁ  <עֲשַׂר>   	@Full=  ǁעֲשַׂרǁ  <עֲשַׂר> ; ǁעַשְׂרָהǁ <עַשְׂרָה> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6236=]ǁעֲשַׂרǁ  <Strong=6236> , ǁעַשְׂרָהǁ <G>noun masculine</G> et <G>feminine</G> <M1> a ten</M1> ( see: Biblical Hebrew );  %%
+	—<G>masculine</G> (following n.<G>feminine</G>) <R>Dan.7:7, 20, 24</R>;  %%
+	 <G>feminine</G> (before <G>noun masculine</G> ) v <R> 24</R>; ǁתְּרֵי עֲשַׂרǁ = <M> twelve</M> (following <G>noun masculine</G> ) <R>4:26 Ezr.6:17</R>.  †(incl. all refs)%%
+~
+Summ@Word=xp.aq.ab=<H6243=עֶשְׂרִין=twenty=A:N>= ǁעֶשְׂרִיןǁ      «n.pl.indecl.» “twenty”;— %%
+£Full@Word=	@Strong= H6243=  	@OS= ǁעֶשְׂרִיןǁ  <עֶשְׂרִין>   	@Full=  ǁעֶשְׂרִיןǁ  <עֶשְׂרִין> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6243=]ǁעֶשְׂרִיןǁ  <Strong=6243> <span class="Gram">noun<G>plural</G> indecl.</span> <M1> twenty</M1> ;  %%
+	— ǁמְאָה וְע׳ǁ <R> Dan.6:2</R> (follows <G>noun masculine</G> ).  †(incl. all refs)%%
+~
+Summ@Word=xp.aq.ac=<H6246=עֲשִׁת=to plan=A:V>=[ ǁעֲשִׁתǁ     ],  ǁעֲשִׁיתǁ  «vb.» “think”, “plan”;— %%
+£Full@Word=	@Strong= H6246=	@OS= ǁעֲשִׁתǁ  <עֲשִׁת>   	@Full=  ǁעֲשִׁתǁ  <עֲשִׁת> ; ǁעֲשִׁיתǁ <עֲשִׁית> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6246=]ǁעֲשִׁתǁ  , ǁעֲשִׁיתǁ (K § 38, 1 α ); 17, 2 Anm. 2 ) <G>verb</G> <M1> think, plan</M1> Biblical Hebrew ǁעשׁת_IIǁ  ( q.v. ) as Aramaism; Targum ǁאִתְעַשֵּׁתǁ , not Syriac ;  %%
+	—<G>Perfect 3rd masculine singular</G> (strictly <G>Participle passive</G> <Bib>Nö : 1884, 1019;</Bib> Syriac § 280 M 78) ǁע׳ǁ <R> Dan.6:4</R>, followed by inf ., <M>plan</M> to do so and so.  †(incl. all refs) %%
+~
+Summ@Word=xp.aq.ad= ǁעֶתǁ      v. xk.af.ae= ǁכְּעֶתǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁעֶתǁ  <עֶת>   	@Full=  ǁעֶתǁ <עֶת> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁעֶתǁ see: ǁכְּעֶתǁ . %%
+~
+Summ@Word=xp.aq.ae=<H6263=עֲתִיד=ready=A:A>=[ ǁעֲתִידǁ     ] «adj.» “ready”;—pl.  %%
+£Full@Word=	@Strong= H6263=	@OS= ǁעֲתִידǁ  <עֲתִיד>   	@Full=  ǁעֲתִידǁ  <עֲתִיד> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6263=]ǁעֲתִידǁ  <Strong=6263> <G>adjective</G> <M1> ready</M1> see: Biblical Hebrew ǁעתד_Iǁ  ;  %%
+	—<G>plural</G> ǁעֲתִידִיןǁ <R> Dan.3:15</R> , followed by cl. with: ǁדִּיǁ  . †(incl. all refs)%%
+~
+Summ@Word=xp.aq.af=<H6268=עַתִּיק=ancient=A:A>= ǁעַתִּיקǁ      «adj.» “advanced”, “aged”%%
+$======== %%
+£Full@Word=	@Strong= H6268=  	@OS= ǁעַתִּיקǁ  <עַתִּיק>   	@Full=  ǁעַתִּיקǁ  <עַתִּיק> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6268=]ǁעַתִּיקǁ  <Strong=6267, 6268> <G>adjective</G> <M1> advanced, aged</M1> Biblical Hebrew (as Aramaism), √ ǁעתקǁ , q.v. ;  %%
+	—<G>construct</G> ( ǁ-מַיָּאǁ ǁע׳ יוֹמִיןǁ <M> one advanced, aged, in days</M> <R> Dan.7:9, 13, 22</R> ( compare Syriac <Arab>˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜˜</Arab> ( <Trlit>˓atiq yamoto</Trlit> ) Ecclus 25:4 <i>et al.</i> , <Bib>PS : 3011)</Bib>.  †(incl. all refs)%%
+~
+Summ@Word=ADDED ǁפּוּקוּǁ     <R> Dan.3:26</R> see: ǁנְפַקǁ  . %%
+£Full@Word=	@Strong=  	@OS= ǁפּוּקוּǁ  <פּוּקוּ>   	@Full=  ǁפּוּקוּǁ <פּוּקוּ> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁפּוּקוּǁ <R> Dan.3:26</R> see: ǁנְפַקǁ  . %%
+~
+Summ@NotRoot=		 xq.aa.aa=<H6347=פֶּחָה=governor=A:N-M>= ǁפֶּחָהǁ  «n.m.» (Bab. or Pers.) “governor” %%
+£Full@Word=	@Strong= H6347=  	@OS= ǁפֶּחָהǁ  <פֶּחָה>   	@Full=  ǁפֶּחָהǁ  <פֶּחָה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6347=]ǁפֶּחָהǁ  <Strong=6346, 6347> <G>noun masculine</G> ( Bab. or Persian ) <M1>governor</M1> (( Assyrian loan-word, Biblical Hebrew <i> id.</i> ;— abs. ǁפ׳ǁ <R> Ezr.5:14</R>; cstr. ǁפַּחַתǁ  <R> Ezr.5:3, 6; 6:6, 7, 13</R>;  %%
+	 <G>plural</G> emph. ǁפַּתֲוָתָאǁ <R> Dan.3:2, 3, 27; 6:8</R> .  †(incl. all refs) %%
+~
+Summ@Word=xq.aa.ab=<H6353=פֶּחָר=potter=A:N-M>= ǁפֶּחָרǁ      «n.m.» “potter”;—abs. . %%
+£Full@Word=	@Strong= H6353=  	@OS= ǁפֶּחָרǁ  <פֶּחָר>   	@Full=  ǁפֶּחָרǁ  <פֶּחָר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6353=]ǁפֶּחָרǁ  <Strong=6353> <G>noun masculine</G> <M1> potter</M1> =<Trlit> paḫḫâr</Trlit> , Targum ǁפַּחָרǁ (also clay), Syriac <Arab>˜˜˜˜˜˜˜</Arab> ( <Trlit>paḥoro</Trlit> ); probably loan- wd. from Assyrian <Trlit>paḫ</Trlit> ( <Trlit>ḫ</Trlit> ) <Trlit>âru</Trlit> , <M>potter</M> , compare Brock Zim Buhl ;— abs. ǁפ׳ǁ <R> Dan.2:41</R>.  †(incl. all refs) %%
+~
+Summ@Word=xq.aa.ac=<H6361=פְּטַשׁ=legging=A:N-M>=[ ǁפְּטַשׁǁ     ] «n.[m.]» “a garment”, meaning dub.;—pl. sf. %%
+$======== %%
+£Full@Word=	@Strong= H6361=	@OS= ǁפְּטַשׁǁ  <פְּטַשׁ>   	@Full=  ǁפְּטַשׁǁ  <פְּטַשׁ> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6361=]ǁפְּטַשׁǁ  <G>masculine noun</G> a garment, meaning doubtful , <M>tunic</M> <Bib>( Thes )</Bib> or <M>leggings</M> <Bib> SAC : xxvi(1899), 309</Bib>; (probably later insertion in text <Bib> SAC : xxvi(1899), 311 ff.)</Bib> (( Talmud (rare);  %%
+	 √ ǁפטשׁǁ <M> spread out</M> according to <Bib>K : § 57 b) α)</Bib> ;  %%
+	— <G>plural suffix</G> ǁפטישי הוןǁ Ketiv (prob. ǁפְּטִי׳ǁ <Bib> K : § 54, 3 a) α ); 57, b ) α ) , Kmp ad loc. M 78 <i>et al.</i> </Bib> ǁפַּטִּי׳ǁ ), ǁפַּטְּשֵׁיהוֹןǁ Qere, <R>Dan.3:21</R>; conjectures on meaning see: in Behrm  †(incl. all refs) %%
+~
+Summ@Root=		 xq.ab.aa=<H6386=פְּלַג=to divide=A:V>=[ ǁפְּלַגǁ ] «vb.» “divide”;—<stem>Pe</stem>.  %%
+£Full@Word=	@Strong= H6386=	@OS= ǁפְּלַגǁ  <פְּלַג>   	@Full=  ǁפְּלַגǁ  <פְּלַג> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6386=]ǁפְּלַגǁ  <Strong=6386, 6387> <G>verb</G> <M1> divide</M1> (Targum Syriac; compare Biblical Hebrew (chiefly late) );  %%
+¬Peal 	 <G> Participle passive</G> fs. ǁפְּלִיגָה תֶּהֱוֵהǁ <R> Dan.2:41</R> <M> shall be divided</M> .  †(incl. all refs)%%
+~
+Summ@Word=xq.ab.ab=<H6387=פְּלַג=half=A:N-M>= ǁפְּלַגǁ      «n.[m.]» “half”;—cstr. . %%
+£Full@Word=	@Strong= H6387=  	@OS= ǁפְּלַגǁ  <פְּלַג>   	@Full=  ǁפְּלַגǁ  <פְּלַג> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6387=]ǁפְּלַגǁ  <Strong=6386, 6387> <G>noun masculine</G> half;  %%
+	— <G>construct</G> ǁפ׳ǁ <R> Dan.7:25</R>.  †(incl. all refs)%%
+~
+Summ@Word=xq.ab.ac=<H6392=פְּלֻגָּה=division=A:N-F>= ǁפְּלֻגָּהǁ      «n.f.» “division”;—sf. .%%
+$======== %%
+£Full@Word=	@Strong= H6392=  	@OS= ǁפְּלֻגָּהǁ  <פְּלֻגָּה>   	@Full=  ǁפְּלֻגָּהǁ  <פְּלֻגָּה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6392=]ǁפְּלֻגָּהǁ  <Strong=6391, 6392> <G>noun feminine</G> <M1> division</M1> ;  %%
+	— <G>suffix</G> ǁפְּלֻגָּֽתִהוֹןǁ <R> Ezr 6:18</R> .  †(incl. all refs)%%
+~
+Summ@Root=		 xq.ac.aa=<H6399=פְּלַח=to serve=A:V>=[ ǁפְּלַחǁ ] «vb.» “pay reverence to”, “serve” (deity) %%
+£Full@Word=	@Strong= H6399=	@OS= ǁפְּלַחǁ  <פְּלַח>   	@Full=  ǁפְּלַחǁ  <פְּלַח> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6399=]ǁפְּלַחǁ  <Strong=6399> <G>verb</G> <M1> pay reverence to, serve</M1> (deity) (compare Assyrian <Trlit>palâḫu</Trlit> , <M>fear, revere</M> (and Biblical Hebrew ǁיָרֵאǁ  , ǁפָּחַדǁ  etc.);  %%
+	 Egyptian Aramaic ǁפלחǁ <M> worship</M> <Bib>Lzb : 351</Bib>; Targum ǁפְּלַחǁ  <M> serve</M> , Syriac <Arab>˜˜˜˜</Arab> (plaḥ);  %%
+	 Palm. ǁפלחאǁ <M> soldier</M> ;— %%
+¬Peal 	  %%
+¬¬1.	  <M>pay reverence to</M> deity (usually ǁלǁ acc .): <G>Impf. 3rd masculine plural</G> ǁיִפְלְחוּןǁ <R> Dan.3:28; 7:14, 27</R>;  %%
+	 so <G>Participle</G> act. ǁפָּלַחǁ  <R> 6:17, 21</R> , <G>plural</G> ǁפָּֽלְחיןǁ <R> 3:12, 14, 18</R> , and ( <G>accusative</G> dei) v <R> 17</R>.  %%
+¬¬2.	 <G>plural construct</G> as <G>noun</G> ǁפָּֽלְחֵי בֵית אֱלָהָאǁ <R> Ezr.7:24</R> <M> servants of the house of God</M> ( + priests, Nethinim, etc.).  †(incl. all refs) %%
+~
+Summ@Word=xq.ac.ab=<H6402=פׇּלְחָן=service=A:N-M>= ǁפׇּלְחָןǁ      «n.[m.]» “service”, “worship”;—cstr. . %%
+£Full@Word=	@Strong= H6402=  	@OS= ǁפׇּלְחָןǁ  <פׇּלְחָן>   	@Full=  ǁפׇּלְחָןǁ <פׇּלְחָן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6402=]ǁפׇּלְחָןǁ <Strong=6402> <G>noun masculine</G> <M1>service, worship</M1> ;  %%
+	— <G>construct</G> ǁבֵּית אֱלָהָךְ פ׳ǁ <R>Ezr.7:19</R> .  †(incl. all refs)%%
+~
+Summ@Word=xq.ac.ac=<H6433=פֻּם=mouth=A:N-M>= ǁפֻּםǁ      «n.m.» “mouth” %%
+£Full@Word=	@Strong= H6433=  	@OS= ǁפֻּםǁ  <פֻּם>   	@Full=  ǁפֻּםǁ  <פֻּם> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6433=]ǁפֻּםǁ  <Strong=6433> <G>noun masculine</G> <R> Dan.7:8</R> <M1> mouth</M1> cf. Biblical Hebrew ǁפֶּהǁ  ; on form <Bib> see: K : 61, 2)</Bib> M § 76 f. ;  %%
+	— ǁפ׳ǁ abs. <R> Dan.7:8, 20</R> , <G>construct</G> <R> 4:28 +</R> , <G>suffix</G> ǁפֻּמֵּהּǁ (on form see: K <Bib> Nö : 15 (1896) (expansion of biliteral √ ), Ba : ZMG xli (1887), 633 f.)</Bib> <R>7:5</R> ;  %%
+	— <M>mouth</M> of king <R>Dan.4:28, lions 6:23</R> , beast (in vision) <R>7:5, horn (ib.) v 8, 20</R>;  %%
+	 <M>mouth</M> of pit <R>6:18</R> .  †(incl. all refs)%%
+~
+Summ@Word=xq.ac.ad= ǁפַּסǁ      v. xq.ad.aa= ǁפססǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁפַּסǁ  <פַּס>   	@Full=  ǁפַּסǁ  <פַּס> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁפַּסǁ  <Strong=6446, 6447> see: ǁפססǁ . %%
+~
+Summ@Word=xq.ac.ae=<H6460=פְּסַנְטֵרִין=psaltery=A:N-M>= ǁפְּסַנְטֵרִיןǁ      «n.[m.]» “a (triangular) stringed instrument”;—%%
+$======== %%
+£Full@Word=	@Strong= H6460=  	@OS= ǁפְּסַנְטֵרִיןǁ  <פְּסַנְטֵרִין>   	@Full=  ǁפְּסַנְטֵרִיןǁ  <פְּסַנְטֵרִין> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6460=]ǁפְּסַנְטֵרִיןǁ  <G>noun masculine</G> a (triangular) stringed instrument (( Greek <Gk>ψαλτήριον</Gk> , <Bib>Krauss : i. 12, 99, 101; ii. 473 Prince EB 3232 Dr Dn lviii, and on 3, 5</Bib>;— ǁפ׳ǁ <R> Dan.3:7</R>, ǁפְּסַנְתֵּרִיןǁ v <R> 5, 10, 15</R> .  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xq.ad.aa= ǁפססǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁפססǁ  <פסס>   	@Full=  ǁפססǁ <פסס> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁפססǁ √ of foll.; see: Biblical Hebrew ǁפסס_Iǁ  , ǁפַּסǁ  . %%
+~
+Summ@Word=xq.ad.ab=<H6447=פַּס=palm=A:N-M>= ǁפַּסǁ      «n.m.» “palm” of hand %%
+£Full@Word=	@Strong= H6447=  	@OS= ǁפַּסǁ  <פַּס>   	@Full=  ǁפַּסǁ  <פַּס> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6447=]ǁפַּסǁ  <Strong=6446, 6447> <G>noun masculine</G> <M1> palm</M1> of hand;  %%
+	— <G>construct</G> <R> Dan.5</R>: 5, emph. ǁפַּסָּאǁ v <R> 24</R>.  †(incl. all refs)%%
+~
+Summ@Word=xq.ad.ac=<H6523=פַּרְזֶל=iron=A:N-M>= ǁפַּרְזֶלǁ      «n.m.» “iron”%%
+$======== %%
+£Full@Word=	@Strong= H6523=  	@OS= ǁפַּרְזֶלǁ  <פַּרְזֶל>   	@Full=  ǁפַּרְזֶלǁ  <פַּרְזֶל> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6523=]ǁפַּרְזֶלǁ  <Strong=6523> <G>noun masculine</G> <R> Dan.2:40</R> <M1> iron</M1> Targum Syriac; see: Biblical Hebrew ǁבַּרְזֶלǁ  ;—abs. <R>Dan.2:33</R> ( ǁ-זֶ֑לǁ ), 4:12 +; emph. ǁפַּרְזְלָאǁ <R> 2:34 +</R> ; <R>—Dan.2:33, 34 +</R>  11 times <R>2; 4:12, 20; 5:4, 23; 7:7, 19</R> .  %%
+~
+Summ@Root=		 xq.ae.aa=<H6537a=פְּרַס=to divide=A:V>=[ ǁפְּרַסǁ ] «vb.» “break in two”;—<stem>Pe‛îl</stem> . %%
+£Full@Word=	@Strong= H6537a=	@OS= ǁפְּרַסǁ  <פְּרַס>   	@Full=  ǁפְּרַסǁ  <פְּרַס> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6537a=]ǁפְּרַסǁ  <Strong=6537> <G>verb</G> <M1> break in two</M1> ( see: Biblical Hebrew ǁפרסǁ );— %%
+¬Peil 	 . <Bib>(W : 224)</Bib> <G>Perfect 3rd feminine singular</G> ǁפְּרִיסַת מַלְכוּתָךְǁ <R> Dan.5:28</R>.  †(incl. all refs) %%
+~
+Summ@Word=xq.ae.ab=<H6537b=פְּרֵס=half=A:N-M>= ǁפְּרֵסǁ      prob. «n.[m.]» “half-mina” %%
+£Full@Word=	@Strong= H6537b= 	@OS= ǁפְּרֵסǁ  <פְּרֵס>   	@Full=  ǁפְּרֵסǁ  <פְּרֵס> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6537b=]ǁפְּרֵסǁ  (read ǁפְּרָסǁ ? M 78 f.) prob. <G>masculine noun</G> halfmina NH ǁפְּרָסǁ , Old Aramaic ǁפרסǁ , ǁפרשǁ <Bib> Lzb : 354 SAC : 99 Cooke : 176, 406</Bib>; see: ǁמְנֵאǁ  and reff. ;—abs. ǁפ׳ǁ <R> Dan.5:28</R>; pl. ǁ״(וּ)פַרְסִין״ǁ read ǁפְּרָסִיןǁ ? see: Ml.c. v<R> 25</R>.  †(incl. all refs) %%
+~
+Summ@Word=xq.ae.ac=<H6540=פָּרַס=Persian=N:N-PR-L + N:N-PR-G>= ǁפָּרַסǁ      «n.pr.terr.» et «gent.» “Persia” (as kingdom), “Persians” %%
+£Full@Word=	@Strong= H6540=  	@OS= ǁפָּרַסǁ  <פָּרַס>   	@Full=  ǁפָּרַסǁ  <פָּרַס> ; @Root= %@Lang= Aram@Equiv=	Heb H6539 @Entry=	 [H6540=]ǁפָּרַסǁ  <Strong=6536, 6539, 6540> <G>proper name of a country and of a people</G> <M1> Persia</M1> (as kingdom), <M1>Persians</M1> see: Biblical Hebrew <i> id.</i> — ǁפ׳ǁ <R> Dan.6:9, 13, 16</R>; ǁפָּרָ֑סǁ <R> 5:28 Ezr.4:24; 6:14</R> .  †(incl. all refs) %%
+~
+Summ@Word=xq.ae.ad=<H6543=פָּרְסָאָה=Persian=N:N-PR-G>=[ ǁפַּרְסַיǁ     ] «adj.gent.» “Persian”;—emph. %%
+$======== %%
+£Full@Word=	@Strong= H6543=	@OS= ǁפַּרְסַיǁ  <פַּרְסַי>   	@Full=  ǁפַּרְסַיǁ  <פַּרְסַי> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6543=]ǁפַּרְסַיǁ  adj<G>of a people</G><M1> Persian</M1> ;  %%
+	—emph. ǁפרסיאǁ Ketiv, ǁפְּרְסָאָהǁ Qere <Bib>(K : 61, 6)</Bib> <R>Dan.6:29</R> <M> the Persian</M> .  †(incl. all refs)%%
+~
+Summ@Root=		 xq.af.aa=<H6562=פְּרַק=to break=A:V>=[ ǁפְּרַקǁ ] «vb.» “tear away”, “break off”;—<stem>Pe</stem>. %%
+ %%
+@RelatedLang=	Heb 6561%%
+$======== %%
+£Full@Word=	@Strong= H6562=	@OS= ǁפְּרַקǁ  <פְּרַק>   	@Full=  ǁפְּרַקǁ  <פְּרַק> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H6561 @Entry=	 [H6562=]ǁפְּרַקǁ  <Strong=6562> <G>verb</G> <M1> tear away, break off</M1> ( see: Biblical Hebrew ǁפֳּרַקǁ );  %%
+¬Peal 	 <G> Imperative</G> ms.</span> ǁפְּרֻקǁ <R> Dan.4:24</R> ( compare D r), acc. of sins + ǁבǁ instr. †(incl. all refs)%%
+~
+Summ@Root=		 xq.ag.aa=<H6568=פְּרַשׁ=to make clear=A:V>=[ ǁפְּרַשׁǁ ] «vb.» “make distinct”;—<stem>Pa</stem>.  %%
+£Full@Word=	@Strong= H6568=	@OS= ǁפְּרַשׁǁ  <פְּרַשׁ>   	@Full=  ǁפְּרַשׁǁ  <פְּרַשׁ> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6568=]ǁפְּרַשׁǁ  <Strong=6568> <G>verb</G> <M1> make distinct</M1> (compare Biblical Hebrew (chiefly late) );— %%
+¬Pael 	 <G> Participle pass.</G> <R> Ezr.4:18</R> <M> made distinct</M> ( Biblical Hebrew <R> Neh.8:8</R>; T N H).  †(incl. all refs) %%
+~
+Summ@Word=xq.ag.ab=<H6573=פַּרְשֶׁ֫גֶן=copy=A:N-M>= ǁפַּרְשֶׁ֫גֶןǁ      «n.m.» “copy”%%
+$======== %%
+£Full@Word=	@Strong= H6573=  	@OS= ǁפַּרְשֶׁ֫גֶןǁ  <פַּרְשֶׁגֶן>   	@Full=  ǁפַּרְשֶׁ֫גֶןǁ  <פַּרְשֶׁגֶן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6573=]ǁפַּרְשֶׁ֫גֶןǁ  <Strong=6572, 6573> <G>noun masculine</G> <R> Ezr.4:23</R> <M1> copy</M1> Targum ǁ-שַׁגְנָאǁ , Syriac <Arab>˜˜˜˜˜˜˜˜˜</Arab> ( <Trlit>paršabno</Trlit> ); Aramaic loan-word in Biblical Hebrew , where also ǁפַּתְשֶׁגֶןǁ  <i>id.</i>; loan-word from Persian <Bib>(Thes : 1133; Add. 108)</Bib>, compare Armen. <Trlit>patǧên</Trlit> , <M>copy</M> , Gildemeister ZKM iv. 210<Bib> Lag : . Abh. 79; Lag : § 1838 Mey : 22 Hoffm : ZA ii. 52</Bib>, OIran. <Trlit> paticayan</Trlit> <i> id.</i> , according to <Bib>Andr : M 79</Bib>;  %%
+	 not clear whether ǁפַּר׳ǁ is textual error for ǁפת׳ǁ (Hoffml.c.), or from diff. <G>originally</G> ( Andr <Trlit> paračayan</Trlit> ? <Trlit>paricayan</Trlit> ?), or from same √ in diff. stage (so apparently <Bib>Scheft : 52</Bib>, citing, for both, OBaktr. <Trlit> fra-sěṅhana</Trlit> , <M>announcement</M> , OIran. <Trlit> praśaṃsana, praśāsana</Trlit> , <M>command</M> , Arabic <Trlit>frasasti</Trlit> , <M>command</M> , <Trlit>patisêṅhana</Trlit> , <M>answer</M> , OP <Trlit> patithaṅhana</Trlit> , ǁ ) ;  %%
+	— <G>construct</G> ǁפ׳ǁ <R> Ezr.4:11, 23; 5:6</R> .  †(incl. all refs) %%
+~
+Summ@Root=		 xq.ah.aa=<H6590=פְּשַׁר=to interpret=A:V>=[ ǁפְּשַׁרǁ ] «vb.» “interpret” (a dream)%%
+	@stem=Pe.%%
+	@stem=Pa. %%
+£Full@Word=	@Strong= H6590=	@OS= ǁפְּשַׁרǁ  <פְּשַׁר>   	@Full=  ǁפְּשַׁרǁ  <פְּשַׁר> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6590=]ǁפְּשַׁרǁ  <Strong=6590, 6591> <G>verb</G> <M1> interpret</M1> (a dream) (Targum <i> id.</i> , Syriac <Arab>˜˜˜˜</Arab> ( <Trlit>pšar</Trlit> ), perhaps EgyptianAramaic ǁפשרǁ <Bib> Lzb : 355 SAC : 100</Bib> (Arabic <Arab>فسّر</Arab> ( <Trlit>fssr</Trlit> ) loan-word, <Bib> see: Frä : 263)</Bib>; Assyrian <Trlit>pašâru</Trlit> ;—  %%
+¬Peal 	 <G> l Infinitive</G> ǁלְמִפְשַׁרǁ <R> Dan.5:16</R>, acc. cogn. ǁפִּשְׁרִיןǁ .  %%
+¬Pael 	 <G> Participle</G> act. ǁמְפַשַּׁרǁ <R> Dan.5:12</R>, acc. ǁחֶלְמִיןǁ . †(incl. all refs) %%
+~
+Summ@Word=xq.ah.ab=<H6591=פְּשַׁר=interpretation=A:N-M>= ǁפְּשַׁרǁ      «n.m.» “interpretation” (of dream) %%
+£Full@Word=	@Strong= H6591=  	@OS= ǁפְּשַׁרǁ  <פְּשַׁר>   	@Full=  ǁפְּשַׁרǁ  <פְּשַׁר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6591=]ǁפְּשַׁרǁ  <Strong=6590, 6591> <G>noun masculine</G> <R> Dan.2:45</R> <M1> interpretation</M1> (of dream) (( compare Biblical Hebrew as loan-word ;  %%
+	— <G>construct</G> ǁפ׳ǁ <R> Dan.4:3; 5:15, 26; 7:16</R>; emph. ǁפִּשְׁרָאǁ <R> 2:4+ 7 times Dn, + 4:15, 16</R> Ketiv ( Qere . ǁהּǁ —); ǁהǁ —<R> 2:7; 5:12</R>;  %%
+	 <G>suffix</G> ǁהּǁ —<R> 2:5, 6</R> ( ) + 11 times Dn, + Qere <R>4:15, 16</R> ( Ketiv ǁאǁ —);  %%
+	 <G>plural</G> ǁפִּשְׁרִיןǁ <R> 5:16</R>. %%
+~
+Summ@Word=xq.ah.ac=<H6600=פִּתְגָם=answer=A:N-M>= ǁפִּתְגָםǁ      «n.m.» “command”, “word”, “affair”%%
+$======== %%
+£Full@Word=	@Strong= H6600=  	@OS= ǁפִּתְגָםǁ  <פִּתְגָם>   	@Full=  ǁפִּתְגָםǁ  <פִּתְגָם> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6600=]ǁפִּתְגָםǁ  <Strong=6599, 6600> <G>noun masculine</G> <R> Ezr.6:11</R> <M1> command, word, affair </M1> (( Persian : see: Biblical Hebrew ;— abs. ǁפ׳ǁ <R> Dan.3:1</R> 6; emph. ǁ-מָאǁ <R> Ezr.4:17 +</R> ;  %%
+	— <M>command</M> <R> Ezr.6:11</R>, <M>word</M> , by missive <R>5:7, from king 4:17</R> (both with: ǁשְׁלַחǁ  ), in answer <R>5:11</R> ( with: ǁהתיבǁ );  %%
+	 weakened, <M>thing, affair</M> <R> Dan.3:16; 4:14</R> .  †(incl. all refs) %%
+~
+Summ@Root=		 xq.ai.aa=<H6606=פְּתַח=to open=A:V>=[ ǁפְּתַחǁ ] «vb.» “open”%%
+	@stem=Pe. “opened” (windows).%%
+	@stem=Pe‛îl books “were opened”.%%
+ %%
+@RelatedLang=	Heb 6605a%%
+$======== %%
+£Full@Word=	@Strong= H6606=	@OS= ǁפְּתַחǁ  <פְּתַח>   	@Full=  ǁפְּתַחǁ  <פְּתַח> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H6605a @Entry=	 [H6606=]ǁפְּתַחǁ  <Strong=6606> <G>verb</G> <M1> open</M1> ( see: Biblical Hebrew );  %%
+¬Peal 	 <G> Participle</G> pass.</span> <G>feminine plural</G> ǁפְּתִיחָןǁ <R> Dan.6:11</R> <M> opened</M> (windows).  %%
+¬Peil 	 <Bib>(W : CG 225)</Bib> <G>Perfect 3rd masculine plural</G> ǁפְּתִ֫יחוּǁ <R> 7:10</R> books <M>were opened</M> .  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xq.aj.aa= ǁפתאǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁפתאǁ  <פתא>   	@Full=  ǁפתאǁ <פתא> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁפתאǁ (( √ of foll.; Targum Syriac; Biblical Hebrew ǁפתהǁ (rare) . %%
+~
+Summ@Word=xq.aj.ab=<H6613=פְּתָי=breadth=A:N-M>=[ ǁפְּתָיǁ     ] «n.[m.]» “breadth”%%
+ %%
+@RelatedLang=	Heb 6601a%%
+$======== %%
+£Full@Word=	@Strong= H6613=	@OS= ǁפְּתָיǁ  <פְּתָי>   	@Full=  ǁפְּתָיǁ  <פְּתָי> ; @Root= %@Lang= Aram@Equiv=	Heb H6601a @Entry=	 [H6613=]ǁפְּתָיǁ  <Strong=6613> <G>noun masculine</G> <M1>breadth</M1> Targum Syriac; EgyptianAramaic <Bib>RéS : 246 S- C D 4 </Bib>;  %%
+	— <G>suffix</G> ǁפְּתָיֵהּǁ <R> Dan.3:1 Ezr.6:3</R>.  †(incl. all refs)%%
+~
+Summ@Root=		 xr.aa.aa=<H6634=צְבָא=to will=A:V>=[ ǁצְבָאǁ ] «vb.» “be inclined”, “desire”, “be pleased” %%
+£Full@Word=	@Strong= H6634=	@OS= ǁצְבָאǁ  <צְבָא>   	@Full=  ǁצְבָאǁ  <צְבָא> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6634=]ǁצְבָאǁ  <G>verb</G> <M1>be inclined, desire, be pleased</M1> (Targum Syriac; compare Biblical Hebrew ǁ׃ִִצבהǁ );— %%
+¬Peal 	 <G> </G>  %%
+¬¬1.	 <M>desire:</M> <G>Perfect 1st singular</G> ǁצְבִיתǁ <Bib>Kautzsch: 47 Beisp. 1) a Nö : , 1884, 1019</Bib> perfect intrans .) <R>Dan.7:19</R> ( with: inf .).  %%
+¬¬2.	 <M>be pleased, will</M> (without hindrance), abs. , of God: <G>Impf. 3rd masculine singular</G> ǁיִצְבֵּאǁ 4:14, 22, 29;<G> infinitive suffix</G> ǁמִצְבְּיֵהּǁ v 32 according to <M>his willing;</M> of Neb : <G>Participle</G> act. ǁצָבֵאǁ <R> 5:19</R> ( ) .  †(incl. all refs) %%
+~
+Summ@Word=xr.aa.ab=<H6640=צְבוּ=thing=A:N-M>= ǁצְבוּǁ      «n.f.» “thing”, “anything”;—.%%
+$======== %%
+£Full@Word=	@Strong= H6640=  	@OS= ǁצְבוּǁ  <צְבוּ>   	@Full=  ǁצְבוּǁ  <צְבוּ> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6640=]ǁצְבוּǁ  <Strong=6640> <G>noun feminine</G> <M1> thing, anything</M1> (<G>originally</G> <M>purpose</M> ) (( Palm. ǁצבוǁ <Bib> Lzb : 357 SAC : 100 Cooke : 266</Bib>, Syriac <Arab>˜˜˜˜˜˜˜</Arab> ( <Trlit>ṣbuto</Trlit> ), all <M>thing;</M> compare NH ǁחֵפֶץǁ  <M> thing</M> , from ǁהָפֵץǁ <M> delight in, crave</M> ;— <R>Dan.6:18</R> .  †(incl. all refs) %%
+~
+Summ@Root=		 xr.ab.aa=<H6647=צְבַע=to drench=A:V>=[ ǁצְבַע_Iǁ ] «vb.» “dip”, “wet”%%
+	@stem=Pa. “wet” thee%%
+	@stem=Hithpa. “be wet”%%
+ %%
+@RelatedLang=	Heb 6648%%
+$======== %%
+£Full@Word=	@Strong= H6647=	@OS= ǁצְבַע_Iǁ  <צְבַע_I>   	@Full=  ǁצְבַע_Iǁ  <צְבַע_I> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H6648 @Entry=	 [H6647=]ǁצְבַע_Iǁ   <Strong=6647> <G>verb</G> <M1> dip, wet</M1> Targum Syriac; compare Biblical Hebrew ǁצבע_Iǁ  ;— %%
+¬Pael 	 <G> Participle</G> act. <G>plural</G> ǁמְצַבְּעִיןǁ <R> Dan.4:22</R> <M> wet</M> thee ( ǁלǁ ), + ǁמִטַּלǁ .  %%
+¬Hithpael 	 <G> Imperfect</G> ǁיִצְטַבַּעǁ (also ǁ-בַּ֑עǁ );  %%
+	 <M>be wet</M> , with: ǁבְּטַלǁ <R> 4:12, 20</R> , ǁמִטַּלǁ v <R> 30; 5:21</R> .  %%
+$=================== %%
+~
+Summ@Root=		 xr.ac.aa= ǁצבע_IIǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁצבע_IIǁ  <צבע_II>   	@Full=  ǁצבע_IIǁ <צבע_II> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁצבע_IIǁ  √ of following; compare Biblical Hebrew ǁצבע_IIǁ  . %%
+~
+Summ@Word=xr.ac.ab=<H0677=אֶצְבַּע=digit=A:N-F>=[ ǁאֶצְבַּעǁ     ] «n.f.» 1. “finger”; 2. “toe” %%
+£Full@Word=	@Strong= H0677=	@OS= ǁאֶצְבַּעǁ  <אֶצְבַּע>   	@Full=  ǁאֶצְבַּעǁ  <אֶצְבַּע> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H0677=]ǁאֶצְבַּעǁ  <Strong=676, 677> <G>noun feminine</G>  %%
+¬¬1.	 <M1>finger</M1>;  %%
+¬¬2.	 <M1>toe</M1> Targum Syriac; Biblical Hebrew <i>id.</i> ;—  %%
+¬plural 	  %%
+¬¬1.	 abs. ǁאֶצְבְּעָןǁ <R> Dan.5:5</R>  %%
+¬¬2.	 emph. ǁתָאǁ —<R> 2:41</R>; cstr. ǁתǁ — v <R> 42</R>.  †(incl. all refs) %%
+~
+Summ@Word=xr.ac.ac=<H6655=צַד=side=A:N-M>= ǁצַדǁ      «n.[m.]» “side” %%
+£Full@Word=	@Strong= H6655=  	@OS= ǁצַדǁ  <צַד>   	@Full=  ǁצַדǁ  <צַד> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6655=]ǁצַדǁ  <Strong=6654, 6655> <G>noun masculine</G> <M1>side</M1> very rare in Aramaic; perhaps Hebr. , see: Biblical Hebrew <i> id.</i> , √ ǁצדדǁ ;  %%
+	— <G>construct</G> , with:<G>preposition</G>: ǁעליא לְצ׳ǁ <R> Dan.7:2</R> 5, i.e. <M>against;</M> ǁמִצּ׳ מַלְכוּתָאǁ <R> 6</R>: 5, i.e. <M>arising from, touching</M> .  †(incl. all refs)%%
+~
+Summ@Word=xr.ac.ad=<H6656=צְדָא=purpose=A:N-M>= ǁצְדָאǁ      «n.[m.]» usu. (malicious) “purpose”;— %%
+%Full@Word=	@Strong= H6656=  	@OS= ǁצְדָאǁ  <צְדָא>       	@Full=  ǁ צְדָאǁ < צְדָא>   ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6656=]ǁ צְדָאǁ <Strong=6656> <G>noun masculine</G> usually (malicious) <M1>purpose</M1> Hebraism from Biblical Hebrew ǁצְדִיָּהǁ  , √ ǁצדה_Iǁ  ;—c. ǁהǁ interrog. ǁהַצְדָּאǁ <R> Dan.3:14</R>; more likely: read ǁהַאַזְדָּאǁ Bev Dr Km p.  †(incl. all refs) %%
+~
+Summ@Word=xr.ac.ae=<H6665=צִדְקָה=righteousness=A:N-F>= ǁצִדְקָהǁ      «n.f.» “right doing”;—. %%
+£Full@Word=	@Strong= H6665=  	@OS= ǁצִדְקָהǁ  <צִדְקָה>   	@Full=  ǁצִדְקָהǁ  <צִדְקָה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6665=]ǁצִדְקָהǁ  <Strong=6665> <G>noun feminine</G> <M1> right doing</M1> Talmud , Old Aramaic; see: Biblical Hebrew ǁצְדָקָהǁ  , √ ǁצדקǁ ;— ǁצ׳ǁ <R> Dan.4:24</R>.  †(incl. all refs) %%
+~
+Summ@Word=xr.ac.af=<H6676=צַוַּאר=neck=A:N-M>=[ ǁצַוַּארǁ     ] «n.m.» “neck”%%
+$======== %%
+£Full@Word=	@Strong= H6676=	@OS= ǁצַוַּארǁ  <צַוַּאר>   	@Full=  ǁצַוַּארǁ  <צַוַּאר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6676=]ǁצַוַּארǁ  <Strong=6676> <G>noun masculine</G> <M1> neck</M1> Targum Syriac; see: Biblical Hebrew sub ǁצור_Iǁ  );  %%
+	—<G>suffix</G> ǁצַוְּארָךְǁ <R> Dan.5:16</R>, ǁצַוְּארֵהּǁ v <R> 7, 29</R> .  †(incl. all refs)%%
+~
+Summ@Root=		 xr.ad.aa=<H6739=צְלָא=to pray=A:V>=[ ǁצְלָאǁ ] «vb.» <stem>Pa</stem>. “pray” (orig. “bow” in prayer)%%
+ %%
+@RelatedLang=	Heb 6760%%
+$======== %%
+£Full@Word=	@Strong= H6739=	@OS= ǁצְלָאǁ  <צְלָא>   	@Full=  ǁצְלָאǁ  <צְלָא> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H6760 @Entry=	 [H6739=]ǁצְלָאǁ  <G>verb Pael</G> <M1> pray</M1> (<G>originally</G> <M>bow</M> in prayer) (Targum <i> id.</i> , <M>bow</M> , Pa, <M>pray</M> , so Syriac <Arab>˜˜˜˜</Arab> ( <Trlit>ṣlo</Trlit> ) and <G>Pael</G>; Assyrian <Trlit>ṣullû</Trlit> , <M>entreat</M> (apparently not of prayer to gods <Bib>Zim : KAT3. 610 f.</Bib>; Arabic <Arab>صَلًا</Arab> ( <Trlit>ṣalan</Trlit> ) <M>middle of the back</M> , <Arab>صلا</Arab> ( <Trlit>ṣl˒</Trlit> ) II. <M>pray</M> , Ethiopic <Arab>˜˜˜</Arab> ( <Trlit>ṣalawa</Trlit> ) <M>bow</M> , <Arab>˜˜˜</Arab> ( <Trlit>ṣallaya</Trlit> ) <M>pray;</M> Sab. ǁצלותǁ <M> shrine</M> <Bib> Hom : 125; Hom : 185)</Bib>;  %%
+	— <G>Participle</G> ǁמְצַלֵּאǁ <R> Dan.6:11</R> ( abs. );  %%
+	 <G>plural</G> ǁמְצַלַּ֫יִןǁ <Bib>Kautzsch: 47 a )</Bib> <R>Ezr.6:10</R> (with: ǁלǁ <M> in behalf of</M> ).  †(incl. all refs)%%
+~
+Summ@Root=		 xr.ae.aa=<H6744=צְלַח=to prosper=A:V>=[ ǁצְלַחǁ ] «vb.» “prosper” %%
+£Full@Word=	@Strong= H6744=	@OS= ǁצְלַחǁ  <צְלַח>   	@Full=  ǁצְלַחǁ  <צְלַח> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6744=]ǁצְלַחǁ  <Strong=6744> <G>verb</G> <M1> prosper</M1> ( see: Biblical Hebrew ǁצלח_IIǁ  );  %%
+¬Haphel 	 <G>Perfect 3rd masculine singular</G> ǁהַצְלַחǁ <R> Dan.3:30; 6:29</R>;  %%
+	 <G>Participle</G> ǁמַצְלַחǁ <R> Ezr.5:8</R>, pl. ǁ-לְחִיןǁ <R> 6:14</R>;—  %%
+¬¬1.	 <M>cause to prosper</M> <R>Dan.3:30</R> ( with: ǁלǁ pers .).  %%
+¬¬2.	 <M>shew prosperity, be properous</M> <R> 6:29</R> (of <G>personal</G> );  %%
+	 <M>have success</M> (in building) <R>Ezr.6:14</R>;  %%
+	 <M>be successful</M> (of work) <R>5:8</R> ( ǁבְּיֶדְהֹםǁ ). †(incl. all refs)%%
+~
+Summ@Word=xr.ae.ab=<H6755=צְלֵם=image=A:N-M>= ǁצְלֵםǁ      «n.m.» “image” %%
+£Full@Word=	@Strong= H6755=  	@OS= ǁצְלֵםǁ  <צְלֵם>   	@Full=  ǁצְלֵםǁ  <צְלֵם> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6755=]ǁצְלֵםǁ  <Strong=6755> <G>noun masculine</G> <R> Dan.2:31</R> <M1> image</M1> see: Biblical Hebrew ǁצלםǁ ;—abs. ǁצ׳ǁ <R> Dan.2:31; 3:1</R>;  %%
+	 <G>construct</G> ǁצ׳ǁ <R> 3:19</R>, ǁצֶ֫לֶםǁ  v <R> 5 +</R> ; emph. ǁצַלְמָאǁ <R> 2:31 +</R> ;  %%
+	— <M>image</M> <R> Dan.2:31</R> ( ) , <R>32, 34, 35; 3:1+ 10 times 3</R>; ǁצ׳ אַנְפּוֹהִיǁ <R> 3:19</R> i.e. his expression.  †(incl. all refs) %%
+~
+Summ@Word=xr.ae.ac=<H6853=צְפַר=bird=A:N-M>=[ ǁצְפַרǁ     ] «n.f.» “bird” %%
+%Full@Word=	@Strong= H6853=	@OS= ǁצְפַרǁ  <צְפַר>       	@Full=  ǁצִפַּרǁ <צִפַּר>   ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6853=]ǁצִפַּרǁ <Strong=6853> <G>noun feminine</G> <R> Dan.4:18</R> ( compare K , Anm. 3) <M1>bird</M1> see: Biblical Hebrew ǁצפר_IIǁ  <span class="Gram">;  %%
+	—<G>plural</G> abs. </span> ǁצִפֲּרִיןǁ <R> Dan.4:3</R> 0, emph. ǁצִפְּרַיָּאǁ v <R> 11</R>, cstr. ǁצִפֲּרִיǁ v <R> 9, 18</R> .  †(incl. all refs)%%
+~
+Summ@Word=xr.ae.ad=<H6841=צְפִיר=male goat=A:N-M>=[ ǁצְפִירǁ     ] «n.m.» “he-goat”;—pl. cstr. .%%
+$======== %%
+£Full@Word=	@Strong= H6841=	@OS= ǁצְפִירǁ  <צְפִיר>   	@Full=  ǁצְפִירǁ  <צְפִיר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6841=]ǁצְפִירǁ  <Strong=6841> <G>noun masculine</G> <M1> he-goat</M1> see: Biblical Hebrew ǁצפר_Vǁ  <span class="Gram">;  %%
+	—<G>plural construct</G> </span> ǁצְפִירֵי עִזִּיןǁ <R> Ezr.6:17</R>.  †(incl. all refs)%%
+~
+Summ@Word=ADDED ǁקָאֵםǁ     see: ǁקוּםǁ  .%%
+$=================== %%
+£Full@Word=	@Strong=  	@OS= ǁקָאֵםǁ  <קָאֵם>   	@Full=  ǁקָאֵםǁ <קָאֵם> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁקָאֵםǁ see: ǁקוּםǁ  . %%
+$=================== %%
+~
+Summ@Root=		 xs.aa.aa= ǁקבלǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁקבלǁ  <קבל>   	@Full=  ǁקבלǁ <קבל> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁקבלǁ √ of following, <M>be in front of</M> . %%
+~
+Summ@Word=xs.aa.ab=<H6903=קֳבֵל=before=A:CONJ>= ǁקֳבֵלǁ      «subst.» “front”, as «prep.» “in front of”, “before”, “because of”; as «conj.» “because that” %%
+£Full@Word=	@Strong= H6903=  	@OS= ǁקֳבֵלǁ  <קֳבֵל>   	@Full=  ǁקֳבֵלǁ  <קֳבֵל> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6903=]ǁקֳבֵלǁ  <Strong=6903> <G>substantive</G> <M1> front</M1> , as <G>" preposition</G> <M1> in front of, before, because of</M1>;  %%
+	 followed by ǁדִּיǁ  as <G>conjunction</G><M1> because that</M1> perhaps in form a dimin., Bev <R> Dan.2:8</R>;  %%
+	 Targum ǁקְבֵילǁ , with: ǁלְǁ , ǁלִקְבֵילǁ , <G>suffix</G> ǁלְקִבְלִיǁ , etc., <M>in front of</M> <Bib>(Dalm : § 47:7)</Bib>; Syriac <Arab>˜˜˜˜˜</Arab> , <Arab>˜˜˜˜˜˜˜</Arab> ( <Trlit>qbul, qublo</Trlit> ) <M>aspect</M> , <Arab>˜˜˜ ˜˜˜˜˜</Arab> ( <Trlit>men qbul</Trlit> ) <M>in front</M> , <Arab>˜˜˜˜˜˜˜</Arab> ( <Trlit>luqbal</Trlit> ), <G>suffix</G> <Arab> ˜˜˜˜˜˜˜˜</Arab> ( <Trlit>lqubleh</Trlit> ) <M>in front</M> ( <M>of</M> ), <M>opposite</M> ( <M>to</M> ), compare <R> Gen.15:10</R> Targum S;  %%
+	 Palm. ǁלקבלǁ <M> before</M> <Bib>(Cooke : 321, </Bib> compare 193 ) ;  %%
+	—<G>construct</G> ǁלָקֳבֵלǁ <R> Dan.2:8 +</R>  <G>suffix</G> ǁלְקָבְלָךְǁ <R>2:31</R>;  %%
+¬¬1.	 with: ǁלְǁ <b>a.<\b> <R> Dan.3:3</R> ǁלק׳ צַלְמָאǁ <M>before</M> the image, <R>2:31; 5:1, 5</R>;  %%
+	 <M>in view of, by reason of</M> , <R>5:10</R> ǁלק׳ מִלֵּי מַלְכָּאǁ <M>be reason of</M> the words, etc., <R>Ezr.4:16</R> ǁלָקֳבֵל דְּנָהǁ (cf. EgyptianAramaic ǁלקבל זנה זיǁ , RéS361 B 5). b. followed by ǁדִּיǁ  as <G>conjunction</G><M> because that</M> <R> Ezr.6:13</R> (so Palmyrene <Bib>CIS : ii. 164)</Bib>.  %%
+¬¬2.	 with: ǁבֹּלǁ , ǁכָּל־קֳבֵלǁ <M> in view of, because of</M> (but read probably ǁכְּלָקֳבֵלǁ <M> according to the front of</M> , i.e. <M>having regard to, because of:</M> <Bib> Luzz : Chald. . § 123</Bib> Lambert , 1895, 47 <G>feminine</G> <Bib> Marti : § 95 d Nö : , 1896, 703 Nes : , 1902, 487</Bib> Strack 56 <i>et al.</i>; compare Biblical Hebrew ǁעֻמָּהד_Iǁ  ):  %%
+¬¬¬a.	 as<G>preposition</G> ǁכָּל־קֳבֵל דְּנָהǁ <M> because of this, therefore</M> , <R>Dan.2:12, 24; 3:7, 8; 6:10 Ezr.7:17; Dan.3:22</R> pointing forwards, ǁכָּל־קֳבֵל דִּנָה מִן־דִּי וג׳ǁ <M> on this account</M> , (viz.) because that, etc.  %%
+¬¬¬b.	 followed by ǁדִּיǁ  as <G>conjunction</G>ǁ , <R>Dan.2:8</R> ǁכָּל־קֳבֵל (כְּלָקֳבֵל) דִּי חֲזֵיתוּןǁ <M> because</M> ye see, v <R> 10, 41, 45 +</R> , <R>Ezr.4:14; 7:14; Dan.5:22</R> = <M> although</M> . In <R>Dan.2:40; 6:11</R> taken by G ( <Gk>ὃν τρόπον, καθώς</Gk> ), Ges ( Thes , not Lex), Ew Hi as = <M> according as</M> (as <R>Ecc.5:15</R> Targum ǁכל קבל דאתאǁ <M> according as</M> he came), but not Bev Behrm Mart i. Occas. in Targum usually = <M> before;</M> compare in Targum J<R> Gen.28:17; 31:32</R> , <Bib>D : § 47. 7; 50</Bib> .  †(incl. all refs) %%
+~
+Summ@Word=xs.aa.ac=<H6902=קַבֵּל=to receive=A:V>= ǁקַבֵּלǁ      «vb. denom.» <stem>Pa</stem>. “receive” %%
+£Full@Word=	@Strong= H6902=  	@OS= ǁקַבֵּלǁ  <קַבֵּל>   	@Full=  ǁקַבֵּלǁ  <קַבֵּל> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6902=]ǁקַבֵּלǁ  <G>verb demonstrative Pael</G> <M1> receive</M1> Biblical Hebrew (late), q.v.;  %%
+	 Targum Syriac: proposes ǁ , compare <G>German</G> <M>entgennehmen</M> ;  %%
+	— <G>Perfect 3rd masculine singular</G> ǁקַבֵּלǁ  <R> Dan.6:1</R>;  %%
+	 <G>Impf. 2nd masculine plural</G> ǁתְּקַבְּלוּןǁ <M> ye shall receive</M> <R> 2:6, 3</R> <G>masculine plural</G> ǁוִיקַבְּלוּןǁ <R> 7:1</R> 8; all with: acc. re i.  †(incl. all refs) %%
+~
+Summ@Word=xs.aa.ad=<H6925=קֳדָם=before=A:PREP>=[ ǁקֳדָםǁ     ] 42 prep. “before” %%
+£Full@Word=	@Strong= H6925=	@OS= ǁקֳדָםǁ  <קֳדָם>   	@Full=  ǁקֳדָםǁ  <קֳדָם> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6925=]ǁקֳדָםǁ  <Strong=6925> <G> preposition</G> <M1> before</M1> so Old Aramaic Nabataean Palmyrene etc. <Bib>(Lzb : 360f.)</Bib>, Targum ǁקָדָםǁ , Syriac <Arab>˜˜˜˜</Arab> (qdom);  %%
+	 proposes a <G>substantive</G> <M> the front</M> , compare Arabic <Arab>قُدَّام</Arab> ( <Trlit>quddām</Trlit> ) <M>the front;</M> for √ see: Biblical Hebrew ǁקדםǁ ;  %%
+	—<G>suffix</G> ǁקֳדָמַיǁ <R> Dan.2:9 +</R> , ǁ-מָ֑יǁ v <R> 6</R>; ǁקדמיךǁ Ketiv, ǁקֳדָמָךְǁ Qere, <R>5:23; 6:23</R>; ǁקֳדָמוֹהִיǁ <R> 4:5 +</R>  ( compare Nerab ǁקדמוהǁ , <Bib>Cooke : 189)</Bib>;  %%
+	 <G>3rd feminine singular</G> ǁקדמיהǁ Ketiv, ǁקֳדָמַהּǁ Qere, <R>7:7, 8, 20</R>; ǁקֳדָמֵיהוֹןǁ <R>4:4</R>;—  %%
+¬¬1.	 <M>before</M> ( = Heb. ǁלִפְנֵיǁ ), especially in the phrases <M>to answer, say</M> etc., <M>before</M> a superior (as more respectful than <M>to</M> ), <R>Dan.2:9</R> ǁלְמֵאמַר קֳדָמַיǁ , v<R> 10, 11, 27; 6:11</R> ( see: D r), v <R> 12, 13, 14</R>; ǁקֱרִי ק׳ǁ <R> Ezr.4:18, 23; 5:23</R> ( );  %%
+	 with ǁשְׁפַרǁ  to <M>seem fair</M> <R>Dan.3:32; 6:2</R>;  %%
+	 after verbs of motion, <M>in before</M> , <R>Dan.2:24, 25; 3:13; 4:3 +</R> ; of time <R>7:7</R> .  %%
+¬¬2.	 ǁמִן־קֳדָםǁ <M> from before</M> ( = ǁמִלִּפְנֵיǁ , but as used in <M>late</M> Heb ., <R>Est.1:19; 4:8</R> : ), with: ǁקַבֵּלǁ  <R> Dan.2:6</R>, ǁבְּעָאǁ  v <R> 18; of a decree, 6:27</R> ǁשִׂים טְעֵם מִן־קֳדָמַיǁ ( || ǁמִנִּיǁ <R> 3:18 +</R> ), compare <R>2:15 Ezr.7:1</R> 4;  %%
+	 of God, <R>Dan.5:24</R> ǁמִן־קֳדָמוֹהִי שְׁלִיחַ פַּסָּא דִּי־יְדָאǁ , 7:10 (so very often in Targum , <Bib>Dr : lxx. f., lxxiii)</Bib>. Also = Heb. ǁמִפְּנֵיǁ , with to <M>fear</M> <R> Dan.5:19; 6:27</R> , be <M>rooted up</M> <R> 7:8</R> <M> fall</M> v <R> 20</R>.  †(incl. all refs)%%
+~
+Summ@Word=xs.aa.ae=<H6928=קַדְמָה=previously=A:N-F>=[ ǁקַדְמָהǁ     ] «n.f.» “former time” %%
+£Full@Word=	@Strong= H6928=	@OS= ǁקַדְמָהǁ  <קַדְמָה>   	@Full=  ǁקַדְמָהǁ  <קַדְמָה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6928=]ǁקַדְמָהǁ  <Strong=6927, 6928> <G>noun feminine</G> <M1> former time</M1> cf. Biblical Hebrew ǁקַדְמָהǁ  , Zinj. ǁקדמהǁ (Cooke177), <M>former state</M> ;  %%
+	—cstr.<R> Dan.6:11</R> ǁמִן־קַדְמַת דְּנָהǁ = <M> before this, formerly;</M> so <R>Ezr.5:11</R> ǁמִקַּדְמַת דְּ׳ǁ . Cf.<R> Gen.28:19</R> Targum , <R>Eze.38:17</R> Targum.  †(incl. all refs)%%
+~
+Summ@Word=xs.aa.af=<H6933=קַדְמַי=first=A:A>=[ ǁקַדְמָיǁ     ] «adj.» “former”, “first”%%
+$======== %%
+£Full@Word=	@Strong= H6933=	@OS= ǁקַדְמָיǁ  <קַדְמָי>   	@Full=  ǁקַדְמָיǁ  <קַדְמָי> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H6933=]ǁקַדְמָיǁ  <Strong=6933> <G>adjective</G> <M1> former, first</M1> so Nabataean Palmyrene Targum Syriac ;  %%
+	—<G>feminine singular</G> emph. ǁקַדְמָֽיְתָאǁ <M> the first</M> <R> Dan.7</R>: 4, <G>feminine plural</G> emph. ǁקַרְנַיָּא קַדְמָיָתָאǁ <M> the former</M> horns v <R> 8</R>, mpl. emph. ǁקַדְמָיֵאǁ v <R> 24</R>.  †(incl. all refs)%%
+$=================== %%
+~
+Summ@Root=		 xs.ab.aa= ǁקדשׁǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁקדשׁǁ  <קדשׁ>   	@Full=  ǁקדשׁǁ <קדשׁ> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁקדשׁǁ √ of following; Targum Syriac; see: Biblical Hebrew <i> id.</i> , ǁקָדוֹשׁǁ  . %%
+~
+Summ@Word=xs.ab.ab=<H6922=קַדִּישׁ=holy=A:A>= ǁקַדִּישׁǁ      «adj.» “holy”%%
+ %%
+@RelatedLang=	Heb 6918%%
+$======== %%
+£Full@Word=	@Strong= H6922=  	@OS= ǁקַדִּישׁǁ  <קַדִּישׁ>   	@Full=  ǁקַדִּישׁǁ  <קַדִּישׁ> ; @Root= %@Lang= Aram@Equiv=	Heb H6918 @Entry=	 [H6922=]ǁקַדִּישׁǁ  <Strong=6922> <G>adjective</G> <M1> holy</M1> ;— abs. ǁק׳ǁ <R> Dan.4:10, 20</R>;  %%
+	 <G>plural</G> ǁשִׁיןǁ <R> 4:5 +</R> , <G>construct</G> ǁ- שֵׁיǁ <R> 7:18 +</R> ;—gods <R>Dan.4:5, 6, 15; 5:11</R>; as <G>substantive</G> , of angels <R>4:10, 14, 20; of Israel (as holy ones, saints) 7:21, 22</R> , ǁקַדִּישֵׁי עֶלְיוֹנִיןǁ <M> saints of the Most High</M> v <R> 18, 22, 25, 27</R> .  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xs.ac.aa= ǁקולǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁקולǁ  <קול>   	@Full=  ǁקולǁ <קול> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁקולǁ √ of following; Biblical Hebrew ǁקולǁ , ǁקוֹלǁ  . %%
+~
+Summ@Word=xs.ac.ab=<H7032=קָל=voice=A:N-M>= ǁקָלǁ      «n.m.» “voice”%%
+ %%
+@RelatedLang=	Heb 6963a%%
+$======== %%
+£Full@Word=	@Strong= H7032=  	@OS= ǁקָלǁ  <קָל>   	@Full=  ǁקָלǁ  <קָל> ; @Root= %@Lang= Aram@Equiv=	Heb H6963a @Entry=	 [H7032=]ǁקָלǁ  <Strong=7032> <G>noun masculine</G> <R> Dan.4:28</R> <M1> voice</M1> Targum Syriac ;— ǁק׳ǁ abs. <R> Dan.4:28; 6:21</R> ,  †(incl. all refs) %%
+~
+Summ@Root=		 xs.ad.aa=<H6966=קוּם=to stand=A:V>=[ ǁקוּםǁ ] «vb.» “arise”, “stand”%%
+	@stem=Pe.%%
+	1) lit. “arise”%%
+	2) fig. = come on the scene of history%%
+	3) “arise” (out of inaction), and build%%
+	4) “stand”%%
+		%%
+	@stem=Pa. “set up”, “establish” an ordinance%%
+	@stem=Haph.%%
+	1) “set up”%%
+	2) “lift up” one side%%
+	3) “establish”%%
+	4) “appoint”%%
+		%%
+	@stem=Hoph. “be made to stand” %%
+£Full@Word=	@Strong= H6966=	@OS= ǁקוּםǁ  <קוּם>   	@Full=  ǁקוּםǁ  <קוּם> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H6966=]ǁקוּםǁ  <Strong=6965, 6966> <G>verb</G> <M1> arise, stand</M1> see: Biblical Hebrew ;  %%
+	—Pe<G> Perfect 3rd masculine singular</G> ǁקָםǁ <R> Dan.3:24, 3</R> <G>masculine plural</G> ǁקָ֫מוּǁ <R> Ezr.5:2</R>;  %%
+	 <G>Impf. 3rd masculine singular</G> ǁיְקוּםǁ  <R> Dan.6:20; 7:24, 3</R> <G>feminine singular</G> ǁתְּקוּםǁ <R>2:39, 44; 3</R> mpl. ǁיְקוּמוּןǁ <R> 7:10, 17, 24</R> ( ǁיְקֻ׳ǁ );  %%
+	 <G>Imperative 2nd feminine singular</G> ǁקוּמִיǁ <R> Dan.7:5</R>; Pt. ǁקָאֵםǁ <R> 2:31</R>, pl. ǁראמיןǁ Ketiv, ǁקָֽימִיןǁ Qere, <R>3:3</R> , emph. ǁקָֽאֲמַוָּאǁ <R> 7:16</R>;—  %%
+¬¬1.	 <M>arise</M> <R> Dan.3:24(from throne), 6:20</R> (from bed).  %%
+¬¬2.	 come on scene of history: kingdom <R>2:30, king 7:17, 24</R> (both ǁמִןǁ  of source), v <R> 24</R>.  %%
+¬¬3.	 <M>arise</M> (out of inaction), and build <R>Ezr.5:2</R> , devour <R>Dan.7:5</R>b .  %%
+¬¬4.	 <M>stand</M> , lit., ǁלָקֳבֵלǁ <G>personal</G> <R> 2:31</R>, compare <R> 3:3</R>, ǁקֱדָםǁ <G>personal</G> <R> 7:10</R>;  %%
+	 <G>participle</G> as n., ǁ (there) v <R> 16</R>.  %%
+¬¬5.	 <M>endure</M> , of kingdom <R>2:44</R> .  %%
+¬Pael 	 <M> set up, establish</M> an ordinace ( ǁקְיָםǁ  ):<G> infinitive</G> ǁלְקַיָּמָהǁ <R> 6:8</R>.  %%
+¬Haphel 	 <Bib>(K : 45, 4)</Bib> <G>Perfect 3rd masculine singular</G> ǁהֲקֵיםǁ <R> Dan.3:2 +</R> , ǁוַהֲקִיםǁ <R> 6:2</R>, sf. ǁהֱקִימֵהּǁ <R> 5:11</R>, ǁאֲקִימֵהּǁ <R> 3:1; 3</R> <G>feminine singular</G> ǁהֱקִמַתǁ <R> 7:5; 2</R> <G>masculine singular</G> ǁהֲקֵמְתָּǁ <R> 3:12, 18</R>;  %%
+	 <G>1st singular</G> ǁהֲקֵ֫ימֶת לָאǁ <R> 3:14</R>;  %%
+	 <G>Impf. 3rd masculine singular</G> ǁיְהָקֵיםǁ <Bib>Kautzsch: 45, b )</Bib> 5:21; 6:16, ǁיְקִיםǁ <R> 2:44; 4:14</R>;  %%
+	 <G>Infinitive suffix</G> ǁלַהֲקָמוּתֵהּǁ <R> 6:4</R>; Pt. act. ǁמְהָקֵיםǁ <R> 2:21</R>;—  %%
+¬¬1.	 <M>set up</M> , literally image <R>3:1, 2, 3</R> ( ) , <R>5, 7, 12, 14, 18</R>;  %%
+	 <G>figurative</G> kings <R>2:21, kingdom v 44</R>.  %%
+¬¬2.	 <M>lift up</M> one side <R>7:5</R>a <Bib>( Dr )</Bib>.  %%
+¬¬3.	 <M>establish</M> , with: acc. ǁקְיָםǁ  <R> 6:16</R> ( = <M1> Pa.</M1> ), ǁאֱסָרָאǁ v <R> 9</R>.  %%
+¬¬4.	 <M>appopint</M> <R> Ezr.6:18, 2</R> <G>accusative</G> <R> Dan.5:11</R>;  %%
+	 sf. <G>personal</G> + ǁעַלǁ  <R> 6:4</R>, ǁלǁ <G>accusative person</G> + ǁעַלǁ  <R> 4:14; 5:21; 6:2</R> .  %%
+¬Hophal 	 <G> Perfect 3rd feminine singular</G> ǁהֳקִימַתǁ (variants in <Bib>Str; compare K : § 45, 5 ; not Hebraism Nö : 1867, 1784 ; W : CG 225, 253)</Bib> <R>7:4</R> <M> be made to stand</M> ǁעַל־גְלַיִןǁ .%%
+~
+Summ@Word=xs.ad.ab=<H7010=קְיָם=statute=A:N-M>= ǁקְיָםǁ      «n.[m.]» “statute”;—abs. %%
+£Full@Word=	@Strong= H7010=  	@OS= ǁקְיָםǁ  <קְיָם>   	@Full=  ǁקְיָםǁ  <קְיָם> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7010=]ǁקְיָםǁ  <Strong=7010> <G>noun masculine</G> <M1>statute</M1> Egyptian Aramaic ǁקימיהםǁ <Bib> Cooke : 209</Bib> ;— abs. <R> Dan.6:16</R>, cstr. v <R> 8</R>.  †(incl. all refs) %%
+~
+Summ@Word=xs.ad.ac=<H7011=קַיָּם=enduring=A:A>= ǁקַיָּםǁ      «adj.» “enduring”%%
+$======== %%
+£Full@Word=	@Strong= H7011=  	@OS= ǁקַיָּםǁ  <קַיָּם>   	@Full=  ǁקַיָּםǁ  <קַיָּם> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7011=]ǁקַיָּםǁ  <Strong=7011> <G>adjective</G> <M1> enduring</M1> cf. Nab. ǁקיםǁ (Cooke 217 Lzb ǁקָיֵםǁ ; SAC , privately, prob. ǁקַיָּםǁ  ) ;—abs. ǁק׳ǁ <R> Dan.6:27</R> (of God, so often Targum N H, compare D r);  %%
+	 <G>feminine singular</G> ǁקַיָּמָהǁ <R> 4:23</R> (of kingdom).  †(incl. all refs)%%
+~
+Summ@Root=		 xs.ae.aa=<H6992=קְטַל=to slay=A:V>=[ ǁקְטַלǁ ] «vb.» “slay”%%
+	@stem=Pe.%%
+	@stem=Pe‛îl “be slain”%%
+	@stem=Pa. “slay”%%
+	@stem=Hithpe. “be slain”%%
+ %%
+@RelatedLang=	Heb 6991%%
+$======== %%
+%Full@Word=	@Strong= H6992=	@OS= ǁקְטַלǁ  <קְטַל>       	@Full=  ǁקְטלǁ <קְטל>   ; @Root= ROOT@Lang= Aram@Equiv=	Heb H6991 @Entry=	 [H6992=]ǁקְטלǁ <G>verb</G> <M1>slay</M1> (Targum Syriac (often); see: Biblical Hebrew (late, rare) );  %%
+¬Peal 	 <G> Participle</G> act.</span> ǁקָטֵלǁ <R> Dan.5:19</R> , <G>accusative person Peil</G> <M> be slain:</M> <G> Perfect 3rd masculine singular</G> ǁקְטִילǁ <R> 5:30, 3</R> fs. ǁקְטִילַתǁ <R> 7:11</R>.  %%
+¬Pael 	 <M> slay:</M> <G>Perfect 3rd masculine singular</G> ǁקַטִּלǁ <R> 3:22</R> ( <G>accusative person</G> );<G> infinitive</G> ǁלְקַטָּלָהǁ <R> 2:14</R> ( ǁלǁ <G>accusative</G> pers .).  %%
+¬Hithpeil 	 ǁ <G>Inf.</G> ǁלְהִתְקְטָלָהǁ <R> 2:13</R>; <Bib>Pt. ( = gerundive, K : 76, 3)</Bib> <G>plural</G> ǁמִתקַטְלִיןǁ v <R> 13</R> were <M>to be slain</M> .  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xs.af.aa= ǁקטרǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁקטרǁ  <קטר>   	@Full=  ǁקטרǁ <קטר> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁקטרǁ (( √ of foll.; Targum ǁקְטַרǁ  , Syriac <Arab>˜˜˜˜</Arab> (qṭar) bind, whence ǁקִטְרָאǁ , <Arab>˜˜˜˜˜˜</Arab> ( <Trlit>qeṭro</Trlit> ) <M>knot</M> , etc.; compare Biblical Hebrew ǁקטר_IIǁ  . %%
+~
+Summ@Word=xs.af.ab=<H7001=קְטַר=joint=A:N-M>=[ ǁקְטַרǁ     ] «n.m.» “joint”, “knot” %%
+£Full@Word=	@Strong= H7001=	@OS= ǁקְטַרǁ  <קְטַר>   	@Full=  ǁקְטַרǁ  <קְטַר> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7001=]ǁקְטַרǁ  <Strong=7001> <G>noun masculine</G> <R> Dan.5:6</R> <M1> joint, knot</M1> ;  %%
+	—literally <G>plural construct</G> ǁקִטְרֵיǁ <R> Dan.5:6</R> <M>joints</M> of his loin;  %%
+	 <G>figurative</G> abs. ǁקִטְרִיןǁ v <R> 12, 16</R> , usually <M>knotty things</M> , difficulties (Syriac <Bib>PS : 3591)</Bib>;  %%
+	 but probably of magic <M>spells, banns</M> (also Syriac PS , compare <Bib> Brock : 319 b ) , so Bev , see: also Dr</Bib> .  †(incl. all refs)%%
+~
+Summ@Word=xs.af.ac=<H7007=קַ֫יִט=summer=A:N-M>= ǁקַ֫יִטǁ      «n.[m.]» “summer”;—abs. . %%
+£Full@Word=	@Strong= H7007=  	@OS= ǁקַ֫יִטǁ  <קַיִט>   	@Full=  ǁקַ֫יִטǁ  <קַיִט> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7007=]ǁקַ֫יִטǁ  <Strong=7007> <G>noun masculine</G> <M1>summer</M1> Targum Syriac; see: Biblical Hebrew ǁקיץ_IIǁ   ;—abs. ǁק׳ǁ <R> Dan.2:35</R>.  †(incl. all refs) %%
+~
+Summ@Word=xs.af.ad= ǁקְיָםǁ       ǁקַיָּםǁ  v. xs.ad.aa= ǁקוםǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁקְיָםǁ  <קְיָם>   	@Full=  ǁקְיָםǁ  <קְיָם> ; ǁקַיָּםǁ  <קַיָּם> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁקְיָםǁ  <Strong=7010> , ǁקַיָּםǁ  <Strong=7011> see: ǁקוםǁ . %%
+~
+Summ@Word=xs.af.ae=<H7030=קַתָרֹס=lyre=A:N-M>= ǁקיתרסǁ      Kt,  ǁקַתָרֹסǁ  Qr, «n.[m.]» “lyre”, “zither” %%
+£Full@Word=	@Strong= H7030=  	@OS= ǁקיתרסǁ  <קיתרס>   	@Full=  ǁקיתרסǁ  <קיתרס> ; ǁקַתְרֹסǁ <קַתְרֹס> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7030=]ǁקיתרסǁ  Ketiv, ǁקַתְרֹסǁ Qere, <G>noun masculine</G> <M1>lyre, zither</M1> also Targum; loan-word from Greek <Gk>κίθαρις</Gk> Krauss  †(incl. all refs) %%
+~
+Summ@Word=xs.af.af= ǁקָלǁ      v. xs.ac.aa= ǁקולǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁקָלǁ  <קָל>   	@Full=  ǁקָלǁ  <קָל> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁקָלǁ  <Strong=7032> see: ǁקולǁ . i. 193; ii. 573  %%
+~
+Summ@Root=		 xs.ag.aa=<H7066=קְנָא=to buy=A:V>=[ ǁקְנָאǁ ] «vb.» “acquire”, “buy”;—<stem>Pe</stem>. %%
+ %%
+@RelatedLang=	Heb 7069%%
+$======== %%
+£Full@Word=	@Strong= H7066=	@OS= ǁקְנָאǁ  <קְנָא>   	@Full=  ǁקְנָאǁ  <קְנָא> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H7069 @Entry=	 [H7066=]ǁקְנָאǁ  <G>verb</G> <M1>acquire, buy</M1> ( see: Biblical Hebrew ǁקנה_Iǁ  );— %%
+¬Peal 	 <G> Imperfect 2nd masculine singular</G> ǁתִּקְנֵאǁ <R> Ezr.7:17</R> with: <G>accusative of things</G>, + ǁבְּכַסְפָּאǁ . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xs.ah.aa=<H7113=קְצַץ=to cut=A:V>= ǁקצאǁ  (√ of following xs.ah.ab=[ ǁxs.ah.abǁ ]). %%
+£Full@Word=	@Strong= H7113=  	@OS= ǁקצאǁ  <קצא>   	@Full=  ǁקצאǁ  <קצא> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H7113=]ǁקצאǁ  (( √ of following; Biblical Hebrew ǁקצה_Iǁ  , ǁקָצֶהǁ  . %%
+~
+Summ@Word=xs.ah.ab=<H7118=קְצָת=end=A:N-F>= ǁקְצָתǁ      «n.f.» “end”%%
+$======== %%
+£Full@Word=	@Strong= H7118=  	@OS= ǁקְצָתǁ  <קְצָת>   	@Full=  ǁקְצָתǁ  <קְצָת> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7118=]ǁקְצָתǁ  <Strong=7117, 7118> <G>noun feminine</G> <M1> end</M1> so Biblical Hebrew (late); Targum ( <R>Gen.47:2</R> ); not Syriac; compare Egyptian Aramaic <Bib>RéS : 361 A 4</Bib> ;  %%
+	— <G>construct</G> ǁלְק׳ǁ <M> at the end of</M> (months, days) <R>Dan.4:26, 31</R>; ǁמִן־ק׳מַלְכוּתָאǁ <R> 2:43</R> = <M> part of</M> ( || ǁמִנַּהּǁ v d; compare Biblical Hebrew ǁקְצָתǁ  <b>2.<\b> ). ;— <R>Dan.3:5, 7, 10, 15</R>; Kmp ǁקִיתָרִסǁ . †(incl. all refs) %%
+~
+Summ@Root=		 xs.ai.aa=<H7108=קְצַף=to be angry=A:V>= ǁקְצַףǁ  «vb.» “be wroth”;—<stem>Pe</stem>. . %%
+£Full@Word=	@Strong= H7108=  	@OS= ǁקְצַףǁ  <קְצַף>   	@Full=  ǁקְצַףǁ  <קְצַף> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H7108=]ǁקְצַףǁ  <Strong=7108, 7109> <G>verb</G> <M1> be wroth</M1> (Syriac; see: Biblical Hebrew ǁקצף_Iǁ  );— %%
+¬Peal 	 <G> Perfect 3rd masculine singular</G> ǁק׳ǁ <R> Dan.2:12</R>.  †(incl. all refs) %%
+~
+Summ@Word=xs.ai.ab=<H7109=קְצַף=wrath=A:N-M>= ǁקְצַףǁ      «n.[m.]» “wrath” (of God);—abs. . %%
+£Full@Word=	@Strong= H7109=  	@OS= ǁקְצַףǁ  <קְצַף>   	@Full=  ǁקְצַףǁ  <קְצַף> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7109=]ǁקְצַףǁ  <Strong=7108, 7109> <G>noun masculine</G> <M1>wrath</M1> (of God) (( only Syriac <Arab>˜˜˜˜˜˜</Arab> ( <Trlit>qṣopo</Trlit> ) <M>sadness, anxiety</M> , in Lexx. ;— abs. ǁק׳ǁ <R> Ezr.7:23</R>.  †(incl. all refs) %%
+~
+Summ@Word=ADDED ǁקְצַץǁ     <Strong=7113> see: <G> Pa.</G> <M> cut off</M> . <G>Imperative 2nd masculine plural</G> ǁצַּ֫צוּǁ <R> Dan.4:11</R>.  %%
+£Full@Word=	@Strong=  	@OS= ǁקְצַץǁ  <קְצַץ>   	@Full=  ǁקְצַץǁ <קְצַץ> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 ǁקְצַץǁ <Strong=7113> see: <G> Pa.</G> <M> cut off</M> . <G>Imperative 2nd masculine plural</G> ǁצַּ֫צוּǁ <R> Dan.4:11</R>.  %%
+~
+Summ@Word=xs.ai.ac= ǁקְצָתǁ      v. xs.ah.aa= ǁקצאǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁקְצָתǁ  <קְצָת>   	@Full=  ǁקְצָתǁ  <קְצָת> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁקְצָתǁ  <Strong=7117, 7118> see: ǁקצאǁ  . %%
+~
+Summ@Root=		 xs.aj.aa=<H7123=קְרָא=to read=A:V>=[ ǁקְרָאǁ ] «vb.» “call”, “read out”, “aloud”%%
+	@stem=Pe.%%
+	1) “call”, “proclaim”%%
+	2) “read out”, “aloud”%%
+		%%
+	@stem=Pe‛îl “it was read”%%
+	@stem=Hithpe. “be summoned”%%
+ %%
+@RelatedLang=	Heb 7121%%
+$======== %%
+£Full@Word=	@Strong= H7123=	@OS= ǁקְרָאǁ  <קְרָא>   	@Full=  ǁקְרָאǁ  <קְרָא> ; @Root= ROOT@Lang= Aram@Equiv=	Heb H7121 @Entry=	 [H7123=]ǁקְרָאǁ  <Strong=7123> <G>verb</G> <M1> call, read out, aloud</M1> ( see: Biblical Hebrew ǁקרא_Iǁ  );— %%
+¬Peal 	 <G> Imperfect 3rd masculine singular</G> ǁיִקְרֵהǁ <R> Dan.5:7, 1</R> s. ǁאֶקְרֵאǁ v <R> 17; 3</R> mpl. ǁיִקְרוֹןǁ v <R> 15</R>;  %%
+	 <G> Infinitive</G> ǁלְמִקְרֵאǁ v <R> 8, 16</R>;  %%
+	 <G>Participle</G> act. ǁקָרֵאǁ <R> 3:4 +</R> ;—  %%
+¬¬1.	 <M>call, proclaim</M> , ǁבְּהַיִלǁ : <R>Dan.3:4; 4:11; 5:7</R>.  %%
+¬¬2.	 ǁ , acc. ǁכְּתָבָאǁ <R> 5:7, 8, 15, 16</R> , v <R> 17</R> ( ǁלǁ pers .). <G>Peal l</G> <Bib>(W : 225)</Bib> <G>Perfect 3rd masculine singular</G> ǁקֱרִיǁ <R> Ezr 4:18, 23</R> <M> it was read</M> , ǁקֳדָםǁ  <G>personal Hithpe.</G> <M> be summoned, </M> <G>Imperfect 3rd masculine singular</G> ǁיִתְקְרֵיǁ <R> Dan.5:12</R> . †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xs.ak.aa=<H7127=קְרֵב=to approach=A:V>= ǁקְרֵבǁ  «vb.» “approach”%%
+	@stem=Pe. “when he approached”%%
+	@stem=Pa. “offer” sacrifice%%
+	@stem=Haph.%%
+	1) = <stem>Pa</stem>.%%
+	2) “bring near”%%
+		 %%
+£Full@Word=	@Strong= H7127=  	@OS= ǁקְרֵבǁ  <קְרֵב>   	@Full=  ǁקְרֵבǁ <קְרֵב> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H7127=]ǁקְרֵבǁ <Strong=S7127> <G> verb</G> <M>approach</M> (see Biblical Hebrew ǁקרב_Iǁ );— %%
+¬Peal	<G>Perfect 3rd singular masculine</G> ǁק׳ǁ <R>Dan.3:26</R> (ל loc.);  %%
+	<G>1st singularM/G> ǁקִרְבֵת ǁ 7:16 (ǁ עַלǁ pers.);  %%
+	<G>absolute, 3rd masculine plural</G> ǁ קְּרִ֫בוּ ǁ <R>Dan.3:8; 6:13</R>;  %%
+	<G>Infinitive singular feminine</G> ǁכְּמִקְרְבֵהּǁ <R>Dan.6.21</R> when he approached, ǁלǁ loc.  %%
+¬Pael	<M> offer sacrifice</M>: <G>Imperfect 2nd masculine singular</G>. ǁתְּקָרֵבǁ <R>Ezr.7:17</R>, with accusative + ǁעַלǁ of altar.  %%
+¬Haphel	 %%
+¬¬1. 	= Pael with accusative Perfect 3rd masculine plural</G>. ǁהַקְרִ֫בוּǁ <R>Ezr.6:17</R>, Pt. act. ǁמְהַקְרְבִיןǁ v 10 (ל dei).  %%
+¬¬2. 	<M>bring near</M> <G>Perfect singular feminine</G> ǁהַקְרְבוּהִיǁ <R>Dan.7:13</R> ( ǁקֳדָםǁ  dei). †(incl. all refs) %%
+ %%
+~
+Summ@Word=xs.ak.ab=<H7129=קְרָב=war=A:N-M>= ǁקְרָבǁ      «n.[m.]» “war”;—abs. . %%
+£Full@Word=	@Strong= H7129=  	@OS= ǁקְרָבǁ  <קְרָב>   	@Full=  ǁקְרָבǁ  <קְרָב> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7129=]ǁקְרָבǁ  <Strong=7128, 7129> <Bib>(Kautzsch: 57 a)</Bib> ) <G>noun masculine</G> <M1>war</M1> Targum Syriac NH <i>id.</i>; Biblical Hebrew as Aramaism ;— abs. <R> Dan.7:21</R>.  †(incl. all refs) %%
+~
+Summ@Word=xs.ak.ac=<H7149=קִרְיָה=city=A:N-F>= ǁקִרְיָהǁ     ,  ǁקִרְיָאǁ , «n.f.» “city” %%
+£Full@Word=	@Strong= H7149=  	@OS= ǁקִרְיָהǁ  <קִרְיָה>   	@Full=  ǁקִרְיָהǁ  <קִרְיָה> ; ǁ-ָאǁ <-ָא> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7149=]ǁקִרְיָהǁ  <Strong=7149, 7151> , ǁ-ָאǁ , n.f.<M1> city</M1> Targum Syriac; S-C 9 ǁקריהǁ ; see: B H, √ ǁקרהǁ ; also Nö Beitr. 62 ;—abs. ǁהǁ —<R> Ezr.4:10</R>, ǁאǁ — v <R> 1</R> 5; emph. ǁקִרְיְתָאǁ v <R> 12, 13, 15</R> ( ) , <R>16, 19, 21</R>  †(incl. all refs) %%
+~
+Summ@Word=xs.ak.ad=<H7162=קֶ֫רֶן=horn=A:N-F>= ǁקֶ֫רֶןǁ      «n.f.» “horn” %%
+£Full@Word=	@Strong= H7162=  	@OS= ǁקֶ֫רֶןǁ  <קֶרֶן>   	@Full=  ǁקֶ֫רֶןǁ  <קֶרֶן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7162=]ǁקֶ֫רֶןǁ  <Strong=7161, 7162> <G>noun feminine</G> <R> Dan.7:8</R> <M1> horn</M1> see: Biblical Hebrew ǁקרןǁ ;—abs. ǁק׳ǁ <R> Dan.7</R>: 8; emph. ǁקַרְנָאǁ <R> 3:5 +</R> ;  %%
+	 <G>dual</G> (often!) ǁקַרְ֫נַיִןǁ <R> 7</R>: 7; emph. ǁ-נַיָּאǁ <R> 7:8 +</R> ;—  %%
+¬¬1.	 instr. of music, <R>Dan.3:5, 7, 10, 15</R> .  %%
+¬¬2.	 symbolic, in vision, <R>7:7, 8(×3), 11, 20(×2), 21, 24</R> .  †(incl. all refs) %%
+~
+Summ@Word=xs.ak.ae=<H7170=קְרַץ=charges=A:N-M>=[ ǁקְרַץǁ     ] «n.[m.]» “piece” %%
+£Full@Word=	@Strong= H7170=	@OS= ǁקְרַץǁ  <קְרַץ>   	@Full=  ǁקְרַץǁ  <קְרַץ> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7170=]ǁקְרַץǁ  <Strong=7170> <G>noun masculine</G> <M1>piece</M1> Targum; see: Biblical Hebrew ǁקרץǁ <span class="Gram">;  %%
+	—<G>plural suffix</G> </span> ǁקַרְצ֫וֹהִיǁ <R> Dan.6:25</R> , ǁ-צֵיהוֹןǁ <R> 3</R>: 8, both in phr. ǁאֲכַ֫לוּ ק׳ǁ , i.e. <M>accuse maliciously</M> so Targum Syriac <Bib>PS : 3756</Bib> ( compare Old Aramaic ǁאמר כרצי פ׳ǁ <Bib> Lzb : 299 SAC : 66 Cooke : 205 f.</Bib>; ǁכרץǁ also TelAm. ); compare also <Trlit>uḳtarrizu</Trlit> <span ID="textStyle39"> Ḫamm</span> Law 161; further Arabic <Arab>أَكَلَ لَحْمَﻩُ</Arab> ( <Trlit>˒akala laḥmahu</Trlit> ) <i>id.</i> , and kindred phrase; Ethiopic <Arab>˜˜˜ ˜˜</Arab> ( <Trlit>bali˓a šəgā</Trlit> ) <Bib>Di : 489</Bib> .  %%
+~
+Summ@Word=xs.ak.af=<H7187=קְשֹׁט=truth=A:N-M>= ǁקְשֹׁטǁ      «n.[m.]» “truth” %%
+£Full@Word=	@Strong= H7187=  	@OS= ǁקְשֹׁטǁ  <קְשֹׁט>   	@Full=  ǁקְשֹׁטǁ  <קְשֹׁט> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7187=]ǁקְשֹׁטǁ  <Strong=7187> <G>noun masculine</G> <M1>truth</M1> Targum Syriac; see: Biblical Hebrew ǁקֹשְׁטְǁ  (once, Aramaism) ;— abs. <R> Dan.4:34</R>; ǁמִן־ק׳ǁ <R> 2:47</R> <M> of a truth</M> .  †(incl. all refs)%%
+~
+Summ@Word=xs.ak.ag= ǁקַתְרֹסǁ      v. xs.af.ae= ǁקיתרסǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁקַתְרֹסǁ  <קַתְרֹס>   	@Full=  ǁקַתְרֹסǁ <קַתְרֹס> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁקַתְרֹסǁ see: ǁקיתרסǁ  . %%
+$=================== %%
+~
+Summ@Root=		 xt.aa.aa= ǁראהǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁראהǁ  <ראה>   	@Full=  ǁראהǁ <ראה> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁראהǁ (( √ of foll.; not Aramaic; Biblical Hebrew ǁרָאָהǁ  <M> see</M> .%%
+~
+Summ@Word=xt.aa.ab=<H7299=רֵו=appearance=A:N-M>=[ ǁרֵוǁ     ] «n.m.» “appearance” %%
+£Full@Word=	@Strong= H7299=	@OS= ǁרֵוǁ  <רֵו>   	@Full=  ǁרֵוǁ  <רֵו> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7299=]ǁרֵוǁ  <Strong=7299> <G>noun masculine</G> <M1> appearance</M1> Targum, rare ;  %%
+	—<G>suffix</G> ǁרֵוֵהּǁ <R> Dan.2:31; 3:25</R> .  †(incl. all refs) %%
+~
+Summ@Word=xt.aa.ac=<H7217=רֵאשׁ=head=A:N-M>= ǁרֵאשׁǁ      «n.m.» “head”%%
+	1) “head”%%
+	2) “head” as seat of vision%%
+	3) = “chief”%%
+	4) “sum”, essential content, of matters%%
+$======== %%
+£Full@Word=	@Strong= H7217=  	@OS= ǁרֵאשׁǁ  <רֵאשׁ>   	@Full=  ǁרֵאשׁǁ  <רֵאשׁ> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7217=]ǁרֵאשׁǁ  <Strong=7217> <G>noun masculine</G> <R> Dan.7:6</R> <M1> head</M1> Egyptian Aramaic, S-C; Palm. ǁרשǁ ; Targum ǁרֵישׁǁ , Syriac <Arab>˜˜˜˜</Arab> (riš); Biblical Hebrew ǁרֹאשׁǁ ;  %%
+	—<G>construct</G> ǁר׳ǁ <R> Dan.7</R>: 1; emph. ǁהǁ — <R>2:38</R>;  %%
+	 <G>suffix</G> ǁרֵאשִׁיǁ <R> 4:2 +</R> , ǁךְǁ —<R> 2:28</R>, ǁהּǁ — v <R> 32 +</R> , ǁהǁ —<R> 7:20</R>, ǁהוֹןǁ  —<R> 3:27</R>; pl. abs. ǁרֵאשִׁיןǁ <R> 7:6</R>, sf. ǁרָאשֵׁיהֹםǁ <Bib>(K § 53, Anm. b ); 63 Gu : ad loc.)</Bib> <R>Ezr.5:10</R> ;—  %%
+¬¬1.	 <M>head</M> of man <R>Dan.3:27</R> , compare <R> 7:9; in vision: of image 2:32, 38</R> , beast <R>7:6, 20</R> .  %%
+¬¬2.	 <M>head</M> as seat of visions, ǁהֶזְוֵי רֵאשָׁךְǁ , etc., 2:28; 4:2, 7, 10; 7:1, 15.  %%
+¬¬3.	 = <M> chief</M> , ǁבְּר׳ǁ <R> Ezr.5:10</R> <M> in the capacity of their chiefs</M> .  %%
+¬¬4.	 <M>sum</M> , essential content, of matters <R>Dan.7:1</R> <Bib>(Nes : MM 40 </Bib><M>beginning</M> ).  †(incl. all refs) %%
+$=================== %%
+~
+Summ@Root=		 xt.ab.aa= ǁרבבǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרבבǁ  <רבב>   	@Full=  ǁרבבǁ <רבב> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁרבבǁ (( √ of foll.; see: Biblical Hebrew ǁרבב_Iǁ  , ǁרַבǁ  , ǁרִבּוֹǁ  . %%
+~
+Summ@Word=xt.ab.ab=<H7229-רַב=great=A:A>=<H7260=רַבְרַב=great=A:A>= ǁרַבǁ      «adj.» “great” %%
+£Full@Word=	@Strong= : H7229, H7260=  	@OS= ǁרַבǁ  <רַב>   	@Full=  ǁרַבǁ  <רַב> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7229=]ǁרַבǁ  <Strong=2579, 693, 7227, 7228, 7229, 7249, 7260, 8043> <G>adjective</G> <M1> great</M1> Targum Syriac ;  %%
+	— abs. <R> Dan.2:31 +</R> , <G>construct</G> v <R> 14 +</R> ; emph. m. ǁרַבָּאǁ <R> Ezr 4:10 +</R> ; f. ǁרַבְּתָאǁ <R> Dan.4:27</R>; mpl. redupl. [H7260=]ǁרַבְרְבִיןǁ <Bib>Kautzsch: 59, 4 </Bib> <R>Dan.3:33</R> , <G>feminine plural</G> ǁ-בָןǁ <R> Dan.2:48 +</R>  , emph. ǁתָאǁ —<R> Dan.7:11, 17</R> ;—  %%
+¬¬1.	 <M>great</M> , literally, of image <R>Dan.2:31, rock v 3</R> 5, city <R>Dan.4:27</R>, sea <R>Dan.7:2</R> beast v <R> Dan.3, 17</R> , teeth v <R> 7, gifts Dan.2:48</R>;  %%
+	 <M>great</M> , imposing, feast <R>Dan.5:1, signs Dan.3:33</R> , words <R>Dan.7:8, 11, 20</R>; with: ǁמִןǁ  compare <R> Dan.7:20</R>.  %%
+¬¬2.	 <G>figurative</G> of power, influence, etc.: <M>great</M> king <R>Dan.2:10 Ezr.4:10; 5:11</R> ( compare Zinj. ǁמלכן רברבןǁ <Bib> Cooke : 183)</Bib>, God <R>Dan.5:8 Dan.2:45</R>.  %%
+¬¬3.	 as <G>noun</G> = <M> captain, chief:</M> ǁרַב טַבָּחַיָּאǁ <R> Dan.2:14</R>, ǁר׳ סִגְנִיןǁ v <R> 48</R>, ǁר׳ חַרְטֻמַּיָּאǁ <R>Dan.4:6; 5:11</R> .  %%
+~
+Summ@Word=xt.ab.ac=<H7240=רִבּוֹ=myriad=A:N-F>= ǁרִבּוֹǁ      «n.f.» “myriad”;—abs.  %%
+£Full@Word=	@Strong= H7240=  	@OS= ǁרִבּוֹǁ  <רִבּוֹ>   	@Full=  ǁרִבּוֹǁ  <רִבּוֹ> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7240=]ǁרִבּוֹǁ  <Strong=7239> <Bib>(Kautzsch: 65, 4 )</Bib> <G>noun feminine</G> <M1> myriad</M1> Targum Syriac ;  %%
+	—<G>construct</G> ǁר׳ǁ + <G>plural</G> ǁרבוןǁ Ketiv (read ǁרִבְּוָןǁ K ), ǁרִבְבָןǁ Qere <R> Dan.7:10</R> <M> a myriad myriads</M> .  †(incl. all refs)%%
+~
+Summ@Word=xt.ab.ad=<H7261=רַבְרְבָן=noble=A:N-M>=[ ǁרַבְרְבָןǁ     ] «n.m.» “lord”, “noble”%%
+$======== %%
+£Full@Word=	@Strong= H7261=	@OS= ǁרַבְרְבָןǁ  <רַבְרְבָן>   	@Full=  ǁרַבְרְבָןǁ  <רַבְרְבָן> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7261=]ǁרַבְרְבָןǁ  <G>masculine noun</G><M1> lord, noble</M1> compare Targum Syriac <span class="Gram">;  %%
+	—<G>plural suffix</G> </span> ǁרַבְרְבָּנַיǁ <R> Dan.4:33</R> ǁ (of Neb .); ǁנ֫וֹהִיǁ (of Belshazzar) <R>5:1, 2, 3, 9, 10, of Darius 6:18</R>; ǁ-ניךǁ Ketiv, ǁ- נָךְǁ Qere <Bib>(K : 53, Anm. b)</Bib> ) of Belshazzar <R>5:23</R> .  †(incl. all refs) %%
+~
+Summ@Root=		 xt.ac.aa=<H7236=רְבָה=to grow great=A:V>= ǁרְבָהǁ  «vb.» “grow great”%%
+	@stem=Pe. “grow tall and large”%%
+	@stem=Pa. “make great” %%
+£Full@Word=	@Strong= H7236=  	@OS= ǁרְבָהǁ  <רְבָה>   	@Full=  ǁרְבָהǁ  <רְבָה> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H7236=]ǁרְבָהǁ  <Strong=7236> <G>verb</G> <M1> grow great</M1> (Targum Syriac; see: Biblical Hebrew ǁרבה_Iǁ  );— %%
+¬Peal 	 <G> Perfect 3rd masculine singular</G> ǁר׳ǁ <R> Dan.4:8 +</R> ;  %%
+	 <G>3rd feminine singular</G> ǁרְבָתǁ v <R> 19; 2</R> ms. ǁרְבַיְתָǁ Ketiv ( less likely: ǁרְבַתǁ <Bib> Qere K : 47, Beisp. 1) a)</Bib> ) v <R>19</R> ;  %%
+	— <M>grow tall and large</M> , of tree <R>Dan.4:8, 17</R>;  %%
+	 <M>grow long</M> , of hair v <R> 30</R>;  %%
+	 <G>figurative</G> <M> grow great</M> , of king v <R> 19</R>, <M>increase</M> , of greatness v <R> 19</R>.  %%
+¬Pael 	 <M> make great:</M> <G>Perfect 3rd masculine singular</G> ǁרַבִּיǁ <R> 2:48</R> with: ǁלǁ <G>accusative person</G>  †(incl. all refs) %%
+~
+Summ@Word=xt.ac.ab=<H7238=רְבוּ=greatness=A:N-F>= ǁרְבוּǁ      «n.f.» “greatness”%%
+$======== %%
+£Full@Word=	@Strong= H7238=  	@OS= ǁרְבוּǁ  <רְבוּ>   	@Full=  ǁרְבוּǁ  <רְבוּ> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7238=]ǁרְבוּǁ  <Strong=7238> <G>noun feminine</G> <M1> greatness</M1> Targum Syriac ;  %%
+	—abs. ǁר׳ǁ <R> Dan.4:3</R> 3, emph. ǁרְבוּתָאǁ <R> 5:18 +</R> , <G>suffix</G> ǁ-תָךְǁ <R> 4:19</R>;  %%
+	— <M>greatness</M> of king <R>Dan.4:19, 33; 5:18, 19; of kingdom 7:27</R> .  †(incl. all refs) %%
+~
+Summ@Root=		 xt.ad.aa= ǁרבעǁ (v. BH  ǁאַרְבַּעǁ  , ǁרְבִיעִיǁ  , √  ǁרגםǁ  %%
+£Full@Word=	@Strong=  	@OS=  ǁרבעǁ <רבע>       	@Full=  ǁרבעǁ <רבע>   ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁרבעǁ see: Biblical Hebrew ǁאַרְבַּעǁ  , ǁרְבִיעִיǁ  , √ ǁרבעǁ . %%
+~
+Summ@Word=xt.ad.ab=<H0703=אַרְבַּע=four=A:N>= ǁאַרְבַּעǁ     ,  ǁאַרְבְּעָהǁ  «n.m.» et «f.» “four” %%
+£Full@Word=	@Strong= H0703=  	@OS= ǁאַרְבַּעǁ  <אַרְבַּע>   	@Full=  ǁאַרְבַּעǁ  <אַרְבַּע> ; ǁאַרְבְּעָהǁ <אַרְבְּעָה> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H0703=]ǁאַרְבַּעǁ  <Strong=702, 703, 704, 706> , ǁאַרְבְּעָהǁ <G>noun masculine</G> et <G>feminine</G> <M1>four</M1> ;—  %%
+¬¬1.	 <G>masculine</G> : before <G>noun feminine plural</G> <R> Dan.7:2, 3</R>;  %%
+	 <G>noun feminine singular</G> ǁא׳ מְאָהǁ <R> Ezr.6:1</R> 7;  %%
+	 after <G>noun feminine plural</G> <R> Dan.7</R>: 6; as pred. ǁאַרְבַּ֑עǁ  v <R> 17</R>.  %%
+¬¬2.	 <G>feminine</G> before <G>noun masculine plural</G> <R> Dan.7:6, 17</R>;  %%
+	 after <G>noun masculine plural</G> <R> 3:25</R>.  †(incl. all refs)%%
+~
+Summ@Word=xt.ad.ac=<H7244=רְבִיעִי=fourth=A:A>=[ ǁרְבִיעִיǁ     ] «adj.num.ord.» “fourth” %%
+£Full@Word=	@Strong= H7244=	@OS= ǁרְבִיעִיǁ  <רְבִיעִי>   	@Full=  ǁרְבִיעִיǁ  <רְבִיעִי> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7244=]ǁרְבִיעִיǁ  <Strong=7243> <G>adjective ordinal number</G> <M1> fourth</M1> ;— f. abs. ǁרביעיאǁ Ketiv , ǁרְבִיעָאָהǁ Qere <Bib>(K : 66, 1)</Bib> <R>Dan.2:40; 3:25; 7:7, 23</R>; emph. ǁרְבִיעָֽיְתָאǁ v <R> 19, 23</R> .  †(incl. all refs) %%
+~
+Summ@Word=xt.ad.ad= ǁרַבְרְבִיןǁ      v. xt.ab.ab= ǁרַבǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרַבְרְבִיןǁ  <רַבְרְבִין>   	@Full=  ǁרַבְרְבִיןǁ <רַבְרְבִין> ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁרַבְרְבִיןǁ etc. see: ǁרַבǁ  supr.  %%
+~
+Summ@Word=xt.ad.ae= ǁרַבְרְבָןǁ      v. xt.ab.aa= ǁרבבǁ %%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁרַבְרְבָןǁ  <רַבְרְבָן>   	@Full=  ǁרַבְרְבָןǁ  <רַבְרְבָן>  ; @Root= REDIRECT@Lang= Aram@Equiv=	@Entry=	 ǁרַבְרְבָןǁ  see ǁרבבǁ  %%
+$======== %%
+~
+Summ@Root=		 xt.ae.aa=<H7265=רְגַז=to enrage=A:V>=[ ǁרְגַזǁ ] «vb.» <stem>Haph</stem>. “enrage”;— %%
+£Full@Word=	@Strong= H7265=	@OS= ǁרְגַזǁ  <רְגַז>   	@Full=  ǁרְגַזǁ  <רְגַז> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H7265=]ǁרְגַזǁ  <Strong=7265, 7266> <G>verb Haphel</G> <M1> enrage</M1> (compare BH;  %%
+	—<G>Perfect 3rd masculine plural</G> ǁהַרְגִּ֫זוּǁ <R>Ezr.5:12</R> , with: acc. ǁלָאֱלָהּ שְׁמַיָּאǁ . †(incl. all refs)%%
+~
+Summ@Word=xt.ae.ab=<H7266=רְגַז=rage=A:N-M>= ǁרְגַזǁ      «n.m.» “rage”;—abs.  (of king). %%
+%Full@Word=	@Strong= H7266=  	@OS= ǁרְגַזǁ  <רְגַז>       	@Full=  ǁרְּגַזǁ <רְּגַז>   ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7266=]ǁרְּגַזǁ <G>noun masculine</G> <M1> rage</M1> ;— abs. <R> Dan.3:13</R> (of king).  †(incl. all refs) %%
+~
+Summ@Word=xt.ae.ac=<H7271=רְגַל=foot=A:N-F>=[ ǁרְגַלǁ     ] «n.[f.]» “foot”%%
+$======== %%
+£Full@Word=	@Strong= H7271=	@OS= ǁרְגַלǁ  <רְגַל>   	@Full=  ǁרְגַלǁ  <רְגַל> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7271=]ǁרְגַלǁ  <Strong=7271> <G>noun feminine</G> <M1>foot</M1> see: Biblical Hebrew ;  %%
+	—<G>dual absolute</G> ǁרַגְ֫לַיִןǁ <R> Dan.7</R>: 4; emph. ǁ- לַיָּאǁ <R> 2:41, 42</R>;  %%
+	 <G>suffix</G> ǁ-לוֹ֫הִיǁ v <R> 33, 34</R> , ǁרבליהǁ Ketiv, ǁרְגַלַהּǁ Qere <Bib>(K : 53, 2, Anm. b)</Bib> ) <R>7:7, 19</R> ;  %%
+	— <M>feet;</M> in vision, of image <R>Dan.2:33, 34, 41, 42, of beast 7:4, 7, 19</R> .  †(incl. all refs)%%
+~
+Summ@Root=		 xt.af.aa=<H7284=רְגַשׁ=to throng=A:V>=[ ǁרְגַשׁǁ ] «vb.» “be in tumult” %%
+£Full@Word=	@Strong= H7284=	@OS= ǁרְגַשׁǁ  <רְגַשׁ>   	@Full=  ǁרְגַשׁǁ  <רְגַשׁ> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 [H7284=]ǁרְגַשׁǁ  <Strong=7284> <G>verb</G> <M1> be in tumult</M1> (Targum Syriac (rare; usually <M>feel, perceive</M> ); see: Biblical Hebrew (late, rare) ;—  %%
+¬Haphel 	 <M> shew tumultuousness, come thronging:</M> <G> Perfect 3rd masculine plural</G> ǁהַרְגִּ֫שׁוּǁ with: ǁעַלǁ  <G>personal</G> <R> Dan.6:7, 16</R> , abs. v <R> 12</R>.  †(incl. all refs) %%
+~
+Summ@Word=xt.af.ab= ǁרֵוֵהּǁ      v. xt.aa.ab= ǁרֵוǁ  sub. xt.aa.aa= ǁראהǁ %%
+ %%
+@RelatedLang=	Heb 7283%%
+$======== %%
+£Full@Word=	@Strong=  	@OS= ǁרֵוֵהּǁ  <רֵוֵהּ>   	@Full=  ǁרֵוֵהּǁ <רֵוֵהּ> ; @Root= REDIRECT@Lang= Aram@Equiv=	Heb H7283 @Entry=	 ǁרֵוֵהּǁ see: ǁרֵוǁ  sub har.  %%
+$=================== %%
+~
+Summ@Root=		 xt.ag.aa= ǁרוחǁ  %%
+£Full@Word=	@Strong=  	@OS= ǁרוחǁ  <רוח>   	@Full=  ǁרוחǁ <רוח> ; @Root= ROOT@Lang= Aram@Equiv=	@Entry=	 ǁרוחǁ √ of following; see: Biblical Hebrew <i> id.</i> , ǁרוּחַǁ  , ǁרֵיחַǁ  . %%
+~
+Summ@Word=xt.ag.ab=<H7308=רוּחַ=spirit=A:N-F>= ǁרוּחַǁ      «n.f.» “wind”, “spirit” %%
+£Full@Word=	@Strong= H7308=  	@OS= ǁרוּחַǁ  <רוּחַ>   	@Full=  ǁרוּחַǁ  <רוּחַ> ; @Root= %@Lang= Aram@Equiv=	@Entry=	 [H7308=]ǁרוּחַǁ  <Strong=7307, 7308> <G>noun feminine</G> <R> Dan.5:12</R> <M1> wind, spirit</M1> ;— ǁר׳ǁ abs. <R> Dan.5:12; 6:4</R> , <G>construct</G> <R> 4:5 +</R> , emph. ǁרוּחָאǁ <R> 2:35</R>; sf. ǁרוּחִיǁ <R> 7:15</R>, ǁהּǁ —<R> 5:20</R>;  %%
+	 pl. <G>construct</G> ǁרוּחֵיǁ <R> 7:2</R>;—  %%
+¬¬1.	 <M>wind</M> <R> Dan.2:35; 7:2</R> .  %%
+¬¬2.	 <M>spirit:</M>  %%
+¬¬¬a.	 of man, <R>5:20; 7:15</R>; as faculty of knowledge, ǁר׳ יַתִּירָאǁ <R> 5:12; 6:4</R> .  %%
+¬¬¬b.	 ǁר׳ אֱלָהִין קַדִּישִׁיןǁ <R> 4:5, 6, 15; 5:11</R> , ǁר׳ א׳ǁ v <R> 14</R>.  †(incl. all refs) %%
+~
